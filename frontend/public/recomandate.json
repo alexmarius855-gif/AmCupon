@@ -80,19 +80,19 @@
   "oferta": "Cupon cadou la prima comanda"
  },
  {
+  "magazin": "fsm-romania.ro",
+  "nume": "FSM România",
+  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11098/medium/11098.jpg",
+  "categorie": "Beauty & Îngrijire",
+  "are_cod": false,
+  "oferta": "BLACK MONTH FSM România 2026 – Reduceri de până la 80%!"
+ },
+ {
   "magazin": "labelshop.ro",
   "nume": "Labelshop",
   "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/9364/medium/9364.png",
   "categorie": "Fashion",
   "are_cod": false,
   "oferta": "Profita acum de reduceri intre 5% si 15% la echipamente si consumabile"
- },
- {
-  "magazin": "curteaveche.ro",
-  "nume": "Curteaveche",
-  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11045/medium/11045.png",
-  "categorie": "Cărți & Educație",
-  "are_cod": false,
-  "oferta": "Pana la 90% reducere"
  }
 ]
