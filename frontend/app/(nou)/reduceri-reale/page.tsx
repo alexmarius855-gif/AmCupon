@@ -160,13 +160,17 @@ export default function ReduceriRealePage() {
                     <p className="bon-rand"><span>Minim 30 de zile</span><i /><b>{lei(t?.min ?? p.minim_30_zile)}</b></p>
                     {t && <SeriePret t={t} azi={d.actualizat} />}
                     {t && <Termometru t={t} peHartie />}
+                    {(t ? t.verdict === "reala" : p.scadere_pct >= 10) && (
+                      <div className="bon-stampila" aria-hidden="true">
+                        <span className="stampila">Reducere reală<small>{t ? procent(t.sub) : `−${p.scadere_pct}%`}</small></span>
+                      </div>
+                    )}
                     <div style={{ marginTop: 14 }}>
                       <a className="cupon-go" href={p.url} target="_blank" rel="sponsored nofollow noopener noreferrer">
                         Vezi produsul la {magazin} →
                       </a>
                     </div>
                   </div>
-                  {(t ? t.verdict === "reala" : p.scadere_pct >= 10) && <span className="stampila stampila-copiat" aria-hidden="true">{t ? procent(t.sub) : `−${p.scadere_pct}%`}</span>}
                 </article>
               );
             })}

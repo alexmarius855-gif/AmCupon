@@ -12,7 +12,7 @@ const url = "https://amcupon.ro/alege";
 export function generateMetadata(): Metadata {
   const n = criterii().length;
   const title = "Alege după caracteristică: kg, inch, litri, GB";
-  const description = `${n} liste de produse pe o singură caracteristică: mașini de spălat de 6 kg, televizoare de 55 inch, friteuze de 5 litri. Prețul confirmat la magazin și link direct la produs.`;
+  const description = `${n} liste de produse pe o singură caracteristică: mașini de spălat de 6 kg, televizoare de 55 inch, friteuze de 5 litri. Preț confirmat la magazin, link direct.`;
   return { title, description, alternates: { canonical: url }, openGraph: { title, description, url, siteName: "AmCupon.ro", locale: "ro_RO", type: "website" } };
 }
 

@@ -36,7 +36,11 @@ function Confirmare({ magazin, blocat, onRetry, onClose }: { magazin: string; bl
   );
 }
 
-export default function GrilaCupoane({ oferte, liste, numere, filtre, sursa }: GrilaDate & { sursa: string }) {
+export default function GrilaCupoane({ oferte, liste, numere, filtre, sursa, pachet = false }: GrilaDate & {
+  sursa: string;
+  /** Pe telefon, un pachet de carduri care se gliseaza (scroll-snap, fara JavaScript in plus). */
+  pachet?: boolean;
+}) {
   const [filtru, setFiltru] = useState<FiltruAcasa>("toate");
   const [dezvaluite, setDezvaluite] = useState<Set<string>>(new Set());
   const [mesaj, setMesaj] = useState<string | null>(null);
@@ -55,7 +59,7 @@ export default function GrilaCupoane({ oferte, liste, numere, filtre, sursa }: G
           ))}
         </div>
       )}
-      <div className="grila-cupoane">
+      <div className={pachet ? "grila-cupoane pachet" : "grila-cupoane"}>
         {liste[filtru].map((cheie) => {
           const o = oferte[cheie];
           return (

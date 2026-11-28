@@ -1,5 +1,6 @@
 import Termometru, { concluzie, SeriePret, zileFereastra } from "./Termometru";
 import { lei, procent, ziPuncte } from "@/lib/formatRo";
+import { cuNumar } from "@/lib/acordNumeral";
 import type { Termometru as DateTermo } from "@/lib/termometru";
 
 /**
@@ -37,8 +38,8 @@ export default function Bon({ produs, t, azi }: { produs: ProdusBon | null; t: D
                   <p className="bon-mag">la {produs.magazin}</p>
                   <hr className="bon-taiere" />
                   <p className="bon-rand azi"><span>Preț azi</span><i /><b>{lei(t.azi)}</b></p>
-                  <p className="bon-rand"><span>Minim {z} zile</span><i /><b>{lei(t.min)}</b></p>
-                  <p className="bon-rand"><span>Maxim {z} zile</span><i /><b>{lei(t.max)}</b></p>
+                  <p className="bon-rand"><span>Minim {cuNumar(z, "zi", "zile")}</span><i /><b>{lei(t.min)}</b></p>
+                  <p className="bon-rand"><span>Maxim {cuNumar(z, "zi", "zile")}</span><i /><b>{lei(t.max)}</b></p>
                   <SeriePret t={t} azi={azi} />
                   <Termometru t={t} peHartie />
                   {stampila && (

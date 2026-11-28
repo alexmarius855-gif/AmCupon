@@ -1,5 +1,6 @@
 import type { Termometru as DateTermo } from "@/lib/termometru";
 import { lei, procent, zileIntre, ziScurta } from "@/lib/formatRo";
+import { cuNumar } from "@/lib/acordNumeral";
 
 /**
  * Termometrul pretului (semnatura noului site): banda = intervalul de pret din ultimele 30 de zile (sau din cate
@@ -51,9 +52,8 @@ export default function Termometru({ t, peHartie = false }: { t: DateTermo; peHa
         <span className="termo-ac" />
       </div>
       <div className="termo-et" aria-hidden="true">
-        <span>min {lei(t.min)}</span>
-        <b>azi {lei(t.azi)}</b>
-        <span>max {lei(t.max)}</span>
+        <b><i className="semn-ac" />azi {lei(t.azi)}</b>
+        <span><i className="semn-banda" />{cuNumar(z, "zi", "zile")}: {Math.abs(t.max - t.min) < 0.01 ? lei(t.min) : `${lei(t.min)} – ${lei(t.max)}`}</span>
       </div>
       <p className="termo-concluzie"><strong>{c.scurt}.</strong> {c.text}</p>
     </div>

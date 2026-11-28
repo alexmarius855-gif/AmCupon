@@ -243,7 +243,7 @@ export default function Page() {
               </div>
               <Link href="/oferte-azi" className="legatura">Toate ofertele →</Link>
             </div>
-            <GrilaCupoane {...grila} sursa="homepage" />
+            <GrilaCupoane {...grila} sursa="homepage" pachet />
           </section>
 
           <section className={faza !== "inchis" ? "placa doua-treimi" : "placa lat"} aria-labelledby="reale-h">
@@ -376,10 +376,7 @@ export default function Page() {
           <nav aria-label="Categorii">
             <h3>Categorii</h3>
             <ul>
-              {categorii.map((c) => {
-                const nr = promoPeCategorie.get(c.slug) || 0;
-                return <li key={c.slug}><Link href={`/categorii/${c.slug}`}>{c.label}</Link>{nr > 0 && <span className="mono" style={{ color: "var(--text-3)", fontSize: ".75rem" }}> · {cuNumar(nr, "magazin", "magazine")} cu oferte</span>}</li>;
-              })}
+              {categorii.map((c) => <li key={c.slug}><Link href={`/categorii/${c.slug}`}>{c.label}</Link></li>)}
             </ul>
           </nav>
           {alege.length > 0 && (

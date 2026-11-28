@@ -95,7 +95,7 @@ export default async function CriteriuPage({ params }: { params: Promise<{ crite
       </nav>
 
       <header className="sectiune-mica">
-        <p className="eticheta">{c.tema_nume}</p>
+        <p className="eticheta">{c.tema_nume.toLowerCase() === c.titlu.toLowerCase() ? "Alege după caracteristică" : c.tema_nume}</p>
         <h1 className="h1" style={{ marginTop: 10 }}>{c.titlu}</h1>
         <p className="lead" style={{ marginTop: 14 }}>
           <strong style={{ color: "var(--text)" }}>{cuNumar(c.produse.length, "model", "modele")} de la {lei(min)}</strong>, la {listaMagazine}. Prețul fiecăruia l-am citit pe site-ul magazinului; apeși pe produs și ajungi direct la el.

@@ -58,8 +58,10 @@
     --r-mic: 8px;
     --ease: cubic-bezier(.2, .8, .2, 1);
     --f-afisaj: var(--font-afisaj), ui-sans-serif, system-ui, sans-serif;
-    --f-text: var(--font-text), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-    --f-mono: var(--font-mono), ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    /* textul: fontul sistemului (Roboto pe Android, San Francisco pe iPhone, Segoe UI pe Windows), fara descarcare */
+    --f-text: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+    /* bonul: monospatiatul sistemului, fara descarcare (vezi _ui/fonturi.ts: Geist Mono costa ~60 ms la prima pictura) */
+    --f-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Roboto Mono", "Liberation Mono", "DejaVu Sans Mono", monospace;
     --latime: 1180px;
     --gutter: 16px;
   }
@@ -108,7 +110,7 @@
   @media (min-width: 720px) { .grila-produse { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   @media (min-width: 1040px) { .grila-produse { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
   .grila-cupoane { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); }
-  .cap-sectiune { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
+  .cap-sectiune { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 16px; margin-bottom: 16px; }
   .cap-sectiune > div { min-width: 0; }
 }
 
@@ -208,7 +210,8 @@
   .firimituri span[aria-hidden] { opacity: .5; }
 
   /* placa (tile) */
-  .placa { background: var(--cerneala-2); border: 1px solid var(--linie); border-radius: var(--r); padding: 20px; min-width: 0; }
+  .placa { background: var(--cerneala-2); border: 1px solid var(--linie); border-radius: var(--r); padding: 16px; min-width: 0; }
+  @media (min-width: 720px) { .placa { padding: 20px; } }
   .placa-cap { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
   .placa-cap h2, .placa-cap h3 { font-size: 1.2rem; font-weight: 700; }
 
@@ -288,8 +291,11 @@
   .termo-ac::after { content: ""; position: absolute; left: -6px; top: -4px; border: 6px solid transparent; border-top-color: var(--ac); border-bottom: 0; }
   .termo[data-verdict="reala"] { --ac: var(--bun); }
   .pe-hartie .termo[data-verdict="reala"], .termo.pe-hartie[data-verdict="reala"] { --ac: var(--bun-hartie); }
-  .termo-et { display: flex; justify-content: space-between; gap: 8px; font-family: var(--f-mono); font-size: .72rem; color: var(--eticheta); font-variant-numeric: tabular-nums; margin-top: 2px; }
+  .termo-et { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 12px; font-family: var(--f-mono); font-size: .72rem; color: var(--eticheta); font-variant-numeric: tabular-nums; margin-top: 2px; }
   .termo-et b { color: var(--ac); font-weight: 700; }
+  .termo-et i { display: inline-block; vertical-align: middle; margin-right: 6px; }
+  .semn-ac { width: 3px; height: 11px; border-radius: 2px; background: var(--ac); }
+  .semn-banda { width: 14px; height: 6px; border-radius: 3px; background: var(--banda); }
   .termo-concluzie { margin-top: 6px; font-size: .8rem; line-height: 1.45; color: var(--eticheta); }
   .termo-concluzie strong { color: var(--ac); }
 
@@ -388,7 +394,7 @@
   .cautator-pas b { width: 24px; height: 24px; border-radius: 999px; display: grid; place-items: center; font-family: var(--f-mono); font-size: .75rem; background: var(--cobalt); color: #fff; flex-shrink: 0; }
   .cautator-pas + .chips { margin-bottom: 16px; }
   .rezultate { border-top: 1px solid var(--linie); padding-top: 14px; }
-  .rezultate-cap { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+  .rezultate-cap { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 12px; margin-bottom: 10px; }
   .rezultate-cap b { font-size: 1rem; }
   .rezultate-cap span { font-family: var(--f-mono); font-size: .74rem; color: var(--text-3); white-space: nowrap; }
   .rezultat { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 8px; margin-inline: -8px; border-radius: var(--r-mic); }
@@ -416,7 +422,12 @@
   .erou .lead { margin-top: 16px; }
   .erou .eticheta { margin-bottom: 14px; display: block; }
   .erou-cautator { margin-top: 24px; }
-  .bento { display: grid; gap: 14px; }
+  .bento { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
+  @media (max-width: 719px) {
+    .pachet { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 86%; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; padding-bottom: 4px; }
+    .pachet::-webkit-scrollbar { display: none; }
+    .pachet > * { scroll-snap-align: start; }
+  }
   @media (min-width: 960px) {
     .bento { grid-template-columns: repeat(12, minmax(0, 1fr)); }
     .bento > .lat { grid-column: span 12; }
@@ -451,9 +462,9 @@
   /* magazine */
   .magazine { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
   @media (min-width: 720px) { .magazine { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
-  .mag { position: relative; aspect-ratio: 3 / 2; background: #fff; border-radius: var(--r-mic); display: grid; place-items: center; padding: 10px; border: 1px solid transparent; transition: border-color .15s ease; }
+  .mag { position: relative; aspect-ratio: 3 / 2; min-height: 0; overflow: hidden; background: #fff; border-radius: var(--r-mic); display: grid; place-items: center; padding: 10px 12px; border: 1px solid transparent; transition: border-color .15s ease; }
   .mag:hover { border-color: var(--cobalt-lum); }
-  .mag img { max-height: 100%; width: 100%; object-fit: contain; }
+  .mag img { width: 100%; height: 100%; object-fit: contain; }
   .mag span.ini { font-family: var(--f-afisaj); font-weight: 800; color: var(--hartie-text-2); }
   .mag i { position: absolute; left: 6px; top: 6px; font-style: normal; font-family: var(--f-mono); font-size: .62rem; font-weight: 700; padding: 2px 6px; border-radius: 4px; background: var(--cobalt); color: #fff; }
   .mag i.slab { background: var(--hartie-2); color: var(--hartie-text); }
@@ -473,7 +484,7 @@
   .harta details summary { font-size: .85rem; font-weight: 600; color: var(--cobalt-lum); margin-top: 6px; list-style: none; }
 
   /* intrebari frecvente */
-  .faq { max-width: 820px; }
+  .faq > * { max-width: 820px; }
   .faq details { border-top: 1px solid var(--linie); }
   .faq details:last-child { border-bottom: 1px solid var(--linie); }
   .faq summary { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-block: 16px; list-style: none; }
@@ -504,7 +515,8 @@
   .bon-mic-titlu { font-weight: 600; font-size: .88rem; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
   .bon-mic-mag { font-size: .76rem; color: var(--hartie-text-2); margin-top: 2px; }
   .bon-mic .bon-rand { margin-top: 4px; }
-  .bon-mic .stampila { font-size: .8rem; position: absolute; right: 14px; bottom: 58px; }
+  .bon-mic .bon-stampila { margin-top: 14px; }
+  .bon-mic .stampila { font-size: .82rem; }
   .bon-mic .cupon-go { margin-top: auto; }
   .bon-mic .bon-taiere { margin: 12px 0; }
 
