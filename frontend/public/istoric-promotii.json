@@ -644,8 +644,8 @@
    "magazine": 148
   },
   "2026-11-28": {
-   "promotii": 267,
-   "magazine": 147
+   "promotii": 268,
+   "magazine": 148
   }
  },
  "magazine": {
@@ -3932,6 +3932,15 @@
    }
   ],
   "eu.sihoo.com": [
+   {
+    "k": "cm2026|cm2026",
+    "titlu": "Use code CM2026 at checkout for tiered savings on top of sale prices: - €20 OFF orders of €300+ - €50 OFF orders of €600+",
+    "cod": true,
+    "prima": "2026-11-28",
+    "ultima": "2026-11-28",
+    "expira": "2026-12-02",
+    "activa": true
+   },
    {
     "k": "bf20|bf20",
     "titlu": "It's the perfect hook to introduce new shoppers to Sihoo or push existing fans toward their first purchase. • Code: BF20 • Discount: 20€…",
