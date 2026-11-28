@@ -75,20 +75,20 @@
   "fp": "0a87a8d3c75fb888",
   "data": "2026-11-27"
  },
- "/cod-reducere/aosom.ro": {
-  "fp": "03c230ff2c4b1237",
-  "data": "2026-11-28"
- },
  "/cod-reducere/videt.ro": {
-  "fp": "9583611e6dbc868c",
+  "fp": "591196a0141143f7",
   "data": "2026-11-28"
  },
  "/cod-reducere/infinity.ro": {
   "fp": "f83e33d5b9a8613b",
   "data": "2026-11-27"
  },
+ "/cod-reducere/asus.com": {
+  "fp": "884dd5b89bd6f0d3",
+  "data": "2026-11-18"
+ },
  "/cod-reducere/nirmoto.ro": {
-  "fp": "967a807f13897eba",
+  "fp": "65720a62679415b9",
   "data": "2026-11-28"
  },
  "/cod-reducere/estel.ro": {
@@ -227,13 +227,13 @@
   "fp": "7b4cda74df1f6bf6",
   "data": "2026-11-27"
  },
- "/cod-reducere/vidaxl.ro": {
-  "fp": "0e3a7e046a04dc27",
+ "/cod-reducere/aosom.ro": {
+  "fp": "0de04a9f625d5321",
   "data": "2026-11-28"
  },
- "/cod-reducere/asus.com": {
-  "fp": "884dd5b89bd6f0d3",
-  "data": "2026-11-18"
+ "/cod-reducere/vidaxl.ro": {
+  "fp": "e7040b6ee4068529",
+  "data": "2026-11-28"
  },
  "/cod-reducere/e-potion.ro": {
   "fp": "d420eea3a6bae7ee",
@@ -344,11 +344,11 @@
   "data": "2026-11-11"
  },
  "/cod-reducere/otter.ro": {
-  "fp": "5b7631df3854780d",
+  "fp": "0dd5e5c9d28024b5",
   "data": "2026-11-28"
  },
  "/cod-reducere/noriel.ro": {
-  "fp": "ebcb1f28af247b85",
+  "fp": "04e2d67cea269c72",
   "data": "2026-11-28"
  },
  "/cod-reducere/spy-shop.ro": {
@@ -360,15 +360,15 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/ozone.ro": {
-  "fp": "4239b07aa6a85e98",
+  "fp": "f953db9288a9a180",
   "data": "2026-11-28"
  },
- "/cod-reducere/rowenta.ro": {
-  "fp": "a7bf9ff44735edec",
-  "data": "2026-11-24"
- },
  "/cod-reducere/pfarma.ro": {
-  "fp": "8344e9573592b72d",
+  "fp": "80fcfff6f8f4dc7e",
+  "data": "2026-11-28"
+ },
+ "/cod-reducere/libris.ro": {
+  "fp": "d9b7af0802a56b40",
   "data": "2026-11-28"
  },
  "/cod-reducere/doctorshield.ro": {
@@ -383,12 +383,12 @@
   "fp": "7196f6d57546e161",
   "data": "2026-11-27"
  },
- "/cod-reducere/sportdepot.ro": {
-  "fp": "39d95494ad2d1ef7",
+ "/cod-reducere/somnart.ro": {
+  "fp": "62d4e22dd6c838ad",
   "data": "2026-11-24"
  },
  "/cod-reducere/cauciucuridirect.ro": {
-  "fp": "97a36c048c950833",
+  "fp": "0b504204f2cd11a5",
   "data": "2026-11-28"
  },
  "/cod-reducere/prestigehome.ro": {
@@ -396,7 +396,7 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/atomico.ro": {
-  "fp": "499b915e6366cb04",
+  "fp": "ec1e746b2c17327e",
   "data": "2026-11-28"
  },
  "/cod-reducere/ietraditionala.com": {
@@ -408,7 +408,7 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/brainmarket.ro": {
-  "fp": "6089d1313c9ee503",
+  "fp": "443643f4e6748fad",
   "data": "2026-11-28"
  },
  "/cod-reducere/edituradiana.ro": {
@@ -419,12 +419,12 @@
   "fp": "1af8e31713119148",
   "data": "2026-11-27"
  },
- "/cod-reducere/editura-arthur.ro": {
-  "fp": "19549731a7f8b842",
+ "/cod-reducere/petit-bebe.ro": {
+  "fp": "3963cb2838120b4e",
   "data": "2026-11-27"
  },
- "/cod-reducere/pickndazzle.com": {
-  "fp": "8c1effa5551edcbd",
+ "/cod-reducere/editura-arthur.ro": {
+  "fp": "19549731a7f8b842",
   "data": "2026-11-27"
  },
  "/cod-reducere/kamu.ro": {
@@ -438,10 +438,6 @@
  "/cod-reducere/re-bloom.ro": {
   "fp": "9b2710f09b6a5fd0",
   "data": "2026-11-27"
- },
- "/cod-reducere/mobilstore.ro": {
-  "fp": "d8dc2a8a28fbb5be",
-  "data": "2026-11-28"
  },
  "/cod-reducere/boost4life.ro": {
   "fp": "83b4db96affc2f18",
@@ -464,7 +460,7 @@
   "data": "2026-11-19"
  },
  "/cod-reducere/librarie.net": {
-  "fp": "f8766de6a3a12383",
+  "fp": "88f9bb461ec376eb",
   "data": "2026-11-28"
  },
  "/cod-reducere/drmax.ro": {
@@ -472,27 +468,23 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/autobob.ro": {
-  "fp": "70f83dba694800da",
+  "fp": "a7c884d79d861e45",
   "data": "2026-11-28"
  },
  "/cod-reducere/craftup.ro": {
-  "fp": "011b0ab3e7dcc407",
-  "data": "2026-11-27"
- },
- "/cod-reducere/libris.ro": {
-  "fp": "fa40f77f7d4e04a1",
+  "fp": "86cfd72e45ebc704",
   "data": "2026-11-28"
  },
  "/cod-reducere/moftcollection.ro": {
-  "fp": "91eab7fa7d22e187",
+  "fp": "84dac30ca0cf2908",
   "data": "2026-11-28"
  },
  "/cod-reducere/labelshop.ro": {
   "fp": "c4da4177693348c7",
   "data": "2026-11-27"
  },
- "/cod-reducere/somnart.ro": {
-  "fp": "62d4e22dd6c838ad",
+ "/cod-reducere/sportdepot.ro": {
+  "fp": "39d95494ad2d1ef7",
   "data": "2026-11-24"
  },
  "/cod-reducere/linailsboutique.ro": {
@@ -508,7 +500,7 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/paa-home.ro": {
-  "fp": "dddec8d580bb92f3",
+  "fp": "0b9110afa5a0f248",
   "data": "2026-11-28"
  },
  "/cod-reducere/electricsun.de": {
@@ -516,23 +508,23 @@
   "data": "2026-11-23"
  },
  "/cod-reducere/curteaveche.ro": {
-  "fp": "7bc46caa3bd7d7fd",
-  "data": "2026-11-27"
- },
- "/cod-reducere/agroclima.ro": {
-  "fp": "04ae770397714576",
+  "fp": "348ce839d7981502",
   "data": "2026-11-28"
  },
- "/cod-reducere/petit-bebe.ro": {
-  "fp": "3963cb2838120b4e",
-  "data": "2026-11-27"
+ "/cod-reducere/agroclima.ro": {
+  "fp": "ca058aaaa33242a7",
+  "data": "2026-11-28"
  },
  "/cod-reducere/magazinuldegene.ro": {
   "fp": "70b82e73c7d4dc7e",
   "data": "2026-11-27"
  },
  "/cod-reducere/zephyrlabs.ro": {
-  "fp": "aa1d45604b0dd1a6",
+  "fp": "59ce7f45f42d411c",
+  "data": "2026-11-28"
+ },
+ "/cod-reducere/mobilstore.ro": {
+  "fp": "28e15b51f95ea27b",
   "data": "2026-11-28"
  },
  "/cod-reducere/sneakerit.ro": {
@@ -544,11 +536,11 @@
   "data": "2026-11-17"
  },
  "/cod-reducere/cumperiangro.ro": {
-  "fp": "054f2c076a5687ad",
-  "data": "2026-11-27"
+  "fp": "ec7dad30df58a8b6",
+  "data": "2026-11-28"
  },
  "/cod-reducere/112coffee.com": {
-  "fp": "4ee685daa9abf5d1",
+  "fp": "050c84e26744dba2",
   "data": "2026-11-28"
  },
  "/cod-reducere/sofipex.ro": {
@@ -556,7 +548,7 @@
   "data": "2026-11-24"
  },
  "/cod-reducere/zelto.ro": {
-  "fp": "5afc8c8c348b90d6",
+  "fp": "204f49706550d034",
   "data": "2026-11-28"
  },
  "/cod-reducere/erosvita.ro": {
@@ -840,7 +832,7 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/originals.ro": {
-  "fp": "035da50973ef5c4a",
+  "fp": "e3598bd44468b28d",
   "data": "2026-11-28"
  },
  "/cod-reducere/gameology.ro": {
@@ -848,7 +840,7 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/nurio.ro": {
-  "fp": "a567f932e4363e6c",
+  "fp": "3b511dc2bef6b1dd",
   "data": "2026-11-28"
  },
  "/cod-reducere/aimer.com": {
@@ -1283,13 +1275,13 @@
   "fp": "f2f5f9567c95c625",
   "data": "2026-11-27"
  },
- "/cod-reducere/nobilacasa.ro": {
-  "fp": "2768c6b963f544b1",
-  "data": "2026-11-28"
- },
  "/cod-reducere/herbagetica.ro": {
   "fp": "b0e087375c0d5cab",
   "data": "2026-11-27"
+ },
+ "/cod-reducere/nobilacasa.ro": {
+  "fp": "0d6cc651543b5d8b",
+  "data": "2026-11-28"
  },
  "/cod-reducere/medimfarm.ro": {
   "fp": "84a7fd8073476e7a",
@@ -2199,10 +2191,6 @@
   "fp": "1e432fd62cbd26fd",
   "data": "2026-08-16"
  },
- "/cod-reducere/mobilalaguna.ro": {
-  "fp": "547bfee059738f21",
-  "data": "2026-11-27"
- },
  "/cod-reducere/sevensins.ro": {
   "fp": "0c79e19b1889475d",
   "data": "2026-11-24"
@@ -2210,6 +2198,10 @@
  "/cod-reducere/depox.ro": {
   "fp": "bbcad4ad79bfc25e",
   "data": "2026-10-06"
+ },
+ "/cod-reducere/mobilalaguna.ro": {
+  "fp": "547bfee059738f21",
+  "data": "2026-11-27"
  },
  "/cod-reducere/underarmour.ro": {
   "fp": "e80bf72baffd1929",
@@ -2220,7 +2212,7 @@
   "data": "2026-11-24"
  },
  "/cod-reducere/automobilus.ro": {
-  "fp": "03a8b72f1fee8100",
+  "fp": "889cf98266069ac3",
   "data": "2026-11-28"
  },
  "/cod-reducere/shopika.ro": {
@@ -2228,7 +2220,7 @@
   "data": "2026-11-24"
  },
  "/cod-reducere/centini.ro": {
-  "fp": "d3b0ae72fef32f31",
+  "fp": "59e3c375479e576b",
   "data": "2026-11-28"
  },
  "/cod-reducere/nexters.com": {
@@ -2236,28 +2228,28 @@
   "data": "2026-08-16"
  },
  "/cod-reducere/springfarma.com": {
-  "fp": "f6038b6f6baa118b",
+  "fp": "9c6107b2109f785a",
   "data": "2026-11-28"
  },
  "/cod-reducere/answear.ro": {
-  "fp": "59e3c375479e576b",
+  "fp": "bcfe55b5e535be9d",
   "data": "2026-11-28"
  },
  "/cod-reducere/scule365.ro": {
-  "fp": "bfee8f1567ff6e2f",
+  "fp": "6579dff110bfca5f",
   "data": "2026-11-28"
  },
  "/cod-reducere/carturesti.ro": {
-  "fp": "dcc59a6dab2bac13",
+  "fp": "9c0035d2390edfd1",
   "data": "2026-11-28"
  },
  "/cod-reducere/evomag.ro": {
-  "fp": "6e5fc640de2cd13b",
+  "fp": "7e1a9102198bd234",
   "data": "2026-11-28"
  },
  "/cod-reducere/bazarulonline.ro": {
-  "fp": "c57e7da87027b44b",
-  "data": "2026-11-27"
+  "fp": "e3598bd44468b28d",
+  "data": "2026-11-28"
  },
  "/cod-reducere/fornello.ro": {
   "fp": "547bfee059738f21",
@@ -2276,15 +2268,15 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/bsgmag.ro": {
-  "fp": "e7ebeecb851c200e",
-  "data": "2026-11-27"
+  "fp": "24d92460684bee99",
+  "data": "2026-11-28"
  },
  "/cod-reducere/nailshop.ro": {
-  "fp": "95a100b7cd73956d",
+  "fp": "acd9cc9c04b02821",
   "data": "2026-11-28"
  },
  "/cod-reducere/apiland.ro": {
-  "fp": "a098bb78bf17b410",
+  "fp": "9c6107b2109f785a",
   "data": "2026-11-28"
  },
  "/cod-reducere/maprofi.ro": {
@@ -2300,12 +2292,16 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/mxenduro.ro": {
-  "fp": "03a8b72f1fee8100",
+  "fp": "889cf98266069ac3",
   "data": "2026-11-28"
  },
  "/cod-reducere/micul-meserias.ro": {
   "fp": "547bfee059738f21",
   "data": "2026-11-27"
+ },
+ "/cod-reducere/rowenta.ro": {
+  "fp": "a7bf9ff44735edec",
+  "data": "2026-11-24"
  },
  "/cod-reducere/intimax.ro": {
   "fp": "bbcad4ad79bfc25e",
@@ -2336,11 +2332,11 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/dehaine.ro": {
-  "fp": "d3b0ae72fef32f31",
-  "data": "2026-11-27"
+  "fp": "59e3c375479e576b",
+  "data": "2026-11-28"
  },
  "/cod-reducere/aqualine.ro": {
-  "fp": "057b0f0bfcabf89f",
+  "fp": "6579dff110bfca5f",
   "data": "2026-11-28"
  },
  "/cod-reducere/lensa.ro": {
@@ -2348,23 +2344,23 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/dacris.net": {
-  "fp": "c57e7da87027b44b",
-  "data": "2026-11-27"
+  "fp": "ec85804bc64f0fe7",
+  "data": "2026-11-28"
  },
  "/cod-reducere/erotic24.ro": {
   "fp": "bbcad4ad79bfc25e",
   "data": "2026-08-16"
  },
  "/cod-reducere/parmashop.ro": {
-  "fp": "d0f9599830aa5524",
+  "fp": "ec3e83faa52a868b",
   "data": "2026-11-28"
  },
  "/cod-reducere/elindor.ro": {
-  "fp": "035da50973ef5c4a",
+  "fp": "e3598bd44468b28d",
   "data": "2026-11-28"
  },
  "/cod-reducere/eumed.ro": {
-  "fp": "f6038b6f6baa118b",
+  "fp": "9c6107b2109f785a",
   "data": "2026-11-28"
  },
  "/cod-reducere/infinitelove.ro": {
@@ -2380,8 +2376,8 @@
   "data": "2026-11-24"
  },
  "/cod-reducere/case-smart.ro": {
-  "fp": "e7ebeecb851c200e",
-  "data": "2026-11-27"
+  "fp": "24d92460684bee99",
+  "data": "2026-11-28"
  },
  "/cod-reducere/okoshazak.hu": {
   "fp": "ad22dd72d43ecddc",
@@ -2396,7 +2392,7 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/vetro.ro": {
-  "fp": "f6038b6f6baa118b",
+  "fp": "9c6107b2109f785a",
   "data": "2026-11-28"
  },
  "/cod-reducere/piese-biciclete.eu": {
@@ -2404,12 +2400,12 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/babyneeds.ro": {
-  "fp": "a567f932e4363e6c",
+  "fp": "3b511dc2bef6b1dd",
   "data": "2026-11-28"
  },
  "/cod-reducere/caraielli.ro": {
-  "fp": "d3b0ae72fef32f31",
-  "data": "2026-11-27"
+  "fp": "59e3c375479e576b",
+  "data": "2026-11-28"
  },
  "/cod-reducere/mezoni.ro": {
   "fp": "547bfee059738f21",
@@ -2420,7 +2416,7 @@
   "data": "2026-11-28"
  },
  "/cod-reducere/a2t.ro": {
-  "fp": "24d92460684bee99",
+  "fp": "7e1a9102198bd234",
   "data": "2026-11-28"
  },
  "/cod-reducere/ecovent.ro": {
@@ -2432,27 +2428,27 @@
   "data": "2026-11-23"
  },
  "/cod-reducere/baseone.ro": {
-  "fp": "f2f5f9567c95c625",
-  "data": "2026-11-27"
+  "fp": "acd9cc9c04b02821",
+  "data": "2026-11-28"
  },
  "/cod-reducere/ortopedicus.com": {
-  "fp": "bfee8f1567ff6e2f",
+  "fp": "6579dff110bfca5f",
   "data": "2026-11-28"
  },
  "/cod-reducere/dezmembraru.ro": {
-  "fp": "cb8cc28ab42a2481",
-  "data": "2026-11-27"
+  "fp": "94eb5b560f5ebbfc",
+  "data": "2026-11-28"
  },
  "/cod-reducere/nevertebrate.ro": {
-  "fp": "6f80de849c1673ed",
+  "fp": "2c2f7803a36e7281",
   "data": "2026-11-28"
  },
  "/cod-reducere/novvu.ro": {
-  "fp": "b592bc4802f06dfe",
+  "fp": "f69fe803ba2e1017",
   "data": "2026-11-28"
  },
  "/cod-reducere/nailsup.ro": {
-  "fp": "95a100b7cd73956d",
+  "fp": "acd9cc9c04b02821",
   "data": "2026-11-28"
  },
  "/cod-reducere/librex.ro": {
@@ -2476,7 +2472,7 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/papusica.ro": {
-  "fp": "a567f932e4363e6c",
+  "fp": "3b511dc2bef6b1dd",
   "data": "2026-11-28"
  },
  "/cod-reducere/everin.ro": {
@@ -2484,7 +2480,7 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/nemira.ro": {
-  "fp": "dcc59a6dab2bac13",
+  "fp": "9c0035d2390edfd1",
   "data": "2026-11-28"
  },
  "/cod-reducere/edituratrei.ro": {
@@ -2496,11 +2492,11 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/zoomania.ro": {
-  "fp": "6f80de849c1673ed",
+  "fp": "2c2f7803a36e7281",
   "data": "2026-11-28"
  },
  "/cod-reducere/cartepedia.ro": {
-  "fp": "dcc59a6dab2bac13",
+  "fp": "9c0035d2390edfd1",
   "data": "2026-11-28"
  },
  "/cod-reducere/doctordetergent.ro": {
@@ -2512,8 +2508,8 @@
   "data": "2026-11-24"
  },
  "/cod-reducere/bitmi.ro": {
-  "fp": "e7ebeecb851c200e",
-  "data": "2026-11-27"
+  "fp": "24d92460684bee99",
+  "data": "2026-11-28"
  },
  "/cod-reducere/produsecosmetice.ro": {
   "fp": "acd9cc9c04b02821",
@@ -2524,7 +2520,7 @@
   "data": "2026-10-06"
  },
  "/cod-reducere/anticexlibris.ro": {
-  "fp": "dd0fcef997282b50",
+  "fp": "9c0035d2390edfd1",
   "data": "2026-11-28"
  },
  "/cod-reducere/lasebiacasa.ro": {
@@ -2532,16 +2528,16 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/ookee.ro": {
-  "fp": "a567f932e4363e6c",
+  "fp": "3b511dc2bef6b1dd",
   "data": "2026-11-28"
  },
  "/cod-reducere/tamos.ro": {
-  "fp": "bfee8f1567ff6e2f",
+  "fp": "6579dff110bfca5f",
   "data": "2026-11-28"
  },
  "/cod-reducere/brico.ro": {
-  "fp": "547bfee059738f21",
-  "data": "2026-11-27"
+  "fp": "057b0f0bfcabf89f",
+  "data": "2026-11-28"
  },
  "/cod-reducere/minikids.ro": {
   "fp": "c30a1704404bc025",
@@ -2552,8 +2548,8 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/cartuseria.ro": {
-  "fp": "c57e7da87027b44b",
-  "data": "2026-11-27"
+  "fp": "ec85804bc64f0fe7",
+  "data": "2026-11-28"
  },
  "/cod-reducere/gossi.ro": {
   "fp": "547bfee059738f21",
@@ -2564,11 +2560,11 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/edituraparalela45.ro": {
-  "fp": "dcc59a6dab2bac13",
+  "fp": "9c0035d2390edfd1",
   "data": "2026-11-28"
  },
  "/cod-reducere/modastil.ro": {
-  "fp": "998642d8e1394100",
+  "fp": "bcfe55b5e535be9d",
   "data": "2026-11-28"
  },
  "/cod-reducere/cyberfolks.ro": {
@@ -2576,7 +2572,7 @@
   "data": "2026-08-16"
  },
  "/cod-reducere/enigma-plant.ro": {
-  "fp": "f6038b6f6baa118b",
+  "fp": "9c6107b2109f785a",
   "data": "2026-11-28"
  },
  "/cod-reducere/robazar.ro": {
@@ -2588,7 +2584,7 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/casanewconcept.ro": {
-  "fp": "bfee8f1567ff6e2f",
+  "fp": "6579dff110bfca5f",
   "data": "2026-11-28"
  },
  "/cod-reducere/janta.ro": {
@@ -2616,7 +2612,7 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/cumparamisim.ro": {
-  "fp": "bfee8f1567ff6e2f",
+  "fp": "6579dff110bfca5f",
   "data": "2026-11-28"
  },
  "/cod-reducere/masif.ro": {
@@ -2628,7 +2624,7 @@
   "data": "2026-11-26"
  },
  "/cod-reducere/3gifts.ro": {
-  "fp": "9f09636a2486eec4",
+  "fp": "02d82930b998d6a0",
   "data": "2026-11-28"
  },
  "/cod-reducere/novambient.ro": {
@@ -2644,8 +2640,8 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/casamob.ro": {
-  "fp": "547bfee059738f21",
-  "data": "2026-11-27"
+  "fp": "057b0f0bfcabf89f",
+  "data": "2026-11-28"
  },
  "/cod-reducere/ottobroker.ro": {
   "fp": "14d4f69540de7894",
@@ -2672,7 +2668,7 @@
   "data": "2026-11-24"
  },
  "/cod-reducere/watchshop.ro": {
-  "fp": "b592bc4802f06dfe",
+  "fp": "f69fe803ba2e1017",
   "data": "2026-11-28"
  },
  "/cod-reducere/tenq.ro": {
@@ -2680,7 +2676,7 @@
   "data": "2026-11-24"
  },
  "/cod-reducere/albertool.com": {
-  "fp": "057b0f0bfcabf89f",
+  "fp": "6579dff110bfca5f",
   "data": "2026-11-28"
  },
  "/cod-reducere/libhumanitas.ro": {
@@ -2688,8 +2684,8 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/biovicta.ro": {
-  "fp": "d71739c4ffa5d7c6",
-  "data": "2026-11-27"
+  "fp": "13733067821f44f3",
+  "data": "2026-11-28"
  },
  "/cod-reducere/rovision.ro": {
   "fp": "7e1a9102198bd234",
@@ -2704,11 +2700,11 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/aleo.ro": {
-  "fp": "88aac88e6533b946",
+  "fp": "9116e52b47ea69d6",
   "data": "2026-11-28"
  },
  "/cod-reducere/nichiduta.ro": {
-  "fp": "a567f932e4363e6c",
+  "fp": "3b511dc2bef6b1dd",
   "data": "2026-11-28"
  },
  "/cod-reducere/pufrelax.com": {
@@ -2716,23 +2712,23 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/atelierulfamiliei.ro": {
-  "fp": "a567f932e4363e6c",
+  "fp": "3b511dc2bef6b1dd",
   "data": "2026-11-28"
  },
  "/cod-reducere/craftmystic.ro": {
-  "fp": "c5a3f9c31e57858e",
-  "data": "2026-11-27"
+  "fp": "4692c4ed0c8ec063",
+  "data": "2026-11-28"
  },
  "/cod-reducere/xkids.ro": {
   "fp": "7e1a9102198bd234",
   "data": "2026-11-27"
  },
  "/cod-reducere/obio.ro": {
-  "fp": "f6038b6f6baa118b",
+  "fp": "9c6107b2109f785a",
   "data": "2026-11-28"
  },
  "/cod-reducere/autoeqt.ro": {
-  "fp": "03a8b72f1fee8100",
+  "fp": "889cf98266069ac3",
   "data": "2026-11-28"
  },
  "/cod-reducere/trada.ro": {
@@ -2744,7 +2740,7 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/alecoair.ro": {
-  "fp": "057b0f0bfcabf89f",
+  "fp": "6579dff110bfca5f",
   "data": "2026-11-28"
  },
  "/cod-reducere/kinderplay.ro": {
@@ -2764,7 +2760,7 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/pandera.ro": {
-  "fp": "819abdf670e743d8",
+  "fp": "acd9cc9c04b02821",
   "data": "2026-11-28"
  },
  "/cod-reducere/interlink.ro": {
@@ -2776,11 +2772,11 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/babyroll.ro": {
-  "fp": "c30a1704404bc025",
-  "data": "2026-11-27"
+  "fp": "3b511dc2bef6b1dd",
+  "data": "2026-11-28"
  },
  "/cod-reducere/ada-shoes.ro": {
-  "fp": "59e3c375479e576b",
+  "fp": "bcfe55b5e535be9d",
   "data": "2026-11-28"
  },
  "/cod-reducere/reelken.com": {
@@ -2788,20 +2784,24 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/vopsinel.ro": {
-  "fp": "bfee8f1567ff6e2f",
+  "fp": "6579dff110bfca5f",
   "data": "2026-11-28"
  },
  "/cod-reducere/scentoparfum.ro": {
   "fp": "acd9cc9c04b02821",
   "data": "2026-11-24"
  },
+ "/cod-reducere/priveboutique.net": {
+  "fp": "bcfe55b5e535be9d",
+  "data": "2026-11-28"
+ },
  "/cod-reducere/dogpro.ro": {
   "fp": "be284b40f3aed87c",
   "data": "2026-11-27"
  },
  "/cod-reducere/chicbijoux.ro": {
-  "fp": "c5a3f9c31e57858e",
-  "data": "2026-11-27"
+  "fp": "4692c4ed0c8ec063",
+  "data": "2026-11-28"
  },
  "/cod-reducere/lifebox.ro": {
   "fp": "49978ce921eae221",
@@ -2816,20 +2816,24 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/catenapascupas.ro": {
-  "fp": "f6038b6f6baa118b",
+  "fp": "9c6107b2109f785a",
   "data": "2026-11-28"
+ },
+ "/cod-reducere/pickndazzle.com": {
+  "fp": "8c1effa5551edcbd",
+  "data": "2026-11-27"
  },
  "/cod-reducere/lacanistra.ro": {
   "fp": "cc6f7f712d4e5b86",
   "data": "2026-11-11"
  },
  "/cod-reducere/beautifier.ro": {
-  "fp": "f2f5f9567c95c625",
-  "data": "2026-11-27"
+  "fp": "acd9cc9c04b02821",
+  "data": "2026-11-28"
  },
  "/cod-reducere/decryso.ro": {
-  "fp": "84a7fd8073476e7a",
-  "data": "2026-11-27"
+  "fp": "9c6107b2109f785a",
+  "data": "2026-11-28"
  },
  "/cod-reducere/iclothing.com": {
   "fp": "e80bf72baffd1929",
@@ -2840,16 +2844,16 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/aldoshoes.com.ro": {
-  "fp": "59e3c375479e576b",
+  "fp": "bcfe55b5e535be9d",
   "data": "2026-11-28"
  },
  "/cod-reducere/conectica.ro": {
-  "fp": "e7ebeecb851c200e",
-  "data": "2026-11-27"
+  "fp": "7e1a9102198bd234",
+  "data": "2026-11-28"
  },
  "/cod-reducere/beststoreonline.ro": {
-  "fp": "c57e7da87027b44b",
-  "data": "2026-11-27"
+  "fp": "e3598bd44468b28d",
+  "data": "2026-11-28"
  },
  "/cod-reducere/izziepublishing.com": {
   "fp": "fa22dc994c96472e",
@@ -2872,8 +2876,8 @@
   "data": "2026-11-24"
  },
  "/cod-reducere/casaidea.ro": {
-  "fp": "547bfee059738f21",
-  "data": "2026-11-27"
+  "fp": "057b0f0bfcabf89f",
+  "data": "2026-11-28"
  },
  "/cod-reducere/megadepot.ro": {
   "fp": "547bfee059738f21",
@@ -2900,24 +2904,24 @@
   "data": "2026-10-04"
  },
  "/cod-reducere/blacktech.ro": {
-  "fp": "e7ebeecb851c200e",
-  "data": "2026-11-27"
+  "fp": "24d92460684bee99",
+  "data": "2026-11-28"
  },
  "/cod-reducere/materialeelectrice.ro": {
   "fp": "547bfee059738f21",
   "data": "2026-11-27"
  },
  "/cod-reducere/cadoultrendy.ro": {
-  "fp": "d3b0ae72fef32f31",
-  "data": "2026-11-27"
+  "fp": "59e3c375479e576b",
+  "data": "2026-11-28"
  },
  "/cod-reducere/lacrimidepanda.ro": {
   "fp": "cb94480654e01082",
   "data": "2026-11-15"
  },
  "/cod-reducere/chicco.ro": {
-  "fp": "c30a1704404bc025",
-  "data": "2026-11-27"
+  "fp": "914e5aab1a6ea371",
+  "data": "2026-11-28"
  },
  "/cod-reducere/21collagen.ro": {
   "fp": "3769c0cac6a92584",
@@ -2932,11 +2936,11 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/vioricacosmetic.ro": {
-  "fp": "95a100b7cd73956d",
+  "fp": "acd9cc9c04b02821",
   "data": "2026-11-28"
  },
  "/cod-reducere/newpharma.ro": {
-  "fp": "95a100b7cd73956d",
+  "fp": "acd9cc9c04b02821",
   "data": "2026-11-28"
  },
  "/cod-reducere/fabricadetuica.ro": {
@@ -2952,12 +2956,12 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/autokids.ro": {
-  "fp": "a567f932e4363e6c",
+  "fp": "3b511dc2bef6b1dd",
   "data": "2026-11-28"
  },
  "/cod-reducere/bijubox.ro": {
-  "fp": "c5a3f9c31e57858e",
-  "data": "2026-11-27"
+  "fp": "f69fe803ba2e1017",
+  "data": "2026-11-28"
  },
  "/cod-reducere/boon.com.ro": {
   "fp": "f02e8556803572d8",
@@ -2972,11 +2976,11 @@
   "data": "2026-11-18"
  },
  "/cod-reducere/brasty.ro": {
-  "fp": "f2f5f9567c95c625",
-  "data": "2026-11-27"
+  "fp": "819abdf670e743d8",
+  "data": "2026-11-28"
  },
  "/cod-reducere/vivadeco.ro": {
-  "fp": "bfee8f1567ff6e2f",
+  "fp": "6579dff110bfca5f",
   "data": "2026-11-28"
  },
  "/cod-reducere/ro.onesleep.com": {
@@ -2992,7 +2996,7 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/navigatiiandroid.ro": {
-  "fp": "03a8b72f1fee8100",
+  "fp": "889cf98266069ac3",
   "data": "2026-11-28"
  },
  "/cod-reducere/scauneonline.ro": {
@@ -3000,11 +3004,11 @@
   "data": "2026-11-24"
  },
  "/cod-reducere/corturi24.ro": {
-  "fp": "547bfee059738f21",
-  "data": "2026-11-27"
+  "fp": "057b0f0bfcabf89f",
+  "data": "2026-11-28"
  },
  "/cod-reducere/europroduse.ro": {
-  "fp": "bfee8f1567ff6e2f",
+  "fp": "6579dff110bfca5f",
   "data": "2026-11-28"
  },
  "/cod-reducere/kiehls.ro": {
@@ -3024,19 +3028,19 @@
   "data": "2026-11-26"
  },
  "/cod-reducere/armansport.ro": {
-  "fp": "59e3c375479e576b",
+  "fp": "bcfe55b5e535be9d",
   "data": "2026-11-28"
  },
  "/cod-reducere/belher.ro": {
-  "fp": "f2f5f9567c95c625",
-  "data": "2026-11-27"
+  "fp": "acd9cc9c04b02821",
+  "data": "2026-11-28"
  },
  "/cod-reducere/nano-auto.ro": {
-  "fp": "bfee8f1567ff6e2f",
+  "fp": "6579dff110bfca5f",
   "data": "2026-11-28"
  },
  "/cod-reducere/zurlishop.ro": {
-  "fp": "a567f932e4363e6c",
+  "fp": "3b511dc2bef6b1dd",
   "data": "2026-11-28"
  },
  "/cod-reducere/spectral.ro": {
@@ -3048,7 +3052,7 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/10qaroma.ro": {
-  "fp": "057b0f0bfcabf89f",
+  "fp": "6579dff110bfca5f",
   "data": "2026-11-28"
  },
  "/cod-reducere/lancome.ro": {
@@ -3064,8 +3068,8 @@
   "data": "2026-09-10"
  },
  "/cod-reducere/ceasuri-shop.ro": {
-  "fp": "c5a3f9c31e57858e",
-  "data": "2026-11-27"
+  "fp": "4692c4ed0c8ec063",
+  "data": "2026-11-28"
  },
  "/cod-reducere/imatrend.ro": {
   "fp": "470e776689a9a871",
@@ -3104,7 +3108,7 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/nannie.ro": {
-  "fp": "a567f932e4363e6c",
+  "fp": "3b511dc2bef6b1dd",
   "data": "2026-11-28"
  },
  "/cod-reducere/synergytherm.com": {
@@ -3112,8 +3116,8 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/carsupreme.ro": {
-  "fp": "cb8cc28ab42a2481",
-  "data": "2026-11-27"
+  "fp": "94eb5b560f5ebbfc",
+  "data": "2026-11-28"
  },
  "/cod-reducere/geekmall.ro": {
   "fp": "e7ebeecb851c200e",
@@ -3132,7 +3136,7 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/optiblu.ro": {
-  "fp": "998642d8e1394100",
+  "fp": "bcfe55b5e535be9d",
   "data": "2026-11-28"
  },
  "/cod-reducere/parflab.ro": {
@@ -3144,11 +3148,11 @@
   "data": "2026-08-16"
  },
  "/cod-reducere/airsoft.ro": {
-  "fp": "88aac88e6533b946",
+  "fp": "9116e52b47ea69d6",
   "data": "2026-11-28"
  },
  "/cod-reducere/duchessenails.ro": {
-  "fp": "95a100b7cd73956d",
+  "fp": "acd9cc9c04b02821",
   "data": "2026-11-28"
  },
  "/cod-reducere/stingem.ro": {
@@ -3172,11 +3176,11 @@
   "data": "2026-11-11"
  },
  "/cod-reducere/12note.ro": {
-  "fp": "819abdf670e743d8",
+  "fp": "acd9cc9c04b02821",
   "data": "2026-11-28"
  },
  "/cod-reducere/navi-gps.ro": {
-  "fp": "03a8b72f1fee8100",
+  "fp": "889cf98266069ac3",
   "data": "2026-11-28"
  },
  "/cod-reducere/idealbeauty.ro": {
@@ -3212,7 +3216,7 @@
   "data": "2026-11-24"
  },
  "/cod-reducere/apolino.ro": {
-  "fp": "819abdf670e743d8",
+  "fp": "acd9cc9c04b02821",
   "data": "2026-11-28"
  },
  "/cod-reducere/nuvien.ro": {
@@ -3220,7 +3224,7 @@
   "data": "2026-11-18"
  },
  "/cod-reducere/afisport.ro": {
-  "fp": "88aac88e6533b946",
+  "fp": "9116e52b47ea69d6",
   "data": "2026-11-28"
  },
  "/cod-reducere/negozio-softair.it": {
@@ -3232,19 +3236,19 @@
   "data": "2026-08-16"
  },
  "/cod-reducere/niculescu.ro": {
-  "fp": "dcc59a6dab2bac13",
+  "fp": "9c0035d2390edfd1",
   "data": "2026-11-28"
  },
  "/cod-reducere/photosetup.ro": {
-  "fp": "6e5fc640de2cd13b",
+  "fp": "7e1a9102198bd234",
   "data": "2026-11-28"
  },
  "/cod-reducere/autodrop.ro": {
-  "fp": "03a8b72f1fee8100",
+  "fp": "889cf98266069ac3",
   "data": "2026-11-28"
  },
  "/cod-reducere/nepstore.ro": {
-  "fp": "95a100b7cd73956d",
+  "fp": "acd9cc9c04b02821",
   "data": "2026-11-28"
  },
  "/cod-reducere/autobox.ro": {
@@ -3252,19 +3256,19 @@
   "data": "2026-08-16"
  },
  "/cod-reducere/avatar-shop.ro": {
-  "fp": "6e5fc640de2cd13b",
+  "fp": "7e1a9102198bd234",
   "data": "2026-11-28"
  },
  "/cod-reducere/bagno.ro": {
-  "fp": "547bfee059738f21",
-  "data": "2026-11-27"
+  "fp": "6579dff110bfca5f",
+  "data": "2026-11-28"
  },
  "/cod-reducere/husdago.ro": {
   "fp": "547bfee059738f21",
   "data": "2026-11-27"
  },
  "/cod-reducere/davopro.ro": {
-  "fp": "bfee8f1567ff6e2f",
+  "fp": "6579dff110bfca5f",
   "data": "2026-11-28"
  },
  "/cod-reducere/ioooi.ro": {
@@ -3280,7 +3284,7 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/atelieruldeceai.ro": {
-  "fp": "d0f9599830aa5524",
+  "fp": "ec3e83faa52a868b",
   "data": "2026-11-28"
  },
  "/cod-reducere/istanonline.ro": {
@@ -3340,7 +3344,7 @@
   "data": "2026-10-27"
  },
  "/cod-reducere/atelier49.ro": {
-  "fp": "bfee8f1567ff6e2f",
+  "fp": "6579dff110bfca5f",
   "data": "2026-11-28"
  },
  "/cod-reducere/decasamobilaitalia.ro": {
@@ -3372,15 +3376,15 @@
   "data": "2026-11-27"
  },
  "/cod-reducere/biomag.ro": {
-  "fp": "d71739c4ffa5d7c6",
-  "data": "2026-11-27"
+  "fp": "ec3e83faa52a868b",
+  "data": "2026-11-28"
  },
  "/cod-reducere/longevity-boost.com": {
   "fp": "9c7844908c8955cc",
   "data": "2026-11-23"
  },
  "/cod-reducere/onixbox.ro": {
-  "fp": "b592bc4802f06dfe",
+  "fp": "f69fe803ba2e1017",
   "data": "2026-11-28"
  },
  "/cod-reducere/coltdesanatate.ro": {
@@ -3392,7 +3396,7 @@
   "data": "2026-11-10"
  },
  "/cod-reducere/arashop.ro": {
-  "fp": "ec85804bc64f0fe7",
+  "fp": "e3598bd44468b28d",
   "data": "2026-11-28"
  },
  "/cod-reducere/agroscan.ro": {
@@ -3400,15 +3404,15 @@
   "data": "2026-11-13"
  },
  "/cod-reducere/demax.ro": {
-  "fp": "547bfee059738f21",
-  "data": "2026-11-27"
+  "fp": "057b0f0bfcabf89f",
+  "data": "2026-11-28"
  },
  "/cod-reducere/detoxmed.ro": {
   "fp": "9c7844908c8955cc",
   "data": "2026-11-10"
  },
  "/cod-reducere/nobelo.ro": {
-  "fp": "95a100b7cd73956d",
+  "fp": "acd9cc9c04b02821",
   "data": "2026-11-28"
  },
  "/cod-reducere/prosoapehotel.ro": {
@@ -3476,7 +3480,7 @@
   "data": "2026-10-13"
  },
  "/cod-reducere/1cctv.ro": {
-  "fp": "24d92460684bee99",
+  "fp": "7e1a9102198bd234",
   "data": "2026-11-28"
  },
  "/cod-reducere/boabe.ro": {
@@ -3484,8 +3488,8 @@
   "data": "2026-09-09"
  },
  "/cod-reducere/bebeboo.ro": {
-  "fp": "c30a1704404bc025",
-  "data": "2026-11-27"
+  "fp": "3b511dc2bef6b1dd",
+  "data": "2026-11-28"
  },
  "/cod-reducere/amafashion.ro": {
   "fp": "e80bf72baffd1929",
@@ -3496,7 +3500,7 @@
   "data": "2026-11-24"
  },
  "/cod-reducere/6biologico.ro": {
-  "fp": "819abdf670e743d8",
+  "fp": "acd9cc9c04b02821",
   "data": "2026-11-28"
  },
  "/cod-reducere/cartigeniale.ro": {
@@ -3696,7 +3700,7 @@
   "data": "2026-11-25"
  },
  "/categorii/fashion": {
-  "fp": "618a6fda6127f325",
+  "fp": "a5037f82c207b3b4",
   "data": "2026-11-28"
  },
  "/categorii/software": {

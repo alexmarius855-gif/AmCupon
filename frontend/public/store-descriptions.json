@@ -170,15 +170,6 @@
   ],
   "sursa": "data-template"
  },
- "aosom.ro": {
-  "titlu": "Despre codurile de reducere Aosom",
-  "paragrafe": [
-   "Aosom se numără printre magazinele de casă, mobilier și grădină apreciate în România pentru raportul bun dintre calitate și preț.",
-   "Momentan găsești 2 oferte active pentru Aosom, inclusiv „CYBER MONDAY, COȘ AVANTAJOS”. Pe AmCupon.ro actualizăm aceste reduceri de mai multe ori pe zi.",
-   "Ca să economisești, copiază codul Aosom de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
-  ],
-  "sursa": "data-template"
- },
  "videt.ro": {
   "titlu": "Despre codurile de reducere Videt",
   "paragrafe": [
@@ -194,6 +185,15 @@
    "Pe Infinity descoperi produse variate din toate categoriile, cu o ofertă care se înnoiește frecvent de-a lungul anului.",
    "Infinity are în acest moment 1 ofertă activă, cum este „Black Friday 2026 pe Infinity.ro: Reduceri de până la 70%”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
    "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Infinity, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
+  ],
+  "sursa": "data-template"
+ },
+ "asus.com": {
+  "titlu": "Despre codurile de reducere Asus",
+  "paragrafe": [
+   "Pe Asus descoperi electronice, IT și gadgeturi, cu o ofertă care se înnoiește frecvent de-a lungul anului.",
+   "Asus are în acest moment 1 ofertă activă, cum este „ASUS November Sales”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
+   "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Asus, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
   ],
   "sursa": "data-template"
  },
@@ -512,21 +512,21 @@
   ],
   "sursa": "data-template"
  },
+ "aosom.ro": {
+  "titlu": "Despre codurile de reducere Aosom",
+  "paragrafe": [
+   "Aosom se numără printre magazinele de casă, mobilier și grădină apreciate în România pentru raportul bun dintre calitate și preț.",
+   "Momentan găsești 2 oferte active pentru Aosom, inclusiv „CYBER MONDAY, COȘ AVANTAJOS”. Pe AmCupon.ro actualizăm aceste reduceri de mai multe ori pe zi.",
+   "Ca să economisești, copiază codul Aosom de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
+  ],
+  "sursa": "data-template"
+ },
  "vidaxl.ro": {
   "titlu": "Despre codurile de reducere vidaXL",
   "paragrafe": [
    "Dacă te interesează casă, mobilier și grădină, vidaXL este o opțiune solidă pentru cumpărăturile tale online.",
    "Momentan găsești 2 oferte active pentru vidaXL, inclusiv „Deals Page: Reduceri de 10% prin codul OFERTE01”. Pe AmCupon.ro actualizăm aceste reduceri de mai multe ori pe zi.",
    "Ca să economisești, copiază codul vidaXL de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
-  ],
-  "sursa": "data-template"
- },
- "asus.com": {
-  "titlu": "Despre codurile de reducere Asus",
-  "paragrafe": [
-   "Pe Asus descoperi electronice, IT și gadgeturi, cu o ofertă care se înnoiește frecvent de-a lungul anului.",
-   "Asus are în acest moment 1 ofertă activă, cum este „ASUS November Sales”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
-   "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Asus, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
   ],
   "sursa": "data-template"
  },
@@ -818,21 +818,21 @@
   ],
   "sursa": "data-template"
  },
- "rowenta.ro": {
-  "titlu": "Despre codurile de reducere Rowenta",
-  "paragrafe": [
-   "Dacă te interesează electronice, IT și gadgeturi, Rowenta este o opțiune solidă pentru cumpărăturile tale online.",
-   "Momentan găsești 1 ofertă activă pentru Rowenta, inclusiv „BLACK FRIDAY”. Pe AmCupon.ro actualizăm aceste reduceri de mai multe ori pe zi.",
-   "Ca să economisești, copiază codul Rowenta de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
-  ],
-  "sursa": "data-template"
- },
  "pfarma.ro": {
   "titlu": "Despre codurile de reducere Pfarma",
   "paragrafe": [
    "Pfarma se numără printre magazinele de farmacie, suplimente și sănătate apreciate în România pentru raportul bun dintre calitate și preț.",
    "Pfarma are în acest moment 1 ofertă activă, cum este „Oferta saptamanii 23-29 nov 2026”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
    "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Pfarma, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
+  ],
+  "sursa": "data-template"
+ },
+ "libris.ro": {
+  "titlu": "Despre codurile de reducere Libris",
+  "paragrafe": [
+   "Libris este un magazin online din categoria cărți, educație și papetărie, unde găsești o gamă variată de produse la prețuri competitive.",
+   "Momentan găsești 1 ofertă activă pentru Libris, inclusiv „Transportul? GRATUIT peste 90 lei. Promoțiile lunii? Pe final»”. Pe AmCupon.ro actualizăm aceste reduceri de mai multe ori pe zi.",
+   "Ca să economisești, copiază codul Libris de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
   ],
   "sursa": "data-template"
  },
@@ -863,12 +863,12 @@
   ],
   "sursa": "data-template"
  },
- "sportdepot.ro": {
-  "titlu": "Despre codurile de reducere Sport Depot",
+ "somnart.ro": {
+  "titlu": "Despre codurile de reducere Somnart",
   "paragrafe": [
-   "Dacă te interesează modă, haine și accesorii, Sport Depot este o opțiune solidă pentru cumpărăturile tale online.",
-   "Sport Depot are în acest moment 1 ofertă activă, cum este „Black Friday SportDepot.ro: reduceri de pana la 50%, intre 6 si 29…”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
-   "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Sport Depot, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
+   "Dacă te interesează casă, mobilier și grădină, Somnart este o opțiune solidă pentru cumpărăturile tale online.",
+   "Somnart are în acest moment 1 ofertă activă, cum este „Black Friday 2026”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
+   "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Somnart, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
   ],
   "sursa": "data-template"
  },
@@ -944,21 +944,21 @@
   ],
   "sursa": "data-template"
  },
+ "petit-bebe.ro": {
+  "titlu": "Despre codurile de reducere Petit Bebe",
+  "paragrafe": [
+   "Petit Bebe este un magazin online din categoria produse pentru copii, jucării și articole pentru bebeluși, unde găsești o gamă variată de produse la prețuri competitive.",
+   "Momentan găsești 1 ofertă activă pentru Petit Bebe, inclusiv „The Original Black Friday este LIVE! Pana la 35% reducere”. Pe AmCupon.ro actualizăm aceste reduceri de mai multe ori pe zi.",
+   "Ca să economisești, copiază codul Petit Bebe de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
+  ],
+  "sursa": "data-template"
+ },
  "editura-arthur.ro": {
   "titlu": "Despre codurile de reducere Editura Arthur",
   "paragrafe": [
    "Editura Arthur este un magazin online din categoria cărți, educație și papetărie, unde găsești o gamă variată de produse la prețuri competitive.",
    "Chiar acum, Editura Arthur are 1 ofertă activă pe AmCupon.ro, printre care „Campanii noiembrie Editura Arthur”. Lista se actualizează automat de mai multe ori pe zi, direct din rețelele de afiliere.",
    "Folosirea unui cod Editura Arthur este simplă: îl copiezi de pe AmCupon.ro, îl aplici în coș la câmpul „Cod promoțional”, iar reducerea se scade automat. Serviciul este 100% gratuit pentru tine."
-  ],
-  "sursa": "data-template"
- },
- "pickndazzle.com": {
-  "titlu": "Despre codurile de reducere Pickndazzle",
-  "paragrafe": [
-   "Pickndazzle este un magazin online din categoria cosmetice și produse de îngrijire, unde găsești o gamă variată de produse la prețuri competitive.",
-   "Chiar acum, Pickndazzle are 1 ofertă activă pe AmCupon.ro, printre care „LABOR8 Signature Scent: parfum de nisa plus 3 produse in valoare de…”. Lista se actualizează automat de mai multe ori pe zi, direct din rețelele de afiliere.",
-   "Folosirea unui cod Pickndazzle este simplă: îl copiezi de pe AmCupon.ro, îl aplici în coș la câmpul „Cod promoțional”, iar reducerea se scade automat. Serviciul este 100% gratuit pentru tine."
   ],
   "sursa": "data-template"
  },
@@ -986,15 +986,6 @@
    "Re Bloom este un magazin online din categoria cadouri și flori, unde găsești o gamă variată de produse la prețuri competitive.",
    "Chiar acum, Re Bloom are 2 oferte active pe AmCupon.ro, printre care „De la 10% la 75% reducere la uneltele Gakago. Alege Gakago. Alege e…”. Lista se actualizează automat de mai multe ori pe zi, direct din rețelele de afiliere.",
    "Folosirea unui cod Re Bloom este simplă: îl copiezi de pe AmCupon.ro, îl aplici în coș la câmpul „Cod promoțional”, iar reducerea se scade automat. Serviciul este 100% gratuit pentru tine."
-  ],
-  "sursa": "data-template"
- },
- "mobilstore.ro": {
-  "titlu": "Despre codurile de reducere Mobilstore",
-  "paragrafe": [
-   "Dacă te interesează electronice, IT și gadgeturi, Mobilstore este o opțiune solidă pentru cumpărăturile tale online.",
-   "Chiar acum, Mobilstore are 1 ofertă activă pe AmCupon.ro, printre care „Black Weekend MobilStore: -20% la accesorii (27–29 nov)”. Lista se actualizează automat de mai multe ori pe zi, direct din rețelele de afiliere.",
-   "Folosirea unui cod Mobilstore este simplă: îl copiezi de pe AmCupon.ro, îl aplici în coș la câmpul „Cod promoțional”, iar reducerea se scade automat. Serviciul este 100% gratuit pentru tine."
   ],
   "sursa": "data-template"
  },
@@ -1079,15 +1070,6 @@
   ],
   "sursa": "data-template"
  },
- "libris.ro": {
-  "titlu": "Despre codurile de reducere Libris",
-  "paragrafe": [
-   "Libris este un magazin online din categoria cărți, educație și papetărie, unde găsești o gamă variată de produse la prețuri competitive.",
-   "Momentan găsești 1 ofertă activă pentru Libris, inclusiv „Transportul? GRATUIT peste 90 lei. Promoțiile lunii? Pe final»”. Pe AmCupon.ro actualizăm aceste reduceri de mai multe ori pe zi.",
-   "Ca să economisești, copiază codul Libris de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
-  ],
-  "sursa": "data-template"
- },
  "moftcollection.ro": {
   "titlu": "Despre codurile de reducere Moftcollection",
   "paragrafe": [
@@ -1106,12 +1088,12 @@
   ],
   "sursa": "data-template"
  },
- "somnart.ro": {
-  "titlu": "Despre codurile de reducere Somnart",
+ "sportdepot.ro": {
+  "titlu": "Despre codurile de reducere Sport Depot",
   "paragrafe": [
-   "Dacă te interesează casă, mobilier și grădină, Somnart este o opțiune solidă pentru cumpărăturile tale online.",
-   "Somnart are în acest moment 1 ofertă activă, cum este „Black Friday 2026”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
-   "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Somnart, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
+   "Dacă te interesează modă, haine și accesorii, Sport Depot este o opțiune solidă pentru cumpărăturile tale online.",
+   "Sport Depot are în acest moment 1 ofertă activă, cum este „Black Friday SportDepot.ro: reduceri de pana la 50%, intre 6 si 29…”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
+   "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Sport Depot, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
   ],
   "sursa": "data-template"
  },
@@ -1178,15 +1160,6 @@
   ],
   "sursa": "data-template"
  },
- "petit-bebe.ro": {
-  "titlu": "Despre codurile de reducere Petit Bebe",
-  "paragrafe": [
-   "Petit Bebe este un magazin online din categoria produse pentru copii, jucării și articole pentru bebeluși, unde găsești o gamă variată de produse la prețuri competitive.",
-   "Momentan găsești 1 ofertă activă pentru Petit Bebe, inclusiv „The Original Black Friday este LIVE! Pana la 35% reducere”. Pe AmCupon.ro actualizăm aceste reduceri de mai multe ori pe zi.",
-   "Ca să economisești, copiază codul Petit Bebe de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
-  ],
-  "sursa": "data-template"
- },
  "magazinuldegene.ro": {
   "titlu": "Despre codurile de reducere Magazinuldegene",
   "paragrafe": [
@@ -1202,6 +1175,15 @@
    "Dacă te interesează farmacie, suplimente și sănătate, Zephyrlabs este o opțiune solidă pentru cumpărăturile tale online.",
    "Momentan găsești 1 ofertă activă pentru Zephyrlabs, inclusiv „Promotie produse Melegatti Pharma - Septembrie-Decembrie”. Pe AmCupon.ro actualizăm aceste reduceri de mai multe ori pe zi.",
    "Ca să economisești, copiază codul Zephyrlabs de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
+  ],
+  "sursa": "data-template"
+ },
+ "mobilstore.ro": {
+  "titlu": "Despre codurile de reducere Mobilstore",
+  "paragrafe": [
+   "Dacă te interesează electronice, IT și gadgeturi, Mobilstore este o opțiune solidă pentru cumpărăturile tale online.",
+   "Chiar acum, Mobilstore are 1 ofertă activă pe AmCupon.ro, printre care „Black Weekend MobilStore: -20% la accesorii (27–29 nov)”. Lista se actualizează automat de mai multe ori pe zi, direct din rețelele de afiliere.",
+   "Folosirea unui cod Mobilstore este simplă: îl copiezi de pe AmCupon.ro, îl aplici în coș la câmpul „Cod promoțional”, iar reducerea se scade automat. Serviciul este 100% gratuit pentru tine."
   ],
   "sursa": "data-template"
  },
@@ -2888,21 +2870,21 @@
   ],
   "sursa": "data-template"
  },
- "nobilacasa.ro": {
-  "titlu": "Despre codurile de reducere Nobilacasa",
-  "paragrafe": [
-   "Nobilacasa este un magazin online din categoria casă, mobilier și grădină, unde găsești o gamă variată de produse la prețuri competitive.",
-   "Chiar acum, Nobilacasa are 1 ofertă activă pe AmCupon.ro, printre care „REDUCERI COMBO”. Lista se actualizează automat de mai multe ori pe zi, direct din rețelele de afiliere.",
-   "Folosirea unui cod Nobilacasa este simplă: îl copiezi de pe AmCupon.ro, îl aplici în coș la câmpul „Cod promoțional”, iar reducerea se scade automat. Serviciul este 100% gratuit pentru tine."
-  ],
-  "sursa": "data-template"
- },
  "herbagetica.ro": {
   "titlu": "Despre codurile de reducere Herbagetica",
   "paragrafe": [
    "Herbagetica se numără printre magazinele de farmacie, suplimente și sănătate apreciate în România pentru raportul bun dintre calitate și preț.",
    "Herbagetica are în acest moment 1 ofertă activă, cum este „Starea de bine cu Herbagetica vine! 3 vacanțe în Maldive + premii z…”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
    "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Herbagetica, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
+  ],
+  "sursa": "data-template"
+ },
+ "nobilacasa.ro": {
+  "titlu": "Despre codurile de reducere Nobilacasa",
+  "paragrafe": [
+   "Nobilacasa este un magazin online din categoria casă, mobilier și grădină, unde găsești o gamă variată de produse la prețuri competitive.",
+   "Chiar acum, Nobilacasa are 1 ofertă activă pe AmCupon.ro, printre care „REDUCERI COMBO”. Lista se actualizează automat de mai multe ori pe zi, direct din rețelele de afiliere.",
+   "Folosirea unui cod Nobilacasa este simplă: îl copiezi de pe AmCupon.ro, îl aplici în coș la câmpul „Cod promoțional”, iar reducerea se scade automat. Serviciul este 100% gratuit pentru tine."
   ],
   "sursa": "data-template"
  },
@@ -4949,15 +4931,6 @@
   ],
   "sursa": "data-template"
  },
- "mobilalaguna.ro": {
-  "titlu": "Despre codurile de reducere Mobilalaguna",
-  "paragrafe": [
-   "Dacă te interesează casă, mobilier și grădină, Mobilalaguna este o opțiune solidă pentru cumpărăturile tale online.",
-   "În acest moment nu există un cod activ pentru Mobilalaguna. Pagina se actualizează automat de trei ori pe zi: adaug-o la favorite ca să prinzi următoarea reducere de casă, mobilier și grădină.",
-   "Ca să economisești, copiază codul Mobilalaguna de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
-  ],
-  "sursa": "data-template"
- },
  "sevensins.ro": {
   "titlu": "Despre codurile de reducere Sevensins",
   "paragrafe": [
@@ -4973,6 +4946,15 @@
    "Dacă te interesează produse variate din toate categoriile, Depox este o opțiune solidă pentru cumpărăturile tale online.",
    "Codurile Depox apar și dispar după campaniile magazinului. Pe AmCupon.ro preluăm automat ofertele de produse variate din toate categoriile și le publicăm aici de îndată ce apar.",
    "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Depox, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
+  ],
+  "sursa": "data-template"
+ },
+ "mobilalaguna.ro": {
+  "titlu": "Despre codurile de reducere Mobilalaguna",
+  "paragrafe": [
+   "Dacă te interesează casă, mobilier și grădină, Mobilalaguna este o opțiune solidă pentru cumpărăturile tale online.",
+   "În acest moment nu există un cod activ pentru Mobilalaguna. Pagina se actualizează automat de trei ori pe zi: adaug-o la favorite ca să prinzi următoarea reducere de casă, mobilier și grădină.",
+   "Ca să economisești, copiază codul Mobilalaguna de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
   ],
   "sursa": "data-template"
  },
@@ -5189,6 +5171,15 @@
    "Dacă te interesează casă, mobilier și grădină, Micul Meserias este o opțiune solidă pentru cumpărăturile tale online.",
    "În acest moment nu există un cod activ pentru Micul Meserias. Pagina se actualizează automat de trei ori pe zi: adaug-o la favorite ca să prinzi următoarea reducere de casă, mobilier și grădină.",
    "Ca să economisești, copiază codul Micul Meserias de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
+  ],
+  "sursa": "data-template"
+ },
+ "rowenta.ro": {
+  "titlu": "Despre codurile de reducere Rowenta",
+  "paragrafe": [
+   "Dacă te interesează electronice, IT și gadgeturi, Rowenta este o opțiune solidă pentru cumpărăturile tale online.",
+   "Momentan găsești 1 ofertă activă pentru Rowenta, inclusiv „BLACK FRIDAY”. Pe AmCupon.ro actualizăm aceste reduceri de mai multe ori pe zi.",
+   "Ca să economisești, copiază codul Rowenta de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
   ],
   "sursa": "data-template"
  },
@@ -6290,6 +6281,15 @@
   ],
   "sursa": "data-template"
  },
+ "priveboutique.net": {
+  "titlu": "Despre codurile de reducere PRIVÉ Boutique",
+  "paragrafe": [
+   "Pe PRIVÉ Boutique descoperi modă, haine și accesorii, cu o ofertă care se înnoiește frecvent de-a lungul anului.",
+   "În acest moment nu există un cod activ pentru PRIVÉ Boutique. Pagina se actualizează automat de trei ori pe zi: adaug-o la favorite ca să prinzi următoarea reducere de modă, haine și accesorii.",
+   "Ca să economisești, copiază codul PRIVÉ Boutique de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
+  ],
+  "sursa": "data-template"
+ },
  "dogpro.ro": {
   "titlu": "Despre codurile de reducere Dogpro",
   "paragrafe": [
@@ -6341,6 +6341,15 @@
    "Dacă te interesează farmacie, suplimente și sănătate, Catenapascupas este o opțiune solidă pentru cumpărăturile tale online.",
    "Pe AmCupon.ro preluăm automat, de trei ori pe zi, promoțiile Catenapascupas din rețeaua de afiliere și le publicăm aici de îndată ce apar. Salvează pagina la favorite și revino când ai nevoie de farmacie, suplimente și sănătate.",
    "Folosirea unui cod Catenapascupas este simplă: îl copiezi de pe AmCupon.ro, îl aplici în coș la câmpul „Cod promoțional”, iar reducerea se scade automat. Serviciul este 100% gratuit pentru tine."
+  ],
+  "sursa": "data-template"
+ },
+ "pickndazzle.com": {
+  "titlu": "Despre codurile de reducere Pickndazzle",
+  "paragrafe": [
+   "Pickndazzle este un magazin online din categoria cosmetice și produse de îngrijire, unde găsești o gamă variată de produse la prețuri competitive.",
+   "Chiar acum, Pickndazzle are 1 ofertă activă pe AmCupon.ro, printre care „LABOR8 Signature Scent: parfum de nisa plus 3 produse in valoare de…”. Lista se actualizează automat de mai multe ori pe zi, direct din rețelele de afiliere.",
+   "Folosirea unui cod Pickndazzle este simplă: îl copiezi de pe AmCupon.ro, îl aplici în coș la câmpul „Cod promoțional”, iar reducerea se scade automat. Serviciul este 100% gratuit pentru tine."
   ],
   "sursa": "data-template"
  },
