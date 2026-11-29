@@ -4893,7 +4893,8 @@
 "id": "SvXVv9IQeLkl",
 "brand": "DeLonghi",
 "url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-delonghi-ecam220-22-gb-magnifica-start-tip-espressor-automat-purete-w-1450-presiune-bar-15.html",
-"pret_vechi": 2576.0
+"pret_vechi": 2576.0,
+"verificat": "2026-11-29"
 },
 {
 "titlu": "Espressor automat Krups Evidence Eco Design EA8968E0, 1450W, 15 bari, 5 retete, 5 trepte rasnita, rezervor cafea 260g, r",
@@ -7762,7 +7763,7 @@
 "titlu": "Monitoare 4K",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-25",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 1256,
@@ -7807,6 +7808,17 @@
 "verificat": "2026-11-04"
 },
 {
+"titlu": "Monitor AOC - U27B3A, 27'', UHD, IPS, Anti-Glare, negru",
+"pret": 1218.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/m/o/monitor_aoc_u27b3a_27_uhd_ips_anti_glare_cheren_1730449247_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fmonitor-aoc-u27b3a-27-uhd-ips-anti-glare-negru%2F",
+"magazin": "ozone.ro",
+"id": "ZLXUzUIwWmdo",
+"brand": "AOC",
+"url_magazin": "https://www.ozone.ro/product/monitor-aoc-u27b3a-27-uhd-ips-anti-glare-negru/",
+"pret_vechi": null
+},
+{
 "titlu": "Monitor LED Samsung ViewFinity S7 S70H LS32H700EAUXEN 32\" 4K Ultra HD 60Hz 5ms Black",
 "pret": 1229.82,
 "imagine": "http://www.itarena.ro/images/products/2026-10-02/original/530858_jpg.webp",
@@ -7829,6 +7841,17 @@
 "url_magazin": "https://www.itarena.ro/monitoare/monitor_led_aoc_u27b3a_27_4k_ultra_hd_60hz_hdmi_dp_black.html",
 "pret_vechi": null,
 "verificat": "2026-11-04"
+},
+{
+"titlu": "Monitor de gaming LG - 27UP650P-W, 27'', 4K, IPS, argintiu",
+"pret": 1374.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_monitor_lg_27up650p_w_27_4k_ips_srebrist_1744884193_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fmonitor-de-gaming-lg-27up650p-w-27-4k-ips-argintiu%2F",
+"magazin": "ozone.ro",
+"id": "R6bQTLkrtxlR",
+"brand": "LG",
+"url_magazin": "https://www.ozone.ro/product/monitor-de-gaming-lg-27up650p-w-27-4k-ips-argintiu/",
+"pret_vechi": null
 },
 {
 "titlu": "Monitor LED Gigabyte G27U 27\" 4K Ultra HD 160Hz 1ms Black",
@@ -7879,18 +7902,6 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Samsung Monitor Samsung LS27H804EAUXEN, Viewfinity S8, 27inch, IPS LCD, 3840 × 2160 pixeli (4K Ultra HD), 60Hz, 5ms, 1 ×",
-"pret": 1664.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/438811/full/samsung-monitor-viewfinity-s8-27-inches-ls27h804eauxen-1410160.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmonitoare-lcd-led%2Fsamsung%2F438811-monitor-samsung-ls27h804eauxen-viewfinity-s8-27inch-ips-lcd-3840-2160-pixeli-4k-ultra-hd-60hz-5ms-1-hdmi-1-4-1-displayport-1-2-1-usb-type-c-negru%2F",
-"magazin": "dwyn.ro",
-"id": "6lxcbzE7COFw",
-"brand": "Samsung",
-"url_magazin": "https://www.dwyn.ro/monitoare-lcd-led/samsung/438811-monitor-samsung-ls27h804eauxen-viewfinity-s8-27inch-ips-lcd-3840-2160-pixeli-4k-ultra-hd-60hz-5ms-1-hdmi-1-4-1-displayport-1-2-1-usb-type-c-negru/",
-"pret_vechi": null,
-"verificat": "2026-11-04"
-},
-{
 "titlu": "Monitor LED Samsung ViewFinity S8 S80UH LS27H800UAUXEN 27\" 4K Ultra HD 60Hz 5ms Black",
 "pret": 1715.48,
 "imagine": "http://www.itarena.ro/images/products/2026-10-01/original/530415_ls27h800uauxen.webp",
@@ -7926,18 +7937,6 @@
 "verificat": "2026-11-17"
 },
 {
-"titlu": "DL MONITOR 31.5 S3225QS 4K UHD 3840x216 DL MONITOR 31.5` S3225QS 4K UHD 3840x216",
-"pret": 1863.47,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1008532/DL-MONITOR-31-5-S3225QS-4K-UHD-3840x216-0.jpg?v=638963014605900000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fs3225qs-dl-monitor-31-5--s3225qs-4k-uhd-3840x216%2Fp%3FskuId%3D233742",
-"magazin": "dacris.net",
-"id": "bYGcvszPvR89",
-"brand": "Dell",
-"url_magazin": "https://www.dacris.net/s3225qs-dl-monitor-31-5--s3225qs-4k-uhd-3840x216/p?skuId=233742",
-"pret_vechi": null,
-"verificat": "2026-11-14"
-},
-{
 "titlu": "Monitor LED Philips Evnia 27M2N5901A/00 27\" 4K Ultra HD 1ms White",
 "pret": 1866.32,
 "imagine": "http://www.itarena.ro/images/products/2025-12-17/original/508371_jpg.webp",
@@ -7948,6 +7947,17 @@
 "url_magazin": "https://www.itarena.ro/monitoare/monitor_led_philips_evnia_27m2n5901a00_27_4k_ultra_hd_1ms_white.html",
 "pret_vechi": null,
 "verificat": "2026-11-25"
+},
+{
+"titlu": "Monitor Samsung - ViewFinity S8 S80UH, 27'', 4K, IPS, negru",
+"pret": 1968.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/m/o/monitor_samsung_viewfinity_s8_s80uh_27_4k_ips_cheren_1793007943_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fmonitor-samsung-viewfinity-s8-s80uh-27-4k-ips-negru%2F",
+"magazin": "ozone.ro",
+"id": "GGUgVHVqVEcF",
+"brand": "Samsung",
+"url_magazin": "https://www.ozone.ro/product/monitor-samsung-viewfinity-s8-s80uh-27-4k-ips-negru/",
+"pret_vechi": null
 },
 {
 "titlu": "Samsung Monitor Samsung LS37D800EAUXEN, 37inch, VA, 3840 × 2160 pixeli (4K Ultra HD), 5ms, 60Hz, 1 × HDMI 2.0, 1 × Displ",
@@ -7986,6 +7996,17 @@
 "verificat": "2026-11-04"
 },
 {
+"titlu": "Monitor Smart Samsung - 32CM500, 32\", 4K, VA, Anti-Glare, alb",
+"pret": 2579.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_monitor_samsung_32cm500_32_4k_va_anti_glare_byal_1753253000_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fmonitor-smart-samsung-32cm500-32-4k-va-anti-glare-alb%2F",
+"magazin": "ozone.ro",
+"id": "1_2cpcvGn5dg",
+"brand": "Samsung",
+"url_magazin": "https://www.ozone.ro/product/monitor-smart-samsung-32cm500-32-4k-va-anti-glare-alb/",
+"pret_vechi": null
+},
+{
 "titlu": "DL MONITOR 27 P2725QE LED 4K 3840x2160 DL MONITOR 27` P2725QE LED 4K 3840x2160",
 "pret": 2632.86,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/1026786/overlay_bb2c5db225f6b9cac9787eff8782ef45.jpg?v=638871027119430000",
@@ -7996,12 +8017,57 @@
 "url_magazin": "https://www.dacris.net/p2725qe-dl-monitor-27--p2725qe-led-4k-3840x2160/p?skuId=238575",
 "pret_vechi": null,
 "verificat": "2026-11-04"
+},
+{
+"titlu": "Monitor BenQ - MA270U, 27'', 4K UHD, pentru MacBook Pro/MacBook Air, alb",
+"pret": 2701.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/m/o/monitor_benq_ma270u_27_4k_uhd_za_macbook_pro_macbook_air_byal_1751290303_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fmonitor-benq-ma270u-27-4k-uhd-za-macbook-pro-macbook-air-alb%2F",
+"magazin": "ozone.ro",
+"id": "N_DzGnWWRqnZ",
+"brand": "BenQ",
+"url_magazin": "https://www.ozone.ro/product/monitor-benq-ma270u-27-4k-uhd-za-macbook-pro-macbook-air-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "Monitor HP - 727pk 7 Pro, 27'', 4K, IPS, Anti-Glare",
+"pret": 3019.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/m/o/monitor_hp_727pk_7_pro_27_4k_ips_anti_glare_1777556970_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fmonitor-hp-727pk-7-pro-27-4k-ips-anti-glare%2F",
+"magazin": "ozone.ro",
+"id": "d54yoa58L58l",
+"brand": "HP",
+"url_magazin": "https://www.ozone.ro/product/monitor-hp-727pk-7-pro-27-4k-ips-anti-glare/",
+"pret_vechi": null
+},
+{
+"titlu": "Monitor AOC - U32U3CV, 31.5'', UHD 4K, Nano IPS, Anti-Glare, USB Hub, negru",
+"pret": 3125.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/m/o/monitor_aoc_u32u3cv_31_5_uhd_4k_nano_ips_anti_glare_usb_hub_cheren_1740485170_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fmonitor-aoc-u32u3cv-31-5-uhd-4k-nano-ips-anti-glare-usb-hub-negru%2F",
+"magazin": "ozone.ro",
+"id": "EQ_L_z9U1bXn",
+"brand": "AOC",
+"url_magazin": "https://www.ozone.ro/product/monitor-aoc-u32u3cv-31-5-uhd-4k-nano-ips-anti-glare-usb-hub-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Monitor BenQ – PV3200U, 32'', 4K, IPS, Anti-Glare, USB Hub",
+"pret": 3630.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/m/o/monitor_benq_pv3200u_32_4k_ips_anti_glare_usb_hub_1776852712_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fmonitor-benq-pv3200u-32-4k-ips-anti-glare-usb-hub%2F",
+"magazin": "ozone.ro",
+"id": "eHmA_w4UBlHa",
+"brand": "BenQ",
+"url_magazin": "https://www.ozone.ro/product/monitor-benq-pv3200u-32-4k-ips-anti-glare-usb-hub/",
+"pret_vechi": null
 }
 ],
 "magazine": [
 "dacris.net",
 "dwyn.ro",
-"itarena.ro"
+"itarena.ro",
+"ozone.ro"
 ]
 },
 {
@@ -8011,7 +8077,7 @@
 "titlu": "Tablete Samsung",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-25",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 1539,
@@ -8064,7 +8130,7 @@
 "id": "Z5JN91zpmt1V",
 "brand": "Samsung",
 "url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-tablete-si-accesorii-tablete/samsung-tableta-samsung-galaxy-tab-a11-x230-procesor-mediatek-dimensity-7300-octa-core-ecran-tft-11-6gb-ram-128gb-flash-8mp-wi-fi-bluetooth-gps-android-gri-4259930.html",
-"pret_vechi": 1255.99
+"pret_vechi": null
 },
 {
 "titlu": "Tableta Samsung Galaxy Tab S6 Lite P620 (2024), Procesor Exynos 1280 Octa-Core, Ecran TFT 2K 10.4inch, 4GB RAM, 64GB Fla",
@@ -8087,7 +8153,7 @@
 "id": "Q1bUUH9rzS-e",
 "brand": "Samsung",
 "url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-tablete-si-accesorii-tablete/samsung-tableta-samsung-galaxy-tab-a11-x236-enterprise-edition-procesor-mediatek-dimensity-7300-octa-core-ecran-tft-11-6gb-ram-128gb-flash-8mp-wi-fi-bluetooth-gps-5g-android-gri-4303330.html",
-"pret_vechi": null,
+"pret_vechi": 1532.99,
 "verificat": "2026-11-06"
 },
 {
@@ -8126,6 +8192,17 @@
 "verificat": "2026-11-04"
 },
 {
+"titlu": "Samsung Tableta Samsung Galaxy Tab S10 FE+, 13.1, 8GB, 128GB, 5G, 2MP, 13MP, 10090mAh, S Pen, Albastru",
+"pret": 4207.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202508191322/302173/full/samsung-tableta-samsung-galaxy-tab-s10-fe-plus-13-1-8gb-128gb-5g-2mp-13mp-10090mah-s-pen-albastru-755152.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fsamsung%2F302173-tableta-samsung-galaxy-tab-s10-fe-plus-13-1-8gb-128gb-5g-2mp-13mp-10090mah-s-pen-albastru%2F",
+"magazin": "dwyn.ro",
+"id": "jnk-EVNUqkVh",
+"brand": "Samsung",
+"url_magazin": "https://www.dwyn.ro/tablete-pc/samsung/302173-tableta-samsung-galaxy-tab-s10-fe-plus-13-1-8gb-128gb-5g-2mp-13mp-10090mah-s-pen-albastru/",
+"pret_vechi": null
+},
+{
 "titlu": "Samsung Tableta Samsung Galaxy Tab S10 FE 5G, Procesor Exynos 1580 Octa-Core, Ecran TFT 90Hz 10.9, 8GB RAM, 128GB Flash,",
 "pret": 4326.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/398065/full/samsung-tableta-samsung-galaxy-tab-s10-fe-5g-procesor-exynos-1580-octa-core-ecran-tft-90hz-10-9-8gb-ram-128gb-flash-gps-wi-fi-bluetooth-android-s-pen-albastru-1229875.jpg",
@@ -8160,38 +8237,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Samsung Tableta Samsung Galaxy Tab S11, Ecran 11, 12GB RAM, 512GB, WiFi, 8400mAh, GRAY",
-"pret": 5473.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/376667/full/samsung-tableta-samsung-galaxy-tab-s11-ecran-11-12gb-ram-512gb-wifi-8400mah-gray-1147289.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fsamsung%2F376667-tableta-samsung-galaxy-tab-s11-ecran-11-12gb-ram-512gb-wifi-8400mah-gray%2F",
+"titlu": "Samsung Tableta Samsung Galaxy Tab Active5 Pro SM-X356B, 10.1, 8GB RAM, 256GB, 5G, Verde",
+"pret": 5788.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/455407/full/samsung-tableta-samsung-galaxy-tab-active5-pro-sm-x356b-10-1-8gb-ram-256gb-5g-verde-1571920.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fsamsung%2F455407-tableta-samsung-galaxy-tab-active5-pro-sm-x356b-10-1-8gb-ram-256gb-5g-verde%2F",
 "magazin": "dwyn.ro",
-"id": "A3QZZBV25tdu",
+"id": "TK_zZ-UohhQK",
 "brand": "Samsung",
-"url_magazin": "https://www.dwyn.ro/tablete-pc/samsung/376667-tableta-samsung-galaxy-tab-s11-ecran-11-12gb-ram-512gb-wifi-8400mah-gray/",
-"pret_vechi": null,
-"verificat": "2026-11-04"
-},
-{
-"titlu": "Samsung Tableta Samsung Galaxy Tab S11, Diagonala ecran 11, 12GB RAM, 512GB, Wifi, 8400 mAh, IP68, S Pen, Silver",
-"pret": 5473.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/376670/full/samsung-tableta-samsung-galaxy-tab-s11-diagonala-ecran-11-12gb-ram-512gb-wifi-8400-mah-ip68-s-pen-silver-1146167.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fsamsung%2F376670-tableta-samsung-galaxy-tab-s11-diagonala-ecran-11-12gb-ram-512gb-wifi-8400-mah-ip68-s-pen-silver%2F",
-"magazin": "dwyn.ro",
-"id": "3fiWWxnfHfQu",
-"brand": "Samsung",
-"url_magazin": "https://www.dwyn.ro/tablete-pc/samsung/376670-tableta-samsung-galaxy-tab-s11-diagonala-ecran-11-12gb-ram-512gb-wifi-8400-mah-ip68-s-pen-silver/",
-"pret_vechi": null,
-"verificat": "2026-11-04"
-},
-{
-"titlu": "Samsung Tableta Samsung Galaxy Tab S11, Ecran 11, 12GB RAM, 512GB, 5G, 8400mAh, GRAY",
-"pret": 5937.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/376673/full/samsung-tableta-samsung-galaxy-tab-s11-ecran-11-12gb-ram-512gb-5g-8400mah-gray-1147319.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fsamsung%2F376673-tableta-samsung-galaxy-tab-s11-ecran-11-12gb-ram-512gb-5g-8400mah-gray%2F",
-"magazin": "dwyn.ro",
-"id": "EKJaggiqtwOJ",
-"brand": "Samsung",
-"url_magazin": "https://www.dwyn.ro/tablete-pc/samsung/376673-tableta-samsung-galaxy-tab-s11-ecran-11-12gb-ram-512gb-5g-8400mah-gray/",
+"url_magazin": "https://www.dwyn.ro/tablete-pc/samsung/455407-tableta-samsung-galaxy-tab-active5-pro-sm-x356b-10-1-8gb-ram-256gb-5g-verde/",
 "pret_vechi": null
 },
 {
@@ -8207,13 +8260,24 @@
 },
 {
 "titlu": "Samsung Tableta Samsung Galaxy Tab S12+, Dual Sim, 12GB RAM, 256GB, 5G, Argintiu",
-"pret": 6345.99,
+"pret": 6346.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/479023/full/samsung-tableta-samsung-galaxy-tab-s12-plus-dual-sim-12gb-ram-256gb-5g-argintiu-1510120.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fsamsung%2F479023-tableta-samsung-galaxy-tab-s12-plus-dual-sim-12gb-ram-256gb-5g-argintiu%2F",
 "magazin": "dwyn.ro",
 "id": "egmIjfiH9Hlo",
 "brand": "Samsung",
 "url_magazin": "https://www.dwyn.ro/tablete-pc/samsung/479023-tableta-samsung-galaxy-tab-s12-plus-dual-sim-12gb-ram-256gb-5g-argintiu/",
+"pret_vechi": null
+},
+{
+"titlu": "Samsung Tableta Samsung Galaxy Tab S12 Ultra, 12GB RAM, 256GB, WIFI, Argintiu",
+"pret": 6773.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/479014/full/samsung-tableta-samsung-galaxy-tab-s12-ultra-12gb-ram-256gb-wifi-silver-1510039.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fsamsung%2F479014-tableta-samsung-galaxy-tab-s12-ultra-12gb-ram-256gb-wifi-argintiu%2F",
+"magazin": "dwyn.ro",
+"id": "lOBehSUwtHoV",
+"brand": "Samsung",
+"url_magazin": "https://www.dwyn.ro/tablete-pc/samsung/479014-tableta-samsung-galaxy-tab-s12-ultra-12gb-ram-256gb-wifi-argintiu/",
 "pret_vechi": null
 }
 ],
@@ -8229,7 +8293,7 @@
 "titlu": "Tablete iPad",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-26",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 1096,
@@ -8250,42 +8314,30 @@
 ],
 "produse": [
 {
-"titlu": "Tableta Apple iPad 11 (A16), Procesor A16 Penta-Core, Liquid Retina IPS 11inch, 128GB Flash, Camera 12MP, Wi-Fi, Bluetoo",
-"pret": 2599.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4209%2F4209681%2Ftablet-apple-ipad-11-11gen-12-67d400e77d3d2.png&type=auto&width=500&sign=_0fZu6w8YxgkBLqed4IvyI9Hyh4ejyz25L0S1GYCxyI",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-tablete-si-accesorii-tablete%2Fapple-tableta-apple-ipad-11-a16-procesor-a16-penta-core-liquid-retina-ips-11-128gb-flash-camera-12mp-wi-fi-bluetooth-ipados-albastru-4209681.html",
-"magazin": "evomag.ro",
-"id": "W9-c_C-mO6fd",
-"brand": "Apple",
-"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-tablete-si-accesorii-tablete/apple-tableta-apple-ipad-11-a16-procesor-a16-penta-core-liquid-retina-ips-11-128gb-flash-camera-12mp-wi-fi-bluetooth-ipados-albastru-4209681.html",
-"pret_vechi": null,
-"verificat": "2026-11-06"
-},
-{
-"titlu": "Tableta Apple iPad 11 Cellular (A16), Procesor A16 Penta-Core, Liquid Retina IPS 11inch, 256GB Flash, Camera 12MP, Wi-Fi",
-"pret": 4099.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4212%2F4212716%2Ftablet-apple-ipad-11-11gen-25-67d40024e8442.png&type=auto&width=500&sign=cDYZqJovhHMrRzG9NZY5UMJWN3EYrimMB0YKGRlzmfU",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-tablete-si-accesorii-tablete%2Fapple-tableta-apple-ipad-11-cellular-a16-procesor-a16-penta-core-liquid-retina-ips-11-256gb-flash-camera-12mp-wi-fi-bluetooth-5g-ipados-albastru-4212716.html",
-"magazin": "evomag.ro",
-"id": "HZN8CBezJH2p",
-"brand": "Apple",
-"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-tablete-si-accesorii-tablete/apple-tableta-apple-ipad-11-cellular-a16-procesor-a16-penta-core-liquid-retina-ips-11-256gb-flash-camera-12mp-wi-fi-bluetooth-5g-ipados-albastru-4212716.html",
-"pret_vechi": null
-},
-{
 "titlu": "Tableta Apple iPad mini 8 (2026), Procesor A20 Pro, Super Retina XDR OLED 8.5inch, 128GB, 12MP, Wi‑Fi, Bluetooth, Standa",
-"pret": 4430.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4322%2F4322961%2F6af4a544687e1.jpg&type=auto&width=500&sign=Kpu6Od5ur0UmkMDTje934lrTPbTCCqENRU6yeZdquJg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-tablete-si-accesorii-tablete%2Fapple-tableta-apple-ipad-mini-8-2026-procesor-a20-pro-super-retina-xdr-oled-8.5-128gb-12mp-wi-fi-bluetooth-standard-glass-ipados-auriu-4322961.html",
+"pret": 3999.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4322%2F4322963%2F6af4a5457c4ea.jpg&type=auto&width=500&sign=-BUNFSw1gBOP68ETgo_IXhqJZ1qyJE4fLz3jFJvc2Y0",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-tablete-si-accesorii-tablete%2Fapple-tableta-apple-ipad-mini-8-2026-procesor-a20-pro-super-retina-xdr-oled-8.5-128gb-12mp-wi-fi-bluetooth-standard-glass-ipados-negru-4322963.html",
 "magazin": "evomag.ro",
-"id": "06tpKFNdwI7p",
+"id": "dkR96R05L6SF",
 "brand": "Apple",
-"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-tablete-si-accesorii-tablete/apple-tableta-apple-ipad-mini-8-2026-procesor-a20-pro-super-retina-xdr-oled-8.5-128gb-12mp-wi-fi-bluetooth-standard-glass-ipados-auriu-4322961.html",
+"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-tablete-si-accesorii-tablete/apple-tableta-apple-ipad-mini-8-2026-procesor-a20-pro-super-retina-xdr-oled-8.5-128gb-12mp-wi-fi-bluetooth-standard-glass-ipados-negru-4322963.html",
+"pret_vechi": 4430.99
+},
+{
+"titlu": "Tableta Apple iPad mini 7 (2024) Cellular, Procesor A17 Pro Hexa-core, Ecran Liquid Retina 8.3inch, 256GB Flash, Camera",
+"pret": 4199.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4187%2F4187963%2Ftableta-apple-ipad-mini-7-202-6720febed4319.jpg&type=auto&width=500&sign=AtIH8RGYVqia6CuTkIwf6q7Ito8lxkRkKBNRDm4ZzcE",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-tablete-si-accesorii-tablete%2Fapple-tableta-apple-ipad-mini-7-2024-cellular-procesor-a17-pro-hexa-core-ecran-liquid-retina-8.3-256gb-flash-camera-wide-12mp-wi-fi-bluetooth-5g-apple-intelligence-ipados-auriu-4187963.html",
+"magazin": "evomag.ro",
+"id": "A9EIrQxHzaRd",
+"brand": "Apple",
+"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-tablete-si-accesorii-tablete/apple-tableta-apple-ipad-mini-7-2024-cellular-procesor-a17-pro-hexa-core-ecran-liquid-retina-8.3-256gb-flash-camera-wide-12mp-wi-fi-bluetooth-5g-apple-intelligence-ipados-auriu-4187963.html",
 "pret_vechi": null
 },
 {
 "titlu": "Apple Tableta Apple iPad Air 11 M4, Procesor Apple M4 Octa-Core, Ecran Liquid Retina IPS 11, 12GB RAM, 128GB Flash, Came",
-"pret": 4442.99,
+"pret": 4288.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/398041/full/apple-tableta-apple-ipad-air-11-m4-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-ipados-gri-1229803.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fapple%2F398041-tableta-apple-ipad-air-11-m4-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-ipados-gri%2F",
 "magazin": "dwyn.ro",
@@ -8295,63 +8347,30 @@
 "pret_vechi": null
 },
 {
-"titlu": "Tableta Apple iPad Air 11 M4, Procesor Apple M4 Octa-Core, Ecran Liquid Retina IPS 11inch, 12GB RAM, 256GB Flash, Camera",
-"pret": 4649.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4288%2F4288584%2F69b50a8e8e400.jpg&type=auto&width=500&sign=2PsfWbJ5ivS8pT9gE5_jsGWiL_jOQAbbuIjgXvmYK5M",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-tablete-si-accesorii-tablete%2Fapple-tableta-apple-ipad-air-11-m4-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-256gb-flash-camera-12mp-wi-fi-bluetooth-ipados-auriu-4288584.html",
-"magazin": "evomag.ro",
-"id": "71afRuZYo-FX",
+"titlu": "Apple Tableta Apple iPad Air 11 M4 Cellular, Procesor Apple M4 Octa-Core, Ecran Liquid Retina IPS 11, 12GB RAM, 128GB Fl",
+"pret": 5252.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/398044/full/apple-tableta-apple-ipad-air-11-m4-cellular-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-gps-5g-ipados-auriu-1229839.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fapple%2F398044-tableta-apple-ipad-air-11-m4-cellular-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-gps-5g-ipados-auriu%2F",
+"magazin": "dwyn.ro",
+"id": "w8U_sS7Rp5cN",
 "brand": "Apple",
-"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-tablete-si-accesorii-tablete/apple-tableta-apple-ipad-air-11-m4-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-256gb-flash-camera-12mp-wi-fi-bluetooth-ipados-auriu-4288584.html",
-"pret_vechi": 5199.99
+"url_magazin": "https://www.dwyn.ro/tablete-pc/apple/398044-tableta-apple-ipad-air-11-m4-cellular-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-gps-5g-ipados-auriu/",
+"pret_vechi": null
 },
 {
 "titlu": "Tableta Apple iPad mini 8 (2026) Cellular, Procesor A20 Pro, Super Retina XDR OLED 8.5inch, 128GB, 12MP, Wi‑Fi, Bluetoot",
-"pret": 5399.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4322%2F4322967%2F6af4a5453115b.jpg&type=auto&width=500&sign=3ekc4c6H8sjJmAPiCRQuE34Vxaw2jCGuf2o-IQVgNTY",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-tablete-si-accesorii-tablete%2Fapple-tableta-apple-ipad-mini-8-2026-cellular-procesor-a20-pro-super-retina-xdr-oled-8.5-128gb-12mp-wi-fi-bluetooth-5g-standard-glass-ipados-auriu-4322967.html",
+"pret": 5337.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4322%2F4322969%2F6af4a545eb878.jpg&type=auto&width=500&sign=aqpntByl4dU0tO2KOzk5jKXrPnt60iAUMfrZ2RW_WQs",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-tablete-si-accesorii-tablete%2Fapple-tableta-apple-ipad-mini-8-2026-cellular-procesor-a20-pro-super-retina-xdr-oled-8.5-128gb-12mp-wi-fi-bluetooth-5g-standard-glass-ipados-negru-4322969.html",
 "magazin": "evomag.ro",
-"id": "7rvtoKCP43wB",
+"id": "eyyPUeLADZ7Y",
 "brand": "Apple",
-"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-tablete-si-accesorii-tablete/apple-tableta-apple-ipad-mini-8-2026-cellular-procesor-a20-pro-super-retina-xdr-oled-8.5-128gb-12mp-wi-fi-bluetooth-5g-standard-glass-ipados-auriu-4322967.html",
-"pret_vechi": null
-},
-{
-"titlu": "Tableta Apple iPad Air 13 M4, Procesor Apple M4 Octa-Core, Ecran Liquid Retina IPS 13inch, 12GB RAM, 128GB Flash, Camera",
-"pret": 5399.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4289%2F4289028%2Ftableta-apple-ipad-air-13-m4-69ba66c61c288.jpg&type=auto&width=500&sign=Pkx-q7RAtbTJxAklg8FbwQkKo9LaY_T9DmqdOARGjnw",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-tablete-si-accesorii-tablete%2Fapple-tableta-apple-ipad-air-13-m4-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-13-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-ipados-violet-4289028.html",
-"magazin": "evomag.ro",
-"id": "a94GXszmkb1d",
-"brand": "Apple",
-"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-tablete-si-accesorii-tablete/apple-tableta-apple-ipad-air-13-m4-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-13-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-ipados-violet-4289028.html",
-"pret_vechi": null
-},
-{
-"titlu": "Apple Tableta Apple iPad Air 13 (2026), Apple M4 Octa Core, 13 inch, RAM 12GB, 128GB, Wi-Fi, BT, 5G, iPadOS 26.3, Albast",
-"pret": 5426.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/395650/full/apple-apple-13-inch-ipad-air-m4-cellular-128gb-blue-1220086.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fapple%2F395650-tableta-apple-ipad-air-13-2026-apple-m4-octa-core-13-inch-ram-12gb-128gb-wi-fi-bt-5g-ipados-26-3-albastru%2F",
-"magazin": "dwyn.ro",
-"id": "qRiKW7ZGLG37",
-"brand": "Apple",
-"url_magazin": "https://www.dwyn.ro/tablete-pc/apple/395650-tableta-apple-ipad-air-13-2026-apple-m4-octa-core-13-inch-ram-12gb-128gb-wi-fi-bt-5g-ipados-26-3-albastru/",
-"pret_vechi": null
-},
-{
-"titlu": "Apple Tableta Apple iPad Air 11 M4 Cellular, Procesor Apple M4 Octa-Core, Ecran Liquid Retina IPS 11, 12GB RAM, 128GB Fl",
-"pret": 5437.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/398584/full/apple-tableta-apple-ipad-air-11-m4-cellular-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-gps-5g-ipados-violet-1229929.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fapple%2F398584-tableta-apple-ipad-air-11-m4-cellular-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-gps-5g-ipados-violet%2F",
-"magazin": "dwyn.ro",
-"id": "eldf8BnssW3G",
-"brand": "Apple",
-"url_magazin": "https://www.dwyn.ro/tablete-pc/apple/398584-tableta-apple-ipad-air-11-m4-cellular-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-gps-5g-ipados-violet/",
+"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-tablete-si-accesorii-tablete/apple-tableta-apple-ipad-mini-8-2026-cellular-procesor-a20-pro-super-retina-xdr-oled-8.5-128gb-12mp-wi-fi-bluetooth-5g-standard-glass-ipados-negru-4322969.html",
 "pret_vechi": null
 },
 {
 "titlu": "Tableta Apple iPad Air 13 (2024) + Cellular, Procesor Apple M2 Octa-Core, Ecran Liquid Retina Multi-Touch IPS 13inch, 8G",
-"pret": 5499.99,
+"pret": 5452.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4158%2F4158669%2Ftablet-apple-ipad-air-13-m2-12-66431234a682f.jpg&type=auto&width=500&sign=VUjSwdObMIeQ_XsuwKtb1ZvYFGmOxcvoq9kMZNxjLUc",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-tablete-si-accesorii-tablete%2Fapple-tableta-apple-ipad-air-13-2024-cellular-procesor-apple-m2-octa-core-ecran-liquid-retina-multi-touch-ips-13-8gb-ram-128gb-flash-12mp-wi-fi-bluetooth-5g-ipados-gri-4158669.html",
 "magazin": "evomag.ro",
@@ -8361,19 +8380,30 @@
 "pret_vechi": null
 },
 {
-"titlu": "Tableta Apple iPad Air 11 M4 Cellular, Procesor Apple M4 Octa-Core, Ecran Liquid Retina IPS 11inch, 12GB RAM, 256GB Flas",
-"pret": 5899.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4290%2F4290267%2Ftableta-apple-ipad-air-11-m4-c-69c661cd82231.jpg&type=auto&width=500&sign=3y0WLL9ugpeu9kiT7grouD-srplNabh3MkdQa5wzqNQ",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-tablete-si-accesorii-tablete%2Fapple-tableta-apple-ipad-air-11-m4-cellular-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-256gb-flash-camera-12mp-wi-fi-bluetooth-gps-5g-ipados-albastru-4290267.html",
+"titlu": "Tableta Apple iPad Air 11 M4 Cellular, Procesor Apple M4 Octa-Core, Ecran Liquid Retina IPS 11inch, 12GB RAM, 128GB Flas",
+"pret": 5499.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4288%2F4288806%2Fapple-ipad-air-11-m4-wifi-l-69b84f5a54ed5.jpg&type=auto&width=500&sign=D2pm988A7nt2dx11ElmEsVJPCiCddFfPFe4_g_E8xVA",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-tablete-si-accesorii-tablete%2Fapple-tableta-apple-ipad-air-11-m4-cellular-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-gps-5g-ipados-albastru-4288806.html",
 "magazin": "evomag.ro",
-"id": "LXd66G7xkEuy",
+"id": "fwxkX6jC7Q0a",
 "brand": "Apple",
-"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-tablete-si-accesorii-tablete/apple-tableta-apple-ipad-air-11-m4-cellular-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-256gb-flash-camera-12mp-wi-fi-bluetooth-gps-5g-ipados-albastru-4290267.html",
+"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-tablete-si-accesorii-tablete/apple-tableta-apple-ipad-air-11-m4-cellular-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-gps-5g-ipados-albastru-4288806.html",
+"pret_vechi": null
+},
+{
+"titlu": "Tableta Apple iPad Air 13 M4, Procesor Apple M4 Octa-Core, Ecran Liquid Retina IPS 13inch, 12GB RAM, 128GB Flash, Camera",
+"pret": 5599.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4289%2F4289028%2Ftableta-apple-ipad-air-13-m4-69ba66c61c288.jpg&type=auto&width=500&sign=Pkx-q7RAtbTJxAklg8FbwQkKo9LaY_T9DmqdOARGjnw",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-tablete-si-accesorii-tablete%2Fapple-tableta-apple-ipad-air-13-m4-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-13-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-ipados-violet-4289028.html",
+"magazin": "evomag.ro",
+"id": "a94GXszmkb1d",
+"brand": "Apple",
+"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-tablete-si-accesorii-tablete/apple-tableta-apple-ipad-air-13-m4-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-13-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-ipados-violet-4289028.html",
 "pret_vechi": null
 },
 {
 "titlu": "Apple Tableta Apple iPad Air 11 (2026), Apple M4 Octa Core, 11 inch, RAM 12GB, 256GB, Wi-Fi, BT, 5G, iPadOS 26.3, Auriu",
-"pret": 6140.99,
+"pret": 6141.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/395686/full/apple-apple-11-inch-ipad-air-m4-cellular-256gb-starlight-1220182.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fapple%2F395686-tableta-apple-ipad-air-11-2026-apple-m4-octa-core-11-inch-ram-12gb-256gb-wi-fi-bt-5g-ipados-26-3-auriu%2F",
 "magazin": "dwyn.ro",
@@ -8394,6 +8424,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Tableta Apple iPad Air 11 M4, Procesor Apple M4 Octa-Core, Ecran Liquid Retina IPS 11inch, 12GB RAM, 512GB Flash, Camera",
+"pret": 6299.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4290%2F4290271%2Ftableta-apple-ipad-air-11-m4-69c662aea74ec.jpg&type=auto&width=500&sign=iOIVPQ1fgAfNrRTiEgfdd5BKdPYd0Qck1Ze6qHjpXN8",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-tablete-si-accesorii-tablete%2Fapple-tableta-apple-ipad-air-11-m4-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-512gb-flash-camera-12mp-wi-fi-bluetooth-ipados-auriu-4290271.html",
+"magazin": "evomag.ro",
+"id": "_0YO9sgUovSV",
+"brand": "Apple",
+"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-tablete-si-accesorii-tablete/apple-tableta-apple-ipad-air-11-m4-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-512gb-flash-camera-12mp-wi-fi-bluetooth-ipados-auriu-4290271.html",
+"pret_vechi": null
+},
+{
 "titlu": "Apple Tableta Apple iPad Air 13 M4 Cellular, Procesor Apple M4 Octa-Core, Ecran Liquid Retina IPS 13, 12GB RAM, 256GB Fl",
 "pret": 7221.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/398029/full/apple-tableta-apple-ipad-air-13-m4-cellular-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-13-12gb-ram-256gb-flash-camera-12mp-wi-fi-bluetooth-5g-ipados-albastru-1229812.jpg",
@@ -8405,8 +8446,19 @@
 "pret_vechi": null
 },
 {
+"titlu": "Tableta Apple iPad Air 13 M4 Cellular, Procesor Apple M4 Octa-Core, Ecran Liquid Retina IPS 13inch, 12GB RAM, 256GB Flas",
+"pret": 7399.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4290%2F4290280%2Fapple-13-inch-ipad-air-m4-ce-69c6719e01c79.jpg&type=auto&width=500&sign=JsygfAYjkARRT5pKxe39_Vxt7QqwcxwKhGfG-AbZ5Hc",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-tablete-si-accesorii-tablete%2Fapple-tableta-apple-ipad-air-13-m4-cellular-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-13-12gb-ram-256gb-flash-camera-12mp-wi-fi-bluetooth-5g-ipados-violet-4290280.html",
+"magazin": "evomag.ro",
+"id": "JNH-4uwTi_VS",
+"brand": "Apple",
+"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-tablete-si-accesorii-tablete/apple-tableta-apple-ipad-air-13-m4-cellular-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-13-12gb-ram-256gb-flash-camera-12mp-wi-fi-bluetooth-5g-ipados-violet-4290280.html",
+"pret_vechi": null
+},
+{
 "titlu": "Apple Tableta Apple iPad Air 13, Procesor Apple M4, Ecran Liquid Retina 13, 12GB RAM, 512GB Flash, Camera 12 MP, Wi-Fi 7",
-"pret": 8238.99,
+"pret": 8239.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/410419/full/apple-apple-13-inch-ipad-air-m4-wi-fi-512gb-blue-1310578.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fapple%2F410419-tableta-apple-ipad-air-13-procesor-apple-m4-ecran-liquid-retina-13-12gb-ram-512gb-flash-camera-12-mp-wi-fi-7-ipados-albastru%2F",
 "magazin": "dwyn.ro",
@@ -8416,16 +8468,26 @@
 "pret_vechi": null
 },
 {
-"titlu": "Apple Tableta Apple iPad Air 11 (M4) Wi-Fi 1TB, Procesor Apple M4, Ecran Liquid Retina 11, 12GB RAM, 1TB Flash, Wi-Fi 7,",
-"pret": 8671.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/410416/full/apple-apple-11-inch-ipad-air-m4-wi-fi-1tb-blue-1310572.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fapple%2F410416-tableta-apple-ipad-air-11-m4-wi-fi-1tb-procesor-apple-m4-ecran-liquid-retina-11-12gb-ram-1tb-flash-wi-fi-7-albastru%2F",
+"titlu": "Apple Tableta Apple iPad Air 13 (2026), Apple M4 Octa Core, 13 inch, RAM 12GB, 256GB, Wi-Fi, BT, 5G, iPadOS 26.3, Mov",
+"pret": 8283.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/395659/full/apple-apple-13-inch-ipad-air-m4-cellular-256gb-purple-1220104.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fapple%2F395659-tableta-apple-ipad-air-13-2026-apple-m4-octa-core-13-inch-ram-12gb-256gb-wi-fi-bt-5g-ipados-26-3-mov%2F",
 "magazin": "dwyn.ro",
-"id": "lxzxp-0LamZb",
+"id": "AAr6SrEj4mzW",
 "brand": "Apple",
-"url_magazin": "https://www.dwyn.ro/tablete-pc/apple/410416-tableta-apple-ipad-air-11-m4-wi-fi-1tb-procesor-apple-m4-ecran-liquid-retina-11-12gb-ram-1tb-flash-wi-fi-7-albastru/",
-"pret_vechi": null,
-"verificat": "2026-11-04"
+"url_magazin": "https://www.dwyn.ro/tablete-pc/apple/395659-tableta-apple-ipad-air-13-2026-apple-m4-octa-core-13-inch-ram-12gb-256gb-wi-fi-bt-5g-ipados-26-3-mov/",
+"pret_vechi": null
+},
+{
+"titlu": "Apple Tableta Apple iPad Air 13 M4, 12GB RAM, 512GB, Wi-Fi 7 + Cellular 5G, Liquid Retina, Purple",
+"pret": 8415.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/454072/full/apple-apple-13-inch-ipad-air-m4-cellular-512gb-purple-1447642.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fapple%2F454072-tableta-apple-ipad-air-13-m4-12gb-ram-512gb-wi-fi-7-plus-cellular-5g-liquid-retina-purple%2F",
+"magazin": "dwyn.ro",
+"id": "RiRuhhwgAXqC",
+"brand": "Apple",
+"url_magazin": "https://www.dwyn.ro/tablete-pc/apple/454072-tableta-apple-ipad-air-13-m4-12gb-ram-512gb-wi-fi-7-plus-cellular-5g-liquid-retina-purple/",
+"pret_vechi": null
 }
 ],
 "magazine": [
@@ -8457,7 +8519,7 @@
 "titlu": "Aspiratoare robot cu mop",
 "nota": null,
 "in_text": "\\bmop\\w*\\b",
-"actualizat": "2026-11-26",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 8964,
@@ -8486,19 +8548,7 @@
 "id": "JMMD_Y_MQVtI",
 "brand": "Mova",
 "url_magazin": "https://blacktech.ro/products/aspirator-robot-cu-mop-mova-e20s-pro-robot-vacuum-cleaner-13000pa-3200mah-3dadapt%E2%84%A2-obstacle-avoidance-statie-de-incarcare?variant=56966408175951",
-"pret_vechi": null,
-"verificat": "2026-11-04"
-},
-{
-"titlu": "Aspirator robot cu mop MOVA E20S Pro Plus Robot Vacuum Cleaner, 13000Pa, 3200mAh, 3DAdapt™ Obstacle Avoidance, statie co",
-"pret": 729.0,
-"imagine": "https://cdn.shopify.com/s/files/1/0954/2244/7951/files/15053_a3fcc4dc-9221-4cff-824a-56dceae368a5.jpg?v=1770736985",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fblacktech.ro%2Fproducts%2Faspirator-robot-cu-mop-mova-e20s-pro-plus-robot-vacuum-cleaner-13000pa-3200mah-3dadapt%E2%84%A2-obstacle-avoidance-statie-colectare-1%3Fvariant%3D57003208278351",
-"magazin": "blacktech.ro",
-"id": "Gyb1m7lPWI3E",
-"brand": "Mova",
-"url_magazin": "https://blacktech.ro/products/aspirator-robot-cu-mop-mova-e20s-pro-plus-robot-vacuum-cleaner-13000pa-3200mah-3dadapt%E2%84%A2-obstacle-avoidance-statie-colectare-1?variant=57003208278351",
-"pret_vechi": null,
+"pret_vechi": 999.0,
 "verificat": "2026-11-04"
 },
 {
@@ -8563,14 +8613,26 @@
 },
 {
 "titlu": "Aspirator robot cu mop Mova S10 Plus, 7000Pa, 5200mAh, Autonomie pana la 260 minute, Statie colectare automata (Alb)",
-"pret": 1999.99,
+"pret": 2013.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4183%2F4183700%2Frls42sd-66ffa37a0b739.jpg&type=auto&width=500&sign=pCx-Vz9MRCjKt-YcOSBzRjRDC4Hjpj_LNVxLJh3i1sw",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aspiratoare-aspiratoare-robot%2Fmova-aspirator-robot-cu-mop-mova-s10-plus-7000pa-5200mah-autonomie-pana-la-260-minute-statie-colectare-automata-alb-4183700.html",
 "magazin": "evomag.ro",
 "id": "_pCZBqyThCUV",
 "brand": "Mova",
 "url_magazin": "https://www.evomag.ro/electrocasnice-aspiratoare-aspiratoare-robot/mova-aspirator-robot-cu-mop-mova-s10-plus-7000pa-5200mah-autonomie-pana-la-260-minute-statie-colectare-automata-alb-4183700.html",
-"pret_vechi": 2778.99
+"pret_vechi": null
+},
+{
+"titlu": "Aspirator robot cu mop MOVA S70 Roller Robot Vacuum, 28000Pa, 5200mAh, HydroForce Mopping, statie inteligenta, White",
+"pret": 2199.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0954/2244/7951/files/RLZ12SE-WH-_12_-produs.jpg?v=1775570691",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fblacktech.ro%2Fproducts%2Faspirator-robot-cu-mop-mova-s70-roller-robot-vacuum-28000pa-5200mah-hydroforce-mopping-statie-inteligenta-white%3Fvariant%3D57298895176015",
+"magazin": "blacktech.ro",
+"id": "iJnXq1RCtz3M",
+"brand": "Mova",
+"url_magazin": "https://blacktech.ro/products/aspirator-robot-cu-mop-mova-s70-roller-robot-vacuum-28000pa-5200mah-hydroforce-mopping-statie-inteligenta-white?variant=57298895176015",
+"pret_vechi": 3599.0,
+"verificat": "2026-11-29"
 },
 {
 "titlu": "Aspirator robot cu mop Dreame L10s Pro Gen 2, 7000Pa, 5200mAh, Autonomie de pana la 155 minute",
@@ -8586,7 +8648,7 @@
 },
 {
 "titlu": "Aspirator Robot EZVIZ Vacuum & Mop Combo RS2, 65 W, 0.4 L (Alb)",
-"pret": 2326.99,
+"pret": 2329.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4109%2F4109571%2F64c268b27d897.jpg&type=auto&width=500&sign=B5BGAyyolz39rl7d9pfAXH4zVfcQHSEIqaIAjv1J4oo",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aspiratoare-aspiratoare-robot%2Fezviz-aspirator-robot-ezviz-vacuum-mop-combo-rs2-65-w-0.4-l-alb-4109571.html",
 "magazin": "evomag.ro",
@@ -8594,6 +8656,18 @@
 "brand": "Ezviz",
 "url_magazin": "https://www.evomag.ro/electrocasnice-aspiratoare-aspiratoare-robot/ezviz-aspirator-robot-ezviz-vacuum-mop-combo-rs2-65-w-0.4-l-alb-4109571.html",
 "pret_vechi": null
+},
+{
+"titlu": "Aspirator robot cu mop MOVA P70 Pro Ultra Robot Vacuum, 30.000 Pa, 5.200mAh, 160 min, MaxiReach™ Edge, statie inteligent",
+"pret": 2529.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0954/2244/7951/files/mova-p70-pro-ultra-negru-_4.jpg?v=1779885574",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fblacktech.ro%2Fproducts%2Faspirator-robot-cu-mop-mova-p70-pro-ultra-robot-vacuum-30-000-pa-5-200mah-160-min-maxireach%E2%84%A2-edge-statie-inteligenta-black%3Fvariant%3D57788899033423",
+"magazin": "blacktech.ro",
+"id": "IK-ShXpdATzx",
+"brand": "Mova",
+"url_magazin": "https://blacktech.ro/products/aspirator-robot-cu-mop-mova-p70-pro-ultra-robot-vacuum-30-000-pa-5-200mah-160-min-maxireach%E2%84%A2-edge-statie-inteligenta-black?variant=57788899033423",
+"pret_vechi": 3599.0,
+"verificat": "2026-11-29"
 },
 {
 "titlu": "Aspirator robot cu mop MOVA P70 Pro Ultra RLP54HE-WH, 30.000 Pa, Autonomie 160 minute, MaxiReach Edge, Statie inteligent",
@@ -8631,21 +8705,32 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Aspirator robot cu mop Mova V50 Ultra Complete, 24.000Pa, 6400mAh, 220min, Advanced AI SmartSight, statie colectare inte",
-"pret": 2699.0,
-"imagine": "https://cdn.shopify.com/s/files/1/0954/2244/7951/files/aspirator-robot-cu-mop-mova-v50-ultra-complete-24000pa-6400mah-220min-advanced-ai-smartsight-statie-colectare-inteligenta_2_7be8810c-6884-4cae-86cc-6cd1f4c0c6d2.jpg?v=1769168767",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fblacktech.ro%2Fproducts%2Faspirator-robot-cu-mop-mova-v50-ultra-complete-24-000pa-6400mah-220min-advanced-ai-smartsight-statie-colectare-inteligenta%3Fvariant%3D56811215290703",
-"magazin": "blacktech.ro",
-"id": "JqQQswSrx5Qy",
-"brand": "Mova",
-"url_magazin": "https://blacktech.ro/products/aspirator-robot-cu-mop-mova-v50-ultra-complete-24-000pa-6400mah-220min-advanced-ai-smartsight-statie-colectare-inteligenta?variant=56811215290703",
-"pret_vechi": 5999.0,
-"verificat": "2026-11-26"
+"titlu": "Aspirator robot eufy Clean X9 Pro, Vacuum-Mop 2-in-1, Statie inteligenta de curatare automata, iPath Laser Navigation, W",
+"pret": 2646.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4202%2F4202087%2Faspirator-robot-eufy-clean-x9-pro-vacuum-mop-2-in-1-statie-inteligenta-de-curatare-automata-ipath-laser-navigation-wi-fi-5500pa-negru-79496-4.jpeg&type=auto&width=500&sign=9oCn63GppcxpjS4fP3ui54vi2a_inLZzorlG2b-ov_U",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aspiratoare-aspiratoare-robot%2Feufy-aspirator-robot-eufy-clean-x9-pro-vacuum-mop-2-in-1-statie-inteligenta-de-curatare-automata-ipath-laser-navigation-wi-fi-5500pa-negru-4202087.html",
+"magazin": "evomag.ro",
+"id": "6fsoBKm0Z8U5",
+"brand": "Eufy",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aspiratoare-aspiratoare-robot/eufy-aspirator-robot-eufy-clean-x9-pro-vacuum-mop-2-in-1-statie-inteligenta-de-curatare-automata-ipath-laser-navigation-wi-fi-5500pa-negru-4202087.html",
+"pret_vechi": null
+},
+{
+"titlu": "Aspirator robot Karcher - RVM 4 Comfort, cu mop, alb",
+"pret": 2891.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/p/r/prahosmukachka_robot_karcher_rvm_4_comfort_s_mop_byala_1772813127_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Faspirator-robot-karcher-rvm-4-comfort-cu-mop-alb%2F",
+"magazin": "ozone.ro",
+"id": "sfgCg5p_Ewql",
+"brand": "Karcher",
+"url_magazin": "https://www.ozone.ro/product/aspirator-robot-karcher-rvm-4-comfort-cu-mop-alb/",
+"pret_vechi": null
 }
 ],
 "magazine": [
 "blacktech.ro",
-"evomag.ro"
+"evomag.ro",
+"ozone.ro"
 ]
 },
 {
@@ -8655,7 +8740,7 @@
 "titlu": "Aspiratoare robot sub 1.000 lei",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-26",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 8964,
@@ -8684,7 +8769,7 @@
 "id": "JMMD_Y_MQVtI",
 "brand": "Mova",
 "url_magazin": "https://blacktech.ro/products/aspirator-robot-cu-mop-mova-e20s-pro-robot-vacuum-cleaner-13000pa-3200mah-3dadapt%E2%84%A2-obstacle-avoidance-statie-de-incarcare?variant=56966408175951",
-"pret_vechi": null,
+"pret_vechi": 999.0,
 "verificat": "2026-11-04"
 },
 {
@@ -8749,7 +8834,7 @@
 "titlu": "Aspiratoare verticale fără fir",
 "nota": null,
 "in_text": "\\bfără fir\\b",
-"actualizat": "2026-11-26",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 8964,
@@ -8877,17 +8962,6 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Samus Aspirator vertical fara fir 2 in 1 Samus Cyclone Ultra Pro",
-"pret": 760.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/382811/full/samus-aspirator-vertical-fara-fir-samus-cyclone-ultra-pro-2-in-1-600-w-putere-de-aspirare-185w-recipient-0-65-litri-autonomie-acumulator-83-minute-1167380.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faspiratoare%2Fsamus%2F382811-aspirator-vertical-fara-fir-2-in-1-samus-cyclone-ultra-pro%2F",
-"magazin": "dwyn.ro",
-"id": "HLE3i55NuaLL",
-"brand": "Samus",
-"url_magazin": "https://www.dwyn.ro/aspiratoare/samus/382811-aspirator-vertical-fara-fir-2-in-1-samus-cyclone-ultra-pro/",
-"pret_vechi": null
-},
-{
 "titlu": "Aspirator vertical fara fir cu spalare Xiaomi Truclean W20, 15000Pa, 2500mAh, autonomie 30 min",
 "pret": 799.0,
 "imagine": "https://cdn.shopify.com/s/files/1/0954/2244/7951/files/14213.jpg?v=1760948038",
@@ -8947,17 +9021,6 @@
 "verificat": "2026-11-26"
 },
 {
-"titlu": "Rowenta Aspirator vertical fara fir cu spalare Rowenta X-Clean 2 GZ2271E0, 120W, 440 RPM, pana la 35 min autonomie, aspi",
-"pret": 1375.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/371087/full/rowenta-aspirator-vertical-fara-fir-cu-spalare-rowenta-x-clean-2-gz2271e0-120w-440-rpm-pana-la-35-min-autonomie-aspirare-umeda-si-uscata-capacitate-rezervor-apa-murdara-0-44l-functie-autocuratare-pano-1057160.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faspiratoare%2Frowenta%2F371087-aspirator-vertical-fara-fir-cu-spalare-rowenta-x-clean-2-gz2271e0-120w-440-rpm-pana-la-35-min-autonomie-aspirare-umeda-si-uscata-capacitate-rezervor-apa-murdara-0-44l-functie-autocuratare-panou-de-con%2F",
-"magazin": "dwyn.ro",
-"id": "V3drOmB943Tk",
-"brand": "Rowenta",
-"url_magazin": "https://www.dwyn.ro/aspiratoare/rowenta/371087-aspirator-vertical-fara-fir-cu-spalare-rowenta-x-clean-2-gz2271e0-120w-440-rpm-pana-la-35-min-autonomie-aspirare-umeda-si-uscata-capacitate-rezervor-apa-murdara-0-44l-functie-autocuratare-panou-de-con/",
-"pret_vechi": null
-},
-{
 "titlu": "Aspirator vertical Polti RollySteam WD40C, fara fir, cu abur si aspirare umed-uscata, 450 W, aspirare 14 kPa, 0.6 l, 71",
 "pret": 1414.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4250%2F4250842%2Faspirator-vertical-fara-fir-68dd11eb4ea1a.jpg&type=auto&width=500&sign=Yd_Q8kxsDGPDpote6QIOV0Jc0JcMV8xDxOxzXsUoLcQ",
@@ -9015,6 +9078,28 @@
 "pret_vechi": null
 },
 {
+"titlu": "SHARK Aspirator vertical fara fir 2in1 Shark IP1251EUT, DetectClean Pet Flexology, 380W, 21.6V, 0.7L, autonomie 70 min,",
+"pret": 1890.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202503142150/294777/full/shark-aspirator-vertical-fara-fir-2in1-shark-ip1251eut-detectclean-pet-flexology-380w-21-6v-0-7l-autonomie-70-min-duoclean-slim-led-perie-pet-pro-anti-hair-wrap-plus-tehnologii-dirt-floor-edge-detect--738799.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faspiratoare%2Fshark%2F294777-aspirator-vertical-fara-fir-2in1-shark-ip1251eut-detectclean-pet-flexology-380w-21-6v-0-7l-autonomie-70-min-duoclean-slim-led-perie-pet-pro-anti-hair-wrap-plus-tehnologii-dirt-floor-edge-detect-gri-mo%2F",
+"magazin": "dwyn.ro",
+"id": "sRuHLpbdrvmk",
+"brand": "SHARK",
+"url_magazin": "https://www.dwyn.ro/aspiratoare/shark/294777-aspirator-vertical-fara-fir-2in1-shark-ip1251eut-detectclean-pet-flexology-380w-21-6v-0-7l-autonomie-70-min-duoclean-slim-led-perie-pet-pro-anti-hair-wrap-plus-tehnologii-dirt-floor-edge-detect-gri-mo/",
+"pret_vechi": null
+},
+{
+"titlu": "Karcher Aspirator vertical Kärcher VC 6 ourFamily Duo fara fir, Acumulatori Li-Ion, 800 ml, 250 W, autonomie 50 minute",
+"pret": 1912.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202503142150/275733/full/karcher-aspirator-vertical-k-rcher-vc-6-ourfamily-duo-fara-fir-acumulatori-li-ion-800-ml-250-w-autonomie-50-minute-632779.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faspiratoare%2Fkarcher%2F275733-aspirator-vertical-k-rcher-vc-6-ourfamily-duo-fara-fir-acumulatori-li-ion-800-ml-250-w-autonomie-50-minute%2F",
+"magazin": "dwyn.ro",
+"id": "fvdkiF9TK2MF",
+"brand": "Karcher",
+"url_magazin": "https://www.dwyn.ro/aspiratoare/karcher/275733-aspirator-vertical-k-rcher-vc-6-ourfamily-duo-fara-fir-acumulatori-li-ion-800-ml-250-w-autonomie-50-minute/",
+"pret_vechi": null
+},
+{
 "titlu": "Aspirator vertical fara fir 2in1 Shark IP1251EUT, DetectClean Pet Flexology, 380W, 21.6V, 0.7L, autonomie 70 min, DuoCle",
 "pret": 1970.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4318%2F4318953%2Faspirator-vertical-fara-fir-sh-6aca2b137e57e.jpg&type=auto&width=500&sign=rLmlt3O1ZaPrG5XRqep0xRSWEnvNUrKO6bN1pQuATqw",
@@ -9039,14 +9124,14 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "SHARK Aspirator vertical fara fir 2in1 Shark IP1251EUT, DetectClean Pet Flexology, 380W, 21.6V, 0.7L, autonomie 70 min,",
-"pret": 2101.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202503142150/294777/full/shark-aspirator-vertical-fara-fir-2in1-shark-ip1251eut-detectclean-pet-flexology-380w-21-6v-0-7l-autonomie-70-min-duoclean-slim-led-perie-pet-pro-anti-hair-wrap-plus-tehnologii-dirt-floor-edge-detect--738799.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faspiratoare%2Fshark%2F294777-aspirator-vertical-fara-fir-2in1-shark-ip1251eut-detectclean-pet-flexology-380w-21-6v-0-7l-autonomie-70-min-duoclean-slim-led-perie-pet-pro-anti-hair-wrap-plus-tehnologii-dirt-floor-edge-detect-gri-mo%2F",
+"titlu": "SHARK Aspirator fara fir cu tehnologie anti hair-wrap plus Shark IZ400EU, Flexology True Pet, 309 w, 25.2v autonimie pan",
+"pret": 2138.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202404261115/229887/full/shark-vacuum-cleaner-iz400eu-shark-459535.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faspiratoare%2Fshark%2F229887-aspirator-fara-fir-cu-tehnologie-anti-hair-wrap-plus-shark-iz400eu-flexology-true-pet-309-w-25-2v-autonimie-pana-la-60-de-min-negru-rose%2F",
 "magazin": "dwyn.ro",
-"id": "sRuHLpbdrvmk",
+"id": "vLSJLeByBIAR",
 "brand": "SHARK",
-"url_magazin": "https://www.dwyn.ro/aspiratoare/shark/294777-aspirator-vertical-fara-fir-2in1-shark-ip1251eut-detectclean-pet-flexology-380w-21-6v-0-7l-autonomie-70-min-duoclean-slim-led-perie-pet-pro-anti-hair-wrap-plus-tehnologii-dirt-floor-edge-detect-gri-mo/",
+"url_magazin": "https://www.dwyn.ro/aspiratoare/shark/229887-aspirator-fara-fir-cu-tehnologie-anti-hair-wrap-plus-shark-iz400eu-flexology-true-pet-309-w-25-2v-autonimie-pana-la-60-de-min-negru-rose/",
 "pret_vechi": null
 }
 ],
@@ -9063,7 +9148,7 @@
 "titlu": "Aspiratoare de mână",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-26",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 1096,
@@ -9306,7 +9391,7 @@
 "titlu": "Aparate de aer condiționat de 9000 BTU",
 "nota": null,
 "in_text": "\\b9000\\s*BTU\\b",
-"actualizat": "2026-11-26",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 4152,
@@ -20132,7 +20217,7 @@
 "titlu": "Puzzle de 1000 de piese",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-25",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 8767,
@@ -20152,18 +20237,6 @@
 }
 ],
 "produse": [
-{
-"titlu": "Puzzle Culorile Padurii, 1000 piese",
-"pret": 38.9,
-"imagine": "https://www.ookee.ro/417774-large_default/puzzle-culorile-padurii-1000-piese.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ookee.ro%2Fpuzzle%2F134500-puzzle-culorile-padurii-1000-piese-4823115901163.html",
-"magazin": "ookee.ro",
-"id": "VbvOnhO9IElu",
-"brand": "Dodo Toys",
-"url_magazin": "https://www.ookee.ro/puzzle/134500-puzzle-culorile-padurii-1000-piese-4823115901163.html",
-"pret_vechi": null,
-"verificat": "2026-11-17"
-},
 {
 "titlu": "Puzzle Mini 1000 Piese Tablou Fata cu Cercel de Perla Johannes Vermeer, Format Compact 30 x 42 cm, Carton Rezistent",
 "pret": 43.56,
@@ -20213,6 +20286,28 @@
 "verificat": "2026-11-05"
 },
 {
+"titlu": "Puzzle 1000 Piese D-Toys, Sighisoara, Romania",
+"pret": 49.99,
+"imagine": "https://www.trada.ro/img/puzzle-1000-piese-d-toys-sighisoara-romania-145840html_tr-293992-large.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.trada.ro%2Fpuzzle-1000-piese-d-toys-sighisoara-romania-145840.html",
+"magazin": "trada.ro",
+"id": "bgIVfn_URBml",
+"brand": "D-Toys",
+"url_magazin": "https://www.trada.ro/puzzle-1000-piese-d-toys-sighisoara-romania-145840.html",
+"pret_vechi": 58.13
+},
+{
+"titlu": "Puzzle 1000 Piese Roovi, Turnul Eiffel Paris",
+"pret": 49.99,
+"imagine": "https://www.trada.ro/img/puzzle-1000-piese-roovi-turnul-eiffel-paris-145850html_tr-294066-large.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.trada.ro%2Fpuzzle-1000-piese-roovi-turnul-eiffel-paris-145850.html",
+"magazin": "trada.ro",
+"id": "N_SAbewLtncf",
+"brand": "Roovi",
+"url_magazin": "https://www.trada.ro/puzzle-1000-piese-roovi-turnul-eiffel-paris-145850.html",
+"pret_vechi": 58.13
+},
+{
 "titlu": "Puzzle 1000 Piese pentru Adulti, Deico, Castelul Bran Iarna",
 "pret": 51.99,
 "imagine": "https://www.trada.ro/img/puzzle-1000-piese-pentru-adulti-deico-castelul-bran-iarna-146761html_tr-296476-large.jpg",
@@ -20223,17 +20318,6 @@
 "url_magazin": "https://www.trada.ro/puzzle-1000-piese-pentru-adulti-deico-castelul-bran-iarna-146761.html",
 "pret_vechi": 60.45,
 "verificat": "2026-11-17"
-},
-{
-"titlu": "Puzzle 1000 Piese D-Toys, Edouard Manet, The Banks of the Seine at Argenteuil",
-"pret": 56.99,
-"imagine": "https://www.trada.ro/img/puzzle-1000-piese-d-toys-edouard-manet-the-banks-of-the-seine-at-argenteuil-146026html_tr-295099-large.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.trada.ro%2Fpuzzle-1000-piese-d-toys-edouard-manet-the-banks-of-the-seine-at-argenteuil-146026.html",
-"magazin": "trada.ro",
-"id": "ybZ25sUPIMwZ",
-"brand": "D-Toys",
-"url_magazin": "https://www.trada.ro/puzzle-1000-piese-d-toys-edouard-manet-the-banks-of-the-seine-at-argenteuil-146026.html",
-"pret_vechi": 66.27
 },
 {
 "titlu": "Puzzle 1000 Piese D-Toys, Bruegel cel Batran, Caderea lui Icarus",
@@ -20248,6 +20332,17 @@
 "verificat": "2026-11-17"
 },
 {
+"titlu": "Puzzle 1000 Piese D-Toys, Edouard Manet, The Banks of the Seine at Argenteuil",
+"pret": 56.99,
+"imagine": "https://www.trada.ro/img/puzzle-1000-piese-d-toys-edouard-manet-the-banks-of-the-seine-at-argenteuil-146026html_tr-295099-large.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.trada.ro%2Fpuzzle-1000-piese-d-toys-edouard-manet-the-banks-of-the-seine-at-argenteuil-146026.html",
+"magazin": "trada.ro",
+"id": "ybZ25sUPIMwZ",
+"brand": "D-Toys",
+"url_magazin": "https://www.trada.ro/puzzle-1000-piese-d-toys-edouard-manet-the-banks-of-the-seine-at-argenteuil-146026.html",
+"pret_vechi": 66.27
+},
+{
 "titlu": "Puzzle 1000 Piese, Alphonse Mucha – Zodiac, D-toys",
 "pret": 56.99,
 "imagine": "https://www.trada.ro/img/puzzle-1000-piese-alphonse-mucha-zodiac-d-toys-192162html_tr-350015-large.jpg",
@@ -20256,17 +20351,6 @@
 "id": "JpWx0T2t7GFi",
 "brand": "D-Toys",
 "url_magazin": "https://www.trada.ro/puzzle-1000-piese-alphonse-mucha-zodiac-d-toys-192162.html",
-"pret_vechi": 66.27
-},
-{
-"titlu": "Puzzle 1000 Piese D-Toys, Edvard Munch, The Scream",
-"pret": 56.99,
-"imagine": "https://www.trada.ro/img/puzzle-1000-piese-d-toys-edvard-munch-the-scream-145992html_tr-294890-large.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.trada.ro%2Fpuzzle-1000-piese-d-toys-edvard-munch-the-scream-145992.html",
-"magazin": "trada.ro",
-"id": "1xzEvOWJ4hia",
-"brand": "D-Toys",
-"url_magazin": "https://www.trada.ro/puzzle-1000-piese-d-toys-edvard-munch-the-scream-145992.html",
 "pret_vechi": 66.27
 },
 {
@@ -20281,25 +20365,14 @@
 "pret_vechi": 66.27
 },
 {
-"titlu": "Puzzle 1000 Piese, Cartoon – Petrecerea lui Mos Craciun, D-toys",
+"titlu": "Puzzle 1000 Piese D-Toys, Cartoon Turnul Eiffel",
 "pret": 56.99,
-"imagine": "https://www.trada.ro/img/puzzle-1000-piese-cartoon-petrecerea-lui-mos-craciun-d-toys-192093html_tr-349839-large.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.trada.ro%2Fpuzzle-1000-piese-cartoon-petrecerea-lui-mos-craciun-d-toys-192093.html",
+"imagine": "https://www.trada.ro/img/puzzle-1000-piese-d-toys-cartoon-turnul-eiffel-145738html_tr-293469-large.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.trada.ro%2Fpuzzle-1000-piese-d-toys-cartoon-turnul-eiffel-145738.html",
 "magazin": "trada.ro",
-"id": "iKIAv9ekG3rs",
+"id": "PviE6zf3HHuV",
 "brand": "D-Toys",
-"url_magazin": "https://www.trada.ro/puzzle-1000-piese-cartoon-petrecerea-lui-mos-craciun-d-toys-192093.html",
-"pret_vechi": 66.27
-},
-{
-"titlu": "Puzzle 1000 Piese, Roovi, Academia de Animale Robotice Amuzante",
-"pret": 56.99,
-"imagine": "https://www.trada.ro/img/puzzle-1000-piese-roovi-academia-de-animale-robotice-amuzante-146238html_tr-295908-large.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.trada.ro%2Fpuzzle-1000-piese-roovi-academia-de-animale-robotice-amuzante-146238.html",
-"magazin": "trada.ro",
-"id": "zRRVHMfaV5YQ",
-"brand": "Roovi",
-"url_magazin": "https://www.trada.ro/puzzle-1000-piese-roovi-academia-de-animale-robotice-amuzante-146238.html",
+"url_magazin": "https://www.trada.ro/puzzle-1000-piese-d-toys-cartoon-turnul-eiffel-145738.html",
 "pret_vechi": 66.27
 },
 {
@@ -20339,18 +20412,6 @@
 "verificat": "2026-11-13"
 },
 {
-"titlu": "Puzzle La Casa De Papel 1000 De Piese Clementoni",
-"pret": 57.9,
-"imagine": "https://www.ookee.ro/199399-large_default/puzzle-la-casa-de-papel-1000-de-piese-clementoni.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ookee.ro%2Fpuzzle%2F87437-puzzle-la-casa-de-papel-1000-de-piese-clementoni-8005125395323.html",
-"magazin": "ookee.ro",
-"id": "4wnwtnrdKiCV",
-"brand": "AS",
-"url_magazin": "https://www.ookee.ro/puzzle/87437-puzzle-la-casa-de-papel-1000-de-piese-clementoni-8005125395323.html",
-"pret_vechi": null,
-"verificat": "2026-11-13"
-},
-{
 "titlu": "Puzzle Stranger Things 1000 De Piese Clementoni",
 "pret": 57.9,
 "imagine": "https://www.ookee.ro/199396-large_default/puzzle-stranger-things-1000-de-piese-clementoni.jpg",
@@ -20359,6 +20420,18 @@
 "id": "X7edGjHqfwDy",
 "brand": "AS",
 "url_magazin": "https://www.ookee.ro/puzzle/87436-puzzle-stranger-things-1000-de-piese-clementoni-8005125395422.html",
+"pret_vechi": null,
+"verificat": "2026-11-13"
+},
+{
+"titlu": "Puzzle La Casa De Papel 1000 De Piese Clementoni",
+"pret": 57.9,
+"imagine": "https://www.ookee.ro/199399-large_default/puzzle-la-casa-de-papel-1000-de-piese-clementoni.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ookee.ro%2Fpuzzle%2F87437-puzzle-la-casa-de-papel-1000-de-piese-clementoni-8005125395323.html",
+"magazin": "ookee.ro",
+"id": "4wnwtnrdKiCV",
+"brand": "AS",
+"url_magazin": "https://www.ookee.ro/puzzle/87437-puzzle-la-casa-de-papel-1000-de-piese-clementoni-8005125395323.html",
 "pret_vechi": null,
 "verificat": "2026-11-13"
 },
@@ -20432,6 +20505,17 @@
 "url_magazin": "https://infinity.ro/puzzle-1000-de-piese-wicked-multicolor-9360518/p?utm_source=2performant",
 "pret_vechi": null,
 "verificat": "2026-11-13"
+},
+{
+"titlu": "Puzzle 1000 piese Duminica, Londji",
+"pret": 154.9,
+"imagine": "https://www.ookee.ro/421949-large_default/puzzle-1000-piese-duminica-londji.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ookee.ro%2Fpuzzle%2F135422-puzzle-1000-piese-duminica-londji.html",
+"magazin": "ookee.ro",
+"id": "VyqFLI-TH-Rq",
+"brand": "Djeco",
+"url_magazin": "https://www.ookee.ro/puzzle/135422-puzzle-1000-piese-duminica-londji.html",
+"pret_vechi": null
 }
 ],
 "magazine": [
@@ -24794,7 +24878,7 @@
 "titlu": "Inele din argint",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-25",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 7045,
@@ -24827,7 +24911,7 @@
 "id": "l9ub3lae-eNI",
 "brand": "Chic Bijoux",
 "url_magazin": "https://chicbijoux.ro/inel-un-amore-1-nume-si-cristale-zirconia-argint-925.html",
-"pret_vechi": 222.0,
+"pret_vechi": null,
 "verificat": "2026-11-05"
 },
 {
@@ -24839,7 +24923,7 @@
 "id": "I7nwUtI3xkJt",
 "brand": "Chic Bijoux",
 "url_magazin": "https://chicbijoux.ro/inel-impreuna-nordul-interior-busola-gravata-argint-925.html",
-"pret_vechi": 228.0,
+"pret_vechi": null,
 "verificat": "2026-11-05"
 },
 {
@@ -24867,18 +24951,6 @@
 "verificat": "2026-11-05"
 },
 {
-"titlu": "Inel Tre Amori - 3 nume si Cristale Zirconia - Argint 925",
-"pret": 227.0,
-"imagine": "https://cdn20.avanticart.ro/chicbijoux.ro/pictures/products/1500/inel-tre-amori-3-nume-si-cristale-zirconia-argint-925-117595.jpeg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Finel-tre-amori-3-nume-si-cristale-zirconia-argint-925.html",
-"magazin": "chicbijoux.ro",
-"id": "7Os-U_ti_vVG",
-"brand": "Chic Bijoux",
-"url_magazin": "https://chicbijoux.ro/inel-tre-amori-3-nume-si-cristale-zirconia-argint-925.html",
-"pret_vechi": 277.0,
-"verificat": "2026-11-05"
-},
-{
 "titlu": "Inel Ramura naturii - Argint 925",
 "pret": 246.0,
 "imagine": "https://cdn20.avanticart.ro/chicbijoux.ro/pictures/products/1500/inel-ramura-naturii-argint-925-119092.jpeg",
@@ -24899,6 +24971,17 @@
 "id": "vDXLSnZQLx6k",
 "brand": "Chic Bijoux",
 "url_magazin": "https://chicbijoux.ro/inel-destine-unite-2-nume-si-cristale-zirconia-argint-925.html",
+"pret_vechi": null
+},
+{
+"titlu": "Inel Due Amori - 2 nume si Cristale Zirconia - Argint 925",
+"pret": 257.0,
+"imagine": "https://cdn20.avanticart.ro/chicbijoux.ro/pictures/products/1500/inel-due-amori-2-nume-si-cristale-zirconia-argint-925-118036.jpeg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Finel-due-amori-2-nume-si-cristale-zirconia-argint-925.html",
+"magazin": "chicbijoux.ro",
+"id": "EE1JcTGjoT9S",
+"brand": "Chic Bijoux",
+"url_magazin": "https://chicbijoux.ro/inel-due-amori-2-nume-si-cristale-zirconia-argint-925.html",
 "pret_vechi": null
 }
 ],
@@ -25940,7 +26023,7 @@
 "titlu": "Baterii externe de 10.000 mAh",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-25",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 1539,
@@ -25963,7 +26046,7 @@
 {
 "titlu": "Baterie externa HY-CDB02 10000 mAh cu cabluri integrate 4-în-1 și display LED digital, negru Engros",
 "pret": 40.82,
-"imagine": "https://bazarulonline.ro/images/detailed/12382/baterie-externa-hy-cdb02-10000-mah-cu-cabluri-integrate-4-in-1-si~101270463.jpg",
+"imagine": "https://bazarulonline.ro/images/detailed/12511/baterie-externa-hy-cdb02-10000-mah-cu-cabluri-integrate-4-in-1-si~101270463.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fbaterie-externa-hy-cdb02-10000-mah-cu-cabluri-integrate-4-in-1-i-display-led-digital-negru-engros-ro",
 "magazin": "bazarulonline.ro",
 "id": "0wx2FuFClEIb",
@@ -25983,17 +26066,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Baterie externa Hoco J163, 2A, 10000 mAh, USB-A, USB-C, Lightning si Micro USB, Alb Engros",
-"pret": 42.39,
-"imagine": "https://bazarulonline.ro/images/detailed/7860/92f4e1cac2c76bc4c1178263ce8a255e.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fbaterie-externa-hoco-j163-2a-10000-mah-usb-a-usb-c-lightning-si-micro-usb-alb-engros",
-"magazin": "bazarulonline.ro",
-"id": "It5DuB2T-V_5",
-"brand": "",
-"url_magazin": "https://bazarulonline.ro/baterie-externa-hoco-j163-2a-10000-mah-usb-a-usb-c-lightning-si-micro-usb-alb-engros",
-"pret_vechi": null
-},
-{
 "titlu": "Baterie externa Hoco J146, 2A, 10000 mAh, USB-A, USB-C, Lightning, Micro USB, Negru Engros",
 "pret": 42.39,
 "imagine": "https://bazarulonline.ro/images/detailed/7860/ab6ac4a713e2eeae2138045fae78d31f.jpg",
@@ -26002,6 +26074,17 @@
 "id": "u6F8_eOLKncC",
 "brand": "",
 "url_magazin": "https://bazarulonline.ro/baterie-externa-hoco-j146-2a-10000-mah-usb-a-usb-c-lightning-micro-usb-negru-engros",
+"pret_vechi": null
+},
+{
+"titlu": "Baterie externa Hoco J163, 2A, 10000 mAh, USB-A, USB-C, Lightning si Micro USB, Alb Engros",
+"pret": 42.39,
+"imagine": "https://bazarulonline.ro/images/detailed/7860/92f4e1cac2c76bc4c1178263ce8a255e.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fbaterie-externa-hoco-j163-2a-10000-mah-usb-a-usb-c-lightning-si-micro-usb-alb-engros",
+"magazin": "bazarulonline.ro",
+"id": "It5DuB2T-V_5",
+"brand": "",
+"url_magazin": "https://bazarulonline.ro/baterie-externa-hoco-j163-2a-10000-mah-usb-a-usb-c-lightning-si-micro-usb-alb-engros",
 "pret_vechi": null
 },
 {
@@ -26085,6 +26168,17 @@
 "verificat": "2026-11-04"
 },
 {
+"titlu": "Baterie externa VEGER W1087, 10000 mAh, 2x USB, 1x USB-C (Negru)",
+"pret": 63.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4235%2F4235394%2Fpower-bank-usb-10000mahl11-w1-68762cad02905.jpg&type=auto&width=500&sign=bhctMJl1a_fBQgQHiVQhtpGMo_Pq1T5ryeD3F1d5F_4",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi%2Fveger-baterie-externa-veger-w1087-10000-mah-2x-usb-1x-usb-c-negru-4235394.html",
+"magazin": "evomag.ro",
+"id": "Kd0zvRW_LM8H",
+"brand": "Veger",
+"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi/veger-baterie-externa-veger-w1087-10000-mah-2x-usb-1x-usb-c-negru-4235394.html",
+"pret_vechi": null
+},
+{
 "titlu": "Baterie externa HAVIT PB5215, 10000 mAh, 1x Lightning, 2x USB-C, 20 W, Display, Cablu USB-C integrat (Negru)",
 "pret": 64.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4292%2F4292533%2Fpb5215-69e2211fe7de4.jpg&type=auto&width=500&sign=W-uG50qmfL_FI6mHmRkdM5Qq_-tg6Mos1qgChbjbKTA",
@@ -26144,17 +26238,6 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Borofone Baterie Externa Borofone BJ78 Clever, 10000mAh, 10W, 2 x USB-A, Neagra",
-"pret": 70.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/374420/full/borofone-baterie-externa-borofone-bj78-clever-10000mah-10w-2-x-usb-a-neagra-1072922.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fborofone%2F374420-baterie-externa-borofone-bj78-clever-10000mah-10w-2-x-usb-a-neagra%2F",
-"magazin": "dwyn.ro",
-"id": "kuCVfGZBe9Yy",
-"brand": "Borofone",
-"url_magazin": "https://www.dwyn.ro/baterii-powerbank/borofone/374420-baterie-externa-borofone-bj78-clever-10000mah-10w-2-x-usb-a-neagra/",
-"pret_vechi": null
-},
-{
 "titlu": "Baterie externa Borofone BJ80, 10000 mAh, 2x USB, 1x USB-C, 22.5 W (Alb)",
 "pret": 73.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4286%2F4286883%2Fpower-bank-borofone-bj80-10-69abe3cfaff88.jpg&type=auto&width=500&sign=1wg7LOK-5VI2bJF6vQE0w6mRy5bNlHG8C8P7yNjrq3A",
@@ -26167,27 +26250,15 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Baterie externa portabila Joyroom JR-QP191 Mini, 10000 mAh, LED, 22.5W, 2x USB-C, 1x USB-A, Alb",
-"pret": 78.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4300%2F4300483%2F6a215e8db86a4.jpg&type=auto&width=500&sign=vyvClXaoV6x29p6zQg-ffoDlyzhr2a0I3UFNrvcpVnw",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi%2Fjoyroom-baterie-externa-portabila-joyroom-jr-qp191-mini-10000-mah-led-22.5w-2x-usb-c-1x-usb-a-alb-4300483.html",
+"titlu": "Baterie Externa Baseus EnerFill FP21, 10000mAh, 22.5W, QC + PD, 1 x USB-A - 2 x USB-C, P1008210D123-00 (Negru)",
+"pret": 76.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4285%2F4285328%2Fbaterie-externa-baseus-enerfill-1-1771928754.jpeg&type=auto&width=500&sign=yjIVApya1cYfOtAnDhy-51gmxW1zEUV6_3dDSalmVvs",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi%2Fbaseus-baterie-externa-baseus-enerfill-fp21-10000mah-22.5w-qc-pd-1-x-usb-a-2-x-usb-c-p1008210d123-00-negru-4285328.html",
 "magazin": "evomag.ro",
-"id": "wlViQ0znzlr9",
-"brand": "Joyroom",
-"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi/joyroom-baterie-externa-portabila-joyroom-jr-qp191-mini-10000-mah-led-22.5w-2x-usb-c-1x-usb-a-alb-4300483.html",
-"pret_vechi": null,
-"verificat": "2026-11-04"
-},
-{
-"titlu": "Acumulator extern Baseus PicoGo 10.000 mAh, 20W, Digital Display, 2x USB-C, 1x USB-A (Alb)",
-"pret": 84.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4289%2F4289334%2Facumulator-portabil-baseus-picogo-digital-display-_17367_1_17738449395553.jpg&type=auto&width=500&sign=EcFpkI-fzc5Rdk32O3L3uET_BoN5O4yN1Sk4CBf4gqA",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi%2Fbaseus-acumulator-extern-baseus-picogo-10.000-mah-20w-digital-display-2x-usb-c-1x-usb-a-alb-4289334.html",
-"magazin": "evomag.ro",
-"id": "09ojUyIXA8QK",
+"id": "vPT29_YMuH6m",
 "brand": "BASEUS",
-"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi/baseus-acumulator-extern-baseus-picogo-10.000-mah-20w-digital-display-2x-usb-c-1x-usb-a-alb-4289334.html",
-"pret_vechi": null
+"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi/baseus-baterie-externa-baseus-enerfill-fp21-10000mah-22.5w-qc-pd-1-x-usb-a-2-x-usb-c-p1008210d123-00-negru-4285328.html",
+"pret_vechi": 91.99
 },
 {
 "titlu": "HOCO Baterie Externa HOCO J101, 10000mAh, 22.5W, QC + PD, 1 x USB-C - 2 x USB-A, Alba",
@@ -26226,13 +26297,24 @@
 },
 {
 "titlu": "Powerbank 10000 mAh Powerbank 10000 mAh",
-"pret": 100.88,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1096726/mo6770-10.jpg.jpg?v=639271909204570000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fmo6770-85-powerbank-10000-mah%2Fp%3FskuId%3D253992",
+"pret": 100.78,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1034380/mo6770-60.jpg?v=638906456020800000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fmo6770-85-powerbank-10000-mah%2Fp%3FskuId%3D239985",
 "magazin": "dacris.net",
-"id": "N_dvSTa3uiH0",
+"id": "7U697cvlDxVC",
 "brand": "Midocean",
-"url_magazin": "https://www.dacris.net/mo6770-85-powerbank-10000-mah/p?skuId=253992",
+"url_magazin": "https://www.dacris.net/mo6770-85-powerbank-10000-mah/p?skuId=239985",
+"pret_vechi": null
+},
+{
+"titlu": "Anker Baterie Externa Anker Zolo A110DH11, 10000mAh, 22.5W, QC + PD, 1 x USB-A - 2 x USB-C, Neagra A110DH11",
+"pret": 103.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/477658/full/anker-baterie-externa-anker-zolo-10000mah-22-5w-qc-plus-pd-1-x-usb-a-2-x-usb-c-neagra-a110dh11-1495924.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fanker%2F477658-baterie-externa-anker-zolo-a110dh11-10000mah-22-5w-qc-plus-pd-1-x-usb-a-2-x-usb-c-neagra-a110dh11%2F",
+"magazin": "dwyn.ro",
+"id": "eDbUfhdVoxNV",
+"brand": "Anker",
+"url_magazin": "https://www.dwyn.ro/baterii-powerbank/anker/477658-baterie-externa-anker-zolo-a110dh11-10000mah-22-5w-qc-plus-pd-1-x-usb-a-2-x-usb-c-neagra-a110dh11/",
 "pret_vechi": null
 }
 ],
