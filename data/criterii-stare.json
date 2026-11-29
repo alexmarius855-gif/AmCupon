@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-11-28",
+"actualizat": "2026-11-29",
 "criterii": [
 {
 "slug": "masina-de-spalat-6-kg",
@@ -2411,7 +2411,7 @@
 "titlu": "Friteuze cu aer cald sub 300 lei",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-25",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 1539,
@@ -2432,18 +2432,6 @@
 ],
 "produse": [
 {
-"titlu": "FRITEUZA AER CALD HEINNER HAF-1300WH",
-"pret": 167.37,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/860430/FRITEUZA-AER-CALD-HEINNER-HAF-1300WH-0.jpg?v=638962389394800000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fhaf-1300wh-friteuza-aer-cald-heinner-haf-1300wh%2Fp%3FskuId%3D222141",
-"magazin": "dacris.net",
-"id": "ahvKpOvUk63k",
-"brand": "Heinner",
-"url_magazin": "https://www.dacris.net/haf-1300wh-friteuza-aer-cald-heinner-haf-1300wh/p?skuId=222141",
-"pret_vechi": null,
-"verificat": "2026-11-04"
-},
-{
 "titlu": "Friteuza cu aer cald Extralink Smart Life SJ-400, 4 l, 1300 W, Temperatura ajustabila 80-200 C (Negru)",
 "pret": 190.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4206%2F4206170%2Fextralink-smart-life-air-fryer-67b868d00e153.png&type=auto&width=500&sign=rXr4z5z0wW4MXBCx0XhXCUu5nvZa4xAreUQmgl0hd5o",
@@ -2455,18 +2443,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "FRITEUZA AER CALD HEINNER HAF-H6BKS1500",
-"pret": 208.02,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/990872/FRITEUZA-AER-CALD-HEINNER-HAF-H6BKS1500-0.jpg?v=638962967757700000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fhaf-h6bks1500-friteuza-aer-cald-heinner-haf-h6bks1500%2Fp%3FskuId%3D231136",
-"magazin": "dacris.net",
-"id": "CuGMJunYl1xW",
-"brand": "Heinner",
-"url_magazin": "https://www.dacris.net/haf-h6bks1500-friteuza-aer-cald-heinner-haf-h6bks1500/p?skuId=231136",
-"pret_vechi": null,
-"verificat": "2026-11-04"
-},
-{
 "titlu": "FRITEUZA AER CALD HEINNER HAF-B5BK1500",
 "pret": 208.02,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/920544/FRITEUZA-AER-CALD-HEINNER-HAF-B5BK1500-0.jpg?v=638962954937300000",
@@ -2475,18 +2451,6 @@
 "id": "9cySphNksgta",
 "brand": "Heinner",
 "url_magazin": "https://www.dacris.net/haf-b5bk1500-friteuza-aer-cald-heinner-haf-b5bk1500/p?skuId=230584",
-"pret_vechi": null,
-"verificat": "2026-11-04"
-},
-{
-"titlu": "FRITEUZA AER CALD HEINNER HAF-B6WH1700",
-"pret": 221.58,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/693254/FRITEUZA-AER-CALD-HEINNER-HAF-B6WH1700-0.jpg?v=638962877856900000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fhaf-b6wh1700-friteuza-aer-cald-heinner-haf-b6wh1700%2Fp%3FskuId%3D227580",
-"magazin": "dacris.net",
-"id": "6hCS8K9X_4Zi",
-"brand": "Heinner",
-"url_magazin": "https://www.dacris.net/haf-b6wh1700-friteuza-aer-cald-heinner-haf-b6wh1700/p?skuId=227580",
 "pret_vechi": null,
 "verificat": "2026-11-04"
 },
@@ -2503,8 +2467,20 @@
 "verificat": "2026-11-04"
 },
 {
+"titlu": "FRITEUZA AER CALD HEINNER HAF-B6WH1700",
+"pret": 221.58,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/693254/FRITEUZA-AER-CALD-HEINNER-HAF-B6WH1700-0.jpg?v=638962877856900000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fhaf-b6wh1700-friteuza-aer-cald-heinner-haf-b6wh1700%2Fp%3FskuId%3D227580",
+"magazin": "dacris.net",
+"id": "6hCS8K9X_4Zi",
+"brand": "Heinner",
+"url_magazin": "https://www.dacris.net/haf-b6wh1700-friteuza-aer-cald-heinner-haf-b6wh1700/p?skuId=227580",
+"pret_vechi": null,
+"verificat": "2026-11-04"
+},
+{
 "titlu": "Friteuza cu aer cald HEINRICH'S HFR 8216, 1450W, 6 programe presetate, 5.0L (Verde)",
-"pret": 230.99,
+"pret": 233.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4310%2F4310716%2Fheinrichs-hfr-8216-hot-a-6a7d9a8d1eb11.jpg&type=auto&width=500&sign=zB14GXoZpOwGwCCeDl7dPnIYmbZxH9qRhZjhbVwD6hg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-pentru-bucatarie-friteuze%2Fheinrich-s-friteuza-cu-aer-cald-heinrich-s-hfr-8216-1450w-6-programe-presetate-5.0l-verde-4310716.html",
 "magazin": "evomag.ro",
@@ -2550,16 +2526,40 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Moulinex Friteuza cu aer cald Moulinex EZ245A20, capacitate 5 L, 1500 W, tehnologie de gatire fara ulei, circulatie rapi",
-"pret": 274.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/424447/full/moulinex-friteuza-cu-aer-cald-moulinex-ez245a20-capacitate-5-l-1500-w-tehnologie-de-gatire-fara-ulei-circulatie-rapida-a-aerului-control-mecanic-functii-multiple-de-prajire-si-coacere-alb-1369330.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ffriteuze%2Fmoulinex%2F424447-friteuza-cu-aer-cald-moulinex-ez245a20-capacitate-5-l-1500-w-tehnologie-de-gatire-fara-ulei-circulatie-rapida-a-aerului-control-mecanic-functii-multiple-de-prajire-si-coacere-alb%2F",
-"magazin": "dwyn.ro",
-"id": "akoW28Vd_RWZ",
-"brand": "Moulinex",
-"url_magazin": "https://www.dwyn.ro/friteuze/moulinex/424447-friteuza-cu-aer-cald-moulinex-ez245a20-capacitate-5-l-1500-w-tehnologie-de-gatire-fara-ulei-circulatie-rapida-a-aerului-control-mecanic-functii-multiple-de-prajire-si-coacere-alb/",
+"titlu": "Friteuza cu Aer Cald 1400W 3.5L (Albastra)",
+"pret": 245.99,
+"imagine": "https://cdnmpro.com/976757511/p/raw/4/friteuza-cu-aer-cald-1400w-3-5l-albastra~1565934.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.sculefix.ro%2Fcumpara%2Ffriteuza-cu-aer-cald-1400w-3-5l-albastra-9493%3Futm_source%3Dportal%26utm_medium%3Dweb%26utm_campaign%3Dgoogle_xml",
+"magazin": "sculefix.ro",
+"id": "3nDGSguaKcVr",
+"brand": "DECAKILA",
+"url_magazin": "https://www.sculefix.ro/cumpara/friteuza-cu-aer-cald-1400w-3-5l-albastra-9493?utm_source=portal&utm_medium=web&utm_campaign=google_xml",
 "pret_vechi": null,
-"verificat": "2026-11-04"
+"verificat": "2026-11-29"
+},
+{
+"titlu": "FRITEUZA AER CALD HEINNER HAFO-M11BK1700",
+"pret": 256.13,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/797283/FRITEUZA-AER-CALD-HEINNER-HAFO-M11BK1700-0.jpg?v=638962908345300000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fhafo-m11bk1700-friteuza-aer-cald-heinner-hafo-m11bk1700%2Fp%3FskuId%3D228793",
+"magazin": "dacris.net",
+"id": "5FyD9hdzvrqa",
+"brand": "Heinner",
+"url_magazin": "https://www.dacris.net/hafo-m11bk1700-friteuza-aer-cald-heinner-hafo-m11bk1700/p?skuId=228793",
+"pret_vechi": null,
+"verificat": "2026-11-29"
+},
+{
+"titlu": "FRITEUZA AER CALD HEINNER HAF-H7DLST1800",
+"pret": 262.23,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/990874/FRITEUZA-AER-CALD-HEINNER-HAF-H7DLST1800-0.jpg?v=638962967775730000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fhaf-h7dlst1800-friteuza-aer-cald-heinner-haf-h7dlst1800%2Fp%3FskuId%3D231137",
+"magazin": "dacris.net",
+"id": "JBmDuFVNgQgt",
+"brand": "Heinner",
+"url_magazin": "https://www.dacris.net/haf-h7dlst1800-friteuza-aer-cald-heinner-haf-h7dlst1800/p?skuId=231137",
+"pret_vechi": null,
+"verificat": "2026-11-29"
 },
 {
 "titlu": "Friteuza cu aer cald Ardes DELICIA, 5 l, 1450W, 7 program Afisaj digital touch (Alb)",
@@ -2588,7 +2588,8 @@
 "magazine": [
 "dacris.net",
 "dwyn.ro",
-"evomag.ro"
+"evomag.ro",
+"sculefix.ro"
 ]
 },
 {
@@ -2598,7 +2599,7 @@
 "titlu": "Televizoare de 32 inch",
 "nota": null,
 "in_text": "\\b32\\s*(inch|\\\")",
-"actualizat": "2026-11-25",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 235,
@@ -2618,6 +2619,17 @@
 }
 ],
 "produse": [
+{
+"titlu": "Televizor Metz – 32MTH2000Z, 32'', DLED, HD Ready, 2x8W Dolby Digital Plus, negru",
+"pret": 578.49,
+"imagine": "https://www.ozone.ro/media/catalog/product/t/e/televizor_metz_32mth2000z_32_dled_hd_ready_cheren_1781862688_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-metz-32mth2000z-32-dled-hd-ready-negru%2F",
+"magazin": "ozone.ro",
+"id": "Ddtv_3XsCj2n",
+"brand": "METZ",
+"url_magazin": "https://www.ozone.ro/product/televizor-metz-32mth2000z-32-dled-hd-ready-negru/",
+"pret_vechi": null
+},
 {
 "titlu": "Televizor LED Vortex 80 cm (32inch) V32H101, HD Ready, CI+",
 "pret": 610.99,
@@ -2640,6 +2652,17 @@
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/smarttech-televizor-led-smarttech-80-cm-32-32hn01v3-hd-ready-ci-4321028.html",
 "pret_vechi": null,
 "verificat": "2026-11-04"
+},
+{
+"titlu": "Televizor smart Tesla – 32H665BHV, 32'', HD, D-LED, negru",
+"pret": 684.65,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tesla_32h665bhv_32_hd_d_led_cheren_1786978487_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-tesla-32h665bhv-32-hd-d-led-negru%2F",
+"magazin": "ozone.ro",
+"id": "68Br9AGJnJEt",
+"brand": "Tesla",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-tesla-32h665bhv-32-hd-d-led-negru/",
+"pret_vechi": null
 },
 {
 "titlu": "Televizor LED Sharp 80 cm (32inch) 32HA1205E, HD Ready, CI+",
@@ -2689,15 +2712,26 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor QLED TCL 80 cm (32inch) 32S5L, Full HD, Smart TV, WiFi, Clasa F (Model 2026)",
-"pret": 799.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4305%2F4305574%2F6a5624d06bd9c.jpg&type=auto&width=500&sign=SLt0DJknQQdF35dZAGIon_l5WvbFg8YqFHjV37ddfI4",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Ftcl-televizor-qled-tcl-80-cm-32-32s5l-full-hd-smart-tv-wifi-clasa-f-model-2026-4305574.html",
-"magazin": "evomag.ro",
-"id": "inNx_UTzbd9Z",
-"brand": "TCL",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/tcl-televizor-qled-tcl-80-cm-32-32s5l-full-hd-smart-tv-wifi-clasa-f-model-2026-4305574.html",
-"pret_vechi": 1199.99
+"titlu": "Televizor smart Hisense – 32A4S, 32'', HD, DLED, HDR10, Slim design, Dolby Atmos 2x7W, negru",
+"pret": 737.69,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_hisense_32a4s_32_hd_dled_hdr10_slim_design_dolby_atmos_2x7w_cheren_1791973014_6.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-hisense-32a4s-32-hd-dled-negru%2F",
+"magazin": "ozone.ro",
+"id": "nKP24HAPzykW",
+"brand": "Hisense",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-hisense-32a4s-32-hd-dled-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart Xiaomi – A Pro 2026, 32'', QLED, HD Ready, 20W Xiaomi Sound, Dolby Audio, Google TV, Dark Gray, negru",
+"pret": 790.75,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_xiaomi_a_pro_o39pb_32_qled_hd_ready_cheren_1784524717_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-xiaomi-a-pro-2026-32-qled-hd-ready-20w-xiaomi-sound-dolby-audio-google-tv-dark-gray-negru%2F",
+"magazin": "ozone.ro",
+"id": "RMVwoguOgblr",
+"brand": "Xiaomi",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-xiaomi-a-pro-2026-32-qled-hd-ready-20w-xiaomi-sound-dolby-audio-google-tv-dark-gray-negru/",
+"pret_vechi": null
 },
 {
 "titlu": "Televizor QLED TCL 80 cm (32inch) 32V4C, HD Ready, Smart TV, WiFi, CI+",
@@ -2711,6 +2745,39 @@
 "pret_vechi": null
 },
 {
+"titlu": "Televizor LED Allview 80 cm (32inch) 32ATC6200-H, HD Ready, CI+",
+"pret": 805.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4311%2F4311052%2Ftelewizor-32-cale-led-32atc620-6a82f15678e54.JPG&type=auto&width=500&sign=FaLRB6fPMHczK-8uvO3I8iw3fyWJPgzyWoxl8uI8tHc",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fallview-televizor-led-allview-80-cm-32-32atc6200-h-hd-ready-ci-4311052.html",
+"magazin": "evomag.ro",
+"id": "P08xIw4IfY-R",
+"brand": "Allview",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/allview-televizor-led-allview-80-cm-32-32atc6200-h-hd-ready-ci-4311052.html",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor inteligent TCL – 32S49K, 32'', QLED, HD Ready, Quantum Dot, Black",
+"pret": 843.85,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tcl_32s49k_32_qled_hd_ready_quantum_dot_black_1781092114_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-inteligent-tcl-32s49k-32-qled-hd-ready-quantum-dot-black%2F",
+"magazin": "ozone.ro",
+"id": "C4tl4KOjKl4A",
+"brand": "TCL",
+"url_magazin": "https://www.ozone.ro/product/televizor-inteligent-tcl-32s49k-32-qled-hd-ready-quantum-dot-black/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor Smart TCL – 32S4K, 32”, QLED, rezoluție HD Ready, HDR10, Dolby Audio, sistem audio 2 × 8 W, Google TV, culoare",
+"pret": 843.85,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tcl_32s4k_32_qled_hd_ready_hdr10_dolby_2x8w_cheren_1773910998_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-tcl-32s4k-32-qled-hdr-negru%2F",
+"magazin": "ozone.ro",
+"id": "rvop2aMrMNBV",
+"brand": "TCL",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-tcl-32s4k-32-qled-hdr-negru/",
+"pret_vechi": null
+},
+{
 "titlu": "Smart Tech Televizor Smart Tech QLED, 32 inch, 80 cm, HD, Google TV, 60Hz, Wi-Fi, Bluetooth, Alb",
 "pret": 884.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/484963/full/smart-tech-televizor-smart-tech-qled-32-inch-80-cm-hd-google-tv-60hz-wi-fi-bluetooth-alb-1532797.jpg",
@@ -2721,11 +2788,34 @@
 "url_magazin": "https://www.dwyn.ro/televizoare/smart-tech/484963-televizor-smart-tech-qled-32-inch-80-cm-hd-google-tv-60hz-wi-fi-bluetooth-alb/",
 "pret_vechi": null,
 "verificat": "2026-11-04"
+},
+{
+"titlu": "Televizor smart LG - 32LB651C6LA, 32\", LED, HD, 10 W, AI Sound Pro, webOS 26, negru",
+"pret": 928.75,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_32lb651c6la_32_led_hd_cheren_1791893756_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-32lb651c6la-32-led-hd-negru%2F",
+"magazin": "ozone.ro",
+"id": "ZOh6VHaMdQPr",
+"brand": "LG",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-32lb651c6la-32-led-hd-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart Metz – 32MQH7000Z, 32\", QLED+, HD, Google TV, negru",
+"pret": 928.75,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_metz_32mqh7000z_32_qled_hd_google_tv_cheren_1787810956_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-metz-32mqh7000z-32-qled-hd-google-tv-negru%2F",
+"magazin": "ozone.ro",
+"id": "jF3NPU3GprZf",
+"brand": "METZ",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-metz-32mqh7000z-32-qled-hd-google-tv-negru/",
+"pret_vechi": null
 }
 ],
 "magazine": [
 "dwyn.ro",
-"evomag.ro"
+"evomag.ro",
+"ozone.ro"
 ]
 },
 {
@@ -2735,7 +2825,7 @@
 "titlu": "Televizoare de 43 inch",
 "nota": null,
 "in_text": "\\b43\\s*(inch|\\\")",
-"actualizat": "2026-11-25",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 235,
@@ -2841,7 +2931,7 @@
 },
 {
 "titlu": "Televizor LED Sharp 109 cm (43inch) 43HE2445E, Full HD, Smart TV, WiFi, CI+",
-"pret": 1284.99,
+"pret": 1278.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4292%2F4292277%2Ftelewizor-led-43-cale-43he2445-69e07fa245b85.JPG&type=auto&width=500&sign=ILptLwUIcSUNh289VhL6M9U_zpoEINaXU7yMcFfwDPs",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsharp-televizor-led-sharp-109-cm-43-43he2445e-full-hd-smart-tv-wifi-ci-4292277.html",
 "magazin": "evomag.ro",
@@ -2862,6 +2952,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Televizor smart Tesla – 43E655BUS, 43'', 4K, UHD, DLED, Dolby Vision, 2x10W, Google TV, negru",
+"pret": 1321.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tesla_43e655bus_43_dled_4k_cheren_1777463790_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-tesla-43e655bus-43-dled-4k-negru%2F",
+"magazin": "ozone.ro",
+"id": "pJiJtvLVvBFh",
+"brand": "Tesla",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-tesla-43e655bus-43-dled-4k-negru/",
+"pret_vechi": null
+},
+{
 "titlu": "Televizor MiniLED Samsung 109 cm (43inch) UE43M1EHAUXXH, Ultra HD 4K, Smart TV, WiFi, CI+",
 "pret": 1399.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4322%2F4322524%2Ftelevizor-miniled-samsung-109-6af16207b94f4.JPG&type=auto&width=500&sign=Rx4jgXVlRevX5w1srHOI1qPl79_7OQeRXslB7jBQ_tA",
@@ -2870,6 +2971,28 @@
 "id": "Hch8u47fWsFU",
 "brand": "Samsung",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-miniled-samsung-109-cm-43-ue43m1ehauxxh-ultra-hd-4k-smart-tv-wifi-ci-4322524.html",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart LG - 43NU850B3LA, 43\", 4K UHD, negru",
+"pret": 1480.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_43nu850b3la_43_4k_uhd_cheren_1793873327_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-43nu850b3la-43-4k-uhd-negru%2F",
+"magazin": "ozone.ro",
+"id": "s6bLYcdiAdjN",
+"brand": "LG",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-43nu850b3la-43-4k-uhd-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart Sharp - Aquos 43HL4265E, 43'', 4K Ultra HD, Dolby Vision-Atmos 2x10W, Google TV, negru",
+"pret": 1533.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_sharp_aquos_43hl4265e_43_led_4k_cheren_1774889876_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-sharp-aquos-43hl4265e-43-led-4k-negru%2F",
+"magazin": "ozone.ro",
+"id": "5wJ6CShF61x9",
+"brand": "Sharp",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-sharp-aquos-43hl4265e-43-led-4k-negru/",
 "pret_vechi": null
 },
 {
@@ -2885,14 +3008,25 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Samsung Televizor MiniLED Samsung 43M72H, 43 inch, Ultra HD 4K, Smart TV, HDMI, Bluetooth 5.3, Wi-Fi 5, Negru",
-"pret": 1918.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/482764/full/samsung-televizor-miniled-samsung-43m72h-43-inch-ultra-hd-4k-smart-tv-hdmi-bluetooth-5-3-wi-fi-5-negru-1529056.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fsamsung%2F482764-televizor-miniled-samsung-43m72h-43-inch-ultra-hd-4k-smart-tv-hdmi-bluetooth-5-3-wi-fi-5-negru%2F",
-"magazin": "dwyn.ro",
-"id": "TY_TkiFq6cQe",
-"brand": "Samsung",
-"url_magazin": "https://www.dwyn.ro/televizoare/samsung/482764-televizor-miniled-samsung-43m72h-43-inch-ultra-hd-4k-smart-tv-hdmi-bluetooth-5-3-wi-fi-5-negru/",
+"titlu": "Televizor smart LG - 43QNED70B3C, 43\", 4K, QNED, MiniLED, Alpha 7 AI Processor 4K Gen9, webOS 26 ThinQ, negru",
+"pret": 1692.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_43qned70b3c_43_qned_miniled_4k_cheren_1793974118_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-43qned70b3c-43-qned-miniled-4k-negru%2F",
+"magazin": "ozone.ro",
+"id": "1RD5YQaZ58OV",
+"brand": "LG",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-43qned70b3c-43-qned-miniled-4k-negru/",
+"pret_vechi": 1746.99
+},
+{
+"titlu": "Televizor smart Philips - 43PUS8001/12, 43'', 4K, LED, Ambilight, negru",
+"pret": 1852.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_43pus8001_12_43_4k_led_ambilight_cheren_1792148947_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-philips-43pus8001-12-43-4k-led-ambilight-negru%2F",
+"magazin": "ozone.ro",
+"id": "Ne6NvkV33arj",
+"brand": "Philips",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-philips-43pus8001-12-43-4k-led-ambilight-negru/",
 "pret_vechi": null
 },
 {
@@ -2906,12 +3040,46 @@
 "url_magazin": "https://www.dwyn.ro/monitoare-lcd-led/samsung/369653-televizor-led-smart-tv-samsung-lh43befhlguxen-43-inch-4k-3840-x-2160-pixeli-wifi-usb-hdmi-negru/",
 "pret_vechi": null,
 "verificat": "2026-11-04"
+},
+{
+"titlu": "Televizor smart LG - 43QNED81B3C, 43\", QNED, MiniLED, 4K, negru",
+"pret": 2117.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_43qned81b3c_43_qned_miniled_4k_cheren_1791866780_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-43qned81b3c-43-qned-miniled-4k-negru%2F",
+"magazin": "ozone.ro",
+"id": "8p-_1oqkCLu1",
+"brand": "LG",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-43qned81b3c-43-qned-miniled-4k-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart TCL - 43P7L, 43'', 4K Ultra HD, Premium QLED, ONKYO 2.0 Hi-Fi System, Google TV, negru",
+"pret": 2276.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tcl_p7l_43p7l_43_qled_4k_cheren_1780296724_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fsmart-televizor-tcl-p7l-43p7l-43-qled-4k-negru%2F",
+"magazin": "ozone.ro",
+"id": "6YtHEfUft5lb",
+"brand": "TCL",
+"url_magazin": "https://www.ozone.ro/product/smart-televizor-tcl-p7l-43p7l-43-qled-4k-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart Sony – BRAVIA 3 II, 43\", 4K, Direct LED, 120 Hz, XR Processor™, XR Clear Image, Triluminos PRO, Live Col",
+"pret": 3444.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_sony_bravia_3_ii_43_4k_dled_120hz_cheren_1789551157_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-sony-bravia-3-ii-43-4k-dled-120hz-negru%2F",
+"magazin": "ozone.ro",
+"id": "lo_lZQx6PHFL",
+"brand": "Sony",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-sony-bravia-3-ii-43-4k-dled-120hz-negru/",
+"pret_vechi": null
 }
 ],
 "magazine": [
 "a2t.ro",
 "dwyn.ro",
-"evomag.ro"
+"evomag.ro",
+"ozone.ro"
 ]
 },
 {
@@ -2921,7 +3089,7 @@
 "titlu": "Televizoare de 50 inch",
 "nota": null,
 "in_text": "\\b50\\s*(inch|\\\")",
-"actualizat": "2026-11-25",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 235,
@@ -2950,7 +3118,7 @@
 "id": "daPi86ZVG0kU",
 "brand": "TCL",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/tcl-televizor-qled-tcl-127-cm-50-50s5l-full-hd-smart-tv-wifi-clasa-f-model-2026-4305566.html",
-"pret_vechi": 1699.99,
+"pret_vechi": null,
 "verificat": "2026-11-05"
 },
 {
@@ -2964,6 +3132,28 @@
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/lg-televizor-nanocell-led-lg-127-cm-50-50nano80a3b-ultra-hd-4k-smart-tv-wifi-ci-4259409.html",
 "pret_vechi": null,
 "verificat": "2026-11-05"
+},
+{
+"titlu": "Televizor smart Hisense - 50A7Q, 50\", 4K UltraHD, QLED, 400cd/m, HDR 10+, Dolby Vision-Atmos 2x10W+20W built Subwoofer,",
+"pret": 1533.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_hisense_50a7q_50_4k_ultrahd_qled_400cd_m_hdr_10_dolby_vision_atmos_2x10w_20w_built_s_1791963639_7.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-hisense-50a7q-50-qled-4k-quantum-dot-negru%2F",
+"magazin": "ozone.ro",
+"id": "pUprelJtum4E",
+"brand": "Hisense",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-hisense-50a7q-50-qled-4k-quantum-dot-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart METZ - 50MUF7000Z, 50'', 4K Ultra HD, DirectLED, HDR10, Dolby Audio-Vision, Google TV, negru",
+"pret": 1586.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_metz_50muf7000z_50_directled_4k_ultra_hd_hdr10_dolby_audio_vision_google_tv_cheren_1772139043_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-metz-50muf7000z-50-directled-4k-ultra-hd-hdr10-dolby-audio-vision-google-tv-negru%2F",
+"magazin": "ozone.ro",
+"id": "KW1KDkbM2wQB",
+"brand": "METZ",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-metz-50muf7000z-50-directled-4k-ultra-hd-hdr10-dolby-audio-vision-google-tv-negru/",
+"pret_vechi": null
 },
 {
 "titlu": "Televizor MiniLED Samsung 127 cm (50inch) UE50M1EHAUXXH, Ultra HD 4K, Smart TV, WiFi, CI+",
@@ -3000,17 +3190,6 @@
 "pret_vechi": 1699.99
 },
 {
-"titlu": "Televizor LED Samsung 127 cm (50inch) UE50U8072HUXXH, ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 1599.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4313%2F4313213%2Ftelevizor-led-samsung-127-cm-6a96c05375fa8.JPG&type=auto&width=500&sign=i1q05_EgChwveAvDAP2Cs-utKzts8e3ktXIOfn092TQ",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsamsung-televizor-led-samsung-127-cm-50-ue50u8072huxxh-ultra-hd-4k-smart-tv-wifi-ci-4313213.html",
-"magazin": "evomag.ro",
-"id": "Kj-97IcUfd1J",
-"brand": "Samsung",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-led-samsung-127-cm-50-ue50u8072huxxh-ultra-hd-4k-smart-tv-wifi-ci-4313213.html",
-"pret_vechi": 1756.99
-},
-{
 "titlu": "Televizor QLED TCL 127 cm (50inch) 50QLED780L, Ultra HD 4K, Smart TV, WiFi, CI",
 "pret": 1649.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4317%2F4317176%2Foverlay_315b151c6322ac54cdfee567c8634f1c.png&type=auto&width=500&sign=bET1sYynP0u1Fx46tIJa3tLSb88ZbVKt6mCW3gcjaGs",
@@ -3034,6 +3213,50 @@
 "verificat": "2026-11-05"
 },
 {
+"titlu": "Televizor QNED LG 127 cm (50inch) 50QNED82A3B, Ultra HD 4K, Smart TV, WiFi, CI+",
+"pret": 1699.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4312%2F4312225%2Ftelevizor-qned-lg-127-cm-50-6a90292071c7c.JPG&type=auto&width=500&sign=vIoSF9jFMXCKd_r3vWXwdewfGC4LvfvkN2fP0-_6uHE",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Flg-televizor-qned-lg-127-cm-50-50qned82a3b-ultra-hd-4k-smart-tv-wifi-ci-4312225.html",
+"magazin": "evomag.ro",
+"id": "caU9YQqFlAZi",
+"brand": "LG",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/lg-televizor-qned-lg-127-cm-50-50qned82a3b-ultra-hd-4k-smart-tv-wifi-ci-4312225.html",
+"pret_vechi": 1849.99
+},
+{
+"titlu": "Televizor smart Philips - 50PUS7001/12, 50\", 4K, LED, Pixel Precise Ultra HD, 20W RMS 2x10W Dolby Atmos, negru",
+"pret": 1852.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_50pus7001_12_50_4k_led_cheren_1787753345_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-philips-50pus7001-12-50-4k-led-negru%2F",
+"magazin": "ozone.ro",
+"id": "F2-Fdz9ARYCh",
+"brand": "Philips",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-philips-50pus7001-12-50-4k-led-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor Smart Philips - 50PUS8001/12, 50\", 4K, LED, Ambilight, negru",
+"pret": 1905.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_50pus8001_12_50_4k_led_ambilight_cheren_1790749055_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-philips-50pus8001-12-50-4k-led-ambilight-negru%2F",
+"magazin": "ozone.ro",
+"id": "nuZVU_Vc6jw6",
+"brand": "Philips",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-philips-50pus8001-12-50-4k-led-ambilight-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart Hisense - 50E7S PRO, 50\", QLED, 4K, Native 144Hz, AMD FreeSync Premium Pro, HDR10+ Adaptive, Dolby Visio",
+"pret": 1905.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_hisense_50e7s_pro_50_qled_4k_144hz_hdr10_adaptive_dolby_vision_atmos_cheren_1791971016_8.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-hisense-50e7s-pro-50-qled-4k-144hz-negru%2F",
+"magazin": "ozone.ro",
+"id": "1S-LtrCBU9V2",
+"brand": "Hisense",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-hisense-50e7s-pro-50-qled-4k-144hz-negru/",
+"pret_vechi": null
+},
+{
 "titlu": "LG Televizor LED LG 50UM662H4LC.AEU, 50 inch, 4K UHD, Smart TV, HDR, destinat hotelurilor",
 "pret": 1916.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/384185/full/lg-lg-50um662h4lc-50-3840x2160-330cd-m2-hdmi-usb-1170416.jpg",
@@ -3044,6 +3267,39 @@
 "url_magazin": "https://www.dwyn.ro/monitoare-lcd-led/lg/384185-televizor-led-lg-50um662h4lc-aeu-50-inch-4k-uhd-smart-tv-hdr-destinat-hotelurilor/",
 "pret_vechi": null,
 "verificat": "2026-11-04"
+},
+{
+"titlu": "Televizor smart Metz - 50MQH7500Z, 50\", QLED+, 4K Ultra HD, 120Hz Native, HDR10+, HLG, Dolby Vision-Atmos, 2x10W, negru",
+"pret": 1958.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_metz_50mqh7500z_50_qled_4k_120hz_cheren_1787811672_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-metz-50mqh7500z-50-qled-4k-120hz-negru%2F",
+"magazin": "ozone.ro",
+"id": "jombCXANn95V",
+"brand": "METZ",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-metz-50mqh7500z-50-qled-4k-120hz-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart LG - 50QNED70B3C, 50\", 4K, QNED, MiniLED, Alpha 7 AI Processor 4K Gen9, webOS 26 ThinQ, negru",
+"pret": 1958.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_50qned70b3c_50_qned_miniled_4k_cheren_1787746519_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-50qned70b3c-50-qned-miniled-4k-negru%2F",
+"magazin": "ozone.ro",
+"id": "_tcubYsrrlYN",
+"brand": "LG",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-50qned70b3c-50-qned-miniled-4k-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart LG - 50QNED71B3B, 50\", QNED, Mini LED, 4K, negru",
+"pret": 1958.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_50qned71b3b_50_qned_mini_led_4k_cheren_1787745721_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-50qned71b3b-50-qned-mini-led-4k-negru%2F",
+"magazin": "ozone.ro",
+"id": "TZpTxbSADis2",
+"brand": "LG",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-50qned71b3b-50-qned-mini-led-4k-negru/",
+"pret_vechi": null
 },
 {
 "titlu": "Samsung Televizor LED Samsung HG50U700FEUXEN, 127 cm / 50 inch, Ultra HD 4K, Smart TV, Mod Hotel, WiFi, CI+, Negru",
@@ -3072,7 +3328,8 @@
 ],
 "magazine": [
 "dwyn.ro",
-"evomag.ro"
+"evomag.ro",
+"ozone.ro"
 ]
 },
 {
@@ -3082,7 +3339,7 @@
 "titlu": "Televizoare de 55 inch",
 "nota": null,
 "in_text": "\\b55\\s*(inch|\\\")",
-"actualizat": "2026-11-25",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 235,
@@ -3103,14 +3360,36 @@
 ],
 "produse": [
 {
-"titlu": "Televizor MiniLED Samsung 139 cm (55inch) UE55M1EHAUXXH, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 1799.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4322%2F4322526%2Ftelevizor-miniled-samsung-139-6af165b0e5605.JPG&type=auto&width=500&sign=AdWzZHVzktHgnJQUddnpTH_GIYELENHoI0PLwg7Qswo",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsamsung-televizor-miniled-samsung-139-cm-55-ue55m1ehauxxh-ultra-hd-4k-smart-tv-wifi-ci-4322526.html",
+"titlu": "Televizor smart Metz - 55MUF7000Z, 55\", 4K Ultra HD, Frameless Design, Dolby Audio 2x10W, Google TV, negru",
+"pret": 1586.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_metz_55muf7000z_55_4k_google_tv_cheren_1787813654_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-metz-55muf7000z-55-4k-google-tv-negru%2F",
+"magazin": "ozone.ro",
+"id": "8a-kZC4QjFRY",
+"brand": "METZ",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-metz-55muf7000z-55-4k-google-tv-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart Tesla – 55E655BUS, 55'', QLED, UHD, negru",
+"pret": 1746.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tesla_55e655bus_55_qled_uhd_cheren_1777455010_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-tesla-55e655bus-55-qled-uhd-negru%2F",
+"magazin": "ozone.ro",
+"id": "7bgyrzdNUP8B",
+"brand": "Tesla",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-tesla-55e655bus-55-qled-uhd-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor QNED LG 139 cm (55inch) 55QNED70A6A, Ultra HD 4K, Smart TV, WiFi, CI+",
+"pret": 1769.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4291%2F4291944%2F55qned70a6aaeu-69ddd7f5a0ceb.JPG&type=auto&width=500&sign=Ts4iID-76_8ah9EaX1-1glrif7X2S20pzQpDCHrZiZY",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Flg-televizor-qned-lg-139-cm-55-55qned70a6a-ultra-hd-4k-smart-tv-wifi-ci-4291944.html",
 "magazin": "evomag.ro",
-"id": "VpgqMlWxXGhe",
-"brand": "Samsung",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-miniled-samsung-139-cm-55-ue55m1ehauxxh-ultra-hd-4k-smart-tv-wifi-ci-4322526.html",
+"id": "XODYBh-bJnmf",
+"brand": "LG",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/lg-televizor-qned-lg-139-cm-55-55qned70a6a-ultra-hd-4k-smart-tv-wifi-ci-4291944.html",
 "pret_vechi": null
 },
 {
@@ -3126,8 +3405,19 @@
 "verificat": "2026-11-05"
 },
 {
+"titlu": "Televizor MiniLED Samsung 139 cm (55inch) UE55M1EHAUXXH, Ultra HD 4K, Smart TV, WiFi, CI+",
+"pret": 1799.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4322%2F4322526%2Ftelevizor-miniled-samsung-139-6af165b0e5605.JPG&type=auto&width=500&sign=AdWzZHVzktHgnJQUddnpTH_GIYELENHoI0PLwg7Qswo",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsamsung-televizor-miniled-samsung-139-cm-55-ue55m1ehauxxh-ultra-hd-4k-smart-tv-wifi-ci-4322526.html",
+"magazin": "evomag.ro",
+"id": "VpgqMlWxXGhe",
+"brand": "Samsung",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-miniled-samsung-139-cm-55-ue55m1ehauxxh-ultra-hd-4k-smart-tv-wifi-ci-4322526.html",
+"pret_vechi": null
+},
+{
 "titlu": "Televizor LED Samsung 139 cm (55inch) UE55U7000HUXZT, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 1848.99,
+"pret": 1846.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4323%2F4323200%2Ftelevizor-led-samsung-139-cm-6af70db4cdebf.JPG&type=auto&width=500&sign=rqt2l8F_-Vul958MeCEV3AVon7Oi_4wduLop_nHSzBs",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsamsung-televizor-led-samsung-139-cm-55-ue55u7000huxzt-ultra-hd-4k-smart-tv-wifi-ci-4323200.html",
 "magazin": "evomag.ro",
@@ -3137,14 +3427,47 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor QNED LG 139 cm (55inch) 55QNED70A6A, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 1899.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4291%2F4291944%2F55qned70a6aaeu-69ddd7f5a0ceb.JPG&type=auto&width=500&sign=Ts4iID-76_8ah9EaX1-1glrif7X2S20pzQpDCHrZiZY",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Flg-televizor-qned-lg-139-cm-55-55qned70a6a-ultra-hd-4k-smart-tv-wifi-ci-4291944.html",
-"magazin": "evomag.ro",
-"id": "XODYBh-bJnmf",
+"titlu": "Televizor Smart Hisense - 55A6S, 55'', DLED, 4K Ultra HD, DLED, AI 4K Upscaler, Dolby Vision-Atmos, 2x10W DTS Virtual X,",
+"pret": 1852.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_hisense_55a6s_55_dled_4k_ultra_hd_dled_ai_4k_upscaler_dolby_vision_atmos_2x10w_dts_v_1791973391_10.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-hisense-a6s-55a6s-55-dled-4k-negru%2F",
+"magazin": "ozone.ro",
+"id": "DYiG-A_kyoJK",
+"brand": "Hisense",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-hisense-a6s-55a6s-55-dled-4k-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Smart televizor LG - 55NU8E0B3LA, 55'', LED, 4K, NanoCell, negru",
+"pret": 1852.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_55nu8e0b3la_55_4k_hdr_uhd_nanocell_ai_alpha_7_hdr_10_thinq_ai_4k_super_upscaling__1780832396_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fsmart-tv-lg-55nu8e0b3la-55-led-4k-nanocell-negru%2F",
+"magazin": "ozone.ro",
+"id": "erSzPvg48UnN",
 "brand": "LG",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/lg-televizor-qned-lg-139-cm-55-55qned70a6a-ultra-hd-4k-smart-tv-wifi-ci-4291944.html",
+"url_magazin": "https://www.ozone.ro/product/smart-tv-lg-55nu8e0b3la-55-led-4k-nanocell-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart Hisense - 55E7S, 55\", QLED, 4K AI Scaler, Game Mode Plus, Dolby Atmos, negru",
+"pret": 1937.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_hisense_55e7s_55_qled_4k_ai_scaler_game_mode_plus_dolby_atmos_cheren_1791970716_5.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-hisense-55e7s-55-qled-4k-negru%2F",
+"magazin": "ozone.ro",
+"id": "PWNm3QHTAZef",
+"brand": "Hisense",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-hisense-55e7s-55-qled-4k-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart LG - 55NU850B3LA, 55\", NANO 4K Super Upscaling, Alpha7 AI Processor Gen9, AI Sound Pro 20W, webOS 26, ne",
+"pret": 1958.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_55nu850b3la_55_4k_led_cheren_1791893010_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-55nu850b3la-55-4k-led-negru%2F",
+"magazin": "ozone.ro",
+"id": "PzMFcGBCXOwL",
+"brand": "LG",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-55nu850b3la-55-4k-led-negru/",
 "pret_vechi": null
 },
 {
@@ -3171,6 +3494,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Televizor smart Philips - 55PUS7001/12, 55'', 4K, LED, Ambilight, negru",
+"pret": 2011.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_55pus7001_12_55_4k_led_ambilight_cheren_1792149248_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-philips-55pus7001-12-55-4k-led-ambilight-negru%2F",
+"magazin": "ozone.ro",
+"id": "AWwUvZLuNQUL",
+"brand": "Philips",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-philips-55pus7001-12-55-4k-led-ambilight-negru/",
+"pret_vechi": 2382.99
+},
+{
 "titlu": "Televizor LED Samsung 139 cm (55inch) UE55U8092HUXXH, Ultra HD 4K, Smart TV, WiFi, CI+",
 "pret": 2018.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4315%2F4315883%2Fsamsung-ue55u8092huxxh-55-led-6aaa7d0536e33.JPG&type=auto&width=500&sign=t-ml09zBZEq20faavwb_cSys_6W7jJqrfa-BIxvHiLw",
@@ -3183,26 +3517,47 @@
 "verificat": "2026-11-05"
 },
 {
-"titlu": "Televizor QLED Sharp 139 cm (55inch) 55HP6265E, Ultra HD 4K, Smart TV, WiFi",
-"pret": 2111.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4316%2F4316970%2Fostry-55hp6265e-55-smart-tv-uh-6ab4c3131abf5.JPG&type=auto&width=500&sign=DElVY71oLme_0ZmPcSIhFwdKHkDE47jBOvlbVaZqmZU",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsharp-televizor-qled-sharp-139-cm-55-55hp6265e-ultra-hd-4k-smart-tv-wifi-4316970.html",
+"titlu": "Televizor LED Samsung 139 cm (55inch) UE55U8072HUXXH, ultra HD 4K, Smart TV, WiFi, CI+",
+"pret": 2020.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4313%2F4313206%2Fsamsung-ue55u8072huxxh-6a96ba1b19144.JPG&type=auto&width=500&sign=LIsKMHgHXmNhgMaGhxFVdJpotihyvPVwwJcwSn5mpVE",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsamsung-televizor-led-samsung-139-cm-55-ue55u8072huxxh-ultra-hd-4k-smart-tv-wifi-ci-4313206.html",
 "magazin": "evomag.ro",
-"id": "hDaLnM_WIBFd",
-"brand": "Sharp",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/sharp-televizor-qled-sharp-139-cm-55-55hp6265e-ultra-hd-4k-smart-tv-wifi-4316970.html",
-"pret_vechi": null,
-"verificat": "2026-11-05"
+"id": "klxPm9Fm_HEF",
+"brand": "Samsung",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-led-samsung-139-cm-55-ue55u8072huxxh-ultra-hd-4k-smart-tv-wifi-ci-4313206.html",
+"pret_vechi": 2157.99
 },
 {
-"titlu": "Televizor QLED CHiQ 139 cm (55inch) U55QM10V, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 2130.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4320%2F4320733%2Ftelewizor-qled-55-cali-u55qm10-6ae05c102c53b.JPG&type=auto&width=500&sign=XnoBNZFowgxnGgpdANrLnHVM7vRi19KcVNAIL_KwNPA",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fchiq-televizor-qled-chiq-139-cm-55-u55qm10v-ultra-hd-4k-smart-tv-wifi-ci-4320733.html",
+"titlu": "Televizor LED LG 139 cm (55inch) 55UA75006LA, Ultra HD 4K, Smart TV, WIFI, CI+",
+"pret": 2066.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4315%2F4315800%2Ftelevizor-led-lg-139-cm-55-6aaa4be5ce3d5.JPG&type=auto&width=500&sign=i21WTw6U0J5MOZ9_hYYZVBvwrKzJkswg7K2uuwnL0lo",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Flg-televizor-led-lg-139-cm-55-55ua75006la-ultra-hd-4k-smart-tv-wifi-ci-4315800.html",
 "magazin": "evomag.ro",
-"id": "MYJ0tTQB4E0I",
-"brand": "CHiQ",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/chiq-televizor-qled-chiq-139-cm-55-u55qm10v-ultra-hd-4k-smart-tv-wifi-ci-4320733.html",
+"id": "ot0-TZWCwVNG",
+"brand": "LG",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/lg-televizor-led-lg-139-cm-55-55ua75006la-ultra-hd-4k-smart-tv-wifi-ci-4315800.html",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart LG - 55QNED70B3C, 55\", 4K UHD, QNED MiniLED, Alpha 7 AI Processor, 20W, 2.0 AI Sound Pro, negru",
+"pret": 2117.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_55qned70b3c_55_qned_4k_uhd_cheren_1782888742_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-inteligent-lg-55qned70b3c-55-qned-4k-uhd-negru%2F",
+"magazin": "ozone.ro",
+"id": "x8XucXoQZsIP",
+"brand": "LG",
+"url_magazin": "https://www.ozone.ro/product/televizor-inteligent-lg-55qned70b3c-55-qned-4k-uhd-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Thomson Televizor LED Smart Thomson 55UG4S14, 55 inch / 139 cm, UltraHD/4K, Google TV, triple tuner, HDR, Negru",
+"pret": 2416.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202503142150/295321/full/thomson-televizor-led-smart-thomson-55ug4s14-55-inch-139-cm-ultrahd-4k-google-tv-triple-tuner-hdr-negru-731271.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fthomson%2F295321-televizor-led-smart-thomson-55ug4s14-55-inch-139-cm-ultrahd-4k-google-tv-triple-tuner-hdr-negru%2F",
+"magazin": "dwyn.ro",
+"id": "_8GQksI_7Uw-",
+"brand": "Thomson",
+"url_magazin": "https://www.dwyn.ro/televizoare/thomson/295321-televizor-led-smart-thomson-55ug4s14-55-inch-139-cm-ultrahd-4k-google-tv-triple-tuner-hdr-negru/",
 "pret_vechi": null
 },
 {
@@ -3256,7 +3611,8 @@
 ],
 "magazine": [
 "dwyn.ro",
-"evomag.ro"
+"evomag.ro",
+"ozone.ro"
 ]
 },
 {
@@ -3266,7 +3622,7 @@
 "titlu": "Televizoare de 65 inch",
 "nota": null,
 "in_text": "\\b65\\s*(inch|\\\")",
-"actualizat": "2026-11-25",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 235,
@@ -3295,7 +3651,7 @@
 "id": "JLVWiRrs7Zz3",
 "brand": "LG",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/lg-televizor-led-lg-165-cm-65-65nu85cb6la-ultra-hd-4k-smart-tv-wifi-ci-4318041.html",
-"pret_vechi": 2499.99,
+"pret_vechi": null,
 "verificat": "2026-11-05"
 },
 {
@@ -3307,7 +3663,40 @@
 "id": "5xos5cwQdybZ",
 "brand": "LG",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/lg-televizor-qned-lg-165-cm-65-65qned82a6b-ultra-hd-4k-smart-tv-wifi-ci-4312731.html",
-"pret_vechi": 3048.99
+"pret_vechi": 3047.99
+},
+{
+"titlu": "Televizor smart LG - 65NU850B3LA, 65\", NANO 4K Gen9, Alpha 7 AI Processor, AI Sound Pro 20W, webOS 26, negru",
+"pret": 2488.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_65nu850b3la_65_led_4k_cheren_1791892813_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-65nu850b3la-65-led-4k-negru%2F",
+"magazin": "ozone.ro",
+"id": "sk83M37Unr4Z",
+"brand": "LG",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-65nu850b3la-65-led-4k-negru/",
+"pret_vechi": 2913.99
+},
+{
+"titlu": "Televizor smart LG - 65NU8E0B3LA, 65'', 4K UHD NanoCell, 7 Gen9 4K AI Processor, AI Sound Pro 20W, Black",
+"pret": 2488.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_65nu8e0b3la_65_4k_led_black_1780832775_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-65nu8e0b3la-65-4k-led-negru%2F",
+"magazin": "ozone.ro",
+"id": "38kN2GTjUBRq",
+"brand": "LG",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-65nu8e0b3la-65-4k-led-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor MiniLED Samsung 165 cm (65inch) UE65M1EHAUXXH, Ultra HD 4K, Smart TV, WiFi, CI+",
+"pret": 2499.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4322%2F4322523%2Ftelevizor-miniled-samsung-165-6af160286f446.JPG&type=auto&width=500&sign=o7VyeN_UmMVoMRuZkAXUidi7chfUoK0dFt8lilyAdjY",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsamsung-televizor-miniled-samsung-165-cm-65-ue65m1ehauxxh-ultra-hd-4k-smart-tv-wifi-ci-4322523.html",
+"magazin": "evomag.ro",
+"id": "JyfEdp_oL6iy",
+"brand": "Samsung",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-miniled-samsung-165-cm-65-ue65m1ehauxxh-ultra-hd-4k-smart-tv-wifi-ci-4322523.html",
+"pret_vechi": null
 },
 {
 "titlu": "Televizor LED Samsung 165 cm (65inch) UE65U8072HUXXH, ultra HD 4K, Smart TV, WiFi, CI+",
@@ -3322,6 +3711,61 @@
 "verificat": "2026-11-05"
 },
 {
+"titlu": "Televizor LED Kruger&Matz 165 cm (65inch) KM0265UHD-V2, Ultra HD 4K, Smart TV, WiFi, CI+",
+"pret": 2626.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4211%2F4211537%2Ftv-ultrahd-4k-65-inch-165cm-sm-67e29a840bad2.JPG&type=auto&width=500&sign=xK2zmCY3xgdjM9Vx51FVmqfPZymEFaTgxqMRzsZvGfY",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fkruger-matz-televizor-led-kruger-matz-165-cm-65-km0265uhd-v2-ultra-hd-4k-smart-tv-wifi-ci-4211537.html",
+"magazin": "evomag.ro",
+"id": "037abUvYjT8b",
+"brand": "Kruger&Matz",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/kruger-matz-televizor-led-kruger-matz-165-cm-65-km0265uhd-v2-ultra-hd-4k-smart-tv-wifi-ci-4211537.html",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart Hisense - 65E7S, 65\", 4K AI Upscaler, QLED, AI Light Sensor, Dolby Vision și HDR10+, negru",
+"pret": 2648.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_hisense_65e7s_65_4k_ai_upscaler_qled_ai_light_sensor_dolby_vision_i_hdr10_cheren_1791970760_5.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-hisense-e7s-65-qled-4k-quantum-dot%2F",
+"magazin": "ozone.ro",
+"id": "jQNjf0C_4CO5",
+"brand": "Hisense",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-hisense-e7s-65-qled-4k-quantum-dot/",
+"pret_vechi": null
+},
+{
+"titlu": "Smart televizor Sharp - Aquos 65HP5265E, 65'', QLED, 4K, AQUOS, HDR10, Active Motion 1000, Dolby Atmos-Vision, 2x12W, Fr",
+"pret": 2860.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_sharp_aquos_65hp5265e_65_qled_4k_aquos_hdr10_dolby_atmos_vision_2x12w_cheren_1783431129_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-sharp-aquos-65hp5265e-65-qled-4k-negru%2F",
+"magazin": "ozone.ro",
+"id": "sceWbyXu8wQM",
+"brand": "Sharp",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-sharp-aquos-65hp5265e-65-qled-4k-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor Smart Hisense - 65E8S, 65\", 4K, ULED MiniLED 144Hz, Quantum Dot, Devialet sound tuning 40W, negru",
+"pret": 2913.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_hisense_65e8s_65_4k_uled_miniled_144hz_quantum_dot_devialet_sound_tuning_40w_cheren_1791971600_6.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-hisense-65e8s-65-mini-led-4k-144hz-negru%2F",
+"magazin": "ozone.ro",
+"id": "8CoW65HVP69i",
+"brand": "Hisense",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-hisense-65e8s-65-mini-led-4k-144hz-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart METZ - 65MQF7500Z, 65'', 4K, QLED+, Game 120Hz Native, HDR10+, 2x10W, Dolby VISION_ATMOS, Google TV, Sli",
+"pret": 2913.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_metz_65mqf7500z_65_qled_4k_uhd_cheren_1760966971_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-metz-65mqf7500z-65-qled-120hz-4k-uhd-negru%2F",
+"magazin": "ozone.ro",
+"id": "MOqmcCDwXVg1",
+"brand": "METZ",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-metz-65mqf7500z-65-qled-120hz-4k-uhd-negru/",
+"pret_vechi": null
+},
+{
 "titlu": "Televizor LED Metz 165 cm (65inch) 65MUD7000, Ultra HD 4K, Smart TV, WiFi, CI+",
 "pret": 2999.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4201%2F4201597%2Ftelewizor-65-metz-65mud7000z-679b6a979383f.JPG&type=auto&width=500&sign=blpLHz23NLsSzIUIRZISXrH0AIjTYRMUAJF5Pq3owwQ",
@@ -3333,31 +3777,31 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor QLED Sharp 165 cm (65inch) 65HP6265E, Ultra HD 4K, Smart TV, WiFi",
-"pret": 2999.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4321%2F4321213%2Fqled-tv-65-sharp-4k-gtv-65hp6-6ae48052b2468.JPG&type=auto&width=500&sign=K4lb93OQTBBzltKRcNgtqM2wIw4lf_MWsO488NjsYmw",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsharp-televizor-qled-sharp-165-cm-65-65hp6265e-ultra-hd-4k-smart-tv-wifi-4321213.html",
-"magazin": "evomag.ro",
-"id": "GpUMcVAtwaki",
-"brand": "Sharp",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/sharp-televizor-qled-sharp-165-cm-65-65hp6265e-ultra-hd-4k-smart-tv-wifi-4321213.html",
-"pret_vechi": null,
-"verificat": "2026-11-05"
+"titlu": "Televizor Smart Philips - 65PQS8501/12, 65\", 4K, QLED, Ambilight, negru",
+"pret": 3072.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_65pqs8501_12_65_4k_qled_ambilight_cheren_1790748382_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-philips-65pqs8501-12-65-4k-qled-ambilight-negru%2F",
+"magazin": "ozone.ro",
+"id": "q3e3WNR9ZI3e",
+"brand": "Philips",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-philips-65pqs8501-12-65-4k-qled-ambilight-negru/",
+"pret_vechi": null
 },
 {
-"titlu": "Televizor QLED MiniLED CHiQ 165 cm (65inch) M65QN9V, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 3055.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4320%2F4320714%2Fm65qn9v-6ae0456d374df.JPG&type=auto&width=500&sign=rEjWAeT4X9DR_KGQkYi8NRPOWbukNTKpOMYGBRR6Xb8",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fchiq-televizor-qled-miniled-chiq-165-cm-65-m65qn9v-ultra-hd-4k-smart-tv-wifi-ci-4320714.html",
-"magazin": "evomag.ro",
-"id": "8Jl4ZkHFEUt9",
-"brand": "CHiQ",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/chiq-televizor-qled-miniled-chiq-165-cm-65-m65qn9v-ultra-hd-4k-smart-tv-wifi-ci-4320714.html",
+"titlu": "Televizor smart LG - 65QNED81B3A, 65\", QNED MiniLED, 4K, negru",
+"pret": 3444.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_65qned81b3a_65_qned_miniled_4k_cheren_1791867074_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-65qned81b3a-65-qned-miniled-4k-negru%2F",
+"magazin": "ozone.ro",
+"id": "ywNwoWlfpQ1W",
+"brand": "LG",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-65qned81b3a-65-qned-miniled-4k-negru/",
 "pret_vechi": null
 }
 ],
 "magazine": [
-"evomag.ro"
+"evomag.ro",
+"ozone.ro"
 ]
 },
 {
@@ -3367,7 +3811,7 @@
 "titlu": "Televizoare de 75 inch",
 "nota": null,
 "in_text": "\\b75\\s*(inch|\\\")",
-"actualizat": "2026-11-25",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 235,
@@ -3412,6 +3856,17 @@
 "verificat": "2026-11-05"
 },
 {
+"titlu": "Televizor smart Samsung - 75U8072H, 75\", 4K, LED, Crystal UHD, Vision AI, Crystal Processor 4K, MetalStream Design, negr",
+"pret": 3285.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_samsung_75u8072h_75_led_crystal_uhd_vision_ai_cheren_1784804874_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-samsung-75u8072h-75-led-crystal-uhd-vision-ai-negru%2F",
+"magazin": "ozone.ro",
+"id": "iDU7h6eEVmSx",
+"brand": "Samsung",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-samsung-75u8072h-75-led-crystal-uhd-vision-ai-negru/",
+"pret_vechi": null
+},
+{
 "titlu": "Televizor LED LG 190 cm (75inch) 75NU85CB6LA, Ultra HD 4K, Smart TV, WiFi, CI",
 "pret": 3299.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4318%2F4318040%2Foverlay_fa56b0a77968d3fe5e293a6c31fbc043.jpeg&type=auto&width=500&sign=ALdgDWdFoFelK1XcYoJocRnpblGH2wqacX5OzIKRBQk",
@@ -3448,14 +3903,14 @@
 },
 {
 "titlu": "Televizor LED Samsung 190 cm (75inch) UE75U8072HUXXH, ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 3561.99,
+"pret": 3554.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4313%2F4313218%2Ftelevizor-led-samsung-190-cm-6a96c26c4722f.JPG&type=auto&width=500&sign=M2sGClvM6LN2eUG0hLf1tW6OTRcXXbDKYj8STrU-NUM",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsamsung-televizor-led-samsung-190-cm-75-ue75u8072huxxh-ultra-hd-4k-smart-tv-wifi-ci-4313218.html",
 "magazin": "evomag.ro",
 "id": "khx6RmmGuCsI",
 "brand": "Samsung",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-led-samsung-190-cm-75-ue75u8072huxxh-ultra-hd-4k-smart-tv-wifi-ci-4313218.html",
-"pret_vechi": 4599.99
+"pret_vechi": null
 },
 {
 "titlu": "Televizor Mini LED TCL 190 cm (75inch) 75C69KS, Ultra HD 4K, Smart TV, WiFi, CI+",
@@ -3470,6 +3925,28 @@
 "verificat": "2026-11-05"
 },
 {
+"titlu": "Televizor Smart Hisense – 75E7S Pro, 75\", QLED, 4K, 144Hz AMD FreeSync Premium, Dolby Vision IQ, HDR 10+, VIDAA Smart OS",
+"pret": 3709.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_hisense_75e7s_pro_75_qled_4k_144hz_amd_freesync_premium_dolby_vision_iq_hdr_10_vidaa_1791971127_6.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-hisense-75e7s-pro-75-qled-4k-144hz-negru%2F",
+"magazin": "ozone.ro",
+"id": "Hb2o43ejG8H5",
+"brand": "Hisense",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-hisense-75e7s-pro-75-qled-4k-144hz-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart Hisense - 75E7S, 75\", 4K, QLED, HDR10+, Dolby Atmos-Vision IQ, 2x15W, HomeOS U9.5, negru",
+"pret": 3709.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_hisense_75e7s_75_4k_qled_hdr10_dolby_atmos_vision_iq_2x15w_homeos_u9_5_cheren_1791970811_5.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-hisense-75e7s-75-qled-4k-negru%2F",
+"magazin": "ozone.ro",
+"id": "nuMVZPjNmFjP",
+"brand": "Hisense",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-hisense-75e7s-75-qled-4k-negru/",
+"pret_vechi": null
+},
+{
 "titlu": "Televizor MiniLED Samsung 190 cm (75inch) UE75M70HAUXXH, Ultra HD 4K, Smart TV, WiFi, CI+",
 "pret": 3799.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4306%2F4306633%2Ftelevizor-miniled-samsung-190-6a5efc6616fb6.JPG&type=auto&width=500&sign=tgvGnwYido8o8HJMIDnPYoOpX5JunDMavUhjzGUgOzY",
@@ -3482,6 +3959,39 @@
 "verificat": "2026-11-05"
 },
 {
+"titlu": "Televizor smart Hisense - 75E8S, 75\", 4K, ULED MiniLED 144Hz, Quantum Dot, Devialet sound tuning 40W, VIDAA (HomeOS U9),",
+"pret": 3974.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_hisense_75e8s_75_mini_led_4k_144hz_cheren_1791971633_7.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-hisense-75e8s-75-mini-led-4k-144hz-negru%2F",
+"magazin": "ozone.ro",
+"id": "PoQMduGP0nVY",
+"brand": "Hisense",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-hisense-75e8s-75-mini-led-4k-144hz-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart TCL - 75QLED810, 75'', QLED, 4K UHD, AiPQ Pro, 144Hz Game Accelerator, ONKYO 2.1 Hi-Fi System, negru",
+"pret": 4081.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tcl_75qled810k_75_qled_4k_uhd_cheren_1780378803_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-tcl-75qled810k-75-qled-4k-uhd-aipq-pro-144hz-game-accelerator-sistem-audio-onkyo-2-1-hi-fi-negru%2F",
+"magazin": "ozone.ro",
+"id": "K1jS0MEXmWH0",
+"brand": "TCL",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-tcl-75qled810k-75-qled-4k-uhd-aipq-pro-144hz-game-accelerator-sistem-audio-onkyo-2-1-hi-fi-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart Samsung - UE75M70HAU, 75'', Mini LED, 4K, negru",
+"pret": 4346.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_samsung_ue75m70hau_75_mini_led_4k_cheren_1787037889_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-samsung-ue75m70hau-75-mini-led-4k-negru%2F",
+"magazin": "ozone.ro",
+"id": "n-zokq5bo5Bm",
+"brand": "Samsung",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-samsung-ue75m70hau-75-mini-led-4k-negru/",
+"pret_vechi": null
+},
+{
 "titlu": "Samsung Televizor LED Smart TV, Samsung LH75BEFHLGUXEN, 75 inch, 4k, 3840 x 2160 pixeli, HDMI, USB 2.0, WiFi, Bluetooth,",
 "pret": 4599.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/369650/full/samsung-televizor-led-smart-tv-samsung-lh75befhlguxen-75-inch-4k-3840-x-2160-pixeli-hdmi-usb-2-0-wifi-bluetooth-negru-1058462.png",
@@ -3492,6 +4002,28 @@
 "url_magazin": "https://www.dwyn.ro/monitoare-lcd-led/samsung/369650-televizor-led-smart-tv-samsung-lh75befhlguxen-75-inch-4k-3840-x-2160-pixeli-hdmi-usb-2-0-wifi-bluetooth-negru/",
 "pret_vechi": null,
 "verificat": "2026-11-04"
+},
+{
+"titlu": "Televizor smart TCL - 75P7L, 75'', 4K, QLED Premium, ONKYO 2.0 Hi-Fi, Google TV, gri",
+"pret": 4611.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tcl_75p7l_75_4k_qled_premium_onkyo_2_0_hi_fi_google_tv_siv_1780860063_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-tcl-p7l-75p7l-75-qled-4k-gri%2F",
+"magazin": "ozone.ro",
+"id": "dcDXOq4RurtL",
+"brand": "TCL",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-tcl-p7l-75p7l-75-qled-4k-gri/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor Smart TCL - 75Q6C, 75'', 4K, QD-Mini LED, AMD FreeSync Pro 144Hz, ONKYO 2.1 2x10W+SubWoof.1x20W, Google TV, ne",
+"pret": 4771.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tcl_q6c_75_qd_mini_led_4k_144_hz_cheren_1784716784_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-tcl-q6c-75-qd-mini-led-4k-144-hz-negru%2F",
+"magazin": "ozone.ro",
+"id": "HW8dv3-VZx4-",
+"brand": "TCL",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-tcl-q6c-75-qd-mini-led-4k-144-hz-negru/",
+"pret_vechi": null
 },
 {
 "titlu": "Philips Televizor Philips 75HFL6214U-12, LED 4K Ultra HD, 75 inch, 189 cm, 3840x2160 pixeli, Android tv OS, clasa energe",
@@ -3520,7 +4052,8 @@
 ],
 "magazine": [
 "dwyn.ro",
-"evomag.ro"
+"evomag.ro",
+"ozone.ro"
 ]
 },
 {
@@ -3530,7 +4063,7 @@
 "titlu": "Televizoare OLED",
 "nota": null,
 "in_text": "\\bOLED\\b",
-"actualizat": "2026-11-25",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 1539,
@@ -3563,14 +4096,14 @@
 "verificat": "2026-11-05"
 },
 {
-"titlu": "Televizor OLED Samsung 122 cm (48inch) QE48S85HAEXXH, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 4399.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4316%2F4316384%2Fsamsung-qe48s85haexxh-6aad0dacd1e52.JPG&type=auto&width=500&sign=BX8_xLvW8GSvm2RNt0JJEQqbHoUJsTFGCLIpPIiZbDM",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsamsung-televizor-oled-samsung-122-cm-48-qe48s85haexxh-ultra-hd-4k-smart-tv-wifi-ci-4316384.html",
-"magazin": "evomag.ro",
-"id": "X3dg9vA9ULRb",
-"brand": "Samsung",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-oled-samsung-122-cm-48-qe48s85haexxh-ultra-hd-4k-smart-tv-wifi-ci-4316384.html",
+"titlu": "Televizor smart LG - OLED48C61LA, 48'', 4K, OLED evo, Alpha 11 AI 4K Gen3, 120Hz (up to 165Hz VRR), negru",
+"pret": 4505.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_oled48c61la_48_oled_evo_4k_120hz_cheren_1782192162_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-oled48c61la-48-oled-evo-4k-120hz-negru%2F",
+"magazin": "ozone.ro",
+"id": "HVxSlR4tHYrY",
+"brand": "LG",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-oled48c61la-48-oled-evo-4k-120hz-negru/",
 "pret_vechi": null
 },
 {
@@ -3585,14 +4118,25 @@
 "pret_vechi": null
 },
 {
-"titlu": "Samsung Televizor SAMSUNG OLED 48S85H, 120 cm, Smart, 4K Ultra HD, 120 Hz, Clasa G (Model 2026)",
-"pret": 4889.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/455341/full/samsung-televizor-samsung-oled-48s85h-120-cm-smart-4k-ultra-hd-120-hz-clasa-g-model-2026-1453087.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fsamsung%2F455341-televizor-samsung-oled-48s85h-120-cm-smart-4k-ultra-hd-120-hz-clasa-g-model-2026%2F",
-"magazin": "dwyn.ro",
-"id": "Uezw_0Ze9FZx",
-"brand": "Samsung",
-"url_magazin": "https://www.dwyn.ro/televizoare/samsung/455341-televizor-samsung-oled-48s85h-120-cm-smart-4k-ultra-hd-120-hz-clasa-g-model-2026/",
+"titlu": "Televizor Smart Philips – 55OLED761/12, 55” 4K, OLED, rată de reîmprospătare nativă de 120 Hz, procesor P5 AI Perfect Pi",
+"pret": 4717.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_55oled761_12_55_4k_oled_ambilight_metalen_1794320960_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-philips-55oled761-12-55-4k-oled-ambilight-negru%2F",
+"magazin": "ozone.ro",
+"id": "01X0uTDaQTjk",
+"brand": "Philips",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-philips-55oled761-12-55-4k-oled-ambilight-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart LG - OLED42C61LA, 42'', 4K, OLED evo, Alpha 11 AI 4K Gen3, 120Hz (up to 165Hz VRR), negru",
+"pret": 4771.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_oled42c61la_42_oled_evo_4k_120hz_cheren_1782191792_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-oled42c61la-42-oled-evo-4k-120hz-negru%2F",
+"magazin": "ozone.ro",
+"id": "UzPwxMGSqkLQ",
+"brand": "LG",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-oled42c61la-42-oled-evo-4k-120hz-negru/",
 "pret_vechi": null
 },
 {
@@ -3615,7 +4159,7 @@
 "id": "o6d3AN2rN5no",
 "brand": "LG",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/lg-televizor-oled-lg-106-cm-42-oled42c61la-ultra-hd-4k-smart-tv-wifi-ci-4316085.html",
-"pret_vechi": 5670.99,
+"pret_vechi": null,
 "verificat": "2026-11-05"
 },
 {
@@ -3631,15 +4175,15 @@
 "verificat": "2026-11-05"
 },
 {
-"titlu": "Samsung Televizor SAMSUNG OLED 42S90H, 105 cm, Smart, 4K Ultra HD, 165 Hz, Clasa G (Model 2026), Negru",
-"pret": 5430.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/455491/full/samsung-televizor-samsung-oled-42s90h-105-cm-smart-4k-ultra-hd-165-hz-clasa-g-model-2026-negru-1449652.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fsamsung%2F455491-televizor-samsung-oled-42s90h-105-cm-smart-4k-ultra-hd-165-hz-clasa-g-model-2026-negru%2F",
-"magazin": "dwyn.ro",
-"id": "r0jbz_FkFXlE",
-"brand": "Samsung",
-"url_magazin": "https://www.dwyn.ro/televizoare/samsung/455491-televizor-samsung-oled-42s90h-105-cm-smart-4k-ultra-hd-165-hz-clasa-g-model-2026-negru/",
-"pret_vechi": null
+"titlu": "Televizor smart LG - OLED55C61LA, 55\", OLED evo, 4K, up to 165Hz VRR/Native 120Hz, Alpha 11 AI 4K Gen3, NVIDIA G-SYNC, 4",
+"pret": 5309.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_oled55c61la_55_oled_evo_4k_120hz_cheren_1782192171_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-oled55c61la-55-oled-evo-4k-120hz-negru%2F",
+"magazin": "ozone.ro",
+"id": "Rf_1k895avV2",
+"brand": "LG",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-oled55c61la-55-oled-evo-4k-120hz-negru/",
+"pret_vechi": 7959.99
 },
 {
 "titlu": "Sony Televizor Sony BRAVIA 6 OLED 55A65, Model 2026, 139 cm, Smart Google TV, 4K Ultra HD, 120Hz, Clasa F, Wi-Fi, Negru",
@@ -3666,26 +4210,69 @@
 },
 {
 "titlu": "Televizor OLED Philips 139 cm (55inch) 55OLED761/12, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 5747.99,
+"pret": 5736.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4307%2F4307953%2Ftelewizor-55-cali-oled-55oled7-6a69e45575dff.JPG&type=auto&width=500&sign=bSHa8i0TQTZGoJw_mptWL4-BcNF5W8J-yCc8g2HykFM",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fphilips-televizor-oled-philips-139-cm-55-55oled761-12-ultra-hd-4k-smart-tv-wifi-ci-4307953.html",
 "magazin": "evomag.ro",
 "id": "57fe8rr9QvRW",
 "brand": "Philips",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/philips-televizor-oled-philips-139-cm-55-55oled761-12-ultra-hd-4k-smart-tv-wifi-ci-4307953.html",
-"pret_vechi": 7899.99
+"pret_vechi": null
 },
 {
-"titlu": "Samsung Televizor SAMSUNG OLED 48S95H, 120 cm, Smart, 4K Ultra HD, 165 Hz, Clasa F (Model 2026)",
-"pret": 6541.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/455281/full/samsung-televizor-samsung-oled-48s95h-120-cm-smart-4k-ultra-hd-165-hz-clasa-f-model-2026-1453294.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fsamsung%2F455281-televizor-samsung-oled-48s95h-120-cm-smart-4k-ultra-hd-165-hz-clasa-f-model-2026%2F",
+"titlu": "Televizor OLED LG 122 cm (48inch) OLED48C61LA, Ultra HD 4K, SMart TV, WiFi, CI+",
+"pret": 5754.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4316%2F4316014%2Ftv-oled48c61la-lg-6aab8407d4421.JPG&type=auto&width=500&sign=hVEISAi96TztSP-ykhIGgM6P39Xz2A2h8fIdDIY0cDs",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Flg-televizor-oled-lg-122-cm-48-oled48c61la-ultra-hd-4k-smart-tv-wifi-ci-4316014.html",
+"magazin": "evomag.ro",
+"id": "QO1ajk-U-saX",
+"brand": "LG",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/lg-televizor-oled-lg-122-cm-48-oled48c61la-ultra-hd-4k-smart-tv-wifi-ci-4316014.html",
+"pret_vechi": null
+},
+{
+"titlu": "Samsung Televizor SAMSUNG OLED 42S90H, 105 cm, Smart, 4K Ultra HD, 165 Hz, Clasa G (Model 2026), Negru",
+"pret": 5831.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/455491/full/samsung-televizor-samsung-oled-42s90h-105-cm-smart-4k-ultra-hd-165-hz-clasa-g-model-2026-negru-1449652.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fsamsung%2F455491-televizor-samsung-oled-42s90h-105-cm-smart-4k-ultra-hd-165-hz-clasa-g-model-2026-negru%2F",
 "magazin": "dwyn.ro",
-"id": "-G-BxPvgeuKi",
+"id": "r0jbz_FkFXlE",
 "brand": "Samsung",
-"url_magazin": "https://www.dwyn.ro/televizoare/samsung/455281-televizor-samsung-oled-48s95h-120-cm-smart-4k-ultra-hd-165-hz-clasa-f-model-2026/",
-"pret_vechi": null,
-"verificat": "2026-11-04"
+"url_magazin": "https://www.dwyn.ro/televizoare/samsung/455491-televizor-samsung-oled-42s90h-105-cm-smart-4k-ultra-hd-165-hz-clasa-g-model-2026-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart LG - OLED48G63LS, 48'', OLED evo, 4K, 165Hz, negru",
+"pret": 5839.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_oled48g63ls_oled_evo_48_4k_165hz_cheren_1789566689_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-oled48g63ls-48-oled-evo-4k-165hz-negru%2F",
+"magazin": "ozone.ro",
+"id": "f9djCLhHKFHn",
+"brand": "LG",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-oled48g63ls-48-oled-evo-4k-165hz-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart Sony - BRAVIA 6, 48\", OLED, 4K, 120Hz, Dolby Vision, HLG, Triluminos Pro™, 40W (RMS), Google TV, negru",
+"pret": 5839.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_sony_bravia_6_48_oled_4k_120hz_cheren_1788526420_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-sony-bravia-6-48-oled-4k-120hz-dolby-vision-hlg-triluminos-protm-40w-rms-google-tv-negru%2F",
+"magazin": "ozone.ro",
+"id": "kPLvZzYOBlaQ",
+"brand": "Sony",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-sony-bravia-6-48-oled-4k-120hz-dolby-vision-hlg-triluminos-protm-40w-rms-google-tv-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart Sony - BRAVIA 6, 55'', OLED, 4K, 120Hz, Dolby Vision, HLG, Triluminos Pro™, 40W (RMS), Google TV, negru",
+"pret": 6369.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_sony_bravia_6_55_oled_4k_120hz_dolby_vision_hlg_triluminos_pro_40w_rms_google_tv_che_1793000860_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-sony-bravia-6-55-oled-4k-120hz-dolby-vision-hlg-triluminos-protm-40w-rms-google-tv-negru%2F",
+"magazin": "ozone.ro",
+"id": "LFDC4FfkQOaA",
+"brand": "Sony",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-sony-bravia-6-55-oled-4k-120hz-dolby-vision-hlg-triluminos-protm-40w-rms-google-tv-negru/",
+"pret_vechi": null
 },
 {
 "titlu": "Philips Televizor Philips AMBILIGHT tv OLED 42OLED811, 106 cm, Smart TV, Ultra HD 4K, 144Hz, Clasa G (Model 2026), Argin",
@@ -3719,11 +4306,45 @@
 "brand": "LG",
 "url_magazin": "https://www.dwyn.ro/televizoare/lg/455464-televizor-lg-oled-evo-42c62la-105-cm-smart-4k-ultra-hd-165-hz-clasa-e-model-2026/",
 "pret_vechi": null
+},
+{
+"titlu": "Sony Televizor Sony BRAVIA 6 OLED 65A65, Model 2026, 164 cm, Smart Google TV, 4K Ultra HD, 120Hz, Clasa F, Wi-Fi, Negru",
+"pret": 7299.0,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/478393/full/sony-televizor-sony-bravia-6-oled-65a65-model-2026-164-cm-smart-google-tv-4k-ultra-hd-120hz-clasa-f-wi-fi-negru-1502302.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fsony%2F478393-televizor-sony-bravia-6-oled-65a65-model-2026-164-cm-smart-google-tv-4k-ultra-hd-120hz-clasa-f-wi-fi-negru%2F",
+"magazin": "dwyn.ro",
+"id": "pI8byxLo4itZ",
+"brand": "Sony",
+"url_magazin": "https://www.dwyn.ro/televizoare/sony/478393-televizor-sony-bravia-6-oled-65a65-model-2026-164-cm-smart-google-tv-4k-ultra-hd-120hz-clasa-f-wi-fi-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart Sony - BRAVIA 6, 65\", OLED, 4K, 120Hz, Dolby Vision, HLG, Triluminos Pro™, 40W (RMS), Google TV, negru",
+"pret": 7319.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_sony_bravia_6_65_oled_4k_120hz_cheren_1788526582_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-sony-bravia-6-65-oled-4k-120hz-dolby-vision-hlg-triluminos-protm-40w-rms-google-tv-negru%2F",
+"magazin": "ozone.ro",
+"id": "wxixB7CPtiex",
+"brand": "Sony",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-sony-bravia-6-65-oled-4k-120hz-dolby-vision-hlg-triluminos-protm-40w-rms-google-tv-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "LG Televizor LG OLED Evo 55C62LA, 138 cm, Smart, 4k Ultra HD, 165 Hz, Clasa F (Model 2026)",
+"pret": 7654.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/455401/full/lg-televizor-lg-oled-evo-55c62la-138-cm-smart-4k-ultra-hd-165-hz-clasa-f-model-2026-1455517.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Flg%2F455401-televizor-lg-oled-evo-55c62la-138-cm-smart-4k-ultra-hd-165-hz-clasa-f-model-2026%2F",
+"magazin": "dwyn.ro",
+"id": "u-eWOwynNmAn",
+"brand": "LG",
+"url_magazin": "https://www.dwyn.ro/televizoare/lg/455401-televizor-lg-oled-evo-55c62la-138-cm-smart-4k-ultra-hd-165-hz-clasa-f-model-2026/",
+"pret_vechi": null
 }
 ],
 "magazine": [
 "dwyn.ro",
-"evomag.ro"
+"evomag.ro",
+"ozone.ro"
 ]
 },
 {
@@ -3733,7 +4354,7 @@
 "titlu": "Televizoare QLED",
 "nota": null,
 "in_text": "\\bQLED\\b",
-"actualizat": "2026-11-25",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 8969,
@@ -3749,6 +4370,28 @@
 }
 ],
 "produse": [
+{
+"titlu": "Televizor Smart Metz – 40MQH7030Z, 40\", QLED+, Full HD, Google TV, negru",
+"pret": 1003.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_metz_40mqh7030z_40_qled_fhd_google_tv_cheren_1792745370_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-metz-40mqh7030z-40-qled-full-hd-google-tv-negru%2F",
+"magazin": "ozone.ro",
+"id": "Aax4XJPHImDc",
+"brand": "METZ",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-metz-40mqh7030z-40-qled-full-hd-google-tv-negru/",
+"pret_vechi": 1109.99
+},
+{
+"titlu": "Televizor smart TCL – 32S5L, 32\", 2K, QLED, FHD, Dolby Audio 2x8 W, Android TV, negru",
+"pret": 1056.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tcl_32s5l_32_qled_fhd_cheren_1789480640_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-tcl-32s5l-32-qled-fhd-negru%2F",
+"magazin": "ozone.ro",
+"id": "_vafxJUzdNEb",
+"brand": "TCL",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-tcl-32s5l-32-qled-fhd-negru/",
+"pret_vechi": null
+},
 {
 "titlu": "Televizor Qled CHiQ 80 cm (32inch) L32QM10V, Full HD, Smart TV, WiFi, CI",
 "pret": 1065.99,
@@ -3796,26 +4439,47 @@
 "pret_vechi": null
 },
 {
-"titlu": "Toshiba Televizor QLED Toshiba 80 cm 32 32QV2F63DG, Full HD, Smart TV, WiFi, CI+",
-"pret": 1167.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202503142150/268327/full/toshiba-toshiba-32qv2f63dg-tv-qled-32-inch-80-cm-fullhd-60-hz-hlg-smart-tv-hdr10-dolby-audio-negru-589035.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Ftoshiba%2F268327-televizor-qled-toshiba-80-cm-32-32qv2f63dg-full-hd-smart-tv-wifi-ci-plus%2F",
-"magazin": "dwyn.ro",
-"id": "vVYdAg-qa6CR",
-"brand": "Toshiba",
-"url_magazin": "https://www.dwyn.ro/televizoare/toshiba/268327-televizor-qled-toshiba-80-cm-32-32qv2f63dg-full-hd-smart-tv-wifi-ci-plus/",
-"pret_vechi": null,
-"verificat": "2026-11-04"
+"titlu": "Televizor inteligent Philips - 32PQS6901/12, 32'', QLED, FHD, Titan OS, negru",
+"pret": 1162.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_32pqs6901_12_32_qled_fhd_titan_os_cheren_1790750760_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-inteligent-philips-32pqs6901-12-32-qled-fhd-titan-os-negru%2F",
+"magazin": "ozone.ro",
+"id": "JO6SRfAYmTQd",
+"brand": "Philips",
+"url_magazin": "https://www.ozone.ro/product/televizor-inteligent-philips-32pqs6901-12-32-qled-fhd-titan-os-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart Tesla - Q40E665GFS, 40\", 2K, QLED, FHD, 2x10W Dolby Audio, Google TV, gri",
+"pret": 1215.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tesla_q40e665gfs_40_qled_fhd_google_tv_siv_1786978975_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-tesla-q40e665gfs-40-2k-qled-fhd-2x10w-dolby-audio-google-tv-gri%2F",
+"magazin": "ozone.ro",
+"id": "jY-6UFPBOoFu",
+"brand": "Tesla",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-tesla-q40e665gfs-40-2k-qled-fhd-2x10w-dolby-audio-google-tv-gri/",
+"pret_vechi": null
 },
 {
 "titlu": "COOCAA Televizor QLED Coocaa, 100 cm, Full HD, Smart TiVo, HDR10, Dolby Audio, Negru",
-"pret": 1221.99,
+"pret": 1220.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/480196/full/coocaa-televizor-qled-coocaa-100-cm-full-hd-smart-tivo-hdr10-dolby-audio-negru-1516726.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fcoocaa%2F480196-televizor-qled-coocaa-100-cm-full-hd-smart-tivo-hdr10-dolby-audio-negru%2F",
 "magazin": "dwyn.ro",
 "id": "CxoxvMmnHzf_",
 "brand": "COOCAA",
 "url_magazin": "https://www.dwyn.ro/televizoare/coocaa/480196-televizor-qled-coocaa-100-cm-full-hd-smart-tivo-hdr10-dolby-audio-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor QLED Coocaa 101 cm (40inch) 40CTQH38Z, Full HD, Smart TV, WiFi, CI",
+"pret": 1233.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4317%2F4317451%2Foverlay_9d54cf0673a6f487a9bfd7137fcd5fcb.png&type=auto&width=500&sign=_r02bI2l7t6LA2UuLK3V60HGjkt0xq-_fCoCLy1Zhmk",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fcoocaa-televizor-qled-coocaa-101-cm-40-40ctqh38z-full-hd-smart-tv-wifi-ci-4317451.html",
+"magazin": "evomag.ro",
+"id": "jkI-8Nuwu8dy",
+"brand": "Coocaa",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/coocaa-televizor-qled-coocaa-101-cm-40-40ctqh38z-full-hd-smart-tv-wifi-ci-4317451.html",
 "pret_vechi": null
 },
 {
@@ -3843,8 +4507,19 @@
 "verificat": "2026-11-04"
 },
 {
+"titlu": "Televizor Smart Hisense - 40A5S, 40\", QLED, 2K FHD, VIDAA Smart OS, Dolby Atmos 2x7W, negru",
+"pret": 1268.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_hisense_40a5s_40_qled_2k_fhd_vidaa_smart_os_dolby_atmos_2x7w_cheren_1791973936_5.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-hisense-40a5s-40-qled-fhd-negru%2F",
+"magazin": "ozone.ro",
+"id": "MeKYW6n36sdG",
+"brand": "Hisense",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-hisense-40a5s-40-qled-fhd-negru/",
+"pret_vechi": null
+},
+{
 "titlu": "Televizor Qled CHiQ 101 cm (40inch) L40QM10V, Full HD, Smart TV, WiFi, CI",
-"pret": 1299.99,
+"pret": 1287.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4320%2F4320716%2Fl40qm10v-6ae04957e88fe.JPG&type=auto&width=500&sign=IJfU2i38yJkWiinB_teZGZ8frJ5Gj08J9EqXdd5-xFs",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fchiq-televizor-qled-chiq-101-cm-40-l40qm10v-full-hd-smart-tv-wifi-ci-4320716.html",
 "magazin": "evomag.ro",
@@ -3862,6 +4537,17 @@
 "id": "ZX66XvWP8Wjo",
 "brand": "Sharp",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/sharp-televizor-qled-sharp-101-cm-40-40hf3865e-full-hd-smart-tv-wifi-4321215.html",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart TCL - 40S5L, 40\", 2K, QLED, FHD, Dolby Audio 2x10 W, Android TV, negru",
+"pret": 1321.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tcl_40s5l_40_qled_fhd_android_tv_cheren_1789478599_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-tcl-40s5l-40-qled-fhd-android-tv-negru%2F",
+"magazin": "ozone.ro",
+"id": "BV2fhMCnpSwN",
+"brand": "TCL",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-tcl-40s5l-40-qled-fhd-android-tv-negru/",
 "pret_vechi": null
 },
 {
@@ -3889,6 +4575,17 @@
 "verificat": "2026-11-04"
 },
 {
+"titlu": "Televizor Smart METZ – 43MQF7500Z, 43\", QLED+, 4K, 120 Hz Turbo Mode, Dolby Vision și Dolby Atmos, S AI Engine, 2 x 10 W",
+"pret": 1374.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_metz_43mqf7500z_43_qled_4k_google_tv_cheren_1781862426_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-metz-43mqf7500z-43-qled-4k-google-tv-negru%2F",
+"magazin": "ozone.ro",
+"id": "o5c0thRDgye3",
+"brand": "METZ",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-metz-43mqf7500z-43-qled-4k-google-tv-negru/",
+"pret_vechi": null
+},
+{
 "titlu": "Sharp Televizor Sharp QLED 40HF3865E, 101 cm, Smart Google TV, Full HD, Clasa E, Negru",
 "pret": 1380.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/478411/full/sharp-televizor-sharp-qled-40hf3865e-101-cm-smart-google-tv-full-hd-clasa-e-1502890.jpg",
@@ -3902,7 +4599,7 @@
 },
 {
 "titlu": "COOCAA Televizor Coocaa QLED 43CGQH40Z, 108 cm, FHD, Smart TV, Negru",
-"pret": 1435.99,
+"pret": 1434.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/478765/full/coocaa-qled-tv-fhd-43-108cm-coocaa-43cgqh40z-1509475.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fcoocaa%2F478765-televizor-coocaa-qled-43cgqh40z-108-cm-fhd-smart-tv-negru%2F",
 "magazin": "dwyn.ro",
@@ -3913,7 +4610,7 @@
 },
 {
 "titlu": "Televizor QLED Coocaa 109 cm (43inch) 43CGQH40Z, Full HD, Smart TV, WiFi, CI",
-"pret": 1450.99,
+"pret": 1449.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4317%2F4317445%2Foverlay_53b2e6c4a5ef9f292e5133d8dbb7f5cf.png&type=auto&width=500&sign=KLvdBjcPgmflBGRdwsp2uY2Z316RDs5_7CbZXl5RZAA",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fcoocaa-televizor-qled-coocaa-109-cm-43-43cgqh40z-full-hd-smart-tv-wifi-ci-4317445.html",
 "magazin": "evomag.ro",
@@ -3923,20 +4620,32 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor QLED Hyundai 109 cm (43inch) QLX43850GSMART, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 1573.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4318%2F4318502%2Fqlx43850gsmart-6ac7136ab92a1.JPG&type=auto&width=500&sign=03ZFu6du65imAJhegVA8PPRvmjC2Rl8X4rvLnyCyx_A",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fhyundai-televizor-qled-hyundai-109-cm-43-qlx43850gsmart-ultra-hd-4k-smart-tv-wifi-ci-4318502.html",
-"magazin": "evomag.ro",
-"id": "bZ-CdGZaj_VU",
-"brand": "Hyundai",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/hyundai-televizor-qled-hyundai-109-cm-43-qlx43850gsmart-ultra-hd-4k-smart-tv-wifi-ci-4318502.html",
+"titlu": "Televizor smart Philips - 40PQS6901/12, 40\", QLED, FHD, negru",
+"pret": 1480.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_40pqs6901_12_40_qled_fhd_cheren_1787753013_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-philips-40pqs6901-12-40-qled-fhd-negru%2F",
+"magazin": "ozone.ro",
+"id": "Hw0ToPH8B2GM",
+"brand": "Philips",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-philips-40pqs6901-12-40-qled-fhd-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "TCL Televizor TCL QLED 50S5L, 126 cm, Smart Android TV, Full HD, Clasa F (Model 2026), Negru",
+"pret": 1489.0,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/478744/full/tcl-qled-tv-fhd-50-127cm-tcl-50s5l-1509262.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Ftcl%2F478744-televizor-tcl-qled-50s5l-126-cm-smart-android-tv-full-hd-clasa-f-model-2026-negru%2F",
+"magazin": "dwyn.ro",
+"id": "jJGZrghzCXi6",
+"brand": "TCL",
+"url_magazin": "https://www.dwyn.ro/televizoare/tcl/478744-televizor-tcl-qled-50s5l-126-cm-smart-android-tv-full-hd-clasa-f-model-2026-negru/",
 "pret_vechi": null
 }
 ],
 "magazine": [
 "dwyn.ro",
-"evomag.ro"
+"evomag.ro",
+"ozone.ro"
 ]
 },
 {
@@ -3946,7 +4655,7 @@
 "titlu": "Televizoare sub 2.000 lei",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-25",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 8969,
@@ -3959,6 +4668,72 @@
 ],
 "produse": [
 {
+"titlu": "Televizor Tesla - 40E365BF, 40\", DLED, 2K FHD, 2x10W box speakers, Hotel Mode, negru",
+"pret": 843.85,
+"imagine": "https://www.ozone.ro/media/catalog/product/t/e/televizor_tesla_40e365bf_40_dled_fhd_cheren_1790679095_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-tesla-40e365bf-40-dled-fhd-negru%2F",
+"magazin": "ozone.ro",
+"id": "_1gYqNnZjIJU",
+"brand": "Tesla",
+"url_magazin": "https://www.ozone.ro/product/televizor-tesla-40e365bf-40-dled-fhd-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart LG - 32LB651C6LA, 32\", LED, HD, 10 W, AI Sound Pro, webOS 26, negru",
+"pret": 928.75,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_32lb651c6la_32_led_hd_cheren_1791893756_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-32lb651c6la-32-led-hd-negru%2F",
+"magazin": "ozone.ro",
+"id": "ZOh6VHaMdQPr",
+"brand": "LG",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-32lb651c6la-32-led-hd-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor Smart Metz – 40MQH7030Z, 40\", QLED+, Full HD, Google TV, negru",
+"pret": 1003.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_metz_40mqh7030z_40_qled_fhd_google_tv_cheren_1792745370_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-metz-40mqh7030z-40-qled-full-hd-google-tv-negru%2F",
+"magazin": "ozone.ro",
+"id": "Aax4XJPHImDc",
+"brand": "METZ",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-metz-40mqh7030z-40-qled-full-hd-google-tv-negru/",
+"pret_vechi": 1109.99
+},
+{
+"titlu": "Televizor inteligent Philips - 32PQS6901/12, 32'', QLED, FHD, Titan OS, negru",
+"pret": 1162.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_32pqs6901_12_32_qled_fhd_titan_os_cheren_1790750760_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-inteligent-philips-32pqs6901-12-32-qled-fhd-titan-os-negru%2F",
+"magazin": "ozone.ro",
+"id": "JO6SRfAYmTQd",
+"brand": "Philips",
+"url_magazin": "https://www.ozone.ro/product/televizor-inteligent-philips-32pqs6901-12-32-qled-fhd-titan-os-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart portabil METZ - 24MPE7300Z, 24'', LED, FHD, roz",
+"pret": 1374.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/p/o/portativen_smart_televizor_metz_24mpe7300z_24_led_fhd_rozov_1756156169_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-portabil-metz-24mpe7300z-24-led-fhd-roz%2F",
+"magazin": "ozone.ro",
+"id": "sjVGGbG1pnoR",
+"brand": "METZ",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-portabil-metz-24mpe7300z-24-led-fhd-roz/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart LG - 43NU850B3LA, 43\", 4K UHD, negru",
+"pret": 1480.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_43nu850b3la_43_4k_uhd_cheren_1793873327_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-43nu850b3la-43-4k-uhd-negru%2F",
+"magazin": "ozone.ro",
+"id": "s6bLYcdiAdjN",
+"brand": "LG",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-43nu850b3la-43-4k-uhd-negru/",
+"pret_vechi": null
+},
+{
 "titlu": "Televizor Smart TCL 32V4C, 80 cm, HD, Clasa F",
 "pret": 1613.34,
 "imagine": "https://infinityro.vteximg.com.br/arquivos/ids/270494935/image-675782a5bf9045019370d0fb235f483a.jpg",
@@ -3967,12 +4742,35 @@
 "id": "U4Q060qMFzBs",
 "brand": "TCL",
 "url_magazin": "https://infinity.ro/televizor-smart-tcl-32v4c-80-cm-hd-clasa-f-9020734/p?utm_source=2performant",
-"pret_vechi": 2083.61,
+"pret_vechi": 2008.65,
 "verificat": "2026-11-04"
+},
+{
+"titlu": "Televizor smart LG - 43QNED70B3C, 43\", 4K, QNED, MiniLED, Alpha 7 AI Processor 4K Gen9, webOS 26 ThinQ, negru",
+"pret": 1692.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_43qned70b3c_43_qned_miniled_4k_cheren_1793974118_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-43qned70b3c-43-qned-miniled-4k-negru%2F",
+"magazin": "ozone.ro",
+"id": "1RD5YQaZ58OV",
+"brand": "LG",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-43qned70b3c-43-qned-miniled-4k-negru/",
+"pret_vechi": 1746.99
+},
+{
+"titlu": "Televizor smart METZ - 55MQF7500Z, 55'', QLED+, 4K UHD, 120Hz, Dolby Vision-Atmos, Google TV, negru",
+"pret": 1799.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_metz_55mqf7500z_55_qled_4k_uhd_cheren_1760966914_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-metz-55mqf7500z-55-qled-120hz-4k-uhd-negru%2F",
+"magazin": "ozone.ro",
+"id": "ynZhSQ5eh-wX",
+"brand": "METZ",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-metz-55mqf7500z-55-qled-120hz-4k-uhd-negru/",
+"pret_vechi": null
 }
 ],
 "magazine": [
-"infinity.ro"
+"infinity.ro",
+"ozone.ro"
 ]
 },
 {
@@ -3982,7 +4780,7 @@
 "titlu": "Espressoare automate",
 "nota": null,
 "in_text": "\\bautomat\\w*\\b",
-"actualizat": "2026-11-25",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 9051,
@@ -4003,6 +4801,18 @@
 ],
 "produse": [
 {
+"titlu": "Espressor automat cafea turceasca ZILAN ZLN9002, 700W, capacitate 800 ml, indicatori LED, autocuratare, negru/inox",
+"pret": 687.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-automat-cafea-turceasca-zilan-zln9002-700w-capacitate-800-ml-indicatori-led-autocuratare-negru-inox-084852.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-automat-cafea-turceasca-zilan-zln9002-700w-capacitate-800-ml-indicatori-led-autocuratare-negru-inox.html",
+"magazin": "brico.ro",
+"id": "f0Mo2Lr8JZ2D",
+"brand": "Zilan",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-cafea-turceasca-zilan-zln9002-700w-capacitate-800-ml-indicatori-led-autocuratare-negru-inox.html",
+"pret_vechi": 858.0,
+"verificat": "2026-11-29"
+},
+{
 "titlu": "Espressor automat Philips Series 1200 series EP1223/00 boabe Alb",
 "pret": 1569.61,
 "imagine": "http://www.itarena.ro/images/products/2025-05-21/original/490452_ep122300.webp",
@@ -4013,18 +4823,6 @@
 "url_magazin": "https://www.itarena.ro/expressor_cafea/espressor_automat_philips_series_1200_series_ep122300_boabe_alb.html",
 "pret_vechi": null,
 "verificat": "2026-11-04"
-},
-{
-"titlu": "Espressor Automat BEKO CaffeExperto CEG7302B, 2l, 1350W, 19 Bar, 6 tipuri de bauturi, Sistem spumare lapte, Negru-Argint",
-"pret": 1599.0,
-"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-automat-beko-caffeexperto-ceg7302b-2l-1350w-19-bar-negru-argintiu-186438.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-automat-beko-caffeexperto-ceg7302b-2l-1350w-19-bar-negru-argintiu.html",
-"magazin": "brico.ro",
-"id": "8qJnLNYg1mwf",
-"brand": "BEKO",
-"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-beko-caffeexperto-ceg7302b-2l-1350w-19-bar-negru-argintiu.html",
-"pret_vechi": 2267.0,
-"verificat": "2026-11-13"
 },
 {
 "titlu": "Espressor automat Krups My Coffee+ EA201BE0, 1690 W, 19 bari, 3 bauturi, rasnita metalica, 5 trepte macinare, rezervor a",
@@ -4087,6 +4885,17 @@
 "verificat": "2026-11-04"
 },
 {
+"titlu": "Espressor automat Delonghi ECAM220.22.GB, Magnifica Start, tip espressor automat, purete w 1450, presiune bar 15",
+"pret": 2061.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-automat-delonghi-ecam220-22-gb-magnifica-start-tip-espressor-automat-purete-w-1450-presiune-bar-15-679538.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-automat-delonghi-ecam220-22-gb-magnifica-start-tip-espressor-automat-purete-w-1450-presiune-bar-15.html",
+"magazin": "brico.ro",
+"id": "SvXVv9IQeLkl",
+"brand": "DeLonghi",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-delonghi-ecam220-22-gb-magnifica-start-tip-espressor-automat-purete-w-1450-presiune-bar-15.html",
+"pret_vechi": 2576.0
+},
+{
 "titlu": "Espressor automat Krups Evidence Eco Design EA8968E0, 1450W, 15 bari, 5 retete, 5 trepte rasnita, rezervor cafea 260g, r",
 "pret": 2098.95,
 "imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-automat-krups-evidence-eco-design-ea8968e0-1450w-15-bari-5-retete-5-trepte-rasnita-rezervor-cafea-260g-rezervor-apa-detasabil-2-3l-3-891210.jpg",
@@ -4109,18 +4918,6 @@
 "url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-philips-ep1223-00-1200-tip-espressor-automat-purete-w-1500-calitate-superioara-pentru-baia-ta.html",
 "pret_vechi": 2711.0,
 "verificat": "2026-11-04"
-},
-{
-"titlu": "Espressor automat BEKO CaffeExperto CEG7348X, 2l, 1350W, 19 bar, 18 bauturi, 13 setari de macinare GrindPro, control din",
-"pret": 2199.99,
-"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-automat-beko-caffeexperto-ceg7348x-2l-1350w-19-bar-18-bauturi-13-setari-de-macinare-grindpro-control-din-aplicatie-aroma-perfecta-cu-brewsen-878257.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-automat-beko-caffeexperto-ceg7348x-2l-1350w-19-bar-18-bauturi-13-setari-de-macinare-grindpro-control-din-aplicatie-aroma-perfecta-cu-brewsense-negru-argintiu.html",
-"magazin": "brico.ro",
-"id": "4NgEPK80ASfQ",
-"brand": "BEKO",
-"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-beko-caffeexperto-ceg7348x-2l-1350w-19-bar-18-bauturi-13-setari-de-macinare-grindpro-control-din-aplicatie-aroma-perfecta-cu-brewsense-negru-argintiu.html",
-"pret_vechi": 3200.0,
-"verificat": "2026-11-25"
 },
 {
 "titlu": "Espressor automat Philips Series 2000 EP2334/10 automat boabe Negru",
@@ -4159,7 +4956,7 @@
 "titlu": "Espressoare cu capsule",
 "nota": null,
 "in_text": "\\bcapsule\\b",
-"actualizat": "2026-11-25",
+"actualizat": "2026-11-29",
 "feeduri": [
 {
 "id": 9053,
@@ -4252,6 +5049,17 @@
 "verificat": "2026-11-05"
 },
 {
+"titlu": "Espressor cu capsule DeLonghi Small XS EDG210.A, 1400 W, 15 Bari, 0.8 L (Negru)",
+"pret": 248.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4319%2F4319299%2Fdelonghi-dolce-gusto-piccolo-6acf670be70fe.jpg&type=auto&width=500&sign=Z3ALmf6Nxa_QsQ-ZyeuT3CpD1JcMjfrvH4hF6BipuQI",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-cafea-aparate-si-espressoare-de-cafea-automate-si-manuale%2Fdelonghi-espressor-cu-capsule-delonghi-small-xs-edg210.a-1400-w-15-bari-0.8-l-negru-4319299.html",
+"magazin": "evomag.ro",
+"id": "Q52ztO4-9i3D",
+"brand": "Delonghi",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-cafea-aparate-si-espressoare-de-cafea-automate-si-manuale/delonghi-espressor-cu-capsule-delonghi-small-xs-edg210.a-1400-w-15-bari-0.8-l-negru-4319299.html",
+"pret_vechi": 285.99
+},
+{
 "titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A3AF0, 1600W, 15 bari, rezervor apa 0.8L, bauturi reci cald",
 "pret": 279.0,
 "imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3af0-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-calde-gri-456709.jpg",
@@ -4262,17 +5070,6 @@
 "url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-piccolo-xs-kp1a3af0-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-calde-gri.html",
 "pret_vechi": null,
 "verificat": "2026-11-04"
-},
-{
-"titlu": "Espressor cu capsule DeLonghi Small XS EDG210.A, 1400 W, 15 Bari, 0.8 L (Negru)",
-"pret": 286.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4319%2F4319299%2Fdelonghi-dolce-gusto-piccolo-6acf670be70fe.jpg&type=auto&width=500&sign=Z3ALmf6Nxa_QsQ-ZyeuT3CpD1JcMjfrvH4hF6BipuQI",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-cafea-aparate-si-espressoare-de-cafea-automate-si-manuale%2Fdelonghi-espressor-cu-capsule-delonghi-small-xs-edg210.a-1400-w-15-bari-0.8-l-negru-4319299.html",
-"magazin": "evomag.ro",
-"id": "Q52ztO4-9i3D",
-"brand": "Delonghi",
-"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-cafea-aparate-si-espressoare-de-cafea-automate-si-manuale/delonghi-espressor-cu-capsule-delonghi-small-xs-edg210.a-1400-w-15-bari-0.8-l-negru-4319299.html",
-"pret_vechi": null
 },
 {
 "titlu": "Tchibo Espressor Tchibo Cafissimo Pure Plus 540675, 800 ml, 15 bari, 1250W, capsule, Alb + Classic collection",
@@ -4308,6 +5105,17 @@
 "pret_vechi": 329.99
 },
 {
+"titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Mini Me 2 KP1433F0, 1600 W, 15 bari presiune, rezervor apa 0.8 L, oprire",
+"pret": 308.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-mini-me-2-kp1433f0-1600-w-15-bari-presiune-rezervor-apa-0-8-l-oprire-automata-verde-576106.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-mini-me-2-kp1433f0-1600-w-15-bari-presiune-rezervor-apa-0-8-l-oprire-automata-verde.html",
+"magazin": "brico.ro",
+"id": "sKYzApToYFiT",
+"brand": "Krups",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-mini-me-2-kp1433f0-1600-w-15-bari-presiune-rezervor-apa-0-8-l-oprire-automata-verde.html",
+"pret_vechi": null
+},
+{
 "titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A3110, 1600W, 15 bari, capacitate rezervor 0.8 L, functie E",
 "pret": 309.0,
 "imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3110-1600w-15-bari-capacitate-rezervor-0-8-l-functie-eco-alb-rosu-433635.jpg",
@@ -4318,6 +5126,17 @@
 "url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-piccolo-xs-kp1a3110-1600w-15-bari-capacitate-rezervor-0-8-l-functie-eco-alb-rosu.html",
 "pret_vechi": null,
 "verificat": "2026-11-05"
+},
+{
+"titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A3510, 1600W, 15 bari presiune, capacitate rezervor 0.8 L,",
+"pret": 309.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3510-1600w-15-bari-presiune-capacitate-rezervor-0-8-l-functie-eco-negru-rosu-365441.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-piccolo-xs-kp1a3510-1600w-15-bari-presiune-capacitate-rezervor-0-8-l-functie-eco-negru-rosu.html",
+"magazin": "brico.ro",
+"id": "EgWzSDpxamyq",
+"brand": "Krups",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-piccolo-xs-kp1a3510-1600w-15-bari-presiune-capacitate-rezervor-0-8-l-functie-eco-negru-rosu.html",
+"pret_vechi": null
 },
 {
 "titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A3B10, 1600W, 15 bari, functie eco, 0.8L, negru-gri",
@@ -4353,18 +5172,6 @@
 "brand": "KRUPS",
 "url_magazin": "https://www.dwyn.ro/cafetiera-espressor/krups/287915-espressor-cu-capsule-krups-nescaf-dolce-gusto-piccolo-xs-kp1a3b31-1600w-15-bari-functie-eco-capacitate-rezervor-0-8l-negru-gri/",
 "pret_vechi": null
-},
-{
-"titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Mini Me 2 KP1438F0, 1600 W, 15 bari presiune, rezervor apa 0.8 L, oprire",
-"pret": 324.45,
-"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-mini-me-2-kp1438f0-1600-w-15-bari-presiune-rezervor-apa-0-8-l-oprire-automata-negru-384259.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-mini-me-2-kp1438f0-1600-w-15-bari-presiune-rezervor-apa-0-8-l-oprire-automata-negru.html",
-"magazin": "brico.ro",
-"id": "aJVWuSawH3WE",
-"brand": "Krups",
-"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-mini-me-2-kp1438f0-1600-w-15-bari-presiune-rezervor-apa-0-8-l-oprire-automata-negru.html",
-"pret_vechi": null,
-"verificat": "2026-11-13"
 },
 {
 "titlu": "KRUPS Espressor cu capsule KRUPS NESCAFÉ® Dolce Gusto® Piccolo XS KP1A3110, 15 bari presiune, 1600 W, capacitate rezervo",
@@ -4447,18 +5254,6 @@
 "url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-mini-me-2-kp1435f0-1600-w-15-bari-presiune-rezervor-apa-0-8-l-oprire-automata-rosu.html",
 "pret_vechi": 399.0,
 "verificat": "2026-11-17"
-},
-{
-"titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Mini Me KP123H10, 1500 W, 15 bari, capacitate rezervor 0.8L, Tehnologia P",
-"pret": 399.0,
-"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-mini-me-kp123h10-1500-w-15-bari-capacitate-rezervor-0-8l-tehnologia-play-select-functie-eco-141288.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-mini-me-kp123h10-1500-w-15-bari-capacitate-rezervor-0-8l-tehnologia-play-select-functie-eco.html",
-"magazin": "brico.ro",
-"id": "1u9pFS95f26G",
-"brand": "Krups",
-"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-mini-me-kp123h10-1500-w-15-bari-capacitate-rezervor-0-8l-tehnologia-play-select-functie-eco.html",
-"pret_vechi": null,
-"verificat": "2026-11-25"
 }
 ],
 "magazine": [

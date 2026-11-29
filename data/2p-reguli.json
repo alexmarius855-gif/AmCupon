@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-11-28",
+"actualizat": "2026-11-29",
 "magazine": {
 "10qaroma.ro": {
 "cupoane": "yes",
@@ -90,11 +90,6 @@
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"
-},
-"albirea-dintilor.com": {
-"cupoane": "maybe",
-"google_ads": "maybe",
-"cashback": "maybe"
 },
 "aldoshoes.com.ro": {
 "cupoane": "yes",
@@ -1539,6 +1534,11 @@
 "mobidea.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
+"cashback": "yes"
+},
+"mobilalaguna.ro": {
+"cupoane": "yes",
+"google_ads": "no",
 "cashback": "yes"
 },
 "mobilasimalex.ro": {

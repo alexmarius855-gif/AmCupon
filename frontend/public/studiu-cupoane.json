@@ -1,5 +1,5 @@
 {
-  "generat": "2026-11-28",
+  "generat": "2026-11-29",
   "total_magazine": 427,
   "cu_promotie": 71,
   "cu_cod_real": 17,
@@ -156,9 +156,9 @@
   ],
   "criteriu": "domeniu .ro",
   "international": {
-    "total": 498,
-    "cu_promotie": 79,
-    "cu_cod": 50
+    "total": 497,
+    "cu_promotie": 78,
+    "cu_cod": 49
   },
   "retele": [
     "2Performant",
