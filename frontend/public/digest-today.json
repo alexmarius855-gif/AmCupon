@@ -1,8 +1,8 @@
 {
-  "data": "2026-11-28",
-  "data_afisata": "28 noiembrie 2026",
-  "titlu": "Radarul AmCupon — 28 noiembrie 2026",
-  "intro": "Selecția de azi e făcută automat din ofertele active, după reducere, cod și termen. Primele sunt Dhgate și Laavooextensions, dar mai jos ai toată selecția. Ofertele vin de la magazine prin rețeaua de afiliere; nu le încercăm în coș, așa că citește condițiile înainte să comanzi. Cele care expiră curând sunt marcate.",
+  "data": "2026-11-29",
+  "data_afisata": "29 noiembrie 2026",
+  "titlu": "Radarul AmCupon — 29 noiembrie 2026",
+  "intro": "Selecția de azi e făcută automat din ofertele active, după reducere, cod și termen. Primele sunt Dhgate și Iaohi, dar mai jos ai toată selecția. Ofertele vin de la magazine prin rețeaua de afiliere; nu le încercăm în coș, așa că citește condițiile înainte să comanzi. Cele care expiră curând sunt marcate.",
   "picks": [
     {
       "scor": 100,
@@ -15,8 +15,22 @@
       "descriere": "Save $6 on orders over $50 using coupon DH2026NOVSAVE6 at DHgate.",
       "cod": "DH2026NOVSAVE6",
       "url": "https://amcupon.ro/cod-reducere/dhgate.com",
-      "zile_ramase": 2,
-      "take": "Grăbește-te: expiră în 2 zile. Bun de prins dacă oricum voiai să-ți reîmprospătezi garderoba."
+      "zile_ramase": 1,
+      "take": "Grăbește-te: expiră în 1 zi. Bun de prins dacă oricum voiai să-ți reîmprospătezi garderoba."
+    },
+    {
+      "scor": 100,
+      "magazin": "iaohi.com",
+      "nume_afisat": "Iaohi",
+      "categorie": "Electronice & IT",
+      "categorie_slug": "electronice",
+      "logo_url": "https://www.google.com/s2/favicons?domain=iaohi.com&sz=128",
+      "titlu": "AOHi Black Friday & Cyber Monday: Exclusive 20% OFF Code Now Active",
+      "descriere": "Black Friday is in full swing, and Cyber Monday Week is just around the corner. Now is the perfect time to step up your promotions and maximize your affiliate earnings during the biggest shopping season of the year. We're excited to announce that AOHi's",
+      "cod": "20BFCM",
+      "url": "https://amcupon.ro/cod-reducere/iaohi.com",
+      "zile_ramase": 7,
+      "take": "Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
       "scor": 100,
@@ -29,8 +43,8 @@
       "descriere": "Black Friday 16% off",
       "cod": "BF16",
       "url": "https://amcupon.ro/cod-reducere/laavooextensions.com",
-      "zile_ramase": 2,
-      "take": "Grăbește-te: expiră în 2 zile. Ofertă activă — bună dacă te încadrezi în categorie."
+      "zile_ramase": 1,
+      "take": "Grăbește-te: expiră în 1 zi. Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
       "scor": 100,
@@ -43,8 +57,8 @@
       "descriere": "CVLIFE's Black Friday deals are here! Shop selected products at up to 40% off and enjoy exclusive savings for a limited time.",
       "cod": "SALEBF40",
       "url": "https://amcupon.ro/cod-reducere/cvlife.com",
-      "zile_ramase": 2,
-      "take": "Grăbește-te: expiră în 2 zile. Ofertă activă — bună dacă te încadrezi în categorie."
+      "zile_ramase": 1,
+      "take": "Grăbește-te: expiră în 1 zi. Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
       "scor": 100,
@@ -57,36 +71,22 @@
       "descriere": "BLACK FRIDAY la Liki24 – Încă 3% reducere în plus! Profită de prețurile speciale de Black Friday și economisește și mai mult! Folosește codul de reducere și primești o reducere suplimentară de 3% la produsele din categoria Black Friday, peste prețurile promoționale deja afișate. Descoperă ofertele aici: ⏳ Oferta este valabilă în limita stocului disponibil. Adaugă produsele preferate în coș și aplică codul de reducere la finalizarea comenzii!",
       "cod": "BF3",
       "url": "https://amcupon.ro/cod-reducere/liki24.ro",
-      "zile_ramase": 2,
-      "take": "Grăbește-te: expiră în 2 zile. Ofertă activă — bună dacă te încadrezi în categorie."
-    },
-    {
-      "scor": 100,
-      "magazin": "aosom.ro",
-      "nume_afisat": "Aosom",
-      "categorie": "Casă & Grădină",
-      "categorie_slug": "casa-gradina",
-      "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/9145/medium/9145.png",
-      "titlu": "CYBER MONDAY, COȘ AVANTAJOS",
-      "descriere": "Până la -30% la o selecție de produse -10% la comenzi de peste 699 lei * *Promoție valabilă până la 30.11.2026 Promoții separate. Nu se cumulează între ele sau cu alte reduceri.",
-      "cod": "CYBER10",
-      "url": "https://amcupon.ro/cod-reducere/aosom.ro",
       "zile_ramase": 1,
       "take": "Grăbește-te: expiră în 1 zi. Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
       "scor": 100,
-      "magazin": "estel.ro",
-      "nume_afisat": "Estel",
-      "categorie": "Beauty & Îngrijire",
-      "categorie_slug": "beauty",
-      "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/12670/medium/12670.png",
-      "titlu": "Cele mai mari reduceri din an de BLACK FRIDAY -30% pe estel.ro cu BF26",
-      "descriere": "Răsfață-ți părul cu îngrijire profesională la prețuri speciale. Folosește codul de reducere la finalizarea comenzii și te bucuri de -30% REDUCERE la produsele tale favorite! De la tratamente intensive și măști hidratante, până la produse de styling și nuanțare — alege formulele care oferă rezultate vizibile încă de la prima utilizare. Bucură-te de îngrijire de nivel salon, direct la tine acasă!",
-      "cod": "BF26",
-      "url": "https://amcupon.ro/cod-reducere/estel.ro",
-      "zile_ramase": 3,
-      "take": "Grăbește-te: expiră în 3 zile. Ofertă activă — bună dacă te încadrezi în categorie."
+      "magazin": "nirmoto.ro",
+      "nume_afisat": "Nirmoto",
+      "categorie": "Casă & Grădină",
+      "categorie_slug": "casa-gradina",
+      "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14466/medium/14466.png",
+      "titlu": "Cadou de Bun Venit: 3% EXTRA DISCOUNT",
+      "descriere": "Cadou de Bun Venit! Comandă acum și economisești!Pregătește-ți grădina, solarul sau terenul agricol pentru noul sezon cu gama noastră de motocultoare puternice și fiabile.",
+      "cod": "3Nir",
+      "url": "https://amcupon.ro/cod-reducere/nirmoto.ro",
+      "zile_ramase": 1,
+      "take": "Grăbește-te: expiră în 1 zi. Ofertă activă — bună dacă te încadrezi în categorie."
     }
   ],
   "outro": "Revino mâine la Radar: selecția se reface în fiecare dimineață, din ofertele active atunci.",
