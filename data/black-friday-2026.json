@@ -316,6 +316,21 @@
    "neschimbate": 3170,
    "scumpite_in_luna_dinainte": 200,
    "pct_scumpite_in_luna_dinainte": 5.3
+  },
+  "2026-11-30": {
+   "zi": "2026-11-30",
+   "produse_urmarite": 3639,
+   "excluse": 7,
+   "ieftinite": 226,
+   "reale": 209,
+   "nu_sub_minim": 17,
+   "pct_reale_din_ieftinite": 92.5,
+   "mediana_reducere_reala_pct": 20.0,
+   "mediana_reducere_aparenta_pct": 7.4,
+   "scumpite": 333,
+   "neschimbate": 3080,
+   "scumpite_in_luna_dinainte": 190,
+   "pct_scumpite_in_luna_dinainte": 5.2
   }
  }
 }
