@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-11-29",
+"actualizat": "2026-11-30",
 "magazine": {
 "10qaroma.ro": {
 "cupoane": "yes",
@@ -39,11 +39,6 @@
 "a2t.ro": {
 "cupoane": "yes",
 "google_ads": "no",
-"cashback": "yes"
-},
-"ada-shoes.ro": {
-"cupoane": "yes",
-"google_ads": "yes",
 "cashback": "yes"
 },
 "adhoreca.eu": {
@@ -177,11 +172,6 @@
 "cashback": "yes"
 },
 "atelier49.ro": {
-"cupoane": "yes",
-"google_ads": "yes",
-"cashback": "yes"
-},
-"atelieruldeceai.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"
@@ -396,11 +386,6 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
-"caraielli.ro": {
-"cupoane": "yes",
-"google_ads": "yes",
-"cashback": "yes"
-},
 "carsupreme.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
@@ -482,6 +467,11 @@
 "cashback": "yes"
 },
 "chocolatemakers.ro": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
+"citgrup.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"
@@ -1571,11 +1561,6 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
-"mxenduro.ro": {
-"cupoane": "yes",
-"google_ads": "yes",
-"cashback": "yes"
-},
 "myown.ro": {
 "cupoane": "no",
 "google_ads": "yes",
@@ -1647,11 +1632,6 @@
 "cashback": "yes"
 },
 "niculescu.ro": {
-"cupoane": "yes",
-"google_ads": "yes",
-"cashback": "yes"
-},
-"nirmoto.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"

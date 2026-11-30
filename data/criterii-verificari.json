@@ -2811,10 +2811,6 @@
 "pret": 116.9,
 "data": "2026-11-05"
 },
-"https://infinity.ro/masina-cu-telecomanda-mclaren-p1-negru-scara-1-la-24-1580709/p?utm_source=2performant": {
-"pret": 119.39,
-"data": "2026-11-05"
-},
 "https://babyroll.ro/masinute-copii/2182-masina-electrica-pentru-copii-tip-nava-spatiala-25-5-ani-muzica-si-lumini-verde-12v-h901.html?utm_source=2performant": {
 "pret": 549.0,
 "data": "2026-11-05"
@@ -3931,10 +3927,6 @@
 "pret": 96.33,
 "data": "2026-11-14"
 },
-"https://infinity.ro/papusa-barbie-fashionista-blonda-cu-aparat-dentar-1813889/p?utm_source=2performant": {
-"pret": 102.42,
-"data": "2026-11-14"
-},
 "https://www.ookee.ro/triciclete/117705-tricicleta-pentru-copii-my-1st-trike-pastel.html": {
 "pret": 170.05,
 "data": "2026-11-14"
@@ -4334,5 +4326,13 @@
 "https://www.brico.ro/electrocasnice-332/espressor-automat-delonghi-ecam220-22-gb-magnifica-start-tip-espressor-automat-purete-w-1450-presiune-bar-15.html": {
 "pret": 2061.0,
 "data": "2026-11-29"
+},
+"https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-mini-me-2-kp1433f0-1600-w-15-bari-presiune-rezervor-apa-0-8-l-oprire-automata-verde.html": {
+"pret": 308.0,
+"data": "2026-11-30"
+},
+"https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-piccolo-xs-kp1a3510-1600w-15-bari-presiune-capacitate-rezervor-0-8-l-functie-eco-negru-rosu.html": {
+"pret": 309.0,
+"data": "2026-11-30"
 }
 }

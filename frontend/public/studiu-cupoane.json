@@ -1,14 +1,23 @@
 {
-  "generat": "2026-11-29",
-  "total_magazine": 427,
-  "cu_promotie": 65,
-  "cu_cod_real": 15,
-  "doar_oferta": 50,
-  "procent_cu_promotie": 15.2,
-  "procent_cu_cod": 3.5,
+  "generat": "2026-11-30",
+  "total_magazine": 423,
+  "cu_promotie": 63,
+  "cu_cod_real": 14,
+  "doar_oferta": 49,
+  "procent_cu_promotie": 14.9,
+  "procent_cu_cod": 3.3,
   "reducere_mediana_generala": 30,
-  "magazine_cu_procent_declarat": 45,
+  "magazine_cu_procent_declarat": 43,
   "categorii": [
+    {
+      "slug": "casa-gradina",
+      "nume": "Casă & grădină",
+      "magazine": 92,
+      "cu_promotie": 11,
+      "reducere_mediana": 55,
+      "reducere_max": 80,
+      "esantion": 7
+    },
     {
       "slug": "carti-educatie",
       "nume": "Cărți & educație",
@@ -17,15 +26,6 @@
       "reducere_mediana": 52.5,
       "reducere_max": 90,
       "esantion": 4
-    },
-    {
-      "slug": "casa-gradina",
-      "nume": "Casă & grădină",
-      "magazine": 93,
-      "cu_promotie": 13,
-      "reducere_mediana": 50,
-      "reducere_max": 80,
-      "esantion": 9
     },
     {
       "slug": "beauty",
@@ -39,7 +39,7 @@
     {
       "slug": "fashion",
       "nume": "Fashion",
-      "magazine": 46,
+      "magazine": 44,
       "cu_promotie": 7,
       "reducere_mediana": 27.5,
       "reducere_max": 50,
@@ -66,7 +66,7 @@
     {
       "slug": "electronice",
       "nume": "Electronice & IT",
-      "magazine": 29,
+      "magazine": 30,
       "cu_promotie": 3,
       "reducere_mediana": null,
       "reducere_max": null,
@@ -82,15 +82,6 @@
       "esantion": 2
     },
     {
-      "slug": "auto-moto",
-      "nume": "Auto & moto",
-      "magazine": 26,
-      "cu_promotie": 2,
-      "reducere_mediana": null,
-      "reducere_max": null,
-      "esantion": 1
-    },
-    {
       "slug": "cadouri-flori",
       "nume": "Cadouri & flori",
       "magazine": 10,
@@ -98,6 +89,15 @@
       "reducere_mediana": null,
       "reducere_max": null,
       "esantion": 2
+    },
+    {
+      "slug": "auto-moto",
+      "nume": "Auto & moto",
+      "magazine": 25,
+      "cu_promotie": 2,
+      "reducere_mediana": null,
+      "reducere_max": null,
+      "esantion": 1
     },
     {
       "slug": "animale",
@@ -120,7 +120,7 @@
     {
       "slug": "mancare-bauturi",
       "nume": "Mâncare & băuturi",
-      "magazine": 13,
+      "magazine": 12,
       "cu_promotie": 0,
       "reducere_mediana": null,
       "reducere_max": null,
@@ -156,9 +156,9 @@
   ],
   "criteriu": "domeniu .ro",
   "international": {
-    "total": 496,
-    "cu_promotie": 76,
-    "cu_cod": 49
+    "total": 495,
+    "cu_promotie": 72,
+    "cu_cod": 46
   },
   "retele": [
     "2Performant",
@@ -214,12 +214,12 @@
         {
           "slug": "fashion",
           "nume": "Fashion",
-          "promotii": 38
+          "promotii": 36
         },
         {
           "slug": "casa-gradina",
           "nume": "Casă & grădină",
-          "promotii": 35
+          "promotii": 34
         },
         {
           "slug": "carti-educatie",
