@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-11-30",
+"actualizat": "2026-12-01",
 "magazine": {
 "10qaroma.ro": {
 "cupoane": "yes",
@@ -383,6 +383,11 @@
 },
 "cadourisiperle.ro": {
 "cupoane": "no",
+"google_ads": "yes",
+"cashback": "yes"
+},
+"caraielli.ro": {
+"cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"
 },
@@ -891,11 +896,6 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
-"fornello.ro": {
-"cupoane": "yes",
-"google_ads": "yes",
-"cashback": "yes"
-},
 "fragranza.hu": {
 "cupoane": "yes",
 "google_ads": "maybe",
@@ -1014,11 +1014,6 @@
 "haaus.ro": {
 "cupoane": "yes",
 "google_ads": "maybe",
-"cashback": "yes"
-},
-"hairify.ro": {
-"cupoane": "yes",
-"google_ads": "yes",
 "cashback": "yes"
 },
 "happypets.ro": {
@@ -2257,6 +2252,11 @@
 "cashback": "yes"
 },
 "threefivethree.com": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
+"timebox.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"
