@@ -1,7 +1,149 @@
 {
 "_nota": "Generat de scripts/criterii_produse.py. Doar pagini aprobate, doar produse cu pretul confirmat pe site-ul magazinului.",
-"actualizat": "2026-12-01",
+"actualizat": "2026-12-02",
 "criterii": [
+{
+"slug": "saltea-160x200",
+"tema": "saltele",
+"tema_nume": "Saltele",
+"titlu": "Saltele 160x200",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-02",
+"feeduri": [
+{
+"id": 6761,
+"magazin": "ortopedicus.com"
+},
+{
+"id": 7871,
+"magazin": "xxxlutz.ro"
+},
+{
+"id": 9379,
+"magazin": "infinity.ro"
+},
+{
+"id": 5206,
+"magazin": "mobilalaguna.ro"
+}
+],
+"produse": [
+{
+"titlu": "Saltea, din spuma, 14 cm, 160x200, MAIR",
+"pret": 969.03,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/275211901/e1142fdf90853472941686356eb485cd.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-din-spuma-14-cm-160x200-mair-9379484%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "Slm7-xUweojn",
+"brand": "Tempo Kondela",
+"url_magazin": "https://infinity.ro/saltea-din-spuma-14-cm-160x200-mair-9379484/p?utm_source=2performant",
+"pret_vechi": 999.0,
+"verificat": "2026-12-02"
+},
+{
+"titlu": "Saltea de pat Ortopedica Reversibila, Bio Bambus Medical Strong, 160x200",
+"pret": 1529.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Reversibila-Bio-Bambus-Medical-Strong-1.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-reversibila-bio-bambus-medical-strong-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "U3arikCCNbw7",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-reversibila-bio-bambus-medical-strong-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-02"
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Memory Fresh 15+5+1, Aloe Vera, 160x200",
+"pret": 1569.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-Pat-Ortopedica-Memory-Fresh-1551-Aloe-Vera-Ortopedicus-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-fresh-1552-aloe-vera-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "R0PWlmv0bwDI",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-fresh-1552-aloe-vera-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-02"
+},
+{
+"titlu": "Saltea de pat Ortopedica Lavanda 4 Fit, Reversibila 2 in 1, 160 x 200 cm",
+"pret": 1929.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Lavanda-4-Fit-Reversibila-2-in-1.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-lavanda-4-fit-reversibila-2-in-1-160-x-200-cm%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "QBqNTav2pngf",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-lavanda-4-fit-reversibila-2-in-1-160-x-200-cm/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-02"
+},
+{
+"titlu": "Saltea de pat Ortopedica, Memory HD 17+5+1, Lavanda Strong, 160x200",
+"pret": 2149.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Memory-HD-1751-Lavanda-Strong-160×200.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-hd-17-5-1-lavanda-strong-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "RNdPo9orFXZx",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-hd-17-5-1-lavanda-strong-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-02"
+},
+{
+"titlu": "Saltea de pat Super Ortopedica, Bio Bambus, Top Line, 26 cm, fara arcuri, 160x200",
+"pret": 2149.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-2.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-super-ortopedica-bambus-xxl-supraponderal-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "6L0Rjxj3CmNU",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-super-ortopedica-bambus-xxl-supraponderal-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-02"
+},
+{
+"titlu": "Saltea de pat Ortopedica Memory Hd 15+6+3+1, Bio Bumbac Trio Hotel Range, fara arcuri, 160x200",
+"pret": 2149.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Memory-Hd-11631-Bio-Bumbac-Trio-Hotel-Line-fara-arcuri-colt-gol.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-hd-11631-bio-bumbac-trio-hotel-line-fara-arcuri-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "w2PzPv1eko0f",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-hd-11631-bio-bumbac-trio-hotel-line-fara-arcuri-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-02"
+},
+{
+"titlu": "Saltea de pat Ortopedica Memory 20+3+3, Ioni de Argint, Top Line, fara arcuri, 160x200",
+"pret": 2499.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/1-18.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-2034-ioni-de-argint-xxl-supraponderal-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "Dejexd2jXGoC",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-2034-ioni-de-argint-xxl-supraponderal-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-02"
+},
+{
+"titlu": "Saltea Ortopedica Bio Bumbac Air, Memory HD Royal, Hotel Range 5+12+5+4, 160X200",
+"pret": 3049.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-Ortopedica-Bio-Bumbac-Air-Memory-HD-Royal-Hotel-Line-51254-colt-mare-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-ortopedica-bio-bumbac-air-memory-hd-royal-hotel-line-51254-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "3JviD1xvhAxf",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-ortopedica-bio-bumbac-air-memory-hd-royal-hotel-line-51254-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-11-27"
+}
+],
+"magazine": [
+"infinity.ro",
+"ortopedicus.com"
+],
+"publicat": true
+},
 {
 "slug": "scaun-birou-ergonomic",
 "tema": "scaune-birou",

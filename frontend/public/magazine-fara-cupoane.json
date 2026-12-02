@@ -20,6 +20,11 @@
   "destinatie": "/categorii/electronics-itc"
  },
  {
+  "magazin": "biovicta.ro",
+  "categorie_slug": "food-beverages",
+  "destinatie": "/categorii/food-beverages"
+ },
+ {
   "magazin": "bonami.ro",
   "categorie_slug": "home-garden",
   "destinatie": "/categorii/home-garden"

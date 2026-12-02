@@ -1,21 +1,5 @@
 [
  {
-  "magazin": "sevensins.ro",
-  "nume": "Sevensins",
-  "logo_url": "https://www.google.com/s2/favicons?domain=sevensins.ro&sz=128",
-  "categorie": "Fashion",
-  "are_cod": false,
-  "oferta": "Black Friday Sevensins 2026: -50% la toate produsele de pe site"
- },
- {
-  "magazin": "hairify.ro",
-  "nume": "Hairify",
-  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14301/medium/14301.png",
-  "categorie": "Beauty & Îngrijire",
-  "are_cod": true,
-  "oferta": "15% Discount la fibrele de păr din cheratină pentru păr rar și chelie"
- },
- {
   "magazin": "giftera.ro",
   "nume": "Giftera",
   "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14646/medium/14646.png",
@@ -80,19 +64,35 @@
   "oferta": "Cupon cadou la prima comanda"
  },
  {
-  "magazin": "fsm-romania.ro",
-  "nume": "FSM România",
-  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11098/medium/11098.jpg",
-  "categorie": "Beauty & Îngrijire",
-  "are_cod": false,
-  "oferta": "BLACK MONTH FSM România 2026 – Reduceri de până la 80%!"
- },
- {
   "magazin": "labelshop.ro",
   "nume": "Labelshop",
   "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/9364/medium/9364.png",
   "categorie": "Fashion",
   "are_cod": false,
   "oferta": "Profita acum de reduceri intre 5% si 15% la echipamente si consumabile"
+ },
+ {
+  "magazin": "curteaveche.ro",
+  "nume": "Curteaveche",
+  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11045/medium/11045.png",
+  "categorie": "Cărți & Educație",
+  "are_cod": false,
+  "oferta": "Pana la 90% reducere"
+ },
+ {
+  "magazin": "zelto.ro",
+  "nume": "Zelto",
+  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14523/medium/14523.jpeg",
+  "categorie": "Sănătate & Farmacie",
+  "are_cod": false,
+  "oferta": "Sezonul virozelor, prețuri mai mici!"
+ },
+ {
+  "magazin": "dhgate.com",
+  "nume": "Dhgate",
+  "logo_url": "https://www.dhgate.com/favicon.ico",
+  "categorie": "Fashion",
+  "are_cod": true,
+  "oferta": "DH2026DECSAVE6"
  }
 ]

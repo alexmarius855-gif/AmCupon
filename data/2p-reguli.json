@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-12-01",
+"actualizat": "2026-12-02",
 "magazine": {
 "10qaroma.ro": {
 "cupoane": "yes",
@@ -317,7 +317,7 @@
 "cashback": "yes"
 },
 "biovicta.ro": {
-"cupoane": "maybe",
+"cupoane": "no",
 "google_ads": "yes",
 "cashback": "yes"
 },
@@ -896,6 +896,11 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
+"fornello.ro": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
 "fragranza.hu": {
 "cupoane": "yes",
 "google_ads": "maybe",
@@ -1211,11 +1216,6 @@
 "google_ads": "no",
 "cashback": "yes"
 },
-"kedoo.ro": {
-"cupoane": "yes",
-"google_ads": "yes",
-"cashback": "yes"
-},
 "kidsly.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
@@ -1521,6 +1521,11 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
+"mobilalaguna.ro": {
+"cupoane": "yes",
+"google_ads": "no",
+"cashback": "yes"
+},
 "mobilasimalex.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
@@ -1552,6 +1557,11 @@
 "cashback": "yes"
 },
 "moftcollection.ro": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
+"mxenduro.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"
@@ -2419,11 +2429,6 @@
 "xkids.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
-"cashback": "yes"
-},
-"xxxlutz.ro": {
-"cupoane": "yes",
-"google_ads": "maybe",
 "cashback": "yes"
 },
 "yny.ro": {
