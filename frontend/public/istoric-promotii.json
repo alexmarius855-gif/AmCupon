@@ -660,8 +660,8 @@
    "magazine": 108
   },
   "2026-12-02": {
-   "promotii": 183,
-   "magazine": 103
+   "promotii": 189,
+   "magazine": 106
   }
  },
  "magazine": {
@@ -897,6 +897,15 @@
    }
   ],
   "aosom.ro": [
+   {
+    "k": "craciuncadouribucurie|craciun12",
+    "titlu": "CRĂCIUN, CADOURI, BUCURIE",
+    "cod": true,
+    "prima": "2026-12-02",
+    "ultima": "2026-12-02",
+    "expira": "2026-12-15",
+    "activa": true
+   },
    {
     "k": "cybermondaycosavantajos|cyber10",
     "titlu": "CYBER MONDAY, COȘ AVANTAJOS",
@@ -4000,7 +4009,7 @@
     "prima": "2026-11-28",
     "ultima": "2026-12-02",
     "expira": "2026-12-02",
-    "activa": true
+    "activa": false
    },
    {
     "k": "bf20|bf20",
@@ -8235,13 +8244,31 @@
   ],
   "nadula.com": [
    {
+    "k": "nadulablackfridayencoresaleupto60offcodecm|",
+    "titlu": "Nadula Black Friday Encore Sale: Up to 60% OFF | Code: CM",
+    "cod": false,
+    "prima": "2026-12-02",
+    "ultima": "2026-12-02",
+    "expira": "2026-12-07",
+    "activa": true
+   },
+   {
+    "k": "nadulablackfridayencoresale99flashsale2wigsfor77|",
+    "titlu": "Nadula Black Friday Encore Sale | $9.9 Flash Sale + 2 Wigs for $77!",
+    "cod": false,
+    "prima": "2026-12-02",
+    "ultima": "2026-12-02",
+    "expira": "2026-12-08",
+    "activa": true
+   },
+   {
     "k": "nadulacybermondaysaleupto60offcodecm|",
     "titlu": "Nadula Cyber Monday Sale | Up to 60% OFF Code: CM",
     "cod": false,
     "prima": "2026-11-30",
     "ultima": "2026-12-02",
     "expira": "2026-12-02",
-    "activa": true
+    "activa": false
    },
    {
     "k": "nadulablackfridaydealsupto60offfreewigwithcodebf|",
@@ -8546,13 +8573,22 @@
   ],
   "nh-hotels.com": [
    {
+    "k": "winterofferisliveupto20offminorhotelseuamformerlynhhoteles|citydreamers",
+    "titlu": "Winter Offer is Live! Up to 20% off | Minor Hotels EUAM (formerly NH Hoteles)",
+    "cod": true,
+    "prima": "2026-12-02",
+    "ultima": "2026-12-02",
+    "expira": "2027-04-01",
+    "activa": true
+   },
+   {
     "k": "prewinterofferisliveupto25offminorhotelseuamformerlynhhoteles|citydreamers",
     "titlu": "Pre-Winter Offer is Live! Up to 25% off | Minor Hotels EUAM (formerly NH Hoteles)",
     "cod": true,
     "prima": "2026-09-08",
     "ultima": "2026-12-02",
     "expira": "2027-04-01",
-    "activa": true
+    "activa": false
    },
    {
     "k": "summerpromoisliveget30offminorhotelsformerlynhhotels|summerstory",
@@ -9674,6 +9710,15 @@
   ],
   "prestigehome.ro": [
    {
+    "k": "craciunulsesimteacasa|",
+    "titlu": "Craciunul se simte acasa",
+    "cod": false,
+    "prima": "2026-12-02",
+    "ultima": "2026-12-02",
+    "expira": "2027-01-10",
+    "activa": true
+   },
+   {
     "k": "blackfriday|",
     "titlu": "Black Friday",
     "cod": false,
@@ -10100,13 +10145,40 @@
   ],
   "sisterparty.com": [
    {
+    "k": "cybermondaysavemorenow60offover299codebf263|bf263",
+    "titlu": "Cyber Monday save more now: $60 OFF OVER $299, CODE: BF263",
+    "cod": true,
+    "prima": "2026-12-02",
+    "ultima": "2026-12-02",
+    "expira": "2026-12-12",
+    "activa": true
+   },
+   {
+    "k": "cybermondaysavemorenow35offover199codebf262|bf262",
+    "titlu": "Cyber Monday save more now: $35 OFF OVER $199, CODE: BF262",
+    "cod": true,
+    "prima": "2026-12-02",
+    "ultima": "2026-12-02",
+    "expira": "2026-12-12",
+    "activa": true
+   },
+   {
+    "k": "cybermondaysavemorenow15offover99codebf261|bf261",
+    "titlu": "Cyber Monday save more now: $15 OFF OVER $99, CODE: BF261",
+    "cod": true,
+    "prima": "2026-12-02",
+    "ultima": "2026-12-02",
+    "expira": "2026-12-12",
+    "activa": true
+   },
+   {
     "k": "blackfridaydeal25offordernowtounlocka30offsitewidecodeonnov27|spbirthday25",
     "titlu": "Black Friday Deal: 25% Off Order now to unlock a 30% OFF sitewide code on Nov27",
     "cod": true,
     "prima": "2026-11-13",
     "ultima": "2026-12-02",
     "expira": "2026-12-02",
-    "activa": true
+    "activa": false
    }
   ],
   "smartwingshome.com": [
@@ -10561,6 +10633,15 @@
    }
   ],
   "trendvic.com": [
+   {
+    "k": "setcadoudecraciuntrendvic3geluridedustrandafirpapayasialoevera31l|cadou10",
+    "titlu": "Set cadou de Crăciun Trendvic – 3 geluri de duș, Trandafir, Papaya și Aloe Vera, 3 × 1 L",
+    "cod": true,
+    "prima": "2026-12-02",
+    "ultima": "2026-12-02",
+    "expira": "2026-12-31",
+    "activa": true
+   },
    {
     "k": "gamageldedus1000mltrendviccalitatepremiumcomisioaneatractive|trendvic20",
     "titlu": "Gama Gel de Duș 1000ml Trendvic - Calitate Premium & Comisioane Atractive",
@@ -11099,6 +11180,15 @@
    }
   ],
   "videt.ro": [
+   {
+    "k": "cadoulperfectochelaridesoarecupanala40|decembrie",
+    "titlu": "Cadoul perfect: Ochelari de soare cu până la -40%",
+    "cod": true,
+    "prima": "2026-12-02",
+    "ultima": "2026-12-02",
+    "expira": "2026-12-31",
+    "activa": true
+   },
    {
     "k": "blackfriday40latotiochelariionlinesiinshowroomuri|black40",
     "titlu": "Black Friday: -40% la toți ochelarii, online și în showroom-uri",

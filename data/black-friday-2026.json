@@ -349,18 +349,18 @@
   },
   "2026-12-02": {
    "zi": "2026-12-02",
-   "produse_urmarite": 3514,
-   "excluse": 8,
-   "ieftinite": 220,
-   "reale": 203,
-   "nu_sub_minim": 17,
-   "pct_reale_din_ieftinite": 92.3,
-   "mediana_reducere_reala_pct": 20.0,
-   "mediana_reducere_aparenta_pct": 7.4,
-   "scumpite": 283,
-   "neschimbate": 3011,
+   "produse_urmarite": 3527,
+   "excluse": 7,
+   "ieftinite": 187,
+   "reale": 165,
+   "nu_sub_minim": 22,
+   "pct_reale_din_ieftinite": 88.2,
+   "mediana_reducere_reala_pct": 15.1,
+   "mediana_reducere_aparenta_pct": 6.7,
+   "scumpite": 299,
+   "neschimbate": 3041,
    "scumpite_in_luna_dinainte": 188,
-   "pct_scumpite_in_luna_dinainte": 5.4
+   "pct_scumpite_in_luna_dinainte": 5.3
   }
  }
 }

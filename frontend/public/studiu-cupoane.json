@@ -1,13 +1,13 @@
 {
   "generat": "2026-12-02",
-  "total_magazine": 423,
-  "cu_promotie": 48,
-  "cu_cod_real": 10,
-  "doar_oferta": 38,
-  "procent_cu_promotie": 11.3,
-  "procent_cu_cod": 2.4,
-  "reducere_mediana_generala": 25.0,
-  "magazine_cu_procent_declarat": 28,
+  "total_magazine": 421,
+  "cu_promotie": 51,
+  "cu_cod_real": 12,
+  "doar_oferta": 39,
+  "procent_cu_promotie": 12.1,
+  "procent_cu_cod": 2.9,
+  "reducere_mediana_generala": 25,
+  "magazine_cu_procent_declarat": 31,
   "categorii": [
     {
       "slug": "carti-educatie",
@@ -19,15 +19,6 @@
       "esantion": 3
     },
     {
-      "slug": "casa-gradina",
-      "nume": "Casă & grădină",
-      "magazine": 91,
-      "cu_promotie": 9,
-      "reducere_mediana": 40.0,
-      "reducere_max": 70,
-      "esantion": 6
-    },
-    {
       "slug": "sanatate",
       "nume": "Sănătate & farmacie",
       "magazine": 38,
@@ -35,6 +26,15 @@
       "reducere_mediana": 25,
       "reducere_max": 70,
       "esantion": 5
+    },
+    {
+      "slug": "casa-gradina",
+      "nume": "Casă & grădină",
+      "magazine": 90,
+      "cu_promotie": 11,
+      "reducere_mediana": 20.0,
+      "reducere_max": 70,
+      "esantion": 8
     },
     {
       "slug": "beauty",
@@ -48,11 +48,11 @@
     {
       "slug": "fashion",
       "nume": "Fashion",
-      "magazine": 44,
-      "cu_promotie": 5,
-      "reducere_mediana": null,
-      "reducere_max": null,
-      "esantion": 2
+      "magazine": 43,
+      "cu_promotie": 6,
+      "reducere_mediana": 15,
+      "reducere_max": 40,
+      "esantion": 3
     },
     {
       "slug": "marketplace",
@@ -214,7 +214,7 @@
         {
           "slug": "casa-gradina",
           "nume": "Casă & grădină",
-          "promotii": 34
+          "promotii": 33
         },
         {
           "slug": "carti-educatie",
