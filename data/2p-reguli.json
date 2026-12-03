@@ -111,6 +111,11 @@
 "google_ads": "no",
 "cashback": "yes"
 },
+"andraandreescu.com": {
+"cupoane": "no",
+"google_ads": "yes",
+"cashback": "no"
+},
 "answear.ro": {
 "cupoane": "yes",
 "google_ads": "no",
@@ -436,11 +441,6 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
-"casanewconcept.ro": {
-"cupoane": "yes",
-"google_ads": "yes",
-"cashback": "yes"
-},
 "case-smart.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
@@ -583,7 +583,7 @@
 },
 "decryso.ro": {
 "cupoane": "yes",
-"google_ads": "yes",
+"google_ads": "no",
 "cashback": "yes"
 },
 "dehaine.ro": {
@@ -746,6 +746,11 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
+"edroumanie.ro": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
 "elaiolado-shop.gr": {
 "cupoane": "yes",
 "google_ads": "yes",
@@ -774,11 +779,6 @@
 "endro.ro": {
 "cupoane": "no",
 "google_ads": "yes",
-"cashback": "yes"
-},
-"enigma-plant.ro": {
-"cupoane": "yes",
-"google_ads": "no",
 "cashback": "yes"
 },
 "enjoy-puzzle.com": {
@@ -1469,6 +1469,11 @@
 "materialeelectrice.ro": {
 "cupoane": "yes",
 "google_ads": "no",
+"cashback": "yes"
+},
+"maxximus.ro": {
+"cupoane": "yes",
+"google_ads": "yes",
 "cashback": "yes"
 },
 "medimfarm.ro": {

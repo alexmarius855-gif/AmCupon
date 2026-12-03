@@ -1,19 +1,19 @@
 {
   "generat": "2026-12-03",
   "total_magazine": 425,
-  "cu_promotie": 49,
+  "cu_promotie": 52,
   "cu_cod_real": 13,
-  "doar_oferta": 36,
-  "procent_cu_promotie": 11.5,
+  "doar_oferta": 39,
+  "procent_cu_promotie": 12.2,
   "procent_cu_cod": 3.1,
-  "reducere_mediana_generala": 20,
-  "magazine_cu_procent_declarat": 31,
+  "reducere_mediana_generala": 22.5,
+  "magazine_cu_procent_declarat": 32,
   "categorii": [
     {
       "slug": "carti-educatie",
       "nume": "Cărți & educație",
       "magazine": 22,
-      "cu_promotie": 4,
+      "cu_promotie": 6,
       "reducere_mediana": 90,
       "reducere_max": 90,
       "esantion": 3
@@ -21,16 +21,16 @@
     {
       "slug": "sanatate",
       "nume": "Sănătate & farmacie",
-      "magazine": 38,
+      "magazine": 37,
       "cu_promotie": 9,
-      "reducere_mediana": 25,
+      "reducere_mediana": 33,
       "reducere_max": 70,
       "esantion": 5
     },
     {
       "slug": "casa-gradina",
       "nume": "Casă & grădină",
-      "magazine": 92,
+      "magazine": 91,
       "cu_promotie": 10,
       "reducere_mediana": 20.0,
       "reducere_max": 70,
@@ -39,29 +39,29 @@
     {
       "slug": "beauty",
       "nume": "Beauty & îngrijire",
-      "magazine": 51,
+      "magazine": 52,
       "cu_promotie": 6,
       "reducere_mediana": 20.0,
       "reducere_max": 70,
       "esantion": 6
     },
     {
+      "slug": "marketplace",
+      "nume": "Marketplace",
+      "magazine": 41,
+      "cu_promotie": 6,
+      "reducere_mediana": 20,
+      "reducere_max": 70,
+      "esantion": 3
+    },
+    {
       "slug": "fashion",
       "nume": "Fashion",
-      "magazine": 45,
+      "magazine": 46,
       "cu_promotie": 6,
       "reducere_mediana": 15,
       "reducere_max": 40,
       "esantion": 3
-    },
-    {
-      "slug": "marketplace",
-      "nume": "Marketplace",
-      "magazine": 41,
-      "cu_promotie": 5,
-      "reducere_mediana": null,
-      "reducere_max": null,
-      "esantion": 2
     },
     {
       "slug": "electronice",
@@ -157,8 +157,8 @@
   "criteriu": "domeniu .ro",
   "international": {
     "total": 495,
-    "cu_promotie": 55,
-    "cu_cod": 37
+    "cu_promotie": 57,
+    "cu_cod": 38
   },
   "retele": [
     "2Performant",

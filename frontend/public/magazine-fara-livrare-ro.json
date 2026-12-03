@@ -1100,6 +1100,16 @@
   ]
  },
  {
+  "magazin": "ticketclub.com",
+  "url": "https://www.ticketclub.com",
+  "categorie": "Diverse",
+  "categorie_slug": "online-mall",
+  "program": "Ticketclub",
+  "regiuni": [
+   "US"
+  ]
+ },
+ {
   "magazin": "tinylandus.com",
   "url": "http://tinylandus.com",
   "categorie": "Copii & Jucarii",

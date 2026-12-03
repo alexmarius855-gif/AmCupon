@@ -664,8 +664,8 @@
    "magazine": 106
   },
   "2026-12-03": {
-   "promotii": 187,
-   "magazine": 102
+   "promotii": 194,
+   "magazine": 107
   }
  },
  "magazine": {
@@ -1995,6 +1995,24 @@
    }
   ],
   "carturesti.ro": [
+   {
+    "k": "targulcarturestilor|",
+    "titlu": "Târgul Cărtureștilor",
+    "cod": false,
+    "prima": "2026-12-03",
+    "ultima": "2026-12-03",
+    "expira": "2026-12-25",
+    "activa": true
+   },
+   {
+    "k": "calendardeadvent|",
+    "titlu": "Calendar de Advent",
+    "cod": false,
+    "prima": "2026-12-03",
+    "ultima": "2026-12-03",
+    "expira": "2026-12-24",
+    "activa": true
+   },
    {
     "k": "unplandelecturacurezultatepemasura|",
     "titlu": "Un plan de lectură cu rezultate pe măsură",
@@ -4007,6 +4025,15 @@
   ],
   "eu.sihoo.com": [
    {
+    "k": "10off|10off",
+    "titlu": "It's a low-friction way to introduce new shoppers to Sihoo. • Code: 10OFF • Discount: €10 OFF first purchase, new customers only • Valid…",
+    "cod": true,
+    "prima": "2026-12-03",
+    "ultima": "2026-12-03",
+    "expira": "2026-12-27",
+    "activa": true
+   },
+   {
     "k": "cm2026|cm2026",
     "titlu": "Use code CM2026 at checkout for tiered savings on top of sale prices: - €20 OFF orders of €300+ - €50 OFF orders of €600+",
     "cod": true,
@@ -5825,6 +5852,15 @@
   ],
   "ietraditionala.com": [
    {
+    "k": "magiacraciunuluilaietraditionalacadouritraditionalepentruceidragi|",
+    "titlu": "Magia Crăciunului la ieTradițională – Cadouri tradiționale pentru cei dragi!",
+    "cod": false,
+    "prima": "2026-12-03",
+    "ultima": "2026-12-03",
+    "expira": "2026-12-22",
+    "activa": true
+   },
+   {
     "k": "ainceputcampaniade1decembrie|",
     "titlu": "A început campania de 1 Decembrie!",
     "cod": false,
@@ -6063,6 +6099,15 @@
    }
   ],
   "intimax.ro": [
+   {
+    "k": "inticember2026|",
+    "titlu": "INTICEMBER 2026",
+    "cod": false,
+    "prima": "2026-12-03",
+    "ultima": "2026-12-03",
+    "expira": "2026-12-30",
+    "activa": true
+   },
    {
     "k": "blackfridaymareabubuiala|",
     "titlu": "Black Friday - Marea Bubuială",
@@ -7026,6 +7071,15 @@
    }
   ],
   "libris.ro": [
+   {
+    "k": "doarazitransportgratuitindiferentdevaloareacomenzii|",
+    "titlu": "Doar azi: transport GRATUIT, indiferent de valoarea comenzii!",
+    "cod": false,
+    "prima": "2026-12-03",
+    "ultima": "2026-12-03",
+    "expira": "2026-12-04",
+    "activa": true
+   },
    {
     "k": "transportulgratuitpeste90leipromotiileluniipefinal|",
     "titlu": "Transportul? GRATUIT peste 90 lei. Promoțiile lunii? Pe final»",
@@ -11918,6 +11972,15 @@
    }
   ],
   "zelto.ro": [
+   {
+    "k": "cadouridecraciun|",
+    "titlu": "Cadouri de Craciun",
+    "cod": false,
+    "prima": "2026-12-03",
+    "ultima": "2026-12-03",
+    "expira": "2026-12-21",
+    "activa": true
+   },
    {
     "k": "blackfridaypezeltoro|",
     "titlu": "Black Friday pe zelto.ro",

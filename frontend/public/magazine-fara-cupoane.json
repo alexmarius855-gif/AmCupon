@@ -5,6 +5,11 @@
   "destinatie": "/categorii/home-garden"
  },
  {
+  "magazin": "andraandreescu.com",
+  "categorie_slug": "fashion",
+  "destinatie": "/categorii/fashion"
+ },
+ {
   "magazin": "aronia-charlottenburg.ro",
   "categorie_slug": "health-personal-care",
   "destinatie": "/categorii/health-personal-care"

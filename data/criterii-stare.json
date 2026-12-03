@@ -256,7 +256,7 @@
 "titlu": "Mașini de spălat de 8 kg",
 "nota": "Capacitatea se referă la greutatea rufelor uscate pe care le poți pune o dată în cuvă.",
 "in_text": "\\b8\\s*kg\\b",
-"actualizat": "2026-11-28",
+"actualizat": "2026-12-03",
 "feeduri": [
 {
 "id": 1539,
@@ -277,18 +277,6 @@
 ],
 "produse": [
 {
-"titlu": "Samus Masina de spalat Samus WSNDI-8146, 8 kg, 15 programe, 1400rpm, Clasa A, Alb",
-"pret": 1364.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/408460/full/samus-masina-de-spalat-rufe-samus-wsndi-8146-8-kg-15-programe-1400-rot-min-clas-energetic-a-alb-1305397.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fsamus%2F408460-masina-de-spalat-samus-wsndi-8146-8-kg-15-programe-1400rpm-clasa-a-alb%2F",
-"magazin": "dwyn.ro",
-"id": "lbmN9oDpkHnu",
-"brand": "Samus",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/samus/408460-masina-de-spalat-samus-wsndi-8146-8-kg-15-programe-1400rpm-clasa-a-alb/",
-"pret_vechi": null,
-"verificat": "2026-11-04"
-},
-{
 "titlu": "CANDY Masina de spalat rufe Candy GD 48SE6-S, 8 kg, 1400 rpm, Clasa A, Alb",
 "pret": 1412.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/483823/full/candy-masina-de-spalat-rufe-candy-gd-48se6-s-8-kg-1400-rpm-clasa-a-alb-1525153.jpg",
@@ -301,14 +289,25 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Masina de spalat rufe frontala slim ARCTIC APLM2WFSU28411AS, ExtraSteam, 8 kg, 1400rpm, Clasa A (Antracit)",
-"pret": 1612.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4318%2F4318830%2F8690842901997-6ac8bc88e345a.jpg&type=auto&width=500&sign=WZ1WhBPaLQsgHaQhyJq4zqLVndchDsalavfPd7dV-Xc",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Farctic-masina-de-spalat-rufe-frontala-slim-arctic-aplm2wfsu28411as-extrasteam-8-kg-1400rpm-clasa-a-antracit-4318830.html",
-"magazin": "evomag.ro",
-"id": "FqQv2EbSWk1S",
-"brand": "Arctic",
-"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/arctic-masina-de-spalat-rufe-frontala-slim-arctic-aplm2wfsu28411as-extrasteam-8-kg-1400rpm-clasa-a-antracit-4318830.html",
+"titlu": "CANDY Masina de spalat rufe slim Candy ProWash 100 EY 28SB8-S, 8 kg, 1200 rpm, Inverter, Fresh Vapor, clasa A",
+"pret": 1453.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/456868/full/candy-masina-de-spalat-rufe-slim-candy-prowash-100-ey-28sb8-s-8-kg-1200-rpm-inverter-fresh-vapor-clasa-a-1596460.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F456868-masina-de-spalat-rufe-slim-candy-prowash-100-ey-28sb8-s-8-kg-1200-rpm-inverter-fresh-vapor-clasa-a%2F",
+"magazin": "dwyn.ro",
+"id": "I_1f6Uaptciy",
+"brand": "CANDY",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/456868-masina-de-spalat-rufe-slim-candy-prowash-100-ey-28sb8-s-8-kg-1200-rpm-inverter-fresh-vapor-clasa-a/",
+"pret_vechi": null
+},
+{
+"titlu": "CANDY Masina de spalat rufe slim Candy ProWash 300 GD 38SB6-S, 8 kg, 1300 rpm, Inverter, abur, clasa A",
+"pret": 1494.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/455608/full/candy-masina-de-spalat-rufe-slim-candy-prowash-300-gd-38sb6-s-8-kg-1300-rpm-inverter-abur-clasa-a-1596442.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F455608-masina-de-spalat-rufe-slim-candy-prowash-300-gd-38sb6-s-8-kg-1300-rpm-inverter-abur-clasa-a%2F",
+"magazin": "dwyn.ro",
+"id": "fBUQFr2g8plH",
+"brand": "CANDY",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/455608-masina-de-spalat-rufe-slim-candy-prowash-300-gd-38sb6-s-8-kg-1300-rpm-inverter-abur-clasa-a/",
 "pret_vechi": null
 },
 {
@@ -335,6 +334,28 @@
 "verificat": "2026-11-04"
 },
 {
+"titlu": "CANDY Masina de spalat rufe slim Candy ProWash 550 BP 48SBL6-S, 8 kg, 1400 rpm, Wi-Fi, Inverter, abur, clasa A",
+"pret": 1828.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/455596/full/candy-masina-de-spalat-rufe-slim-candy-prowash-550-bp-48sbl6-s-8-kg-1400-rpm-wi-fi-inverter-abur-clasa-a-1596478.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F455596-masina-de-spalat-rufe-slim-candy-prowash-550-bp-48sbl6-s-8-kg-1400-rpm-wi-fi-inverter-abur-clasa-a%2F",
+"magazin": "dwyn.ro",
+"id": "k-bxifs4-BcC",
+"brand": "CANDY",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/455596-masina-de-spalat-rufe-slim-candy-prowash-550-bp-48sbl6-s-8-kg-1400-rpm-wi-fi-inverter-abur-clasa-a/",
+"pret_vechi": null
+},
+{
+"titlu": "HEINNER Masina de spalat rufe slim Heinner HWM-M814IVKA30, 8 kg, 1400 rpm, clasa A, Inverter, abur, alb",
+"pret": 1902.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/489715/full/heinner-masina-de-spalat-rufe-slim-heinner-hwm-m814ivka30-8-kg-1400-rpm-clasa-a-inverter-abur-alb-1596772.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fheinner%2F489715-masina-de-spalat-rufe-slim-heinner-hwm-m814ivka30-8-kg-1400-rpm-clasa-a-inverter-abur-alb%2F",
+"magazin": "dwyn.ro",
+"id": "xaAimNMwb4Bq",
+"brand": "HEINNER",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/heinner/489715-masina-de-spalat-rufe-slim-heinner-hwm-m814ivka30-8-kg-1400-rpm-clasa-a-inverter-abur-alb/",
+"pret_vechi": null
+},
+{
 "titlu": "Masina de spalat rufe frontala slim BEKO BM3WFUS48415WBEE, 8 kg, 1400rpm, 15 programe, Clasa A, SteamCure (Alb)",
 "pret": 1930.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4318%2F4318760%2Fmasina-de-spalat-rufe-beko-bm3wfus48415wbee-8-kg-1400-rpm-clasa-a-15%7E8821905.jpg&type=auto&width=500&sign=5XQb9R5XBAwO2ncsEbMKk1ljFv9S0-dl9qxA9HGtggo",
@@ -359,6 +380,17 @@
 "verificat": "2026-11-04"
 },
 {
+"titlu": "HAIER Masina de spalat rufe Haier HW80-BP14929A-S I-Pro Series 1, 8 kg, 1400 rpm, clasa A, Inverter, abur, alb",
+"pret": 2038.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/412606/full/haier-masina-de-spalat-rufe-haier-hw80-bp14929a-s-i-pro-series-1-8-kg-1400-rpm-clasa-a-inverter-abur-alb-1596667.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fhaier%2F412606-masina-de-spalat-rufe-haier-hw80-bp14929a-s-i-pro-series-1-8-kg-1400-rpm-clasa-a-inverter-abur-alb%2F",
+"magazin": "dwyn.ro",
+"id": "xIPeXlvATXif",
+"brand": "HAIER",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/haier/412606-masina-de-spalat-rufe-haier-hw80-bp14929a-s-i-pro-series-1-8-kg-1400-rpm-clasa-a-inverter-abur-alb/",
+"pret_vechi": null
+},
+{
 "titlu": "Masina de spalat rufe Samsung WW80T504DAXAS7, 8 kg, 1400 RPM, Clasa A, Eco Bubble, AI Control (Negru)",
 "pret": 2099.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4117%2F4117420%2Fmasina-de-spalat-rufe-samsung-6500197669122.JPG&type=auto&width=500&sign=zBlix9ybF8BORopQ2sAkXh7vc3UQtaD5zg5GY2iKZRw",
@@ -378,54 +410,18 @@
 "id": "DY8xx16ooKj5",
 "brand": "BOSCH",
 "url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/bosch-masina-de-spalat-rufe-frontala-bosch-wge03200by-8-kg-1200rpm-clasa-a-alb-4200997.html",
-"pret_vechi": null,
+"pret_vechi": 2299.99,
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Masina de spalat rufe slim LG F2WR508SWW, 8 kg, 1200 rpm, Clasa A, Tehnologie AI DD, Aburi (Alb)",
-"pret": 2257.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4168%2F4168821%2Fmasina-de-spalat-rufe-slim-lg-668bafa577607.jpg&type=auto&width=500&sign=lSCa5OkWPNKJJCy9pnMIDgROy-Evz0r1KpGSzX8-IjQ",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Flg-masina-de-spalat-rufe-slim-lg-f2wr508sww-8-kg-1200-rpm-clasa-a-tehnologie-ai-dd-aburi-alb-4168821.html",
-"magazin": "evomag.ro",
-"id": "k3nRoMStiyYI",
-"brand": "LG",
-"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/lg-masina-de-spalat-rufe-slim-lg-f2wr508sww-8-kg-1200-rpm-clasa-a-tehnologie-ai-dd-aburi-alb-4168821.html",
-"pret_vechi": null,
-"verificat": "2026-11-04"
-},
-{
-"titlu": "Midea Masina de spalat rufe Midea MF200W80WB/W-HR, 8 kg, 1400 rpm, Clasa A, Slim, Wi-Fi, Alb",
-"pret": 2336.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/380006/full/midea-midea-mf200w80wb-w-hr-washing-machine-a-front-loading-depth-47-5-cm-8-kg-white-1116617.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fmidea%2F380006-masina-de-spalat-rufe-midea-mf200w80wb-w-hr-8-kg-1400-rpm-clasa-a-slim-wi-fi-alb%2F",
+"titlu": "HAIER Masina de spalat rufe slim Haier HW80-BP14357TU-S X5, 8 kg, 1400 rpm, clasa A, Wi-Fi, Inverter, alb",
+"pret": 2246.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/456880/full/haier-masina-de-spalat-rufe-slim-haier-hw80-bp14357tu-s-x5-8-kg-1400-rpm-clasa-a-wi-fi-inverter-alb-1596724.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fhaier%2F456880-masina-de-spalat-rufe-slim-haier-hw80-bp14357tu-s-x5-8-kg-1400-rpm-clasa-a-wi-fi-inverter-alb%2F",
 "magazin": "dwyn.ro",
-"id": "bp36YPsLqDVb",
-"brand": "Midea",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/midea/380006-masina-de-spalat-rufe-midea-mf200w80wb-w-hr-8-kg-1400-rpm-clasa-a-slim-wi-fi-alb/",
-"pret_vechi": null,
-"verificat": "2026-11-04"
-},
-{
-"titlu": "HAIER Masina de spalat rufe cu incarcare frontala Haier HW80-B14979TU1-S, 8kg, 1400rpm, Clasa A,14 programe, Wi-Fi hOn,",
-"pret": 2375.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/446686/full/haier-masina-de-spalat-rufe-cu-incarcare-frontala-haier-hw80-b14979tu1-s-8-kg-1400-rpm-clasa-a-14-programe-wi-fi-hon-alb-1434127.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fhaier%2F446686-masina-de-spalat-rufe-cu-incarcare-frontala-haier-hw80-b14979tu1-s-8kg-1400rpm-clasa-a-14-programe-wi-fi-hon-alb%2F",
-"magazin": "dwyn.ro",
-"id": "BFHTm-XCuQ62",
+"id": "BEVWKgvyu6r_",
 "brand": "HAIER",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/haier/446686-masina-de-spalat-rufe-cu-incarcare-frontala-haier-hw80-b14979tu1-s-8kg-1400rpm-clasa-a-14-programe-wi-fi-hon-alb/",
-"pret_vechi": null,
-"verificat": "2026-11-04"
-},
-{
-"titlu": "LG Masina de Spalat Rufe Frontala Slim LG F2WR508SBW, Steam, 8 kg, 1200rpm, Clasa A, Alb",
-"pret": 2414.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/395551/full/lg-masina-de-spalat-rufe-frontala-slim-lg-f2wr508sbw-steam-8-kg-1200rpm-clasa-a-alb-1213075.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Flg%2F395551-masina-de-spalat-rufe-frontala-slim-lg-f2wr508sbw-steam-8-kg-1200rpm-clasa-a-alb%2F",
-"magazin": "dwyn.ro",
-"id": "-ytSZsFLRd5n",
-"brand": "LG",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/lg/395551-masina-de-spalat-rufe-frontala-slim-lg-f2wr508sbw-steam-8-kg-1200rpm-clasa-a-alb/",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/haier/456880-masina-de-spalat-rufe-slim-haier-hw80-bp14357tu-s-x5-8-kg-1400-rpm-clasa-a-wi-fi-inverter-alb/",
 "pret_vechi": null
 },
 {
@@ -434,21 +430,32 @@
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4295%2F4295836%2F69fc454304228.png&type=auto&width=500&sign=ZK5p7YGxbKq36FpTja0SgLZabt82_Hqc2zXxn_hmRws",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fbosch-masina-de-spalat-rufe-bosch-wan2426nby-8-kg-1200-rpm-ecosilence-drive-iron-assist-hygiene-plus-control-electronic-touch-program-dark-colors-speed-perfect-clasa-a-60-cm-alb-gri-4295836.html",
 "magazin": "evomag.ro",
-"id": "X2sSoD8Nnry8",
+"id": "i8HAawYuKRno",
 "brand": "BOSCH",
 "url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/bosch-masina-de-spalat-rufe-bosch-wan2426nby-8-kg-1200-rpm-ecosilence-drive-iron-assist-hygiene-plus-control-electronic-touch-program-dark-colors-speed-perfect-clasa-a-60-cm-alb-gri-4295836.html",
 "pret_vechi": null,
 "verificat": "2026-11-16"
 },
 {
-"titlu": "BOSCH Masina de spalat rufe Bosch WAN28164BY, 8 kg, 1400 RPM, Iron Assist, EcoSilence Drive, 60 cm, Clasa A, Alb",
-"pret": 2765.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202305231058/225477/full/bosch-ma-in-de-sp-lat-rufe-bosch-seria-4-wan28164by-8kg-1400rpm-nc-rcare-frontal-438997.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fbosch%2F225477-masina-de-spalat-rufe-bosch-wan28164by-8-kg-1400-rpm-iron-assist-ecosilence-drive-60-cm-clasa-a-alb%2F",
-"magazin": "dwyn.ro",
-"id": "34Ai7wBoHbkS",
-"brand": "BOSCH",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/bosch/225477-masina-de-spalat-rufe-bosch-wan28164by-8-kg-1400-rpm-iron-assist-ecosilence-drive-60-cm-clasa-a-alb/",
+"titlu": "Masina de spalat rufe frontala Electrolux SteamCare 700 EW7F3484UE, 8 kg, 1400 rpm, Clasa A (Alb)",
+"pret": 4099.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4208%2F4208511%2Few7f3484ue-67cafcbdd11e7.png&type=auto&width=500&sign=8h5seME_AsZXCRNxYnp6LuAbjW8m_aOglmdZYYunuew",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Felectrolux-masina-de-spalat-rufe-frontala-electrolux-steamcare-700-ew7f3484ue-8-kg-1400-rpm-clasa-a-alb-4208511.html",
+"magazin": "evomag.ro",
+"id": "i2aXlzA18Vvk",
+"brand": "Electrolux",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/electrolux-masina-de-spalat-rufe-frontala-electrolux-steamcare-700-ew7f3484ue-8-kg-1400-rpm-clasa-a-alb-4208511.html",
+"pret_vechi": null
+},
+{
+"titlu": "Masina de spalat rufe incorporabila ELECTROLUX PerfectCare 800 EW8F348SIC, 8 kg, 1400 rpm, Clasa A, Wi-Fi, Aqua Control,",
+"pret": 4499.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4321%2F4321437%2Few8f348sic-6ae86e54f38cb.jpg&type=auto&width=500&sign=XFUvNvP3ghFuGohVG3bBfjORabx1THhzaTxwtTuMNEI",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Felectrolux-masina-de-spalat-rufe-incorporabila-electrolux-perfectcare-800-ew8f348sic-8-kg-1400-rpm-clasa-a-wi-fi-aqua-control-sensicare-alb-4321437.html",
+"magazin": "evomag.ro",
+"id": "tu_JBIuxXg2Y",
+"brand": "Electrolux",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/electrolux-masina-de-spalat-rufe-incorporabila-electrolux-perfectcare-800-ew8f348sic-8-kg-1400-rpm-clasa-a-wi-fi-aqua-control-sensicare-alb-4321437.html",
 "pret_vechi": null
 }
 ],
@@ -464,7 +471,7 @@
 "titlu": "Mașini de spălat de 9 kg",
 "nota": "Capacitatea se referă la greutatea rufelor uscate pe care le poți pune o dată în cuvă.",
 "in_text": "\\b9\\s*kg\\b",
-"actualizat": "2026-11-28",
+"actualizat": "2026-12-03",
 "feeduri": [
 {
 "id": 1539,
@@ -484,6 +491,17 @@
 }
 ],
 "produse": [
+{
+"titlu": "CANDY Masina de spalat rufe Candy ProWash 100 EY 29B8-S, 9 kg, 1200 rpm, Inverter, Fresh Vapor, clasa A",
+"pret": 1481.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/455605/full/candy-masina-de-spalat-rufe-candy-prowash-100-ey-29b8-s-9-kg-1200-rpm-inverter-fresh-vapor-clasa-a-1596433.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F455605-masina-de-spalat-rufe-candy-prowash-100-ey-29b8-s-9-kg-1200-rpm-inverter-fresh-vapor-clasa-a%2F",
+"magazin": "dwyn.ro",
+"id": "asH62W1YI-DR",
+"brand": "CANDY",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/455605-masina-de-spalat-rufe-candy-prowash-100-ey-29b8-s-9-kg-1200-rpm-inverter-fresh-vapor-clasa-a/",
+"pret_vechi": null
+},
 {
 "titlu": "Masina de spalat rufe Tesla WF91460T, 9 kg, Clasa A, 1400 RPM, Inverter, 16 programe, Delay Start (Alb)",
 "pret": 1499.99,
@@ -519,17 +537,6 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "CANDY Masina de spalat rufe Candy ProWash BR 49B8-S, 9kg, 1400rpm, 16 programe, 60 cm, Alb",
-"pret": 1706.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/380051/full/candy-candy-br-49b8-s-washing-machine-a-front-loading-depth-60-cm-9-kg-white-1117010.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F380051-masina-de-spalat-rufe-candy-prowash-br-49b8-s-9kg-1400rpm-16-programe-60-cm-alb%2F",
-"magazin": "dwyn.ro",
-"id": "xfQsnJYdUf-U",
-"brand": "CANDY",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/380051-masina-de-spalat-rufe-candy-prowash-br-49b8-s-9kg-1400rpm-16-programe-60-cm-alb/",
-"pret_vechi": null
-},
-{
 "titlu": "Masina de spalat rufe LG F4X1009NWK, 9 kg, 1400 rpm, Clasa A, Wi-Fi, Abur, Thinq, Smart Diagnosis (Alb)",
 "pret": 1799.0,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4308%2F4308472%2Fmasina-de-spalat-rufe-lg-f4x10-6a6c9423db4f4.jpg&type=auto&width=500&sign=wEqmfsveG3kkiJZdyRzwdeN6Rygqqn4s6HQrSgZCtVA",
@@ -542,14 +549,25 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Masina de spalat rufe Candy ProWash 300 GD 49B8-S, 9 kg, Clasa A, 1351 rpm, tehnologie AI Silent Motion (Alb)",
-"pret": 1799.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4290%2F4290374%2F69c7c2d828bc4.jpg&type=auto&width=500&sign=hXV5QDPEl5VJ1gPoUnwaDiEHjkVW0L42k3OLX4qBY3I",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fcandy-masina-de-spalat-rufe-candy-prowash-300-gd-49b8-s-9-kg-clasa-a-1351-rpm-tehnologie-ai-silent-motion-alb-4290374.html",
-"magazin": "evomag.ro",
-"id": "y-6yQXfCYQKR",
-"brand": "Candy",
-"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/candy-masina-de-spalat-rufe-candy-prowash-300-gd-49b8-s-9-kg-clasa-a-1351-rpm-tehnologie-ai-silent-motion-alb-4290374.html",
+"titlu": "CANDY Masina de spalat rufe Candy ProWash 300 GD 49B8G-S, 9 kg, 1351 rpm, Inverter, abur, clasa A, Dark Jade Silver",
+"pret": 1828.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/455611/full/candy-masina-de-spalat-rufe-candy-prowash-300-gd-49b8g-s-9-kg-1351-rpm-inverter-abur-clasa-a-dark-jade-silver-1596451.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F455611-masina-de-spalat-rufe-candy-prowash-300-gd-49b8g-s-9-kg-1351-rpm-inverter-abur-clasa-a-dark-jade-silver%2F",
+"magazin": "dwyn.ro",
+"id": "VxnFkD-tJ8kz",
+"brand": "CANDY",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/455611-masina-de-spalat-rufe-candy-prowash-300-gd-49b8g-s-9-kg-1351-rpm-inverter-abur-clasa-a-dark-jade-silver/",
+"pret_vechi": null
+},
+{
+"titlu": "CANDY Masina de spalat rufe slim Candy ProWash 550 BP 49SBL8-S, 9 kg, 1400 rpm, Wi-Fi, Inverter, abur, clasa A",
+"pret": 1981.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/455599/full/candy-masina-de-spalat-rufe-slim-candy-prowash-550-bp-49sbl8-s-9-kg-1400-rpm-wi-fi-inverter-abur-clasa-a-1596487.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F455599-masina-de-spalat-rufe-slim-candy-prowash-550-bp-49sbl8-s-9-kg-1400-rpm-wi-fi-inverter-abur-clasa-a%2F",
+"magazin": "dwyn.ro",
+"id": "0bVyWFbuVEH6",
+"brand": "CANDY",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/455599-masina-de-spalat-rufe-slim-candy-prowash-550-bp-49sbl8-s-9-kg-1400-rpm-wi-fi-inverter-abur-clasa-a/",
 "pret_vechi": null
 },
 {
@@ -565,25 +583,36 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Masina de spalat rufe frontala CANDY ProWash 700 BS 49SB8-S, Steam, 9 kg, 1400rpm, Clasa A, Wi-Fi (Alb)",
-"pret": 2182.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4241%2F4241534%2Fbs-49sb8-s-6895da2990e7e.jpg&type=auto&width=500&sign=WEk9a-CNNye-3Comm_QZuU2V9q7XdJUUOH_EegweBx4",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fcandy-masina-de-spalat-rufe-frontala-candy-prowash-700-bs-49sb8-s-steam-9-kg-1400rpm-clasa-a-wi-fi-alb-4241534.html",
-"magazin": "evomag.ro",
-"id": "MFSenQoW7y8F",
-"brand": "Candy",
-"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/candy-masina-de-spalat-rufe-frontala-candy-prowash-700-bs-49sb8-s-steam-9-kg-1400rpm-clasa-a-wi-fi-alb-4241534.html",
-"pret_vechi": 2453.99
+"titlu": "HAIER Masina de spalat rufe Haier HW90-BP14357GTUS X5, 9 kg, 1400 rpm, clasa A, Wi-Fi, Inverter, antracit",
+"pret": 2274.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/456883/full/haier-masina-de-spalat-rufe-haier-hw90-bp14357gtus-x5-9-kg-1400-rpm-clasa-a-wi-fi-inverter-antracit-1596736.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fhaier%2F456883-masina-de-spalat-rufe-haier-hw90-bp14357gtus-x5-9-kg-1400-rpm-clasa-a-wi-fi-inverter-antracit%2F",
+"magazin": "dwyn.ro",
+"id": "GSxVhdU8az66",
+"brand": "HAIER",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/haier/456883-masina-de-spalat-rufe-haier-hw90-bp14357gtus-x5-9-kg-1400-rpm-clasa-a-wi-fi-inverter-antracit/",
+"pret_vechi": null
 },
 {
-"titlu": "Masina de spalat rufe frontala CANDY ProWash 700 BS 49B9-S, Steam, 9 kg, 1400rpm, Clasa A, Wi-Fi (Alb)",
-"pret": 2199.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4241%2F4241533%2Fbs-49b9-s-6895d9296cc1d.jpg&type=auto&width=500&sign=L7fPLkWjxwzyZORaL84v91CKUtUG7W1pdVkVgCCMLkQ",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fcandy-masina-de-spalat-rufe-frontala-candy-prowash-700-bs-49b9-s-steam-9-kg-1400rpm-clasa-a-wi-fi-alb-4241533.html",
-"magazin": "evomag.ro",
-"id": "v8ycPLGBuacz",
-"brand": "Candy",
-"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/candy-masina-de-spalat-rufe-frontala-candy-prowash-700-bs-49b9-s-steam-9-kg-1400rpm-clasa-a-wi-fi-alb-4241533.html",
+"titlu": "INDESIT Masina de spalat rufe Indesit BWE 91496X WSV EE, 9 kg, 1400 rpm, clasa A, Push&Go Steam, alb",
+"pret": 2458.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/400039/full/indesit-indesit-bwe-91496x-wsv-ee-washing-machine-energy-efficiency-class-a-front-loading-washing-capacity-9-kg-white-1241131.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Findesit%2F400039-masina-de-spalat-rufe-indesit-bwe-91496x-wsv-ee-9-kg-1400-rpm-clasa-a-push-go-steam-alb%2F",
+"magazin": "dwyn.ro",
+"id": "Y9JlR518X63s",
+"brand": "INDESIT",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/indesit/400039-masina-de-spalat-rufe-indesit-bwe-91496x-wsv-ee-9-kg-1400-rpm-clasa-a-push-go-steam-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "CANDY Masina de spalat rufe incorporabila Candy BC449M4D8J-S, 9 kg, 1400 rpm, clasa A, Wi-Fi, alb",
+"pret": 2751.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/439567/full/candy-masina-de-spalat-rufe-incorporabila-candy-bc449m4d8j-s-9-kg-1400-rpm-clasa-a-wi-fi-alb-1596505.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F439567-masina-de-spalat-rufe-incorporabila-candy-bc449m4d8j-s-9-kg-1400-rpm-clasa-a-wi-fi-alb%2F",
+"magazin": "dwyn.ro",
+"id": "gEhSSbniXsC8",
+"brand": "CANDY",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/439567-masina-de-spalat-rufe-incorporabila-candy-bc449m4d8j-s-9-kg-1400-rpm-clasa-a-wi-fi-alb/",
 "pret_vechi": null
 },
 {
@@ -598,62 +627,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Beko Masina de spalat rufe Beko BM5WFSU69415W, Clasa A, 9 kg, 1400 RPM, 15 programe, Instant Opening, HomeWhiz, Alb",
-"pret": 2891.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/371075/full/beko-masina-de-spalat-rufe-beko-bm5wfsu69415w-clasa-a-9-kg-1400-rpm-15-programe-instant-opening-homewhiz-alb-1057553.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fbeko%2F371075-masina-de-spalat-rufe-beko-bm5wfsu69415w-clasa-a-9-kg-1400-rpm-15-programe-instant-opening-homewhiz-alb%2F",
-"magazin": "dwyn.ro",
-"id": "u1yvrDm3lrY8",
-"brand": "Beko",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/beko/371075-masina-de-spalat-rufe-beko-bm5wfsu69415w-clasa-a-9-kg-1400-rpm-15-programe-instant-opening-homewhiz-alb/",
-"pret_vechi": null
-},
-{
-"titlu": "Whirlpool Masina de Spalat Rufe Frontala Whirlpool FFD 9489 BCV EE, Steam, 6th Sense, 9 kg, 1351rpm, Clasa A, 63 cm lati",
-"pret": 2928.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/380015/full/whirlpool-whirlpool-ffd-9489-bcv-ee-washing-machine-a-front-loading-washing-capacity-9-kg-1351-rpm-depth-63-cm-white-1116674.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fwhirlpool%2F380015-masina-de-spalat-rufe-frontala-whirlpool-ffd-9489-bcv-ee-steam-6th-sense-9-kg-1351rpm-clasa-a-63-cm-latime-alb%2F",
-"magazin": "dwyn.ro",
-"id": "vvz66D_1TiIZ",
-"brand": "Whirlpool",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/whirlpool/380015-masina-de-spalat-rufe-frontala-whirlpool-ffd-9489-bcv-ee-steam-6th-sense-9-kg-1351rpm-clasa-a-63-cm-latime-alb/",
-"pret_vechi": null,
-"verificat": "2026-11-04"
-},
-{
-"titlu": "Electrolux Masina de spalat rufe Electrolux EW6F8492E, 9 kg, 1400 rpm, clasa A, Inverter, SensiCare, PerfectCare600, Ful",
-"pret": 3099.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/411865/full/electrolux-masina-de-spalat-rufe-electrolux-ew6f8492e-9-kg-1400-rpm-clasa-a-inverter-sensicare-perfectcare600-full-wash45-antialergic-timemanager-alb-1336966.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Felectrolux%2F411865-masina-de-spalat-rufe-electrolux-ew6f8492e-9-kg-1400-rpm-clasa-a-inverter-sensicare-perfectcare600-full-wash45-antialergic-timemanager-alb%2F",
-"magazin": "dwyn.ro",
-"id": "iq-3I4J33g5C",
-"brand": "Electrolux",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/electrolux/411865-masina-de-spalat-rufe-electrolux-ew6f8492e-9-kg-1400-rpm-clasa-a-inverter-sensicare-perfectcare600-full-wash45-antialergic-timemanager-alb/",
-"pret_vechi": null
-},
-{
-"titlu": "LG Masina de spalat rufe LG F4X1009NMB, clasa A, Incarcare frontala, Capacitate de spalare 9 kg, Adancime 55 cm, 1400 RP",
-"pret": 3107.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/380102/full/lg-lg-f4x1009nmb-washing-machine-a-front-loading-washing-capacity-9-kg-depth-55-cm-1400-rpm-black-1117481.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Flg%2F380102-masina-de-spalat-rufe-lg-f4x1009nmb-clasa-a-incarcare-frontala-capacitate-de-spalare-9-kg-adancime-55-cm-1400-rpm-negru%2F",
-"magazin": "dwyn.ro",
-"id": "YoXpr4duItEL",
-"brand": "LG",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/lg/380102-masina-de-spalat-rufe-lg-f4x1009nmb-clasa-a-incarcare-frontala-capacitate-de-spalare-9-kg-adancime-55-cm-1400-rpm-negru/",
-"pret_vechi": null
-},
-{
-"titlu": "BOSCH Masina de spalat rufe Bosch WAN2826NBY, 9 Kg, 1400 RPM, EcoSilence Drive, Iron Assist, Hygiene Plus, Control elect",
-"pret": 3134.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/398686/full/bosch-masina-de-spalat-rufe-bosch-wan2826nby-9-kg-1400-rpm-ecosilence-drive-iron-assist-hygiene-plus-control-electronic-touch-program-dark-colors-speed-perfect-clasa-a-60-cm-alb-gri-1234504.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fbosch%2F398686-masina-de-spalat-rufe-bosch-wan2826nby-9-kg-1400-rpm-ecosilence-drive-iron-assist-hygiene-plus-control-electronic-touch-program-dark-colors-speed-perfect-clasa-a-60-cm-alb-gri%2F",
-"magazin": "dwyn.ro",
-"id": "Pmx5-6C9YVKt",
-"brand": "BOSCH",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/bosch/398686-masina-de-spalat-rufe-bosch-wan2826nby-9-kg-1400-rpm-ecosilence-drive-iron-assist-hygiene-plus-control-electronic-touch-program-dark-colors-speed-perfect-clasa-a-60-cm-alb-gri/",
-"pret_vechi": null
-},
-{
 "titlu": "Masina de spalat rufe frontala SAMSUNG WW90DB7U94GEU4, AI Wash, AI EcoBubble, 9 kg, 1400rpm, Clasa A (Alb)",
 "pret": 3399.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4308%2F4308480%2Fmasina-de-spalat-rufe-frontala-6a6c9a8b7a085.jpg&type=auto&width=500&sign=u06dU611qpxsRKsTBPooWAKD1OmMDGmlrEN39S8OJZ4",
@@ -663,6 +636,28 @@
 "brand": "Samsung",
 "url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/samsung-masina-de-spalat-rufe-frontala-samsung-ww90db7u94geu4-ai-wash-ai-ecobubble-9-kg-1400rpm-clasa-a-alb-4308480.html",
 "pret_vechi": null
+},
+{
+"titlu": "Masina de Spalat Rufe Frontala Electrolux SteamCare 700 EW7F4494QE, 9 kg, 1400rpm, Clasa A, Wi-Fi (Alb)",
+"pret": 4235.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4258%2F4258914%2Few7f4494qe-690bbf37c1331.jpg&type=auto&width=500&sign=kpnhhO1Gch1x0VTZnjj4IiE0rzsYM0lztgEQoPyReyI",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Felectrolux-masina-de-spalat-rufe-frontala-electrolux-steamcare-700-ew7f4494qe-9-kg-1400rpm-clasa-a-wi-fi-alb-4258914.html",
+"magazin": "evomag.ro",
+"id": "gMondWDtEKHm",
+"brand": "Electrolux",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/electrolux-masina-de-spalat-rufe-frontala-electrolux-steamcare-700-ew7f4494qe-9-kg-1400rpm-clasa-a-wi-fi-alb-4258914.html",
+"pret_vechi": null
+},
+{
+"titlu": "Masina de spalat rufe frontala MIELE WWG 660 WCS, 9 kg, 1400rpm, Clasa A (Alb)",
+"pret": 8499.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4306%2F4306331%2Fwwg660-wcs-6a5a0e62e03ad.jpg&type=auto&width=500&sign=OZSdD3iPoqZBkXAsbxaddxuMQ-ICbcfXxwRuVja3u4Q",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fmiele-masina-de-spalat-rufe-frontala-miele-wwg-660-wcs-9-kg-1400rpm-clasa-a-alb-4306331.html",
+"magazin": "evomag.ro",
+"id": "2fHUgkzC9z0u",
+"brand": "MIELE",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/miele-masina-de-spalat-rufe-frontala-miele-wwg-660-wcs-9-kg-1400rpm-clasa-a-alb-4306331.html",
+"pret_vechi": 10099.99
 }
 ],
 "magazine": [
@@ -25023,7 +25018,7 @@
 "titlu": "Convectoare electrice",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-27",
+"actualizat": "2026-12-03",
 "feeduri": [
 {
 "id": 9262,
@@ -25052,7 +25047,7 @@
 "titlu": "Panouri radiante",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-27",
+"actualizat": "2026-12-03",
 "feeduri": [
 {
 "id": 6225,
@@ -25157,6 +25152,17 @@
 "verificat": "2026-11-05"
 },
 {
+"titlu": "Panou radiant MAGNUM Glassheat Bathroompanel 400W 48x84x14cm alb, termostat inclus",
+"pret": 1181.97,
+"imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/36318.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-magnum-glassheat-bathroompanel-400w-48x84x14cm-alb-termostat-inclus%3Fshare%3D55742",
+"magazin": "materialeelectrice.ro",
+"id": "9aa405ede",
+"brand": "Magnum",
+"url_magazin": "https://www.materialeelectrice.ro/panou-radiant-magnum-glassheat-bathroompanel-400w-48x84x14cm-alb-termostat-inclus?share=55742",
+"pret_vechi": null
+},
+{
 "titlu": "Panou radiant Sunpower 550W, IP44, TÜV, max 105°C",
 "pret": 1190.65,
 "imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/1427356.png",
@@ -25201,18 +25207,6 @@
 "id": "c8d930dbc",
 "brand": "Schrack",
 "url_magazin": "https://www.materialeelectrice.ro/panou-radiant-sunpower-750w-ip44-tuev-max-1050c-270859?share=55742",
-"pret_vechi": null,
-"verificat": "2026-11-05"
-},
-{
-"titlu": "Panou radiant MAGNUM Infrarosu 1500W",
-"pret": 1520.21,
-"imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/36321.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-magnum-infrarosu-1500w%3Fshare%3D55742",
-"magazin": "materialeelectrice.ro",
-"id": "2a6d525dd",
-"brand": "Magnum",
-"url_magazin": "https://www.materialeelectrice.ro/panou-radiant-magnum-infrarosu-1500w?share=55742",
 "pret_vechi": null,
 "verificat": "2026-11-05"
 }
@@ -25730,7 +25724,7 @@
 "titlu": "Cercei din argint",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-27",
+"actualizat": "2026-12-03",
 "feeduri": [
 {
 "id": 5672,
@@ -25755,18 +25749,6 @@
 "verificat": "2026-11-05"
 },
 {
-"titlu": "Cercei Perlati – Picaturi Mov de Visare - Argint 925",
-"pret": 109.0,
-"imagine": "https://cdn7.avanticart.ro/chicbijoux.ro/pictures/products/1500/cercei-perlati-picaturi-mov-de-visare-tija-argint-925-103820.jpeg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcercei-perlati-picaturi-mov-de-visare-tija-argint-925.html",
-"magazin": "chicbijoux.ro",
-"id": "rRWt2j8bExpJ",
-"brand": "Chic Bijoux",
-"url_magazin": "https://chicbijoux.ro/cercei-perlati-picaturi-mov-de-visare-tija-argint-925.html",
-"pret_vechi": null,
-"verificat": "2026-11-05"
-},
-{
 "titlu": "Cercei Perlati – Picaturi Roz de Gingasie - Argint 925",
 "pret": 109.0,
 "imagine": "https://cdn7.avanticart.ro/chicbijoux.ro/pictures/products/1500/cercei-perlati-picaturi-roz-de-gingasie-tija-argint-925-103811.jpeg",
@@ -25779,6 +25761,18 @@
 "verificat": "2026-11-05"
 },
 {
+"titlu": "Cercei Perlati – Picaturi Mov de Visare - Argint 925",
+"pret": 109.0,
+"imagine": "https://cdn7.avanticart.ro/chicbijoux.ro/pictures/products/1500/cercei-perlati-picaturi-mov-de-visare-tija-argint-925-103820.jpeg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcercei-perlati-picaturi-mov-de-visare-tija-argint-925.html",
+"magazin": "chicbijoux.ro",
+"id": "rRWt2j8bExpJ",
+"brand": "Chic Bijoux",
+"url_magazin": "https://chicbijoux.ro/cercei-perlati-picaturi-mov-de-visare-tija-argint-925.html",
+"pret_vechi": null,
+"verificat": "2026-11-05"
+},
+{
 "titlu": "Cercei inima - model cu decupaje fine - Argint 925 - inchidere surub",
 "pret": 126.0,
 "imagine": "https://cdn13.avanticart.ro/chicbijoux.ro/pictures/products/1500/cercei-inima-model-cu-decupaje-fine-argint-925-inchidere-surub-127125.jpeg",
@@ -25787,19 +25781,8 @@
 "id": "XsJwUcluarVh",
 "brand": "Chic Bijoux",
 "url_magazin": "https://chicbijoux.ro/cercei-inima-model-cu-decupaje-fine-argint-925-inchidere-surub.html",
-"pret_vechi": 149.0,
+"pret_vechi": null,
 "verificat": "2026-11-05"
-},
-{
-"titlu": "Cercei fundite - model cu decupaje delicate - Argint 925 - inchidere surub",
-"pret": 126.0,
-"imagine": "https://cdn13.avanticart.ro/chicbijoux.ro/pictures/products/1500/cercei-fundite-model-cu-decupaje-delicate-argint-925-inchidere-surub-127080.jpeg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcercei-fundite-model-cu-decupaje-delicate-argint-925-inchidere-surub.html",
-"magazin": "chicbijoux.ro",
-"id": "JAsYxpORlgBi",
-"brand": "Chic Bijoux",
-"url_magazin": "https://chicbijoux.ro/cercei-fundite-model-cu-decupaje-delicate-argint-925-inchidere-surub.html",
-"pret_vechi": 149.0
 },
 {
 "titlu": "Cercei copacul vietii si radacini - model cu decupaje elegante - Argint 925 - inchidere surub",
@@ -25810,18 +25793,18 @@
 "id": "ymd7VAO-bcaC",
 "brand": "Chic Bijoux",
 "url_magazin": "https://chicbijoux.ro/cercei-copacul-vietii-si-radacini-model-cu-decupaje-elegante-argint-925-inchidere-surub.html",
-"pret_vechi": 149.0,
+"pret_vechi": null,
 "verificat": "2026-11-05"
 },
 {
-"titlu": "Cercei contur inima si trifoi in interior - Argint 925 - inchidere surub",
+"titlu": "Cercei fundite - model cu decupaje delicate - Argint 925 - inchidere surub",
 "pret": 149.0,
-"imagine": "https://cdn13.avanticart.ro/chicbijoux.ro/pictures/products/1500/cercei-contur-inima-si-trifoi-in-interior-argint-925-inchidere-surub-127155.jpeg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcercei-contur-inima-si-trifoi-in-interior-argint-925-inchidere-surub.html",
+"imagine": "https://cdn13.avanticart.ro/chicbijoux.ro/pictures/products/1500/cercei-fundite-model-cu-decupaje-delicate-argint-925-inchidere-surub-127080.jpeg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcercei-fundite-model-cu-decupaje-delicate-argint-925-inchidere-surub.html",
 "magazin": "chicbijoux.ro",
-"id": "dxGVvEpyNupg",
+"id": "JAsYxpORlgBi",
 "brand": "Chic Bijoux",
-"url_magazin": "https://chicbijoux.ro/cercei-contur-inima-si-trifoi-in-interior-argint-925-inchidere-surub.html",
+"url_magazin": "https://chicbijoux.ro/cercei-fundite-model-cu-decupaje-delicate-argint-925-inchidere-surub.html",
 "pret_vechi": null
 },
 {
@@ -25833,6 +25816,17 @@
 "id": "_kZ63GJ0YiLI",
 "brand": "Chic Bijoux",
 "url_magazin": "https://chicbijoux.ro/cercei-stea-model-cu-decupaje-delicate-argint-925-inchidere-surub.html",
+"pret_vechi": null
+},
+{
+"titlu": "Cercei contur inima si trifoi in interior - Argint 925 - inchidere surub",
+"pret": 149.0,
+"imagine": "https://cdn13.avanticart.ro/chicbijoux.ro/pictures/products/1500/cercei-contur-inima-si-trifoi-in-interior-argint-925-inchidere-surub-127155.jpeg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcercei-contur-inima-si-trifoi-in-interior-argint-925-inchidere-surub.html",
+"magazin": "chicbijoux.ro",
+"id": "dxGVvEpyNupg",
+"brand": "Chic Bijoux",
+"url_magazin": "https://chicbijoux.ro/cercei-contur-inima-si-trifoi-in-interior-argint-925-inchidere-surub.html",
 "pret_vechi": null
 }
 ],
@@ -25847,7 +25841,7 @@
 "titlu": "Coliere din argint",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-27",
+"actualizat": "2026-12-03",
 "feeduri": [
 {
 "id": 6178,
@@ -25956,17 +25950,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Music - Colier personalizat pentru iubitorii de muzica \"When words fail, music speaks\" din argint 925",
-"pret": 244.99,
-"imagine": "https://bijubox.ro/image/catalog/bijuterii_personalizate/Music/Colier/music-colier-personalizat-banut-when-words-fail-music-speaks-din-argint-925.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbijubox.ro%2Fmusic-colier-personalizat-pentru-iubitorii-de-muzica-when-words-fail-music-speaks-din-argint-925-xp603",
-"magazin": "bijubox.ro",
-"id": "3821a3cdd",
-"brand": "BijuBOX",
-"url_magazin": "https://bijubox.ro/music-colier-personalizat-pentru-iubitorii-de-muzica-when-words-fail-music-speaks-din-argint-925-xp603",
-"pret_vechi": null
-},
-{
 "titlu": "Zafira - Colier personalizat infinit si doua nume nume din argint 925",
 "pret": 244.99,
 "imagine": "https://bijubox.ro/image/catalog/bijuterii_personalizate/Zafira/zafira-colier-personalizat-infinit-si-doua-nume-nume-din-argint-925.jpg",
@@ -25975,6 +25958,17 @@
 "id": "8716236bc",
 "brand": "BijuBOX",
 "url_magazin": "https://bijubox.ro/zafira-colier-personalizat-infinit-si-doua-nume-nume-din-argint-925-xp601",
+"pret_vechi": null
+},
+{
+"titlu": "Music - Colier personalizat pentru iubitorii de muzica \"When words fail, music speaks\" din argint 925",
+"pret": 244.99,
+"imagine": "https://bijubox.ro/image/catalog/bijuterii_personalizate/Music/Colier/music-colier-personalizat-banut-when-words-fail-music-speaks-din-argint-925.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbijubox.ro%2Fmusic-colier-personalizat-pentru-iubitorii-de-muzica-when-words-fail-music-speaks-din-argint-925-xp603",
+"magazin": "bijubox.ro",
+"id": "3821a3cdd",
+"brand": "BijuBOX",
+"url_magazin": "https://bijubox.ro/music-colier-personalizat-pentru-iubitorii-de-muzica-when-words-fail-music-speaks-din-argint-925-xp603",
 "pret_vechi": null
 },
 {
@@ -26056,17 +26050,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Colier cu Perle - Eleganta pura - Model sirag de perle mari - Argint 925",
-"pret": 351.0,
-"imagine": "https://cdn7.avanticart.ro/chicbijoux.ro/pictures/products/1500/colier-cu-perle-eleganta-pura-model-sirag-de-perle-mari-argint-925-125450.jpeg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcolier-cu-perle-eleganta-pura-model-sirag-de-perle-mari-argint-925.html",
-"magazin": "chicbijoux.ro",
-"id": "3rIlFyZGdPIq",
-"brand": "Chic Bijoux",
-"url_magazin": "https://chicbijoux.ro/colier-cu-perle-eleganta-pura-model-sirag-de-perle-mari-argint-925.html",
-"pret_vechi": 390.0
-},
-{
 "titlu": "Lantisor Bucuria Mea - Siluete Copii cu nume gravate & Bilute - Argint 925",
 "pret": 376.0,
 "imagine": "https://cdn13.avanticart.ro/chicbijoux.ro/pictures/products/1500/colier-familia-mea-siluete-copii-cu-nume-gravate-bilute-argint-925-placat-cu-aur-galben-18k-106386.jpeg",
@@ -26089,6 +26072,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Colier cu Perle - Eleganta pura - Model sirag de perle mari - Argint 925",
+"pret": 390.0,
+"imagine": "https://cdn7.avanticart.ro/chicbijoux.ro/pictures/products/1500/colier-cu-perle-eleganta-pura-model-sirag-de-perle-mari-argint-925-125450.jpeg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcolier-cu-perle-eleganta-pura-model-sirag-de-perle-mari-argint-925.html",
+"magazin": "chicbijoux.ro",
+"id": "3rIlFyZGdPIq",
+"brand": "Chic Bijoux",
+"url_magazin": "https://chicbijoux.ro/colier-cu-perle-eleganta-pura-model-sirag-de-perle-mari-argint-925.html",
+"pret_vechi": null
+},
+{
 "titlu": "Colier Inima Gravata cu Aripi - Sirag de Perle Rice - Argint 925",
 "pret": 391.0,
 "imagine": "https://cdn13.avanticart.ro/chicbijoux.ro/pictures/products/1500/colier-inima-gravata-cu-aripi-sirag-de-perle-rice-argint-925-106527.jpeg",
@@ -26098,17 +26092,6 @@
 "brand": "Chic Bijoux",
 "url_magazin": "https://chicbijoux.ro/colier-inima-gravata-cu-aripi-sirag-de-perle-rice-argint-925.html",
 "pret_vechi": null
-},
-{
-"titlu": "Colier cu Perle - Inimi purpurii - Model combinatie de perle rice mov cu perle purple heart - Argint 925",
-"pret": 413.0,
-"imagine": "https://cdn20.avanticart.ro/chicbijoux.ro/pictures/products/1500/colier-cu-perle-inimi-purpurii-model-combinatie-de-perle-rice-mov-cu-perle-purple-heart-argint-925-125380.jpeg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcolier-cu-perle-inimi-purpurii-model-combinatie-de-perle-rice-mov-cu-perle-purple-heart-argint-925.html",
-"magazin": "chicbijoux.ro",
-"id": "F1BuhMbFlSUc",
-"brand": "Chic Bijoux",
-"url_magazin": "https://chicbijoux.ro/colier-cu-perle-inimi-purpurii-model-combinatie-de-perle-rice-mov-cu-perle-purple-heart-argint-925.html",
-"pret_vechi": 459.0
 },
 {
 "titlu": "Colier Inima ta, initiala ta - Combinatie lant & Perle sidef tubulare - Argint 925",
@@ -26131,6 +26114,17 @@
 "brand": "CraftMystic",
 "url_magazin": "https://www.craftmystic.ro/products/colier-cu-moldavit-40-5-cm-2-03-g-argint-925?variant=64559791735114",
 "pret_vechi": 599.0
+},
+{
+"titlu": "Colier cu Moldavit 40+5 cm 2,09 g, Argint 925 - simbolul transformării",
+"pret": 429.0,
+"imagine": "https://cdn.shopify.com/s/files/1/1029/7249/0058/files/CZP67_studio_alb.webp?v=1795590691",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.craftmystic.ro%2Fproducts%2Fcolier-cu-moldavit-40-5-cm-2-09-g-argint-925%3Fvariant%3D64551605305674",
+"magazin": "craftmystic.ro",
+"id": "HRMXu49sescb",
+"brand": "CraftMystic",
+"url_magazin": "https://www.craftmystic.ro/products/colier-cu-moldavit-40-5-cm-2-09-g-argint-925?variant=64551605305674",
+"pret_vechi": 619.0
 }
 ],
 "magazine": [
@@ -26147,7 +26141,7 @@
 "titlu": "Benzi de alergare",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-27",
+"actualizat": "2026-12-03",
 "feeduri": [
 {
 "id": 9311,
@@ -26293,7 +26287,7 @@
 "titlu": "Biciclete de fitness",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-27",
+"actualizat": "2026-12-03",
 "feeduri": [
 {
 "id": 3197,
@@ -26343,6 +26337,17 @@
 "url_magazin": "https://infinity.ro/bicicleta-de-fitness-cu-scaun-504342/p?utm_source=2performant",
 "pret_vechi": null,
 "verificat": "2026-11-05"
+},
+{
+"titlu": "Bicicleta spinning Rebel Active RBA-1016, volant 4 kg",
+"pret": 652.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4191%2F4191271%2Fbicicleta-spinning-rebel-activ-6745748b9438d.PNG&type=auto&width=500&sign=L1hxVJlq5gQmvzWbPldkpmu-6RD6lGahuiaNxseheWQ",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fsport-fitness-fitness-biciclete-fitness-magnetice-eliptice%2Frebel-bicicleta-spinning-rebel-active-rba-1016-volant-4-kg-4191271.html",
+"magazin": "evomag.ro",
+"id": "9H3yq_EAKi-y",
+"brand": "Rebel",
+"url_magazin": "https://www.evomag.ro/sport-fitness-fitness-biciclete-fitness-magnetice-eliptice/rebel-bicicleta-spinning-rebel-active-rba-1016-volant-4-kg-4191271.html",
+"pret_vechi": null
 },
 {
 "titlu": "Bicicleta fitness eliptica Rebel Active RBA-1011",
@@ -26416,7 +26421,7 @@
 "titlu": "Gantere reglabile",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-27",
+"actualizat": "2026-12-03",
 "feeduri": [
 {
 "id": 3197,
@@ -26442,10 +26447,10 @@
 "imagine": "https://cdn.shopify.com/s/files/1/0576/5031/5369/files/Gemini_Generated_Image_y2pqoty2pqoty2pq.jpg?v=1787514155",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.gorillasports.ro%2Fproducts%2Fset-gantere-reglabile-50-lbs%3Fvariant%3D58243728703871",
 "magazin": "gorillasports.ro",
-"id": "Xqi75VqYKoqe",
+"id": "v9v78tKESa7A",
 "brand": "Gorilla Sports",
 "url_magazin": "https://www.gorillasports.ro/products/set-gantere-reglabile-50-lbs?variant=58243728703871",
-"pret_vechi": null
+"pret_vechi": 349.9
 },
 {
 "titlu": "Set gantere reglabile din ciment cu grip de 10 - 45 KG Gorilla Sports - 10 KG",
@@ -26459,17 +26464,6 @@
 "pret_vechi": 182.9
 },
 {
-"titlu": "Set gantere reglabile 10 - 25 KG cu discuri din ciment Gorilla Sports",
-"pret": 177.9,
-"imagine": "https://cdn.shopify.com/s/files/1/0576/5031/5369/products/1-2.jpg?v=1749808032",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.gorillasports.ro%2Fproducts%2Fset-gantere-reglabile-10-25-kg-cu-discuri-din-ciment%3Fvariant%3D55424652509567",
-"magazin": "gorillasports.ro",
-"id": "POVJlUjXs6ul",
-"brand": "Gorilla Sports",
-"url_magazin": "https://www.gorillasports.ro/products/set-gantere-reglabile-10-25-kg-cu-discuri-din-ciment?variant=55424652509567",
-"pret_vechi": null
-},
-{
 "titlu": "Set gantere reglabile 10 - 25 KG cu discuri din ciment Gorilla Sports - 10 KG",
 "pret": 177.9,
 "imagine": "https://cdn.shopify.com/s/files/1/0576/5031/5369/products/1-2.jpg?v=1749808032",
@@ -26481,37 +26475,15 @@
 "pret_vechi": null
 },
 {
-"titlu": "Set gantere reglabile din ciment cu grip de 10 - 45 KG Gorilla Sports",
-"pret": 182.9,
-"imagine": "https://cdn.shopify.com/s/files/1/0576/5031/5369/products/7-2.jpg?v=1749808432",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.gorillasports.ro%2Fproducts%2Fset-gantere-reglabile-din-ciment-cu-grip-de-10-45-kg%3Fvariant%3D55424104071551",
-"magazin": "gorillasports.ro",
-"id": "IRdG5199Rcgr",
-"brand": "Gorilla Sports",
-"url_magazin": "https://www.gorillasports.ro/products/set-gantere-reglabile-din-ciment-cu-grip-de-10-45-kg?variant=55424104071551",
-"pret_vechi": null
-},
-{
 "titlu": "Set gantere reglabile 20 kg cu discuri din ciment Gorilla Sports",
 "pret": 224.9,
 "imagine": "https://cdn.shopify.com/s/files/1/0576/5031/5369/files/100075-00006-0025___P1_bf86ba9e-5ce9-458e-a348-be5e9e23f63c.jpg?v=1744358742",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.gorillasports.ro%2Fproducts%2Fset-gantere-reglabile-20-kg-cu-discuri-din-ciment%3Fvariant%3D41143721164905",
 "magazin": "gorillasports.ro",
-"id": "8_fbyff8UBTW",
+"id": "9ulh0bsYqNEP",
 "brand": "Gorilla Sports",
 "url_magazin": "https://www.gorillasports.ro/products/set-gantere-reglabile-20-kg-cu-discuri-din-ciment?variant=41143721164905",
-"pret_vechi": null
-},
-{
-"titlu": "Set gantere reglabile, 15 - 45 KG, Gorilla Sports",
-"pret": 228.9,
-"imagine": "https://cdn.shopify.com/s/files/1/0576/5031/5369/products/2-1_1.jpg?v=1749808134",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.gorillasports.ro%2Fproducts%2Fset-gantere-de-15-45-kg%3Fvariant%3D55424639926655",
-"magazin": "gorillasports.ro",
-"id": "j9Hw-BprP_ce",
-"brand": "Gorilla Sports",
-"url_magazin": "https://www.gorillasports.ro/products/set-gantere-de-15-45-kg?variant=55424639926655",
-"pret_vechi": null
+"pret_vechi": 253.9
 },
 {
 "titlu": "Set gantere reglabile, 15 - 45 KG, Gorilla Sports - 15 KG",
@@ -26523,6 +26495,39 @@
 "brand": "Gorilla Sports",
 "url_magazin": "https://www.gorillasports.ro/products/set-gantere-de-15-45-kg?variant=55424639926655",
 "pret_vechi": null
+},
+{
+"titlu": "Set gantere reglabile, 15 - 45 KG, Gorilla Sports - 35 KG",
+"pret": 396.9,
+"imagine": "https://cdn.shopify.com/s/files/1/0576/5031/5369/files/5-3.jpg?v=1749808134",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.gorillasports.ro%2Fproducts%2Fset-gantere-de-15-45-kg%3Fvariant%3D55424639959423",
+"magazin": "gorillasports.ro",
+"id": "0ESlgx75pLfh",
+"brand": "Gorilla Sports",
+"url_magazin": "https://www.gorillasports.ro/products/set-gantere-de-15-45-kg?variant=55424639959423",
+"pret_vechi": null
+},
+{
+"titlu": "Set gantere reglabile, 15 - 45 KG, Gorilla Sports - 45 KG",
+"pret": 487.9,
+"imagine": "https://cdn.shopify.com/s/files/1/0576/5031/5369/files/6-3_1.jpg?v=1749808134",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.gorillasports.ro%2Fproducts%2Fset-gantere-de-15-45-kg%3Fvariant%3D55424639992191",
+"magazin": "gorillasports.ro",
+"id": "-JXx8cw8pFJl",
+"brand": "Gorilla Sports",
+"url_magazin": "https://www.gorillasports.ro/products/set-gantere-de-15-45-kg?variant=55424639992191",
+"pret_vechi": null
+},
+{
+"titlu": "Set gantere reglabile 25 kg (2 x 12,5 kg)",
+"pret": 1169.9,
+"imagine": "https://cdn.shopify.com/s/files/1/0576/5031/5369/files/101363-00019-0001_P1.jpg?v=1792759202",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.gorillasports.ro%2Fproducts%2Fset-gantere-reglabile-2x12-5-kg-negru%3Fvariant%3D58918249005439",
+"magazin": "gorillasports.ro",
+"id": "i5OMqf-PBxAJ",
+"brand": "Gorilla Sports",
+"url_magazin": "https://www.gorillasports.ro/products/set-gantere-reglabile-2x12-5-kg-negru?variant=58918249005439",
+"pret_vechi": 1299.9
 }
 ],
 "magazine": [
@@ -26548,7 +26553,7 @@
 "titlu": "Dicționare englez-român",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-27",
+"actualizat": "2026-12-03",
 "feeduri": [
 {
 "id": 1576,
@@ -26568,6 +26573,17 @@
 }
 ],
 "produse": [
+{
+"titlu": "Dictionar de expresii uzuale. Limba engleza - Cosmina Draghici",
+"pret": 15.0,
+"imagine": "https://www.libris.ro/img/pozeprod/1072/1071780-1-small-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fcarte%2Fdictionar-de-expresii-uzuale-limba-engleza-cosmina-draghici%2F1071780%3Futm_source%3D2parale%26utm_medium%3Dfeed",
+"magazin": "libris.ro",
+"id": "9891d2e99",
+"brand": "Cosmina Draghici",
+"url_magazin": "https://www.libris.ro/carte/dictionar-de-expresii-uzuale-limba-engleza-cosmina-draghici/1071780?utm_source=2parale&utm_medium=feed",
+"pret_vechi": null
+},
 {
 "titlu": "Georgeta Nichifor - Dictionar englez-roman, roman-englez",
 "pret": 16.25,
@@ -26592,7 +26608,7 @@
 },
 {
 "titlu": "Irina Panovf - Dictionar englez-roman ilustrat (2 volume)",
-"pret": 19.5,
+"pret": 18.2,
 "imagine": "https://imagini.printrecarti.ro/images/products/originals/443/irina-panovf-dictionar-englez-roman-ilustrat-2-volume_442960.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F442960-irina-panovf-dictionar-englez-roman-ilustrat-2-volume.html",
 "magazin": "printrecarti.ro",
@@ -26602,14 +26618,36 @@
 "pret_vechi": 26.0
 },
 {
-"titlu": "Irina Panovf - Dictionar roman-englez, englez-roman",
-"pret": 20.0,
-"imagine": "https://imagini.printrecarti.ro/images/products/originals/180/irina-panovf-dictionar-roman-englez-englez-roman_179799.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F179799-irina-panovf-dictionar-roman-englez-englez-roman.html",
+"titlu": "Dictionar roman-englez, englez-roman - Emilia Neculai",
+"pret": 20.08,
+"imagine": "https://www.libris.ro/img/pozeprod/324/323917-1-small-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fcarte%2Fdictionar-roman-englez-englez-roman-emilia-neculai%2F323917%3Futm_source%3D2parale%26utm_medium%3Dfeed",
+"magazin": "libris.ro",
+"id": "d43fffa42",
+"brand": "Emilia Neculai",
+"url_magazin": "https://www.libris.ro/carte/dictionar-roman-englez-englez-roman-emilia-neculai/323917?utm_source=2parale&utm_medium=feed",
+"pret_vechi": 21.14
+},
+{
+"titlu": "Dictionar vizual englez-roman",
+"pret": 20.25,
+"imagine": "https://imagini.printrecarti.ro/images/products/originals/321/dictionar-vizual-englez-roman_320836.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F320836-dictionar-vizual-englez-roman.html",
 "magazin": "printrecarti.ro",
-"id": "QNCwRB8adBgq",
-"brand": "Stiintifica",
-"url_magazin": "https://www.printrecarti.ro/179799-irina-panovf-dictionar-roman-englez-englez-roman.html",
+"id": "c7baVGt5T8eu",
+"brand": "Litera International",
+"url_magazin": "https://www.printrecarti.ro/320836-dictionar-vizual-englez-roman.html",
+"pret_vechi": 27.0
+},
+{
+"titlu": "Dictionar englez-roman - Cosmina Draghici",
+"pret": 21.0,
+"imagine": "https://www.libris.ro/img/pozeprod/378/377035-1-small-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fcarte%2Fdictionar-englez-roman-cosmina-draghici%2F377035%3Futm_source%3D2parale%26utm_medium%3Dfeed",
+"magazin": "libris.ro",
+"id": "413cf460f",
+"brand": "Cosmina Draghici",
+"url_magazin": "https://www.libris.ro/carte/dictionar-englez-roman-cosmina-draghici/377035?utm_source=2parale&utm_medium=feed",
 "pret_vechi": null
 },
 {
@@ -26624,17 +26662,6 @@
 "pret_vechi": 29.0
 },
 {
-"titlu": "A. Beziris - Dictionar maritim roman-englez",
-"pret": 22.5,
-"imagine": "https://imagini.printrecarti.ro/images/products/originals/18/a-beziris-dictionar-maritim-roman-englez_18031.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F18031-a-beziris-dictionar-maritim-roman-englez.html",
-"magazin": "printrecarti.ro",
-"id": "UUxtcKFDyfN0",
-"brand": "Tehnica",
-"url_magazin": "https://www.printrecarti.ro/18031-a-beziris-dictionar-maritim-roman-englez.html",
-"pret_vechi": 30.0
-},
-{
 "titlu": "Dan Brudascu - Dictionar roman-englez pentru juristi",
 "pret": 24.0,
 "imagine": "https://imagini.printrecarti.ro/images/products/originals/407/dan-brudascu-dictionar-roman-englez-pentru-juristi_406691.jpg",
@@ -26647,7 +26674,7 @@
 },
 {
 "titlu": "Dan Brudascu - Dictionar englez-roman de termeni religiosi",
-"pret": 26.25,
+"pret": 24.5,
 "imagine": "https://imagini.printrecarti.ro/images/products/originals/575/dan-brudascu-dictionar-englez-roman-de-termeni-religiosi_574824.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F574824-dan-brudascu-dictionar-englez-roman-de-termeni-religiosi.html",
 "magazin": "printrecarti.ro",
@@ -26655,6 +26682,50 @@
 "brand": "Sedan",
 "url_magazin": "https://www.printrecarti.ro/574824-dan-brudascu-dictionar-englez-roman-de-termeni-religiosi.html",
 "pret_vechi": 35.0
+},
+{
+"titlu": "Dictionar roman-englez, englez-roman - David Zamfirescu",
+"pret": 25.0,
+"imagine": "https://www.libris.ro/img/pozeprod/947/946870-1-small-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fcarte%2Fdictionar-roman-englez-englez-roman-david-zamfirescu%2F946870%3Futm_source%3D2parale%26utm_medium%3Dfeed",
+"magazin": "libris.ro",
+"id": "9737e3efc",
+"brand": "David Zamfirescu",
+"url_magazin": "https://www.libris.ro/carte/dictionar-roman-englez-englez-roman-david-zamfirescu/946870?utm_source=2parale&utm_medium=feed",
+"pret_vechi": null
+},
+{
+"titlu": "Dictionar roman-englez, englez-roman - Loredana Stefan",
+"pret": 25.0,
+"imagine": "https://www.libris.ro/img/pozeprod/863/862519-1-small-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fcarte%2Fdictionar-roman-englez-englez-roman-loredana-stefan%2F862519%3Futm_source%3D2parale%26utm_medium%3Dfeed",
+"magazin": "libris.ro",
+"id": "03f96c3fd",
+"brand": "Loredana Stefan",
+"url_magazin": "https://www.libris.ro/carte/dictionar-roman-englez-englez-roman-loredana-stefan/862519?utm_source=2parale&utm_medium=feed",
+"pret_vechi": null
+},
+{
+"titlu": "Primul meu dictionar german-englez-roman",
+"pret": 27.45,
+"imagine": "https://www.libris.ro/img/pozeprod/13296/13295641-1-small-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fcarte%2Fprimul-meu-dictionar-german-englez-roman%2F13295641%3Futm_source%3D2parale%26utm_medium%3Dfeed",
+"magazin": "libris.ro",
+"id": "4hPTyl9jmdUW",
+"brand": "-",
+"url_magazin": "https://www.libris.ro/carte/primul-meu-dictionar-german-englez-roman/13295641?utm_source=2parale&utm_medium=feed",
+"pret_vechi": 28.9
+},
+{
+"titlu": "Dictionar ilustrat englez-roman",
+"pret": 27.74,
+"imagine": "https://www.libris.ro/img/pozeprod/1163/1162544-1-small-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fcarte%2Fdictionar-ilustrat-englez-roman%2F1162544%3Futm_source%3D2parale%26utm_medium%3Dfeed",
+"magazin": "libris.ro",
+"id": "1463559c8",
+"brand": "-",
+"url_magazin": "https://www.libris.ro/carte/dictionar-ilustrat-englez-roman/1162544?utm_source=2parale&utm_medium=feed",
+"pret_vechi": 36.99
 },
 {
 "titlu": "Dictionar ilustrat roman-englez",
@@ -26666,6 +26737,17 @@
 "brand": "Univers Enciclopedic",
 "url_magazin": "https://www.libhumanitas.ro/dictionar-ilustrat-roman-englez-a138957.html",
 "pret_vechi": null
+},
+{
+"titlu": "Dictionar roman-englez, englez-roman - Laura-Veronica Cotoaga",
+"pret": 29.76,
+"imagine": "https://www.libris.ro/img/pozeprod/610/609405-1-small-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fcarte%2Fdictionar-roman-englez-englez-roman-laura-veronica-cotoaga%2F609405%3Futm_source%3D2parale%26utm_medium%3Dfeed",
+"magazin": "libris.ro",
+"id": "346777181",
+"brand": "Laura Veronica Cotoaga",
+"url_magazin": "https://www.libris.ro/carte/dictionar-roman-englez-englez-roman-laura-veronica-cotoaga/609405?utm_source=2parale&utm_medium=feed",
+"pret_vechi": 32.0
 },
 {
 "titlu": "Engleza - dicționar de buzunar",
@@ -26687,6 +26769,17 @@
 "id": "193d75752",
 "brand": "Linghea",
 "url_magazin": "https://www.libhumanitas.ro/dictionar-scolar-englez-roman-si-roman-englez-a143804.html",
+"pret_vechi": null
+},
+{
+"titlu": "Dictionar ilustrat englez, german si roman",
+"pret": 30.0,
+"imagine": "https://imagini.printrecarti.ro/images/products/originals/313/dictionar-ilustrat-englez-german-si-roman_313211.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F313211-dictionar-ilustrat-englez-german-si-roman.html",
+"magazin": "printrecarti.ro",
+"id": "fxVQst1F3Gh1",
+"brand": "Kreativ",
+"url_magazin": "https://www.printrecarti.ro/313211-dictionar-ilustrat-englez-german-si-roman.html",
 "pret_vechi": null
 },
 {
@@ -26747,6 +26840,7 @@
 ],
 "magazine": [
 "libhumanitas.ro",
+"libris.ro",
 "printrecarti.ro"
 ]
 },
