@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-12-02",
+"actualizat": "2026-12-03",
 "magazine": {
 "10qaroma.ro": {
 "cupoane": "yes",
@@ -39,6 +39,11 @@
 "a2t.ro": {
 "cupoane": "yes",
 "google_ads": "no",
+"cashback": "yes"
+},
+"ada-shoes.ro": {
+"cupoane": "yes",
+"google_ads": "yes",
 "cashback": "yes"
 },
 "adhoreca.eu": {
@@ -416,6 +421,11 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
+"casadecologistics.ro": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
 "casaidea.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
@@ -572,6 +582,11 @@
 "cashback": "yes"
 },
 "decryso.ro": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
+"dehaine.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"
@@ -843,7 +858,7 @@
 },
 "farmec.ro": {
 "cupoane": "yes",
-"google_ads": "yes",
+"google_ads": "maybe",
 "cashback": "yes"
 },
 "fashionforyou.ro": {
@@ -1427,6 +1442,11 @@
 "cashback": "yes"
 },
 "maprofi.ro": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
+"maranc.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"

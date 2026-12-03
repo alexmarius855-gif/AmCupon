@@ -1,8 +1,8 @@
 {
-  "data": "2026-12-02",
-  "data_afisata": "2 decembrie 2026",
-  "titlu": "Radarul AmCupon — 2 decembrie 2026",
-  "intro": "Selecția de azi e făcută automat din ofertele active, după reducere, cod și termen. Primele sunt Iaohi și Original Group, dar mai jos ai toată selecția. Ofertele vin de la magazine prin rețeaua de afiliere; nu le încercăm în coș, așa că citește condițiile înainte să comanzi. Cele care expiră curând sunt marcate.",
+  "data": "2026-12-03",
+  "data_afisata": "3 decembrie 2026",
+  "titlu": "Radarul AmCupon — 3 decembrie 2026",
+  "intro": "Selecția de azi e făcută automat din ofertele active, după reducere, cod și termen. Primele sunt Iaohi și Nobilacasa, dar mai jos ai toată selecția. Ofertele vin de la magazine prin rețeaua de afiliere; nu le încercăm în coș, așa că citește condițiile înainte să comanzi. Cele care expiră curând sunt marcate.",
   "picks": [
     {
       "scor": 100,
@@ -15,8 +15,22 @@
       "descriere": "Black Friday is in full swing, and Cyber Monday Week is just around the corner. Now is the perfect time to step up your promotions and maximize your affiliate earnings during the biggest shopping season of the year. We're excited to announce that AOHi's",
       "cod": "20BFCM",
       "url": "https://amcupon.ro/cod-reducere/iaohi.com",
-      "zile_ramase": 4,
-      "take": "Grăbește-te: expiră în 4 zile. Ofertă activă — bună dacă te încadrezi în categorie."
+      "zile_ramase": 3,
+      "take": "Grăbește-te: expiră în 3 zile. Ofertă activă — bună dacă te încadrezi în categorie."
+    },
+    {
+      "scor": 100,
+      "magazin": "nobilacasa.ro",
+      "nume_afisat": "Nobilacasa",
+      "categorie": "Casă & Grădină",
+      "categorie_slug": "casa-gradina",
+      "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11677/medium/11677.jpg",
+      "titlu": "Cod: SANTA20= 20% reducere la TOT",
+      "descriere": "Folosește codul de reducere și bucură-te de 20% REDUCERE la toate articolele cu preț întreg, la comenzile de peste 200 lei. Moșul vine cu 20% REDUCERE! Cadouri care aduc zâmbete, produse care îți fac casa mai frumoasă și branduri internaționale pe care le adori. Acum, la prețuri și mai tentante! Valabil doar între 3 și 6 decembrie! Fii Moș Crăciun pentru cei dragi, dar nu uita să te răsfeți și pe tine!",
+      "cod": "SANTA20",
+      "url": "https://amcupon.ro/cod-reducere/nobilacasa.ro",
+      "zile_ramase": 3,
+      "take": "Grăbește-te: expiră în 3 zile. Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
       "scor": 100,
@@ -29,8 +43,8 @@
       "descriere": "Receive a $100 USD onboard credit when booking an Ocean View category on select Temptation Cruise sailings in October 2027 and November 2028. Terms and Conditions:\nBooking Window: Nov 27 - Dec 04, 2026. Valid for Temptation Cruise October 2027 & No",
       "cod": "CYBER100",
       "url": "https://amcupon.ro/cod-reducere/original-group.com",
-      "zile_ramase": 3,
-      "take": "Grăbește-te: expiră în 3 zile. Ofertă activă — bună dacă te încadrezi în categorie."
+      "zile_ramase": 2,
+      "take": "Grăbește-te: expiră în 2 zile. Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
       "scor": 100,
@@ -43,8 +57,8 @@
       "descriere": "22% OFF Sitewide — Code: CM22 $40 OFF Orders Over $169 — Code: CM40 $70 OFF Orders Over $279 — Code: CM70",
       "cod": "CM70",
       "url": "https://amcupon.ro/cod-reducere/klaiyihair.com",
-      "zile_ramase": 3,
-      "take": "Grăbește-te: expiră în 3 zile. Ofertă activă — bună dacă te încadrezi în categorie."
+      "zile_ramase": 2,
+      "take": "Grăbește-te: expiră în 2 zile. Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
       "scor": 100,
@@ -57,35 +71,21 @@
       "descriere": "Runs: 11/23/2026 - 12/7/2026 Coupon: SITEWIDE30",
       "cod": "SITEWIDE30",
       "url": "https://amcupon.ro/cod-reducere/networksolutions.com",
-      "zile_ramase": 6,
-      "take": "Ofertă activă — bună dacă te încadrezi în categorie."
+      "zile_ramase": 5,
+      "take": "Grăbește-te: expiră în 5 zile. Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
-      "scor": 70,
-      "magazin": "dhgate.com",
-      "nume_afisat": "Dhgate",
-      "categorie": "Fashion",
-      "categorie_slug": "fashion",
-      "logo_url": "https://www.dhgate.com/favicon.ico",
-      "titlu": "DH2026DECSAVE6",
-      "descriere": "Save $6 on orders over $50 using coupon DH2026DECSAVE6 at DHgate.",
-      "cod": "DH2026DECSAVE6",
-      "url": "https://amcupon.ro/cod-reducere/dhgate.com",
-      "zile_ramase": 29,
-      "take": "Bun de prins dacă oricum voiai să-ți reîmprospătezi garderoba."
-    },
-    {
-      "scor": 70,
-      "magazin": "orbitmobile.com",
-      "nume_afisat": "Orbitmobile",
-      "categorie": "Servicii",
-      "categorie_slug": "servicii",
-      "logo_url": "https://www.google.com/s2/favicons?domain=orbitmobile.com&sz=128",
-      "titlu": "Quber Savings",
-      "descriere": "Quber Savings",
-      "cod": "QUBER10",
-      "url": "https://amcupon.ro/cod-reducere/orbitmobile.com",
-      "zile_ramase": 333,
+      "scor": 100,
+      "magazin": "flextail.com",
+      "nume_afisat": "Flextail",
+      "categorie": "Marketplace",
+      "categorie_slug": "marketplace",
+      "logo_url": "https://www.google.com/s2/favicons?domain=flextail.com&sz=128",
+      "titlu": "BLACK FRIDAY -- UP TO 45% OFF",
+      "descriere": "Extra 12% OFF on Any order",
+      "cod": "BF12",
+      "url": "https://amcupon.ro/cod-reducere/flextail.com",
+      "zile_ramase": 7,
       "take": "Ofertă activă — bună dacă te încadrezi în categorie."
     }
   ],
