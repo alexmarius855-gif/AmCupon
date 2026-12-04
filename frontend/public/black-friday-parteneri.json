@@ -1,6 +1,6 @@
 {
  "_nota": "Generat de scripts/calendar_black_friday.py din promotiile anuntate de magazine in 2Performant (data/promotii_2p.csv si ofertele 2P active din output.json). Doar parteneri cu link platit. Nu edita de mana.",
- "generat": "2026-12-03",
+ "generat": "2026-12-04",
  "categorii": [
   {
    "slug": "casa-gradina",
@@ -10,7 +10,7 @@
   {
    "slug": "fashion",
    "nume": "haine și încălțăminte",
-   "campanii": 14
+   "campanii": 15
   },
   {
    "slug": "beauty",
@@ -138,6 +138,16 @@
    "descriere": "Alerta de joaca! Black Friday a inceput la Noriel! Descopera ofertele de pana la -70% in magazinele Noriel si pe noriel.ro, in perioada 30 octombrie – 15 noiembrie. Grabeste-te sa prinzi jucariile preferate inainte sa dispara din stoc!",
    "are_cod": false,
    "categorie": "copii"
+  },
+  {
+   "magazin": "priveboutique.net",
+   "nume": "PRIVÉ Boutique",
+   "start": "2026-10-30",
+   "final": "2026-11-09",
+   "nota": "Black Cat Friday: toate rochiile la preț de Black Friday + până la −15% extra în coș",
+   "descriere": "Black Cat Friday la PRIVÉ Boutique: toate rochiile la preț de Black Friday, fără cod. În plus, coșul scade singur prețul la tot ce iei: 2 piese −5%, 3 piese −10%, 4 piese −12%, 5 sau mai multe piese −15%. Se numără toate piesele, inclusiv cele pe precomandă. Rochii cu tipare proprii, produse în România. Primul schimb de mărime e gratuit, retur în 14 zile. Din aplicația PRIVÉ, livrarea e gratuită la orice comandă.",
+   "are_cod": false,
+   "categorie": "fashion"
   },
   {
    "magazin": "sofipex.ro",

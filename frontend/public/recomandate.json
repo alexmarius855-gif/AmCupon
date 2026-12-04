@@ -8,14 +8,6 @@
   "oferta": "Cadouri de Craciun Giftera.ro – seturi cu lantisor si mesaj pentru cei"
  },
  {
-  "magazin": "femieko.ro",
-  "nume": "Femieko",
-  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/10996/medium/10996.png",
-  "categorie": "Sănătate & Farmacie",
-  "are_cod": true,
-  "oferta": "Economisește până la 25% cu Abonamentul Femi.Eko – Protecție lunară fă"
- },
- {
   "magazin": "uniquestore.ro",
   "nume": "Uniquestore",
   "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11507/medium/11507.png",
@@ -24,12 +16,28 @@
   "oferta": "Extra 15% cu codul \"SALE\""
  },
  {
+  "magazin": "femieko.ro",
+  "nume": "Femieko",
+  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/10996/medium/10996.png",
+  "categorie": "Sănătate & Farmacie",
+  "are_cod": true,
+  "oferta": "Economisește până la 25% cu Abonamentul Femi.Eko – Protecție lunară fă"
+ },
+ {
   "magazin": "intimplay.ro",
   "nume": "Intimplay",
   "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14306/medium/14306.jpg",
   "categorie": "Marketplace",
   "are_cod": true,
   "oferta": "Reducere de 10% la toate produsele Intimplay.ro"
+ },
+ {
+  "magazin": "intimax.ro",
+  "nume": "Intimax",
+  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/13590/medium/13590.png",
+  "categorie": "Marketplace",
+  "are_cod": false,
+  "oferta": "INTICEMBER 2026"
  },
  {
   "magazin": "moftcollection.ro",
@@ -86,13 +94,5 @@
   "categorie": "Sănătate & Farmacie",
   "are_cod": false,
   "oferta": "Sezonul virozelor, prețuri mai mici!"
- },
- {
-  "magazin": "videt.ro",
-  "nume": "Videt",
-  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/9884/medium/9884.png",
-  "categorie": "Fashion",
-  "are_cod": true,
-  "oferta": "Cadoul perfect: Ochelari de soare cu până la -40%"
  }
 ]

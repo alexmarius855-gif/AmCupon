@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-12-03",
+"actualizat": "2026-12-04",
 "magazine": {
 "10qaroma.ro": {
 "cupoane": "yes",
@@ -1291,11 +1291,6 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
-"laudsleep.com": {
-"cupoane": "yes",
-"google_ads": "yes",
-"cashback": "yes"
-},
 "ledo.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
@@ -1946,6 +1941,11 @@
 "google_ads": "no",
 "cashback": "maybe"
 },
+"priveboutique.net": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
 "produsecosmetice.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
@@ -2009,11 +2009,6 @@
 "reincarcareprepay.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
-"cashback": "yes"
-},
-"remediumfarm.ro": {
-"cupoane": "yes",
-"google_ads": "no",
 "cashback": "yes"
 },
 "republicabio.ro": {
