@@ -15,11 +15,6 @@
   "destinatie": "/categorii/health-personal-care"
  },
  {
-  "magazin": "bagstodoor.ro",
-  "categorie_slug": "home-garden",
-  "destinatie": "/categorii/home-garden"
- },
- {
   "magazin": "bazaiot.ro",
   "categorie_slug": "electronics-itc",
   "destinatie": "/categorii/electronics-itc"

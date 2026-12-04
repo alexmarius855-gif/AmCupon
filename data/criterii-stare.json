@@ -16237,7 +16237,7 @@
 "titlu": "Parfum Lancôme La Vie Est Belle",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-28",
+"actualizat": "2026-12-04",
 "feeduri": [
 {
 "id": 9125,
@@ -16257,6 +16257,17 @@
 }
 ],
 "produse": [
+{
+"titlu": "Lancome La Vie Est Belle EDP Volum 15 ml",
+"pret": 155.99,
+"imagine": "https://fragranza.ro/26534-large_default/lancome-la-vie-est-belle-edp.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ffragranza.ro%2Flancome-la-vie-est-belle-edp%23%2F30-volum-15_ml",
+"magazin": "fragranza.ro",
+"id": "vY59FM-TdW7L",
+"brand": "Lancome",
+"url_magazin": "https://fragranza.ro/lancome-la-vie-est-belle-edp#/30-volum-15_ml",
+"pret_vechi": null
+},
 {
 "titlu": "Lancome La Vie est Belle L`Original Hair and Body Mist Spray pentru păr și corp, tester Volum 100 ml",
 "pret": 157.99,
@@ -16282,38 +16293,25 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Lancome La Vie Est Belle Rose Extraordinaire Apa de parfum pentru Femei Tester EDP Volum 50 ml",
-"pret": 247.99,
-"imagine": "https://fragranza.ro/34859-large_default/lancome-la-vie-est-belle-rose-extraordinaire-apa-de-parfum-pentru-femei-tester-edp.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ffragranza.ro%2Flancome-la-vie-est-belle-rose-extraordinaire-apa-de-parfum-pentru-femei-tester-edp",
-"magazin": "fragranza.ro",
-"id": "cd-ik17zSwaO",
-"brand": "Lancome",
-"url_magazin": "https://fragranza.ro/lancome-la-vie-est-belle-rose-extraordinaire-apa-de-parfum-pentru-femei-tester-edp",
-"pret_vechi": null,
-"verificat": "2026-11-04"
-},
-{
-"titlu": "Lancome La Vie Est Belle Intensement Apă de parfum pentru Femei Tester EDP Volum 50 ml",
-"pret": 274.99,
-"imagine": "https://fragranza.ro/11801-large_default/lancome-la-vie-est-belle-intensement-apă-de-parfum-pentru-femei-tester-edp.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ffragranza.ro%2Flancome-la-vie-est-belle-intensement-ap%C4%83-de-parfum-pentru-femei-tester-edp",
-"magazin": "fragranza.ro",
-"id": "RKUwz-3okgPR",
-"brand": "Lancome",
-"url_magazin": "https://fragranza.ro/lancome-la-vie-est-belle-intensement-apă-de-parfum-pentru-femei-tester-edp",
-"pret_vechi": null,
-"verificat": "2026-11-04"
-},
-{
 "titlu": "Lancome La Vie Est Belle EDP Volum 30 ml",
-"pret": 295.99,
+"pret": 270.99,
 "imagine": "https://fragranza.ro/26534-large_default/lancome-la-vie-est-belle-edp.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ffragranza.ro%2Flancome-la-vie-est-belle-edp%23%2F51-volum-30_ml",
 "magazin": "fragranza.ro",
 "id": "YhxiO-dSswny",
 "brand": "Lancome",
 "url_magazin": "https://fragranza.ro/lancome-la-vie-est-belle-edp#/51-volum-30_ml",
+"pret_vechi": null
+},
+{
+"titlu": "Lancome La Vie Est Belle Rose Extraordinaire Apă de parfum pentru Femei EDP Volum 30 ml",
+"pret": 294.99,
+"imagine": "https://fragranza.ro/35294-large_default/lancome-la-vie-est-belle-rose-extraordinaire-apă-de-parfum-pentru-femei-edp.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ffragranza.ro%2Flancome-la-vie-est-belle-rose-extraordinaire-ap%C4%83-de-parfum-pentru-femei-edp%23%2F51-volum-30_ml",
+"magazin": "fragranza.ro",
+"id": "d1i7hDdj8Dsc",
+"brand": "Lancome",
+"url_magazin": "https://fragranza.ro/lancome-la-vie-est-belle-rose-extraordinaire-apă-de-parfum-pentru-femei-edp#/51-volum-30_ml",
 "pret_vechi": null
 },
 {
@@ -16330,7 +16328,7 @@
 },
 {
 "titlu": "Lancome La Vie Est Belle EDP Volum 50 ml",
-"pret": 386.99,
+"pret": 351.99,
 "imagine": "https://fragranza.ro/26534-large_default/lancome-la-vie-est-belle-edp.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ffragranza.ro%2Flancome-la-vie-est-belle-edp",
 "magazin": "fragranza.ro",
@@ -16348,6 +16346,28 @@
 "id": "zyCUSF92ODay",
 "brand": "Lancome",
 "url_magazin": "https://fragranza.ro/lancome-la-vie-est-belle-edp#/2683-volum-100_ml_umplutură",
+"pret_vechi": null
+},
+{
+"titlu": "Lancome – La Vie Est Belle Eau De Parfum 50ml + Body Lotion 50ml",
+"pret": 559.61,
+"imagine": "https://qudo.ro/wp-content/uploads/2026/05/Lancome-–-La-Vie-Est-Belle-Eau-De-Parfum-50ml-Body-Lotion-50ml.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fqudo.ro%2Fprodus%2Flancome-la-vie-est-belle-eau-de-parfum-50ml-body-lotion-50ml%2F",
+"magazin": "qudo.ro",
+"id": "ATczZ3I73xR2",
+"brand": "Lancome",
+"url_magazin": "https://qudo.ro/produs/lancome-la-vie-est-belle-eau-de-parfum-50ml-body-lotion-50ml/",
+"pret_vechi": null
+},
+{
+"titlu": "Lancome – La Vie Est Belle Refill Eau De Parfum 100ml",
+"pret": 577.33,
+"imagine": "https://qudo.ro/wp-content/uploads/2026/05/1758284598_2048x2048_68cd4b368160b.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fqudo.ro%2Fprodus%2Flancome-la-vie-est-belle-refill-eau-de-parfum-100ml%2F",
+"magazin": "qudo.ro",
+"id": "q5i9uisjHsN3",
+"brand": "Lancome",
+"url_magazin": "https://qudo.ro/produs/lancome-la-vie-est-belle-refill-eau-de-parfum-100ml/",
 "pret_vechi": null
 },
 {
@@ -16388,7 +16408,7 @@
 "titlu": "Parfum Yves Saint Laurent Libre",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-28",
+"actualizat": "2026-12-04",
 "feeduri": [
 {
 "id": 8532,
@@ -16409,25 +16429,47 @@
 ],
 "produse": [
 {
+"titlu": "Yves Saint Laurent Libre Eau de Toilette femei 30 ml",
+"pret": 307.0,
+"imagine": "https://www.brasty.ro/images/w320/yves-saint-laurent-libre-eau-de-toilette-femei-30-ml/138650-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brasty.ro%2Fyves-saint-laurent-libre-eau-de-toilette-femei-30-ml",
+"magazin": "brasty.ro",
+"id": "2daa172e6",
+"brand": "Yves Saint Laurent",
+"url_magazin": "https://www.brasty.ro/yves-saint-laurent-libre-eau-de-toilette-femei-30-ml",
+"pret_vechi": null
+},
+{
+"titlu": "Yves Saint Laurent Parfum Libre Le Parfum, 30 ml",
+"pret": 309.39,
+"imagine": "https://www.ozone.ro/media/catalog/product/y/v/yves_saint_laurent_parfyum_libre_le_parfum_30_ml_1761030869_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fyves-saint-laurent-parfum-libre-le-parfum-30-ml%2F",
+"magazin": "ozone.ro",
+"id": "cBd27Q0886GB",
+"brand": "Yves Saint Laurent",
+"url_magazin": "https://www.ozone.ro/product/yves-saint-laurent-parfum-libre-le-parfum-30-ml/",
+"pret_vechi": null
+},
+{
+"titlu": "Yves Saint Laurent Libre Le Parfum Parfum femei 30 ml",
+"pret": 348.0,
+"imagine": "https://www.brasty.ro/images/w320/yves-saint-laurent-libre-le-parfum-parfum-femei-30-ml/3614273776134-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brasty.ro%2Fyves-saint-laurent-libre-le-parfum-parfum-femei-30-ml",
+"magazin": "brasty.ro",
+"id": "a0de54d6e",
+"brand": "Yves Saint Laurent",
+"url_magazin": "https://www.brasty.ro/yves-saint-laurent-libre-le-parfum-parfum-femei-30-ml",
+"pret_vechi": null
+},
+{
 "titlu": "Yves Saint Laurent Apă de parfum Libre Intense, 30 ml",
-"pret": 349.0,
+"pret": 395.04,
 "imagine": "https://www.ozone.ro/media/catalog/product/y/v/yves_saint_laurent_parfyumna_voda_libre_intense_30_ml_1761030993_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fyves-saint-laurent-ap-de-parfum-libre-intense-30-ml%2F",
 "magazin": "ozone.ro",
 "id": "LkmIW3iDKM2g",
 "brand": "Yves Saint Laurent",
 "url_magazin": "https://www.ozone.ro/product/yves-saint-laurent-ap-de-parfum-libre-intense-30-ml/",
-"pret_vechi": null
-},
-{
-"titlu": "Yves Saint Laurent Apă de parfum Libre Flowers & Flames, 50 ml",
-"pret": 426.97,
-"imagine": "https://www.ozone.ro/media/catalog/product/y/v/yves_saint_laurent_parfyumna_voda_libre_flowers_flames_50_ml_1763128697_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fyves-saint-laurent-ap-de-parfum-libre-flowers-flames-50-ml%2F",
-"magazin": "ozone.ro",
-"id": "e5ZI2FU_sWiL",
-"brand": "Yves Saint Laurent",
-"url_magazin": "https://www.ozone.ro/product/yves-saint-laurent-ap-de-parfum-libre-flowers-flames-50-ml/",
 "pret_vechi": null
 },
 {
@@ -16454,6 +16496,17 @@
 "verificat": "2026-11-11"
 },
 {
+"titlu": "Yves Saint Laurent Libre Intense Eau de Parfum femei 50 ml",
+"pret": 458.0,
+"imagine": "https://www.brasty.ro/images/w320/yves-saint-laurent-libre-intense-eau-de-parfum-femei-50-ml/129909-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brasty.ro%2Fyves-saint-laurent-libre-intense-eau-de-parfum-femei-50-ml",
+"magazin": "brasty.ro",
+"id": "b9b7fbbd1",
+"brand": "Yves Saint Laurent",
+"url_magazin": "https://www.brasty.ro/yves-saint-laurent-libre-intense-eau-de-parfum-femei-50-ml",
+"pret_vechi": null
+},
+{
 "titlu": "Yves Saint Laurent Apă de parfum Libre Intense, 50 ml",
 "pret": 466.81,
 "imagine": "https://www.ozone.ro/media/catalog/product/y/v/yves_saint_laurent_parfyumna_voda_libre_intense_50_ml_1761030997_0.jpg",
@@ -16476,14 +16529,25 @@
 "pret_vechi": null
 },
 {
-"titlu": "Yves Saint Laurent Apă de parfum Libre, 90 ml, tester",
-"pret": 492.33,
-"imagine": "https://www.ozone.ro/media/catalog/product/y/v/yves_saint_laurent_parfyumna_voda_libre_90_ml_tester_1761031261_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fyves-saint-laurent-ap-de-parfum-libre-90-ml-tester%2F",
-"magazin": "ozone.ro",
-"id": "V2jCaCaIiXsG",
+"titlu": "Yves Saint Laurent Libre Le Parfum Parfum femei 50 ml",
+"pret": 482.0,
+"imagine": "https://www.brasty.ro/images/w320/yves-saint-laurent-libre-le-parfum-parfum-femei-50-ml/2007288-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brasty.ro%2Fyves-saint-laurent-libre-le-parfum-parfum-femei-50-ml",
+"magazin": "brasty.ro",
+"id": "09a173435",
 "brand": "Yves Saint Laurent",
-"url_magazin": "https://www.ozone.ro/product/yves-saint-laurent-ap-de-parfum-libre-90-ml-tester/",
+"url_magazin": "https://www.brasty.ro/yves-saint-laurent-libre-le-parfum-parfum-femei-50-ml",
+"pret_vechi": null
+},
+{
+"titlu": "Yves Saint Laurent Libre Eau de Parfum femei 90 ml",
+"pret": 545.0,
+"imagine": "https://www.brasty.ro/images/w320/yves-saint-laurent-libre-eau-de-parfum-femei-90-ml/116688-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brasty.ro%2Fyves-saint-laurent-libre-eau-de-parfum-femei-90-ml",
+"magazin": "brasty.ro",
+"id": "da6dda204",
+"brand": "Yves Saint Laurent",
+"url_magazin": "https://www.brasty.ro/yves-saint-laurent-libre-eau-de-parfum-femei-90-ml",
 "pret_vechi": null
 },
 {
@@ -16499,19 +16563,19 @@
 "verificat": "2026-11-11"
 },
 {
-"titlu": "Yves Saint Laurent Apă de parfum Libre Collector Edition 2024, 50 ml",
-"pret": 557.24,
-"imagine": "https://www.ozone.ro/media/catalog/product/y/v/yves_saint_laurent_parfyumna_voda_libre_collector_edition_2024_50_ml_1786619726_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fyves-saint-laurent-ap-de-parfum-libre-collector-edition-2024-50-ml%2F",
-"magazin": "ozone.ro",
-"id": "YGhByetikwa3",
+"titlu": "Yves Saint Laurent Libre Intense Eau de Parfum femei 90 ml",
+"pret": 588.0,
+"imagine": "https://www.brasty.ro/images/w320/yves-saint-laurent-libre-intense-eau-de-parfum-femei-90-ml/132692-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brasty.ro%2Fyves-saint-laurent-libre-intense-eau-de-parfum-femei-90-ml",
+"magazin": "brasty.ro",
+"id": "380e165a8",
 "brand": "Yves Saint Laurent",
-"url_magazin": "https://www.ozone.ro/product/yves-saint-laurent-ap-de-parfum-libre-collector-edition-2024-50-ml/",
+"url_magazin": "https://www.brasty.ro/yves-saint-laurent-libre-intense-eau-de-parfum-femei-90-ml",
 "pret_vechi": null
 },
 {
 "titlu": "Yves Saint Laurent Apă de parfum Libre L’Eau Nue, 90 ml",
-"pret": 629.94,
+"pret": 610.25,
 "imagine": "https://www.ozone.ro/media/catalog/product/y/v/yves_saint_laurent_parfyumna_voda_libre_l_eau_nue_90_ml_1761031009_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fyves-saint-laurent-ap-de-parfum-libre-l-eau-nue-90-ml%2F",
 "magazin": "ozone.ro",
@@ -16519,11 +16583,56 @@
 "brand": "Yves Saint Laurent",
 "url_magazin": "https://www.ozone.ro/product/yves-saint-laurent-ap-de-parfum-libre-l-eau-nue-90-ml/",
 "pret_vechi": null
+},
+{
+"titlu": "Yves Saint Laurent Apă de parfum Libre L'Absolu Platine, 50 ml",
+"pret": 644.43,
+"imagine": "https://www.ozone.ro/media/catalog/product/y/v/yves_saint_laurent_parfyumna_voda_libre_l_absolu_platine_50_ml_1763029371_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fyves-saint-laurent-ap-de-parfum-libre-l-absolu-platine-50-ml%2F",
+"magazin": "ozone.ro",
+"id": "e7Hhvh7ezyEi",
+"brand": "Yves Saint Laurent",
+"url_magazin": "https://www.ozone.ro/product/yves-saint-laurent-ap-de-parfum-libre-l-absolu-platine-50-ml/",
+"pret_vechi": null
+},
+{
+"titlu": "Yves Saint Laurent Apă de parfum Libre Intense, 90 ml",
+"pret": 644.43,
+"imagine": "https://www.ozone.ro/media/catalog/product/y/v/yves_saint_laurent_parfyumna_voda_libre_intense_90_ml_1761031000_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fyves-saint-laurent-ap-de-parfum-libre-intense-90-ml%2F",
+"magazin": "ozone.ro",
+"id": "DRSyqvABQ4VG",
+"brand": "Yves Saint Laurent",
+"url_magazin": "https://www.ozone.ro/product/yves-saint-laurent-ap-de-parfum-libre-intense-90-ml/",
+"pret_vechi": null
+},
+{
+"titlu": "Yves Saint Laurent – Libre Le Parfum Eau De Parfum 50ml",
+"pret": 754.05,
+"imagine": "https://qudo.ro/wp-content/uploads/2026/05/libre-le-parfum-eau-de-parfum-50ml-5302171bb35445a1c3bf10dcdbecc5c4.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fqudo.ro%2Fprodus%2Fyves-saint-laurent-libre-le-parfum-eau-de-parfum-50ml%2F",
+"magazin": "qudo.ro",
+"id": "nzjsW3P9UIpB",
+"brand": "Yves Saint Laurent",
+"url_magazin": "https://qudo.ro/produs/yves-saint-laurent-libre-le-parfum-eau-de-parfum-50ml/",
+"pret_vechi": null
+},
+{
+"titlu": "Yves Saint Laurent – Libre Flowers & Flames Eau De Parfum 90ml",
+"pret": 930.76,
+"imagine": "https://qudo.ro/wp-content/uploads/2026/05/1758285154_2048x2048_68cd4d6259947.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fqudo.ro%2Fprodus%2Fyves-saint-laurent-libre-flowers-flames-eau-de-parfum-90ml%2F",
+"magazin": "qudo.ro",
+"id": "2Cc5PG7QGPAf",
+"brand": "Yves Saint Laurent",
+"url_magazin": "https://qudo.ro/produs/yves-saint-laurent-libre-flowers-flames-eau-de-parfum-90ml/",
+"pret_vechi": null
 }
 ],
 "magazine": [
 "brasty.ro",
-"ozone.ro"
+"ozone.ro",
+"qudo.ro"
 ]
 },
 {
@@ -16533,7 +16642,7 @@
 "titlu": "Vitamina D3 2000 UI",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-28",
+"actualizat": "2026-12-04",
 "feeduri": [
 {
 "id": 6414,
@@ -16554,40 +16663,6 @@
 ],
 "produse": [
 {
-"titlu": "Vitamina D3, 2000 UI, 30 comprimate, Bioeel",
-"pret": 16.83,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/725702-134215316120421576.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fvitamina-d3-2000-ui-30-comprimate-bioeel%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "MslKDqA4EO_4",
-"brand": "Bioeel",
-"url_magazin": "https://liki24.ro/p/vitamina-d3-2000-ui-30-comprimate-bioeel/?nlr=1",
-"pret_vechi": null
-},
-{
-"titlu": "Vitamina D3 Lipozomala 2000 UI, 40 comprimate filmate – Remedia",
-"pret": 18.15,
-"imagine": "https://cdnmpro.com/848326168/p/raw/2/vitamina-d3-lipozomala-2000-ui-40-comprimate-filmate-%E2%80%93-remedia~150022.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.farmaciilenapofarm.ro%2Fvitamina-d3-adulti%2Fvitamina-d3-lipozomala-2000-ui-40-comprimate-filmate-remedia",
-"magazin": "farmaciilenapofarm.ro",
-"id": "jjRfAmLpigiU",
-"brand": "Laboratoarele Remedia",
-"url_magazin": "https://www.farmaciilenapofarm.ro/vitamina-d3-adulti/vitamina-d3-lipozomala-2000-ui-40-comprimate-filmate-remedia",
-"pret_vechi": null,
-"verificat": "2026-11-04"
-},
-{
-"titlu": "Doppelherz Vitamina D3 2000 UI 30 capsule",
-"pret": 21.03,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/907882-134340253497739692.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fdoppelherz-vitamina-d3-2000-ui-30-capsule%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "l4yqz-QV5yxc",
-"brand": "Doppelherz",
-"url_magazin": "https://liki24.ro/p/doppelherz-vitamina-d3-2000-ui-30-capsule/?nlr=1",
-"pret_vechi": null
-},
-{
 "titlu": "Vitamina D3 2000 UI, 60 comprimate, Doppelherz",
 "pret": 22.3,
 "imagine": "https://cdnmpro.com/848326168/p/raw/7/vitamina-d3-2000-ui-60-comprimate-doppelherz~181897.jpg",
@@ -16598,6 +16673,17 @@
 "url_magazin": "https://www.farmaciilenapofarm.ro/imunitate-2/vitamina-d3-2000-ui-60-comprimate-doppelherz",
 "pret_vechi": null,
 "verificat": "2026-11-04"
+},
+{
+"titlu": "Progress Labs Vitamina D3 2000 UI 120 capsule moi",
+"pret": 24.63,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/918417-134406721947824246.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fprogress-labs-vitamina-d3-2000-ui-120-capsule-moi%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "anbTQmabvAL9",
+"brand": "Progress Labs",
+"url_magazin": "https://liki24.ro/p/progress-labs-vitamina-d3-2000-ui-120-capsule-moi/?nlr=1",
+"pret_vechi": null
 },
 {
 "titlu": "Laboratoarele Remedia Complex Imunitate cu vitamina C 1000 mg, zinc 25 mg si vitamina D3 2000 UI, 30 comprimate",
@@ -16612,14 +16698,14 @@
 "verificat": "2026-11-28"
 },
 {
-"titlu": "OstroVit Vitamina D3 2000 UI, 2x60 capsule",
-"pret": 26.05,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/910227-134382707547716829.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fostrovit-vitamina-d3-2000-ui-2x60-capsule%2F%3Fnlr%3D1",
+"titlu": "Progress Labs Vitamina D3 2000 UI 120 tablete",
+"pret": 28.5,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/915156-134406182030541571.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fprogress-labs-vitamina-d3-2000-ui-120-tablete%2F%3Fnlr%3D1",
 "magazin": "liki24.ro",
-"id": "3BkfEXxa8O0U",
-"brand": "Ostrovit",
-"url_magazin": "https://liki24.ro/p/ostrovit-vitamina-d3-2000-ui-2x60-capsule/?nlr=1",
+"id": "E9Z6P4-rKUko",
+"brand": "Progress Labs",
+"url_magazin": "https://liki24.ro/p/progress-labs-vitamina-d3-2000-ui-120-tablete/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -16643,6 +16729,17 @@
 "id": "qTx2OE8tfSbI",
 "brand": "DOPPELHERZ",
 "url_magazin": "https://vegis.ro/temporar/doppelherz/173386-vitamina-d3-2000ui-60cpr/",
+"pret_vechi": null
+},
+{
+"titlu": "Vitamina D3 2000 UI, capsule, 60 de bucăți",
+"pret": 31.16,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/918984-134406812177753674.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fvitamina-d3-2000-ui-capsule-60-bucati%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "lbNZLwlyTm0a",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/vitamina-d3-2000-ui-capsule-60-bucati/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -16694,25 +16791,25 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Wish Vitamina D3 2000 UI + PREBIOTIC 120 capsule",
-"pret": 36.24,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/746122-134228319045769822.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fwish-vitamina-d3-2000-ui-prebiotic-120-capsule%2F%3Fnlr%3D1",
+"titlu": "Altopharma Vitamina D3 2000 UI + Prebiotic + L-Leucină 120 capsule",
+"pret": 36.55,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/916378-134406357538747484.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Faltopharma-vitamina-d3-2000-ui-prebiotic-l-leucina-120-capsule%2F%3Fnlr%3D1",
 "magazin": "liki24.ro",
-"id": "zRT-17GzGfc2",
-"brand": "Wish",
-"url_magazin": "https://liki24.ro/p/wish-vitamina-d3-2000-ui-prebiotic-120-capsule/?nlr=1",
+"id": "nIbKK1r9dGOI",
+"brand": "AltoPharma",
+"url_magazin": "https://liki24.ro/p/altopharma-vitamina-d3-2000-ui-prebiotic-l-leucina-120-capsule/?nlr=1",
 "pret_vechi": null
 },
 {
-"titlu": "Vitamina D3, 2000 UI, 30 comprimate masticabile, Granions",
-"pret": 39.98,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/726767-134215529802137634.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fvitamina-d3-2000-ui-30-comprimate-masticabile-granions%2F%3Fnlr%3D1",
+"titlu": "OstroVit Vitamina D3 2000 UI + K2 MK-7 + C + Zn 60 capsule",
+"pret": 39.04,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/917501-134406567522375220.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fostrovit-vitamina-d3-2000-ui-k2-mk-7-c-zn-60-capsule%2F%3Fnlr%3D1",
 "magazin": "liki24.ro",
-"id": "vGE1FvaP1ZCV",
-"brand": "Granions",
-"url_magazin": "https://liki24.ro/p/vitamina-d3-2000-ui-30-comprimate-masticabile-granions/?nlr=1",
+"id": "v3fxy1x9gAlt",
+"brand": "Ostrovit",
+"url_magazin": "https://liki24.ro/p/ostrovit-vitamina-d3-2000-ui-k2-mk-7-c-zn-60-capsule/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -16740,25 +16837,14 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "SFD D3 + K2, vitamina D 2000 UI + vitamina K 100 µg, 200 comprimate",
-"pret": 42.23,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/311096-133631868576835329.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fsfd-d3-k2-vitamina-d-2000-ui-vitamina-k-100-ug-200-comprimate%2F%3Fnlr%3D1",
+"titlu": "Vitrum D3, Vitamina D3 2000 UI, capsule, 120 de bucăți",
+"pret": 43.06,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/917306-134406504041810764.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fvitrum-d3-vitamina-d3-2000-ui-capsule-120-bucati%2F%3Fnlr%3D1",
 "magazin": "liki24.ro",
-"id": "2Mminaw3IipA",
-"brand": "SFD",
-"url_magazin": "https://liki24.ro/p/sfd-d3-k2-vitamina-d-2000-ui-vitamina-k-100-ug-200-comprimate/?nlr=1",
-"pret_vechi": null
-},
-{
-"titlu": "VITAMINA D3 IBSA 2000 UI 1×30 buc, supliment alimentar",
-"pret": 44.42,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/876695-134275436330839383.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fvitamina-d3-ibsa-2000-ui-1-30-buc-supliment-alimentar%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "1t95guKrIlLe",
-"brand": "Ibsa Farmaceutici",
-"url_magazin": "https://liki24.ro/p/vitamina-d3-ibsa-2000-ui-1-30-buc-supliment-alimentar/?nlr=1",
+"id": "RVEWBISMuQ26",
+"brand": "Vitrum",
+"url_magazin": "https://liki24.ro/p/vitrum-d3-vitamina-d3-2000-ui-capsule-120-bucati/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -16770,7 +16856,7 @@
 "id": "VRYCeje_MEjm",
 "brand": "Granions",
 "url_magazin": "https://www.farmaciilenapofarm.ro/vitamina-d3-adulti/granions-lgn-vitamina-d3-2000-ui-vegetala-30-comprimate-masticabile",
-"pret_vechi": 57.5,
+"pret_vechi": null,
 "verificat": "2026-11-16"
 },
 {
@@ -16786,6 +16872,28 @@
 "verificat": "2026-11-04"
 },
 {
+"titlu": "SFD D3 2000 UI + K2 + Zinc + Seleniu, Vitamina D3 2000 + vitamina K2 + zinc + seleniu, 90 tablete",
+"pret": 47.96,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/916056-134406314197275158.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fsfd-d3-2000-ui-k2-zinc-seleniu-vitamina-d3-2000-vitamina-k2-zinc-seleniu-90-tablete%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "LGtaRWoWpetw",
+"brand": "SFD",
+"url_magazin": "https://liki24.ro/p/sfd-d3-2000-ui-k2-zinc-seleniu-vitamina-d3-2000-vitamina-k2-zinc-seleniu-90-tablete/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "Vitamina D3 2000 UI spray oral, 30 ml Casianhealth",
+"pret": 48.99,
+"imagine": "https://cdnmpro.com/848326168/p/raw/6/vitamina-d3-2000-ui-spray-oral-30-ml-casianhealth~188326.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.farmaciilenapofarm.ro%2Fvitamina-d3-adulti%2Fvitamina-d3-2000-ui-spray-oral-30-ml-casianhealth",
+"magazin": "farmaciilenapofarm.ro",
+"id": "7QFOXDxMjyLk",
+"brand": "Casianhealth",
+"url_magazin": "https://www.farmaciilenapofarm.ro/vitamina-d3-adulti/vitamina-d3-2000-ui-spray-oral-30-ml-casianhealth",
+"pret_vechi": null
+},
+{
 "titlu": "Vitamina D3 2000UI 120cps",
 "pret": 57.5,
 "imagine": "https://cdn.vegis.ro/images/products/img_202406171514/159875/full/aronia-charlottenburg-vitamina-d3-la-2000-ui-120-capsule-pentru-sustinerea-oaselor-muschilor-si-sistemului-imunitar-asigurand-consumul-timp-de-4-luni-349040.jpg",
@@ -16794,8 +16902,19 @@
 "id": "lUE0jUyyq71Y",
 "brand": "ARONIA&nbsp;CHARLOTTENBURG",
 "url_magazin": "https://vegis.ro/suplimente-capsule-comprimate/aronia-charlottenburg/159875-vitamina-d3-2000ui-120cps/",
-"pret_vechi": 71.87,
+"pret_vechi": null,
 "verificat": "2026-11-04"
+},
+{
+"titlu": "MYVITA SILVER Vitamina D3 Forte 2000 UI - 60 capsule",
+"pret": 60.45,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/918908-134406799604367098.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fmyvita-silver-vitamina-d3-forte-2000-ui-60-capsule%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "cOqd8edE0P0p",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/myvita-silver-vitamina-d3-forte-2000-ui-60-capsule/?nlr=1",
+"pret_vechi": null
 },
 {
 "titlu": "Vitamina D3 2000 UI + K2 (MK-7) 60cps moi",
@@ -16820,17 +16939,6 @@
 "url_magazin": "https://vegis.ro/vitamine-si-minerale/molecules-of-youth/171295-vitamina-d3-2000-iu-din-lanolina-m10-90tb/",
 "pret_vechi": null,
 "verificat": "2026-11-04"
-},
-{
-"titlu": "VITAMINA D3 IBSA 2000 UI 2×30 buc, supliment alimentar",
-"pret": 84.64,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/876696-134275440924215356.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fvitamina-d3-ibsa-2000-ui-2-30-buc-supliment-alimentar%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "CBpZY_ceFCgL",
-"brand": "Ibsa Farmaceutici",
-"url_magazin": "https://liki24.ro/p/vitamina-d3-ibsa-2000-ui-2-30-buc-supliment-alimentar/?nlr=1",
-"pret_vechi": null
 }
 ],
 "magazine": [
@@ -16846,7 +16954,7 @@
 "titlu": "Vitamina C 1000 mg",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-28",
+"actualizat": "2026-12-04",
 "feeduri": [
 {
 "id": 6414,
@@ -16879,14 +16987,14 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Vitamina C, 1000 mg, 30 capsule, Cosmo Pharm",
-"pret": 20.4,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/908067-134340281146632443.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fvitamina-c-1000-mg-30-capsule-cosmo-pharm%2F%3Fnlr%3D1",
+"titlu": "Nature Pharm Vitamina C 1000 mg, 30 capsule",
+"pret": 18.92,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/915671-134406257912972481.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fnature-pharm-vitamina-c-1000-mg-30-capsule%2F%3Fnlr%3D1",
 "magazin": "liki24.ro",
-"id": "BmMZp77WDeDO",
-"brand": "Cosmo Pharm",
-"url_magazin": "https://liki24.ro/p/vitamina-c-1000-mg-30-capsule-cosmo-pharm/?nlr=1",
+"id": "CbgdUF_gHZku",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/nature-pharm-vitamina-c-1000-mg-30-capsule/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -16900,6 +17008,17 @@
 "url_magazin": "https://www.farmaciilenapofarm.ro/vitamina-c-adulti/vitamina-c-1000-mg-cu-aroma-de-portocale-30-tablete-adams-vision",
 "pret_vechi": null,
 "verificat": "2026-11-04"
+},
+{
+"titlu": "Essensey Vitamina C 1000 Mg Portocală, tablete efervescente, 20 de bucăți",
+"pret": 23.65,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/918414-134406721411723881.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fessensey-vitamina-c-1000-mg-portocala-tablete-efervescente-20-bucati%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "JZyuQ2dxCf4F",
+"brand": "Essensey",
+"url_magazin": "https://liki24.ro/p/essensey-vitamina-c-1000-mg-portocala-tablete-efervescente-20-bucati/?nlr=1",
+"pret_vechi": null
 },
 {
 "titlu": "Laboratoarele Remedia Complex Imunitate cu vitamina C 1000 mg, zinc 25 mg si vitamina D3 2000 UI, 30 comprimate",
@@ -16924,6 +17043,17 @@
 "url_magazin": "https://vegis.ro/vitamina-c/biosunline/164320-vitamina-c-1000mg-20cpr-efervescente/",
 "pret_vechi": null,
 "verificat": "2026-11-04"
+},
+{
+"titlu": "Auraleo Vitamina C 1000 mg, capsule, 90 de bucăți",
+"pret": 27.63,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/918819-134406784640335749.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fauraleo-vitamina-c-1000-mg-capsule-90-bucati%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "DFqL_KsvodKM",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/auraleo-vitamina-c-1000-mg-capsule-90-bucati/?nlr=1",
+"pret_vechi": null
 },
 {
 "titlu": "Vitamina C Retard 1000 mg, 30 comprimate, ESI",
@@ -16974,25 +17104,36 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "GRANIONS VITAMINA C 1000 MG, AROMĂ DE FRUCTE ROȘII, 20 COMPRIMATE",
-"pret": 39.02,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/901411-134305766969399640.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fgranions-vitamina-c-1000-mg-aroma-de-fructe-rosii-20-comprimate%2F%3Fnlr%3D1",
+"titlu": "Nature Pharm Vitamina C 1000 mg, 2 x 30 capsule",
+"pret": 36.64,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/916836-134406425303008048.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fnature-pharm-vitamina-c-1000-mg-2-x-30-capsule%2F%3Fnlr%3D1",
 "magazin": "liki24.ro",
-"id": "NvxXMTu87JKQ",
-"brand": "Granions",
-"url_magazin": "https://liki24.ro/p/granions-vitamina-c-1000-mg-aroma-de-fructe-rosii-20-comprimate/?nlr=1",
+"id": "2ycscniV5pr2",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/nature-pharm-vitamina-c-1000-mg-2-x-30-capsule/?nlr=1",
 "pret_vechi": null
 },
 {
-"titlu": "Vitamina C Lipozomala, 1000 mg, 60 capsule, Granions",
-"pret": 42.84,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/727347-134216506832794460.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fvitamina-c-lipozomala-1000-mg-60-capsule-granions%2F%3Fnlr%3D1",
+"titlu": "Allnutrition Vitamin C With Rose Hips 1000 Mg Vitamina C, 120 capsule",
+"pret": 37.24,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/915670-134406257550604363.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fallnutrition-vitamin-c-with-rose-hips-1000-mg-vitamina-c-120-capsule%2F%3Fnlr%3D1",
 "magazin": "liki24.ro",
-"id": "8gcaBZaSipb2",
-"brand": "Granions",
-"url_magazin": "https://liki24.ro/p/vitamina-c-lipozomala-1000-mg-60-capsule-granions/?nlr=1",
+"id": "_n_jkt8v3hBz",
+"brand": "AllNutrition",
+"url_magazin": "https://liki24.ro/p/allnutrition-vitamin-c-with-rose-hips-1000-mg-vitamina-c-120-capsule/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "Essensey Vitamina C 1000 Mg Portocală, tablete efervescente, 2 x 20 de bucăți",
+"pret": 45.37,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/917603-134406583036669025.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fessensey-vitamina-c-1000-mg-portocala-tablete-efervescente-2-x-20-bucati%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "rtptMvGDmvxr",
+"brand": "Essensey",
+"url_magazin": "https://liki24.ro/p/essensey-vitamina-c-1000-mg-portocala-tablete-efervescente-2-x-20-bucati/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -17028,18 +17169,29 @@
 "id": "00vN8_CPZiUg",
 "brand": "Bayer",
 "url_magazin": "https://www.farmaciilenapofarm.ro/imunitate-2/bayer-redoxon-vitamina-c-1000-mg-cu-aroma-de-lamaie-30-comprimate-efervescente",
-"pret_vechi": 57.05,
+"pret_vechi": null,
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Vitamina C 1000 mg + Zn 25 mg + D3 4000UI, 2x30 comprimate filmate, Fiterman",
-"pret": 59.16,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/909824-134359203784124045.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fvitamina-c-1000-mg-zn-25-mg-d3-4000ui-2x30-comprimate-filmate-fiterman%2F%3Fnlr%3D1",
+"titlu": "Nature Pharm Vitamina C 1000 mg, 3 x 30 capsule",
+"pret": 54.95,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/918838-134406787716379303.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fnature-pharm-vitamina-c-1000-mg-3-x-30-capsule%2F%3Fnlr%3D1",
 "magazin": "liki24.ro",
-"id": "TwlOstsP5dPa",
-"brand": "Fiterman Pharma",
-"url_magazin": "https://liki24.ro/p/vitamina-c-1000-mg-zn-25-mg-d3-4000ui-2x30-comprimate-filmate-fiterman/?nlr=1",
+"id": "LfwfvLYrQsIN",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/nature-pharm-vitamina-c-1000-mg-3-x-30-capsule/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "Progress Labs Vitamina C 1000 mg + Bioflavonoide 50 mg + Rutina 49 mg 120 capsule",
+"pret": 58.46,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/918796-134406781294280254.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fprogress-labs-vitamina-c-1000-mg-bioflavonoide-50-mg-rutina-49-mg-120-capsule%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "n8VX2i1Hl6Xm",
+"brand": "Progress Labs",
+"url_magazin": "https://liki24.ro/p/progress-labs-vitamina-c-1000-mg-bioflavonoide-50-mg-rutina-49-mg-120-capsule/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -17063,7 +17215,7 @@
 "id": "GUt3-MG0i96g",
 "brand": "ALEVIA",
 "url_magazin": "https://vegis.ro/suplimente-capsule-comprimate/alevia/164371-vitamina-c-1000mg-120cps-vegetale/",
-"pret_vechi": 79.96,
+"pret_vechi": null,
 "verificat": "2026-11-04"
 },
 {
@@ -17077,39 +17229,6 @@
 "url_magazin": "https://pansiprod.ro/products/vitamina-c-1000-mg-90-cps?variant=44882621235431",
 "pret_vechi": null,
 "verificat": "2026-11-04"
-},
-{
-"titlu": "Pachet Vitamina C Strong, 1000 mg, 60 tablete + 60 tablete, Naturmil",
-"pret": 86.7,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/909253-134342014476944836.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fpachet-vitamina-c-strong-1000-mg-60-tablete-60-tablete-naturmil%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "5zqxpCkyvF6c",
-"brand": "Naturmil",
-"url_magazin": "https://liki24.ro/p/pachet-vitamina-c-strong-1000-mg-60-tablete-60-tablete-naturmil/?nlr=1",
-"pret_vechi": null
-},
-{
-"titlu": "Vitamina C, 1000 mg, 240 comprimate vegetale, Hivital",
-"pret": 135.4,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/910104-134374943963455668.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fvitamina-c-1000-mg-240-comprimate-vegetale-hivital%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "6N4OGyQP18lw",
-"brand": "",
-"url_magazin": "https://liki24.ro/p/vitamina-c-1000-mg-240-comprimate-vegetale-hivital/?nlr=1",
-"pret_vechi": null
-},
-{
-"titlu": "Vitamina C Premium 1000 mg, 2x90 capsule, Zenyth",
-"pret": 145.86,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/909701-134362698763361099.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fvitamina-c-premium-1000-mg-2x90-capsule-zenyth%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "SVLI15HRKjCM",
-"brand": "Zenyth",
-"url_magazin": "https://liki24.ro/p/vitamina-c-premium-1000-mg-2x90-capsule-zenyth/?nlr=1",
-"pret_vechi": null
 },
 {
 "titlu": "Lipozomal Propolis 100mg, Vitamina C 1000mg, Vitamina D3 2000UI 20 fiole",
@@ -17134,17 +17253,6 @@
 "url_magazin": "https://pansiprod.ro/products/esi-pachet-imunitate-2-1-immunilflor-urto-si-vitamina-c-1000-mg-90-cps?variant=52711961919821",
 "pret_vechi": 192.0,
 "verificat": "2026-11-04"
-},
-{
-"titlu": "Vitamina C 1000mg cu Bioflavonoide si Eliberare Prelungita 90tb",
-"pret": 165.0,
-"imagine": "https://cdn.vegis.ro/images/products/img_202406171514/169504/full/gnc-gnc-vitamina-c-1000-mg-cu-bioflavonoide-si-eliberare-prelungita-90-tb-381391.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fvegis.ro%2Fvitamina-c%2Fgnc%2F169504-vitamina-c-1000mg-cu-bioflavonoide-si-eliberare-prelungita-90tb%2F",
-"magazin": "vegis.ro",
-"id": "gYCLgTsgc8Sj",
-"brand": "GNC",
-"url_magazin": "https://vegis.ro/vitamina-c/gnc/169504-vitamina-c-1000mg-cu-bioflavonoide-si-eliberare-prelungita-90tb/",
-"pret_vechi": null
 }
 ],
 "magazine": [
@@ -17161,7 +17269,7 @@
 "titlu": "Magneziu în capsule",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-28",
+"actualizat": "2026-12-04",
 "feeduri": [
 {
 "id": 6414,
@@ -17194,16 +17302,26 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Magneziu marin + B6 100 mg, 50 capsule, Remedia",
-"pret": 22.3,
-"imagine": "https://cdnmpro.com/848326168/p/raw/5/magneziu-marin-b6-100-mg-50-capsule-remedia~193315.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.farmaciilenapofarm.ro%2Fmagneziu-si-minerale-esentiale-2%2Fmagneziu-marin-b6-100-mg-50-capsule-remedia",
-"magazin": "farmaciilenapofarm.ro",
-"id": "6eU_pEDsuPW9",
-"brand": "Laboratoarele Remedia",
-"url_magazin": "https://www.farmaciilenapofarm.ro/magneziu-si-minerale-esentiale-2/magneziu-marin-b6-100-mg-50-capsule-remedia",
-"pret_vechi": null,
-"verificat": "2026-11-04"
+"titlu": "Allnutrition Allpharm Magneziu Crampe, 120 capsule",
+"pret": 35.83,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/920026-134406982237504679.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fallnutrition-allpharm-magneziu-crampe-120-capsule%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "XDFqhmtzqbb9",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/allnutrition-allpharm-magneziu-crampe-120-capsule/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "Auraleo Citrate de magneziu + B6 P-5-P, capsule, 90 de bucăți",
+"pret": 36.7,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/920051-134406986357182640.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fauraleo-citrate-de-magneziu-b6-p-5-p-capsule-90-bucati%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "DIAbNOJonZXg",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/auraleo-citrate-de-magneziu-b6-p-5-p-capsule-90-bucati/?nlr=1",
+"pret_vechi": null
 },
 {
 "titlu": "Beres Magneziu Bisglicinat + Vitamina B6, 60 capsule",
@@ -17242,18 +17360,6 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Swanson Aspartat de magneziu, 685 mg, 90 capsule",
-"pret": 54.85,
-"imagine": "https://cdn.myshoptet.com/usr/www.brainmarket.ro/user/shop/orig/36448_swanson-aspartat-de-magneziu--685-mg--90-capsule.jpg?6ab69b34",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brainmarket.ro%2Fswanson-aspartat-de-magneziu--685-mg--90-capsule%2F",
-"magazin": "brainmarket.ro",
-"id": "bT9PCAT5bOLE",
-"brand": "Swanson",
-"url_magazin": "https://www.brainmarket.ro/swanson-aspartat-de-magneziu--685-mg--90-capsule/",
-"pret_vechi": null,
-"verificat": "2026-11-23"
-},
-{
 "titlu": "Magneziu + Vitamina B6 Lipozomal, 30 capsule, Laboratoarele Remedia",
 "pret": 56.27,
 "imagine": "https://cdnmpro.com/848326168/p/raw/8/magneziu-vitamina-b6-lipozomal-30-capsule-laboratoarele-remedia~190288.jpg",
@@ -17278,33 +17384,65 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Swanson Lactat de magneziu Swanson, 84 mg, 120 capsule",
-"pret": 76.87,
-"imagine": "https://cdn.myshoptet.com/usr/www.brainmarket.ro/user/shop/orig/36451_lactat-de-magneziu-swanson--84-mg--120-capsule.jpg?6ab6a85e",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brainmarket.ro%2Flactat-de-magneziu-swanson--84-mg--120-capsule%2F",
+"titlu": "Aroha malat de magneziu, malat de magneziu, 90 capsule",
+"pret": 87.89,
+"imagine": "https://cdn.myshoptet.com/usr/www.brainmarket.ro/user/shop/orig/29572_sni--mek-obrazovky-2025-01-07-v--8-24-01.png?6aaa1b07",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brainmarket.ro%2Faroha-malat-de-magneziu--malat-de-magneziu--90-capsule%2F",
 "magazin": "brainmarket.ro",
-"id": "msRM0cJTQ3M4",
-"brand": "Swanson",
-"url_magazin": "https://www.brainmarket.ro/lactat-de-magneziu-swanson--84-mg--120-capsule/",
-"pret_vechi": null,
-"verificat": "2026-11-23"
+"id": "QNh8jvrluZOJ",
+"brand": "Aroha",
+"url_magazin": "https://www.brainmarket.ro/aroha-malat-de-magneziu--malat-de-magneziu--90-capsule/",
+"pret_vechi": null
 },
 {
-"titlu": "Viridian Magneziu Bisglicinat High Potency, 60 capsule",
-"pret": 125.55,
-"imagine": "https://cdnmpro.com/848326168/p/raw/1/viridian-magneziu-bisglicinat-high-potency-60-capsule~188671.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.farmaciilenapofarm.ro%2Fmagneziu-si-minerale-esentiale-2%2Fviridian-magneziu-bisglicinat-high-potency-60-capsule",
+"titlu": "Herbagetica Magneziu Bisglicinat, pachet 2 x 60 capsule",
+"pret": 88.26,
+"imagine": "https://cdnmpro.com/848326168/p/raw/5/herbagetica-magneziu-bisglicinat-pachet-2-x-60-capsule~196405.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.farmaciilenapofarm.ro%2Fmagneziu-si-minerale-esentiale-2%2Fherbagetica-magneziu-bisglicinat-pachet-2-x-60-capsule",
 "magazin": "farmaciilenapofarm.ro",
-"id": "bb-fPaF6bHRL",
-"brand": "Viridian",
-"url_magazin": "https://www.farmaciilenapofarm.ro/magneziu-si-minerale-esentiale-2/viridian-magneziu-bisglicinat-high-potency-60-capsule",
-"pret_vechi": null,
-"verificat": "2026-11-28"
+"id": "GPVE-GN0Zm6e",
+"brand": "Herbagetica",
+"url_magazin": "https://www.farmaciilenapofarm.ro/magneziu-si-minerale-esentiale-2/herbagetica-magneziu-bisglicinat-pachet-2-x-60-capsule",
+"pret_vechi": null
+},
+{
+"titlu": "Magneziu formula completa m35, 60 capsule, Molecules of Youth",
+"pret": 107.64,
+"imagine": "https://cdnmpro.com/848326168/p/raw/8/magneziu-formula-completa-m35-60-capsule-molecules-of-youth~22518.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.farmaciilenapofarm.ro%2Fmagneziu-si-minerale-esentiale-2%2Fmagneziu-formula-completa-m35-60-capsule-molecules-of-youth",
+"magazin": "farmaciilenapofarm.ro",
+"id": "W4QyJw3IG6mS",
+"brand": "Molecules of Youth",
+"url_magazin": "https://www.farmaciilenapofarm.ro/magneziu-si-minerale-esentiale-2/magneziu-formula-completa-m35-60-capsule-molecules-of-youth",
+"pret_vechi": null
+},
+{
+"titlu": "Essensey Citrate de Magneziu Forte, capsule, 3 x 90 de bucăți",
+"pret": 130.28,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/919726-134406931285949276.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fessensey-citrate-de-magneziu-forte-capsule-3-x-90-bucati%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "zbpxurIpsD05",
+"brand": "Essensey",
+"url_magazin": "https://liki24.ro/p/essensey-citrate-de-magneziu-forte-capsule-3-x-90-bucati/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "Aliness, Citratul de magneziu 125 mg cu B6, capsule, 3 x 100 de bucăți",
+"pret": 183.01,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/919938-134406967106684585.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Faliness-citratul-de-magneziu-125-mg-cu-b6-capsule-3-x-100-bucati%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "iwRWabNjt6JF",
+"brand": "Aliness",
+"url_magazin": "https://liki24.ro/p/aliness-citratul-de-magneziu-125-mg-cu-b6-capsule-3-x-100-bucati/?nlr=1",
+"pret_vechi": null
 }
 ],
 "magazine": [
 "brainmarket.ro",
-"farmaciilenapofarm.ro"
+"farmaciilenapofarm.ro",
+"liki24.ro"
 ]
 },
 {
@@ -17314,7 +17452,7 @@
 "titlu": "Omega 3 în capsule",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-28",
+"actualizat": "2026-12-04",
 "feeduri": [
 {
 "id": 6414,
@@ -17371,25 +17509,25 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Omega 3, 1200 mg, 60 capsule gelatinoase moi, BioSunLine",
-"pret": 43.86,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/909620-134348094580229003.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fomega-3-1200-mg-60-capsule-gelatinoase-moi-biosunline%2F%3Fnlr%3D1",
+"titlu": "GAL Omega-3 150 capsule",
+"pret": 43.21,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/915351-134406211744640852.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fgal-omega-3-150-capsule%2F%3Fnlr%3D1",
 "magazin": "liki24.ro",
-"id": "sw1E8cSCwb0p",
-"brand": "BioSunLine",
-"url_magazin": "https://liki24.ro/p/omega-3-1200-mg-60-capsule-gelatinoase-moi-biosunline/?nlr=1",
+"id": "L62gbDKRDUxh",
+"brand": "GAL",
+"url_magazin": "https://liki24.ro/p/gal-omega-3-150-capsule/?nlr=1",
 "pret_vechi": null
 },
 {
-"titlu": "Omega 3 Oceanic Life+, 30 capsule moi, Doza de Sanatate",
-"pret": 52.53,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/910079-134374931145404872.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fomega-3-oceanic-life-30-capsule-moi-doza-de-sanatate%2F%3Fnlr%3D1",
+"titlu": "DoppelHerz Aktiv Omega-3 Forte 60 capsule",
+"pret": 53.72,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/914768-134406124946167631.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fdoppelherz-aktiv-omega-3-forte-60-capsule-1%2F%3Fnlr%3D1",
 "magazin": "liki24.ro",
-"id": "Knh_7OnvM9kT",
-"brand": "",
-"url_magazin": "https://liki24.ro/p/omega-3-oceanic-life-30-capsule-moi-doza-de-sanatate/?nlr=1",
+"id": "WaZkZnYsU__X",
+"brand": "Doppelherz",
+"url_magazin": "https://liki24.ro/p/doppelherz-aktiv-omega-3-forte-60-capsule-1/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -17417,14 +17555,36 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Noventis VITAMIN D3 1000 UI + OMEGA-3, 60 capsule",
-"pret": 59.95,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/379361-133705670010651420.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fnoventis-vitamin-d3-1000-ui-omega-3-60-capsule%2F%3Fnlr%3D1",
+"titlu": "Domowa Apteczka, Omega-3 + Vitamina D, capsule, 60 de bucăți",
+"pret": 61.05,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/917605-134406583796886349.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fdomowa-apteczka-omega-3-vitamina-d-capsule-60-bucati%2F%3Fnlr%3D1",
 "magazin": "liki24.ro",
-"id": "ExR0L9z6eHWU",
-"brand": "Noventis",
-"url_magazin": "https://liki24.ro/p/noventis-vitamin-d3-1000-ui-omega-3-60-capsule/?nlr=1",
+"id": "j0UE9IX2RMtx",
+"brand": "Domowa Apteczka",
+"url_magazin": "https://liki24.ro/p/domowa-apteczka-omega-3-vitamina-d-capsule-60-bucati/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "Beggs Omega-3, EPA+DHA, 90 capsule",
+"pret": 63.35,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/918318-134406706595248763.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fbeggs-omega-3-epa-dha-90-capsule-1%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "Znz_Lq0WkG5O",
+"brand": "Beggs",
+"url_magazin": "https://liki24.ro/p/beggs-omega-3-epa-dha-90-capsule-1/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "Swanson Omega3 & Vitamina D3 - 60 capsule",
+"pret": 64.14,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/918861-134406791347879426.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fswanson-omega3-vitamina-d3-60-capsule%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "7Qs0sf_Q1ElS",
+"brand": "Swanson",
+"url_magazin": "https://liki24.ro/p/swanson-omega3-vitamina-d3-60-capsule/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -17436,52 +17596,51 @@
 "id": "QLmJfoV0-X7Y",
 "brand": "BrainMax",
 "url_magazin": "https://www.brainmarket.ro/ulei-de-peste-brainmax-omega-3--60-capsule-moale/",
-"pret_vechi": 71.99,
-"verificat": "2026-11-04"
-},
-{
-"titlu": "OstroVit Omega 3 Ultra, 2x90 capsule",
-"pret": 67.32,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/910259-134383381941651626.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fostrovit-omega-3-ultra-2x90-capsule%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "mvDRyXLAeQ8y",
-"brand": "Ostrovit",
-"url_magazin": "https://liki24.ro/p/ostrovit-omega-3-ultra-2x90-capsule/?nlr=1",
-"pret_vechi": null
-},
-{
-"titlu": "Ulei de peste Omega 3 Bp Ultra, 30 capsule moi, Balkan ProHealth",
-"pret": 72.93,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/724244-134215010662227503.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fulei-de-peste-omega-3-bp-ultra-30-capsule-moi-balkan-prohealth%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "9Zk22VSVDLCe",
-"brand": "Balkan ProHealth",
-"url_magazin": "https://liki24.ro/p/ulei-de-peste-omega-3-bp-ultra-30-capsule-moi-balkan-prohealth/?nlr=1",
 "pret_vechi": null,
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Beggs Omega-3, EPA+DHA 90 capsule",
-"pret": 79.19,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/376592-133705290115811534.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fbeggs-omega-3-epa-dha-90-capsule%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "DrKCIo8MQDNd",
-"brand": "Beggs",
-"url_magazin": "https://liki24.ro/p/beggs-omega-3-epa-dha-90-capsule/?nlr=1",
+"titlu": "Now® Foods NOW CoQ10 cu Omega-3, 60 mg, 60 capsule moi",
+"pret": 68.06,
+"imagine": "https://cdn.myshoptet.com/usr/www.brainmarket.ro/user/shop/orig/35764_now-coq10-cu-omega-3--60-mg--60-capsule-moi.jpg?6ab6a92d",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brainmarket.ro%2Fnow-coq10-cu-omega-3--60-mg--60-capsule-moi%2F",
+"magazin": "brainmarket.ro",
+"id": "ETslklrJgmEw",
+"brand": "Now® Foods",
+"url_magazin": "https://www.brainmarket.ro/now-coq10-cu-omega-3--60-mg--60-capsule-moi/",
 "pret_vechi": null
 },
 {
-"titlu": "GreenFood Nutrition Omega 3 + Vit E 120cps 1x120 cps",
-"pret": 81.04,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/401855-133740763178832750.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fgreenfood-nutrition-omega-3-vit-e-120cps-1x120-cps%2F%3Fnlr%3D1",
+"titlu": "Sundose Acizi OMEGA-3, 90 capsule",
+"pret": 77.61,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/917939-134406636256632789.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fsundose-acizi-omega-3-90-capsule%2F%3Fnlr%3D1",
 "magazin": "liki24.ro",
-"id": "_B4lOcLVumaC",
-"brand": "GreenFood Nutrition",
-"url_magazin": "https://liki24.ro/p/greenfood-nutrition-omega-3-vit-e-120cps-1x120-cps/?nlr=1",
+"id": "kiU1yfpsiWnY",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/sundose-acizi-omega-3-90-capsule/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "OLICAPS Omega 3-6-9, capsule, 60 de bucăți",
+"pret": 81.12,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/915737-134406267520310298.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Folicaps-omega-3-6-9-capsule-60-bucati%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "SImitt749We5",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/olicaps-omega-3-6-9-capsule-60-bucati/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "Skoczylas Omega 3 D3 + K2 MK7, 30 capsule",
+"pret": 81.69,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/919929-134406966063168916.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fskoczylas-omega-3-d3-k2-mk7-30-capsule%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "vpybW8wKTrqV",
+"brand": "Skoczylas",
+"url_magazin": "https://liki24.ro/p/skoczylas-omega-3-d3-k2-mk7-30-capsule/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -17495,29 +17654,6 @@
 "url_magazin": "https://www.pfarma.ro/medicatie-pe-afectiuni/colesterol/omega-3-6-9-pachet-economic-60-60-capsule-gelatinoase-supx65528918.html",
 "pret_vechi": null,
 "verificat": "2026-11-04"
-},
-{
-"titlu": "Omega 3-6-9, 60 capsule moi, Faunus Plant",
-"pret": 83.64,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/910065-134374929150918526.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fomega-3-6-9-60-capsule-moi-faunus-plant%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "nfpq1CIkeV1Y",
-"brand": "Faunus Plant",
-"url_magazin": "https://liki24.ro/p/omega-3-6-9-60-capsule-moi-faunus-plant/?nlr=1",
-"pret_vechi": null
-},
-{
-"titlu": "BrainMax Super Omega-3, 1050 mg, 60 capsule gelatinoase moi",
-"pret": 84.06,
-"imagine": "https://cdn.myshoptet.com/usr/www.brainmarket.ro/user/shop/orig/32689_super-omega-3.jpg?6aaa1b07",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brainmarket.ro%2Fbrainmax-super-omega-3--60-capsule-gelatinoase-moi%2F",
-"magazin": "brainmarket.ro",
-"id": "LrVy3_NzecA3",
-"brand": "BrainMax",
-"url_magazin": "https://www.brainmarket.ro/brainmax-super-omega-3--60-capsule-gelatinoase-moi/",
-"pret_vechi": 98.9,
-"verificat": "2026-11-28"
 }
 ],
 "magazine": [
@@ -17533,7 +17669,7 @@
 "titlu": "Colagen pulbere",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-28",
+"actualizat": "2026-12-04",
 "feeduri": [
 {
 "id": 6414,
@@ -17554,16 +17690,15 @@
 ],
 "produse": [
 {
-"titlu": "Pulbere de colagen Collagen Peptides Pure, 300 g, Protiva",
-"pret": 65.41,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/908203-134340297955494872.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fpulbere-de-colagen-collagen-peptides-pure-300-g-protiva%2F%3Fnlr%3D1",
+"titlu": "Aliness, Colagen bovin 5 g plus, pulbere, 158,5 g",
+"pret": 79.21,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/918538-134406739525417870.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Faliness-colagen-bovin-5-g-plus-pulbere-158-5-g%2F%3Fnlr%3D1",
 "magazin": "liki24.ro",
-"id": "TwCk54qJRYiJ",
-"brand": "",
-"url_magazin": "https://liki24.ro/p/pulbere-de-colagen-collagen-peptides-pure-300-g-protiva/?nlr=1",
-"pret_vechi": null,
-"verificat": "2026-11-04"
+"id": "60ShBqRJDS6m",
+"brand": "Aliness",
+"url_magazin": "https://liki24.ro/p/aliness-colagen-bovin-5-g-plus-pulbere-158-5-g/?nlr=1",
+"pret_vechi": null
 },
 {
 "titlu": "Colagenus Pudra Pachet 2 x 303g – Colagen Hidrolizat Bovin Premium pentru Piele, Articulatii si Oase, Faunus",
@@ -17576,28 +17711,6 @@
 "url_magazin": "https://www.farmaciilenapofarm.ro/colagen-si-frumusete/colagenus-pudra-pachet-2-x-303g-colagen-hidrolizat-bovin-premium-pentru-piele-articulatii-si-oase-faunus",
 "pret_vechi": null,
 "verificat": "2026-11-04"
-},
-{
-"titlu": "Pudra cu colagen marin Decontractant muscular, 300 g, Granions",
-"pret": 96.85,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/726255-134215428899162057.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fpudra-cu-colagen-marin-decontractant-muscular-300-g-granions%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "QMBrlavncb_8",
-"brand": "Granions",
-"url_magazin": "https://liki24.ro/p/pudra-cu-colagen-marin-decontractant-muscular-300-g-granions/?nlr=1",
-"pret_vechi": null
-},
-{
-"titlu": "Pudra cu colagen marin si Biotina Collagene Beaute, 275 g, Granions",
-"pret": 105.57,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/753411-134239315656381385.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fpudra-cu-colagen-marin-si-biotina-collagene-beaute-275-g-granions%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "_ERT0DNk4xDZ",
-"brand": "Granions",
-"url_magazin": "https://liki24.ro/p/pudra-cu-colagen-marin-si-biotina-collagene-beaute-275-g-granions/?nlr=1",
-"pret_vechi": null
 },
 {
 "titlu": "Diet Shake cu Colagen si Aroma de Vanilie Pulbere 528g",
@@ -17636,29 +17749,6 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "HIDROLIZATE DE COLAGEN Berco pulbere 500 g",
-"pret": 124.83,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/718222-134212666889690368.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fhidrolizate-de-colagen-berco-pulbere-500-g%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "Wbi6n1nvk_xA",
-"brand": "",
-"url_magazin": "https://liki24.ro/p/hidrolizate-de-colagen-berco-pulbere-500-g/?nlr=1",
-"pret_vechi": null,
-"verificat": "2026-11-04"
-},
-{
-"titlu": "Collal Colagen Halal, pulbere în ambalaj Doypack, 300 g pulbere",
-"pret": 127.81,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/893743-134297051427340124.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fcollal-colagen-halal-pulbere-in-ambalaj-doypack-300-g-pulbere%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "myQZ3fiDvVVc",
-"brand": "",
-"url_magazin": "https://liki24.ro/p/collal-colagen-halal-pulbere-in-ambalaj-doypack-300-g-pulbere/?nlr=1",
-"pret_vechi": null
-},
-{
 "titlu": "Granions LGN Colagen marin pulbere, gust neutru, 258 g",
 "pret": 127.89,
 "imagine": "https://cdnmpro.com/848326168/p/raw/4/granions-lgn-colagen-marin-pulbere-gust-neutru-258-g~22884.jpg",
@@ -17671,17 +17761,6 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "SANHELIOS colagen pulbere 450 g",
-"pret": 136.97,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/713796-134211786297982552.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fsanhelios-colagen-pulbere-450-g%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "uuprG11iTm7X",
-"brand": "",
-"url_magazin": "https://liki24.ro/p/sanhelios-colagen-pulbere-450-g/?nlr=1",
-"pret_vechi": null
-},
-{
 "titlu": "Faunus Colagenus Creatine Boost pulbere cu colagen si creatina, aroma lamaie, 457 g",
 "pret": 140.87,
 "imagine": "https://cdnmpro.com/848326168/p/raw/9/faunus-colagenus-creatine-boost-pulbere-cu-colagen-si-creatina-aroma~178399.jpg",
@@ -17692,29 +17771,6 @@
 "url_magazin": "https://www.farmaciilenapofarm.ro/sanatatea-osoasa/faunus-colagenus-creatine-boost-pulbere-cu-colagen-si-creatina-aroma-lamaie-457-g",
 "pret_vechi": null,
 "verificat": "2026-11-04"
-},
-{
-"titlu": "Pudra cu colagen marin Collagene Beaute Sublim Lift, 300 g, Granions",
-"pret": 147.9,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/726725-134215522456093839.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fpudra-cu-colagen-marin-collagene-beaute-sublim-lift-300-g-granions%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "8yAO2gjlDZRk",
-"brand": "Granions",
-"url_magazin": "https://liki24.ro/p/pudra-cu-colagen-marin-collagene-beaute-sublim-lift-300-g-granions/?nlr=1",
-"pret_vechi": null,
-"verificat": "2026-11-04"
-},
-{
-"titlu": "Băutură cu colagen sub formă de pulbere cu coacăze, 400 g pulbere",
-"pret": 150.37,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/895212-134297262645594860.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fbautura-cu-colagen-sub-forma-de-pulbere-cu-coacaze-400-g-pulbere%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "Ka2-cBVeoOuJ",
-"brand": "",
-"url_magazin": "https://liki24.ro/p/bautura-cu-colagen-sub-forma-de-pulbere-cu-coacaze-400-g-pulbere/?nlr=1",
-"pret_vechi": null
 },
 {
 "titlu": "Advanced Collagen Powder (Colagen Pudra) 350g",
@@ -17739,6 +17795,17 @@
 "url_magazin": "https://vegis.ro/suplimente-pulbere/manhae/157775-collagene-absolu-pudra-de-colagen-cu-gust-de-cacao-si-petale-de-trandafiri-200g-vitavea/",
 "pret_vechi": null,
 "verificat": "2026-11-04"
+},
+{
+"titlu": "Health Labs Care, BeautyMe Colagen cu vitamina C, pulbere, 30 porții",
+"pret": 200.22,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/915601-134406246983768801.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fhealth-labs-care-beautyme-colagen-cu-vitamina-c-pulbere-30-portii%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "mnNwDcHFXkiG",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/health-labs-care-beautyme-colagen-cu-vitamina-c-pulbere-30-portii/?nlr=1",
+"pret_vechi": null
 }
 ],
 "magazine": [
@@ -17754,7 +17821,7 @@
 "titlu": "Creme de protecție SPF 50",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-28",
+"actualizat": "2026-12-04",
 "feeduri": [
 {
 "id": 6414,
@@ -17809,17 +17876,6 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Crema pentru protectie solara cu SPF 50+ Bariesun, 50ml, Uriage",
-"pret": 35.24,
-"imagine": "https://backend.drmax.ro/media/catalog/product/3/6/3661434028069_1.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.drmax.ro%2Fcrema-pentru-protectie-solara-cu-spf-50-bariesun-50ml-uriage",
-"magazin": "drmax.ro",
-"id": "jrRku9uEHftQ",
-"brand": "Uriage",
-"url_magazin": "https://www.drmax.ro/crema-pentru-protectie-solara-cu-spf-50-bariesun-50ml-uriage",
-"pret_vechi": null
-},
-{
 "titlu": "Crema de zi anti-pete SPF50, 50ml, Revuele",
 "pret": 36.58,
 "imagine": "https://backend.drmax.ro/media/catalog/product/5/0/5060565106390.jpg",
@@ -17867,6 +17923,17 @@
 "verificat": "2026-11-04"
 },
 {
+"titlu": "Crema cu protectie solara SPF 50+ PA++++ cu Glutathione si Niacinamide, 40ml, APLB",
+"pret": 47.5,
+"imagine": "https://backend.drmax.ro/media/catalog/product/8/8/8809874682761.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.drmax.ro%2Fcrema-cu-protectie-solara-spf-50-pa-cu-glutathione-si-niacinamide-40ml-aplb",
+"magazin": "drmax.ro",
+"id": "ceMqPngO1VTY",
+"brand": "APLB",
+"url_magazin": "https://www.drmax.ro/crema-cu-protectie-solara-spf-50-pa-cu-glutathione-si-niacinamide-40ml-aplb",
+"pret_vechi": null
+},
+{
 "titlu": "Crema protectie solara SPF 50+ matifianta pentru ten acneic si gras, 40ml, Bio Balance",
 "pret": 49.99,
 "imagine": "https://backend.drmax.ro/media/catalog/product/7/c/7c7773b24b046_8697711600517.png",
@@ -17899,18 +17966,6 @@
 "brand": "Nivea",
 "url_magazin": "https://www.drmax.ro/crema-pentru-protectie-solara-copii-protect-care-to-go-spf50-50ml-nivea",
 "pret_vechi": null
-},
-{
-"titlu": "Banila Co Hello Sunny Aqua Sun Essence crema de protectie solara SPF 50+ PA++++, 50 ml",
-"pret": 53.63,
-"imagine": "https://cdnmpro.com/848326168/p/raw/9/banila-co-hello-sunny-aqua-sun-essence-crema-de-protectie-solara-spf~178579.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.farmaciilenapofarm.ro%2Fprotectie-solara-coreeana%2Fbanila-co-hello-sunny-aqua-sun-essence-crema-de-protectie-solara-spf-50-pa-50-ml",
-"magazin": "farmaciilenapofarm.ro",
-"id": "cljpA3_u4Fq3",
-"brand": "Banila Co",
-"url_magazin": "https://www.farmaciilenapofarm.ro/protectie-solara-coreeana/banila-co-hello-sunny-aqua-sun-essence-crema-de-protectie-solara-spf-50-pa-50-ml",
-"pret_vechi": 82.51,
-"verificat": "2026-11-04"
 },
 {
 "titlu": "Crema de fata cu pigment si SPF50, 50g, DermaFactory",
@@ -17994,14 +18049,25 @@
 "verificat": "2026-11-28"
 },
 {
-"titlu": "Resibo Sun To The People, cremă ușoară pentru față și corp, SPF 50+, 50 ml",
-"pret": 66.81,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/336012-133644704538060837..jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fresibo-sun-to-the-people-crema-usoara-pentru-fata-si-corp-spf-50-50-ml%2F%3Fnlr%3D1",
+"titlu": "Crema regeneratoare cu protectie solara SPF 50 Sophieskin 50ml",
+"pret": 60.22,
+"imagine": "https://cdnmpro.com/848326168/p/raw/4/crema-regeneratoare-cu-protectie-solara-spf-50-sophieskin-50ml~18494.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.farmaciilenapofarm.ro%2Fproduse-cosmetice-cu-protectie-solara%2Fcrema-regeneratoare-cu-protectie-solara-spf-50-sophieskin-50ml",
+"magazin": "farmaciilenapofarm.ro",
+"id": "VQRmQ2TF_u6f",
+"brand": "SOPHIESKIN",
+"url_magazin": "https://www.farmaciilenapofarm.ro/produse-cosmetice-cu-protectie-solara/crema-regeneratoare-cu-protectie-solara-spf-50-sophieskin-50ml",
+"pret_vechi": null
+},
+{
+"titlu": "Crema cu protectie solara SPF 50 Uveblock Velvet, 40 ml, Isispharma",
+"pret": 61.05,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/897639-134302601091412084.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fcrema-cu-protectie-solara-spf-50-uveblock-velvet-40-ml-isispharma%2F%3Fnlr%3D1",
 "magazin": "liki24.ro",
-"id": "iGxbw1HPP5pm",
-"brand": "Resibo",
-"url_magazin": "https://liki24.ro/p/resibo-sun-to-the-people-crema-usoara-pentru-fata-si-corp-spf-50-50-ml/?nlr=1",
+"id": "EoEfUQXqKoJX",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/crema-cu-protectie-solara-spf-50-uveblock-velvet-40-ml-isispharma/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -18016,6 +18082,28 @@
 "pret_vechi": null
 },
 {
+"titlu": "Resibo Sun To The People, cremă ușoară pentru față și corp, SPF 50+, 50 ml",
+"pret": 72.74,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/336012-133644704538060837..jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fresibo-sun-to-the-people-crema-usoara-pentru-fata-si-corp-spf-50-50-ml%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "iGxbw1HPP5pm",
+"brand": "Resibo",
+"url_magazin": "https://liki24.ro/p/resibo-sun-to-the-people-crema-usoara-pentru-fata-si-corp-spf-50-50-ml/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "Crema hidratanta cu protectie minerala SPF 50 Perfect Glow, 50 ml, Viorica",
+"pret": 73.06,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/753170-134239272899129650.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fcrema-hidratanta-cu-protectie-minerala-spf-50-perfect-glow-50-ml-viorica%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "8gZ36x8wJoRT",
+"brand": "Viorica",
+"url_magazin": "https://liki24.ro/p/crema-hidratanta-cu-protectie-minerala-spf-50-perfect-glow-50-ml-viorica/?nlr=1",
+"pret_vechi": null
+},
+{
 "titlu": "Crema de fata cu protectie solara SPF 50+PA++++ Daily Soothing Sunscreen Inout, 50 ml, Mizon",
 "pret": 77.01,
 "imagine": "https://liki24.ro/image/catalog/product/newupload/726815-134215538733748910.jpg",
@@ -18024,28 +18112,6 @@
 "id": "lSRnIhGTxjMk",
 "brand": "Mizon",
 "url_magazin": "https://liki24.ro/p/crema-de-fata-cu-protectie-solara-spf-50-pa-daily-soothing-sunscreen-inout-50-ml-mizon/?nlr=1",
-"pret_vechi": null
-},
-{
-"titlu": "Crema anti-roseata cu factor de protectie SPF 50+ Ruboril expert, 40 ml, Isis Pharma",
-"pret": 82.11,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/727530-134217115473475478.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fcrema-anti-roseata-cu-factor-de-protectie-spf-50-ruboril-expert-40-ml-isis-pharma%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "2eBNe9QtdkWp",
-"brand": "Isis Pharma",
-"url_magazin": "https://liki24.ro/p/crema-anti-roseata-cu-factor-de-protectie-spf-50-ruboril-expert-40-ml-isis-pharma/?nlr=1",
-"pret_vechi": null
-},
-{
-"titlu": "Crema cu protectie solara SPF 50 Uveblock Velvet, 40 ml, Isispharma",
-"pret": 87.21,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/897639-134302601091412084.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fcrema-cu-protectie-solara-spf-50-uveblock-velvet-40-ml-isispharma%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "EoEfUQXqKoJX",
-"brand": "",
-"url_magazin": "https://liki24.ro/p/crema-cu-protectie-solara-spf-50-uveblock-velvet-40-ml-isispharma/?nlr=1",
 "pret_vechi": null
 }
 ],
@@ -18062,7 +18128,7 @@
 "titlu": "Seruri cu retinol",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-28",
+"actualizat": "2026-12-04",
 "feeduri": [
 {
 "id": 4165,
@@ -18083,17 +18149,6 @@
 ],
 "produse": [
 {
-"titlu": "Ser de noapte cu retinol, 30ml, Revuele",
-"pret": 25.99,
-"imagine": "https://backend.drmax.ro/media/catalog/product/5/0/5060565106277.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.drmax.ro%2Frevuele-retinol-ser-de-noapte-30-ml",
-"magazin": "drmax.ro",
-"id": "FGvOj9OriPJ9",
-"brand": "Revuele",
-"url_magazin": "https://www.drmax.ro/revuele-retinol-ser-de-noapte-30-ml",
-"pret_vechi": null
-},
-{
 "titlu": "Astrid Dermocycling ser facial cu retinol",
 "pret": 26.0,
 "imagine": "https://cdn.notinoimg.com/mailing/astrid/8592297012764_01-o.jpg",
@@ -18106,17 +18161,6 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Helia-D Pro Active ser pentru ochi cu retinol",
-"pret": 27.0,
-"imagine": "https://cdn.notinoimg.com/mailing/helia_d/5999569023467_01-o.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.notino.ro%2Fhelia-d%2Fpro-active-ser-pentru-ochi-cu-retinol%2Fp-16293860%2F",
-"magazin": "notino.ro",
-"id": "b6c27689d",
-"brand": "Helia-D",
-"url_magazin": "https://www.notino.ro/helia-d/pro-active-ser-pentru-ochi-cu-retinol/p-16293860/",
-"pret_vechi": null
-},
-{
 "titlu": "Ser pentru fata Pure Retinol Multi-Active, 10ml, La Cabine",
 "pret": 27.49,
 "imagine": "https://backend.drmax.ro/media/catalog/product/8/4/8435534414757.jpg",
@@ -18125,6 +18169,17 @@
 "id": "KQzLPMrq5dbN",
 "brand": "La Cabine",
 "url_magazin": "https://www.drmax.ro/ser-pentru-fata-pure-retinol-multi-active-10ml-la-cabine",
+"pret_vechi": null
+},
+{
+"titlu": "Helia-D Pro Active ser pentru ochi cu retinol",
+"pret": 28.0,
+"imagine": "https://cdn.notinoimg.com/mailing/helia_d/5999569023467_01-o.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.notino.ro%2Fhelia-d%2Fpro-active-ser-pentru-ochi-cu-retinol%2Fp-16293860%2F",
+"magazin": "notino.ro",
+"id": "b6c27689d",
+"brand": "Helia-D",
+"url_magazin": "https://www.notino.ro/helia-d/pro-active-ser-pentru-ochi-cu-retinol/p-16293860/",
 "pret_vechi": null
 },
 {
@@ -18264,6 +18319,17 @@
 "url_magazin": "https://makeupshop.ro/ingrijire-ten/retinol/ser-cu-retinol-level-3-cos-de-baha-l3-bakuchiol-2-retinol-1-serum-30ml-20642?ref=2p&af=299702",
 "pret_vechi": null,
 "verificat": "2026-11-04"
+},
+{
+"titlu": "Ser anti-aging cu Retinol si Coenzima Q10 Rejuvenate, 30g, Se:Reskin",
+"pret": 57.36,
+"imagine": "https://backend.drmax.ro/media/catalog/product/1/1/117000397.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.drmax.ro%2Fser-anti-aging-cu-retinol-si-coenzima-q10-rejuvenate-30g-se-reskin",
+"magazin": "drmax.ro",
+"id": "HYID0B_hi6cQ",
+"brand": "Se:Reskin",
+"url_magazin": "https://www.drmax.ro/ser-anti-aging-cu-retinol-si-coenzima-q10-rejuvenate-30g-se-reskin",
+"pret_vechi": null
 },
 {
 "titlu": "Ser pentru ochi cu Retinol Heimish Marine Care Retinol Eye Serum",

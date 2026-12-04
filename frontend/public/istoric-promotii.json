@@ -668,8 +668,8 @@
    "magazine": 107
   },
   "2026-12-04": {
-   "promotii": 201,
-   "magazine": 111
+   "promotii": 208,
+   "magazine": 115
   }
  },
  "magazine": {
@@ -3257,6 +3257,15 @@
   ],
   "drmax.ro": [
    {
+    "k": "oferteleluniidecembrieladrmax|",
+    "titlu": "Ofertele Lunii Decembrie la Dr Max",
+    "cod": false,
+    "prima": "2026-12-04",
+    "ultima": "2026-12-04",
+    "expira": "2026-12-31",
+    "activa": true
+   },
+   {
     "k": "campaniadecraciundrmaxcadourialesecugrijapentruceidragi|",
     "titlu": "Campania de Crăciun Dr. Max – Cadouri alese cu grijă, pentru cei dragi!",
     "cod": false,
@@ -3534,6 +3543,15 @@
    }
   ],
   "easeus.com": [
+   {
+    "k": "xmas2026|xmas2026",
+    "titlu": "EaseUS Christmas Sale is LIVE!",
+    "cod": true,
+    "prima": "2026-12-04",
+    "ultima": "2026-12-04",
+    "expira": "2027-01-07",
+    "activa": true
+   },
    {
     "k": "bf2026|bf2026",
     "titlu": "EaseUS Black Friday Sale is live! Use promo code BF2026 to get up to 80% OFF essential software, including data recovery tools, backup…",
@@ -6474,6 +6492,24 @@
   ],
   "kisslovehair.com": [
    {
+    "k": "invisidrawstring360gluelesslacewig20from169|",
+    "titlu": "Invisi Drawstring 360 Glueless Lace Wig 20” From $169",
+    "cod": false,
+    "prima": "2026-12-04",
+    "ultima": "2026-12-04",
+    "expira": "2026-12-25",
+    "activa": true
+   },
+   {
+    "k": "13x6lacefrontalashblondewig28179|",
+    "titlu": "13x6 Lace Frontal ASH Blonde Wig 28” = $179",
+    "cod": false,
+    "prima": "2026-12-04",
+    "ultima": "2026-12-04",
+    "expira": "2026-12-25",
+    "activa": true
+   },
+   {
     "k": "upto120off|",
     "titlu": "Up To $120 Off",
     "cod": false,
@@ -7111,6 +7147,15 @@
    }
   ],
   "libris.ro": [
+   {
+    "k": "weekendenglishbooks2050ideidecadouripentrutinesiceidragi|",
+    "titlu": "Weekend English Books -20% -50% Idei de cadouri pentru tine și cei dragi!",
+    "cod": false,
+    "prima": "2026-12-04",
+    "ultima": "2026-12-04",
+    "expira": "2026-12-07",
+    "activa": true
+   },
    {
     "k": "doarazitransportgratuitindiferentdevaloareacomenzii|",
     "titlu": "Doar azi: transport GRATUIT, indiferent de valoarea comenzii!",
@@ -9985,6 +10030,15 @@
   ],
   "pufrelax.com": [
    {
+    "k": "christmasdealspufrelaxreduceridepanala30lafotoliipuf|",
+    "titlu": "Christmas Deals PufRelax – Reduceri de pana la 30% la fotolii puf!",
+    "cod": false,
+    "prima": "2026-12-04",
+    "ultima": "2026-12-04",
+    "expira": "2026-12-22",
+    "activa": true
+   },
+   {
     "k": "blackfriday|",
     "titlu": "Black Friday",
     "cod": false,
@@ -10387,6 +10441,15 @@
    }
   ],
   "somnart.ro": [
+   {
+    "k": "cadouridesarbatorisomnartdaruiesteconfortcelordragi|",
+    "titlu": "Cadouri de sărbători Somnart – Dăruiește confort celor dragi!",
+    "cod": false,
+    "prima": "2026-12-04",
+    "ultima": "2026-12-04",
+    "expira": "2027-01-08",
+    "activa": true
+   },
    {
     "k": "blackfriday2026|",
     "titlu": "Black Friday 2026",

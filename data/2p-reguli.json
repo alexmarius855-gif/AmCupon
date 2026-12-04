@@ -251,11 +251,6 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
-"bagstodoor.ro": {
-"cupoane": "no",
-"google_ads": "yes",
-"cashback": "yes"
-},
 "baobao.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
@@ -1496,6 +1491,11 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
+"mesaj-de-la-mosu.ro": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
 "meteoris.es": {
 "cupoane": "yes",
 "google_ads": "yes",
@@ -1739,11 +1739,6 @@
 "organicindia.ro": {
 "cupoane": "yes",
 "google_ads": "maybe",
-"cashback": "yes"
-},
-"oriceinvitatie.ro": {
-"cupoane": "yes",
-"google_ads": "yes",
 "cashback": "yes"
 },
 "originals.ro": {
@@ -2307,6 +2302,11 @@
 "cashback": "yes"
 },
 "trotty.ro": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
+"twindeco.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"
