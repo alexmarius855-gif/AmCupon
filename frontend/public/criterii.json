@@ -3,6 +3,165 @@
 "actualizat": "2026-12-05",
 "criterii": [
 {
+"slug": "monitor-27-inch",
+"tema": "monitoare",
+"tema_nume": "Monitoare",
+"titlu": "Monitoare de 27 inch",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-05",
+"feeduri": [
+{
+"id": 8527,
+"magazin": "1cctv.ro"
+},
+{
+"id": 8964,
+"magazin": "blacktech.ro"
+},
+{
+"id": 8937,
+"magazin": "dacris.net"
+}
+],
+"produse": [
+{
+"titlu": "Monitor Consumer ViewSonic VA270-H, 27\", 1920 x 1080 pixeli, Black, 2 ani Garantie",
+"pret": 527.97,
+"imagine": "http://1cctv.ro/167923/monitor-consumer-viewsonic-va270-h-27-1920-x-1080-pixeli-black-2-ani-garantie.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43275-monitor-consumer-viewsonic-va270-h-27-1920-x-1080-pixeli-black-2-ani-garantie.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "MAYAxyG7rVzm",
+"brand": "VIEWSONIC",
+"url_magazin": "https://1cctv.ro/ro/monitoare/43275-monitor-consumer-viewsonic-va270-h-27-1920-x-1080-pixeli-black-2-ani-garantie.html?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-05"
+},
+{
+"titlu": "Monitor Consumer ViewSonic VA2708-2K-HD-2, 27\", 2560 x 1440 pixeli, Black, 2 ani garantie",
+"pret": 684.48,
+"imagine": "http://1cctv.ro/167921/monitor-consumer-viewsonic-va2708-2k-hd-2-27-2560-x-1440-pixeli-black-2-ani-garantie.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43273-monitor-consumer-viewsonic-va2708-2k-hd-2-27-2560-x-1440-pixeli-black-2-ani-garantie.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "hULMUhOmDY5C",
+"brand": "VIEWSONIC",
+"url_magazin": "https://1cctv.ro/ro/monitoare/43273-monitor-consumer-viewsonic-va2708-2k-hd-2-27-2560-x-1440-pixeli-black-2-ani-garantie.html?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-05"
+},
+{
+"titlu": "Monitor Gaming Philips Evnia 3000 27M2N3500PF/00, 27\", 2560 x 1440 pixeli, Black, 3 ani Garantie",
+"pret": 1025.95,
+"imagine": "http://1cctv.ro/167825/monitor-gaming-philips-evnia-3000-27m2n3500pf-00-27-2560-x-1440-pixeli-black-3-ani-garantie.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43255-monitor-gaming-philips-evnia-3000-27m2n3500pf-00-27-2560-x-1440-pixeli-black-3-ani-garantie.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "6VbEGiHZT1KO",
+"brand": "PHILIPS",
+"url_magazin": "https://1cctv.ro/ro/monitoare/43255-monitor-gaming-philips-evnia-3000-27m2n3500pf-00-27-2560-x-1440-pixeli-black-3-ani-garantie.html?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-05"
+},
+{
+"titlu": "Monitor Gaming Dell Alienware AW2726DL, 27\", 2560 x 1440 pixeli, Black, 3 ani Garantie",
+"pret": 1028.44,
+"imagine": "http://1cctv.ro/168134/monitor-gaming-dell-alienware-aw2726dl-27-2560-x-1440-pixeli-black-3-ani-garantie.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43386-monitor-gaming-dell-alienware-aw2726dl-27-2560-x-1440-pixeli-black-3-ani-garantie.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "EBGQoQByhrik",
+"brand": "Dell",
+"url_magazin": "https://1cctv.ro/ro/monitoare/43386-monitor-gaming-dell-alienware-aw2726dl-27-2560-x-1440-pixeli-black-3-ani-garantie.html?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-05"
+}
+],
+"magazine": [
+"1cctv.ro"
+],
+"publicat": true
+},
+{
+"slug": "monitor-gaming",
+"tema": "monitoare",
+"tema_nume": "Monitoare",
+"titlu": "Monitoare de gaming",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-05",
+"feeduri": [
+{
+"id": 8969,
+"magazin": "ozone.ro"
+},
+{
+"id": 8937,
+"magazin": "dacris.net"
+},
+{
+"id": 8527,
+"magazin": "1cctv.ro"
+},
+{
+"id": 9391,
+"magazin": "interlink.ro"
+}
+],
+"produse": [
+{
+"titlu": "Monitor Gaming GIGABYTE GS24F14, 23.8\", 1920 x 1080 pixeli, Black, 2 ani Garantie",
+"pret": 479.29,
+"imagine": "http://1cctv.ro/168458/monitor-gaming-gigabyte-gs24f14-238-1920-x-1080-pixeli-black-2-ani-garantie.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43547-monitor-gaming-gigabyte-gs24f14-238-1920-x-1080-pixeli-black-2-ani-garantie.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "ucBVVIqPDUZV",
+"brand": "GIGABYTE",
+"url_magazin": "https://1cctv.ro/ro/monitoare/43547-monitor-gaming-gigabyte-gs24f14-238-1920-x-1080-pixeli-black-2-ani-garantie.html?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-11-29"
+},
+{
+"titlu": "GIGABYTE Gaming Monitor 24,5 GS25F14 GIGABYTE Gaming Monitor 24,5` GS25F14",
+"pret": 515.57,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1062976/3dbb0cdf5e400b8456b7ee65443a47c1.png.png?v=639138846695100000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fgs25f14-gigabyte-gaming-monitor-24-5--gs25f14%2Fp%3FskuId%3D246478",
+"magazin": "dacris.net",
+"id": "lnPaLBeVyAG4",
+"brand": "Gigabyte",
+"url_magazin": "https://www.dacris.net/gs25f14-gigabyte-gaming-monitor-24-5--gs25f14/p?skuId=246478",
+"pret_vechi": null,
+"verificat": "2026-11-25"
+},
+{
+"titlu": "GIGABYTE GS27QCA Gaming Monitor",
+"pret": 951.36,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/767054/GIGABYTE-GS27QCA-Gaming-Monitor-0.jpg?v=638962931953200000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fgs27qca-gigabyte-gs27qca-gaming-monitor%2Fp%3FskuId%3D229761",
+"magazin": "dacris.net",
+"id": "4d9BDvOdr9c9",
+"brand": "Gigabyte",
+"url_magazin": "https://www.dacris.net/gs27qca-gigabyte-gs27qca-gaming-monitor/p?skuId=229761",
+"pret_vechi": null,
+"verificat": "2026-12-05"
+},
+{
+"titlu": "Monitor Gaming Gigabyte G27Q3 EK",
+"pret": 1343.15,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1075046/aa4d65887f60af5d107984544ef0e284.png.png?v=639181185189670000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fg27q3-monitor-gaming-gigabyte-g27q3-ek%2Fp%3FskuId%3D250154",
+"magazin": "dacris.net",
+"id": "V5g3iAdzgsyA",
+"brand": "Gigabyte",
+"url_magazin": "https://www.dacris.net/g27q3-monitor-gaming-gigabyte-g27q3-ek/p?skuId=250154",
+"pret_vechi": null,
+"verificat": "2026-11-29"
+}
+],
+"magazine": [
+"1cctv.ro",
+"dacris.net"
+],
+"publicat": true
+},
+{
 "slug": "saltea-160x200",
 "tema": "saltele",
 "tema_nume": "Saltele",

@@ -143,24 +143,6 @@
   ],
   "sursa": "data-template"
  },
- "noriel.ro": {
-  "titlu": "Despre codurile de reducere Noriel",
-  "paragrafe": [
-   "Noriel este un magazin online din categoria produse pentru copii, jucării și articole pentru bebeluși, unde găsești o gamă variată de produse la prețuri competitive.",
-   "Noriel are în acest moment 3 oferte active, cum este „Magia Craciunului vine cu super premii | 16.11-27.12.2026”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
-   "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Noriel, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
-  ],
-  "sursa": "data-template"
- },
- "nobilacasa.ro": {
-  "titlu": "Despre codurile de reducere Nobilacasa",
-  "paragrafe": [
-   "Nobilacasa este un magazin online din categoria casă, mobilier și grădină, unde găsești o gamă variată de produse la prețuri competitive.",
-   "Chiar acum, Nobilacasa are 2 oferte active pe AmCupon.ro, printre care „REDUCERI COMBO”. Lista se actualizează automat de mai multe ori pe zi, direct din rețelele de afiliere.",
-   "Folosirea unui cod Nobilacasa este simplă: îl copiezi de pe AmCupon.ro, îl aplici în coș la câmpul „Cod promoțional”, iar reducerea se scade automat. Serviciul este 100% gratuit pentru tine."
-  ],
-  "sursa": "data-template"
- },
  "insotelhotelgroup.com": {
   "titlu": "Despre codurile de reducere Insotelhotelgroup",
   "paragrafe": [
@@ -320,6 +302,15 @@
    "Swiss Belhotel se numără printre magazinele de călătorii, bilete și cazare apreciate în România pentru raportul bun dintre calitate și preț.",
    "Swiss Belhotel are în acest moment 1 ofertă activă, cum este „Bank BCA Offer: Enjoy 15% off Best Flexible Rates | Swiss-bel Hotel…”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
    "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Swiss Belhotel, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
+  ],
+  "sursa": "data-template"
+ },
+ "noriel.ro": {
+  "titlu": "Despre codurile de reducere Noriel",
+  "paragrafe": [
+   "Noriel este un magazin online din categoria produse pentru copii, jucării și articole pentru bebeluși, unde găsești o gamă variată de produse la prețuri competitive.",
+   "Noriel are în acest moment 3 oferte active, cum este „Magia Craciunului vine cu super premii | 16.11-27.12.2026”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
+   "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Noriel, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
   ],
   "sursa": "data-template"
  },
@@ -593,15 +584,6 @@
   ],
   "sursa": "data-template"
  },
- "pfarma.ro": {
-  "titlu": "Despre codurile de reducere Pfarma",
-  "paragrafe": [
-   "Pfarma se numără printre magazinele de farmacie, suplimente și sănătate apreciate în România pentru raportul bun dintre calitate și preț.",
-   "Pfarma are în acest moment 1 ofertă activă, cum este „Oferta saptamanii 30.11-6.12.2026”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
-   "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Pfarma, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
-  ],
-  "sursa": "data-template"
- },
  "libris.ro": {
   "titlu": "Despre codurile de reducere Libris",
   "paragrafe": [
@@ -611,12 +593,12 @@
   ],
   "sursa": "data-template"
  },
- "cumperiangro.ro": {
-  "titlu": "Despre codurile de reducere Cumperiangro",
+ "bestseller.ro": {
+  "titlu": "Despre codurile de reducere Bestseller",
   "paragrafe": [
-   "Dacă te interesează produse variate din toate categoriile, Cumperiangro este o opțiune solidă pentru cumpărăturile tale online.",
-   "Chiar acum, Cumperiangro are 1 ofertă activă pe AmCupon.ro, printre care „Fox Days CumperiAngro.ro: până la −20%, automat în coș (până pe 6 dec)”. Lista se actualizează automat de mai multe ori pe zi, direct din rețelele de afiliere.",
-   "Folosirea unui cod Cumperiangro este simplă: îl copiezi de pe AmCupon.ro, îl aplici în coș la câmpul „Cod promoțional”, iar reducerea se scade automat. Serviciul este 100% gratuit pentru tine."
+   "Bestseller este un magazin online din categoria cărți, educație și papetărie, unde găsești o gamă variată de produse la prețuri competitive.",
+   "Momentan găsești 1 ofertă activă pentru Bestseller, inclusiv „Winter Sale (4–9 decembrie) la Bestseller.ro”. Pe AmCupon.ro actualizăm aceste reduceri de mai multe ori pe zi.",
+   "Ca să economisești, copiază codul Bestseller de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
   ],
   "sursa": "data-template"
  },
@@ -917,15 +899,6 @@
   ],
   "sursa": "data-template"
  },
- "bestseller.ro": {
-  "titlu": "Despre codurile de reducere Bestseller",
-  "paragrafe": [
-   "Bestseller este un magazin online din categoria cărți, educație și papetărie, unde găsești o gamă variată de produse la prețuri competitive.",
-   "Momentan găsești 1 ofertă activă pentru Bestseller, inclusiv „Winter Sale (4–9 decembrie) la Bestseller.ro”. Pe AmCupon.ro actualizăm aceste reduceri de mai multe ori pe zi.",
-   "Ca să economisești, copiază codul Bestseller de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
-  ],
-  "sursa": "data-template"
- },
  "davopro.ro": {
   "titlu": "Despre codurile de reducere Davopro",
   "paragrafe": [
@@ -941,6 +914,15 @@
    "Pe Sneakerit descoperi modă, haine și accesorii, cu o ofertă care se înnoiește frecvent de-a lungul anului.",
    "Momentan găsești 1 ofertă activă pentru Sneakerit, inclusiv „Sale”. Pe AmCupon.ro actualizăm aceste reduceri de mai multe ori pe zi.",
    "Ca să economisești, copiază codul Sneakerit de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
+  ],
+  "sursa": "data-template"
+ },
+ "cumperiangro.ro": {
+  "titlu": "Despre codurile de reducere Cumperiangro",
+  "paragrafe": [
+   "Dacă te interesează produse variate din toate categoriile, Cumperiangro este o opțiune solidă pentru cumpărăturile tale online.",
+   "Chiar acum, Cumperiangro are 1 ofertă activă pe AmCupon.ro, printre care „Fox Days CumperiAngro.ro: până la −20%, automat în coș (până pe 6 dec)”. Lista se actualizează automat de mai multe ori pe zi, direct din rețelele de afiliere.",
+   "Folosirea unui cod Cumperiangro este simplă: îl copiezi de pe AmCupon.ro, îl aplici în coș la câmpul „Cod promoțional”, iar reducerea se scade automat. Serviciul este 100% gratuit pentru tine."
   ],
   "sursa": "data-template"
  },
@@ -2750,6 +2732,15 @@
    "Herbagetica se numără printre magazinele de farmacie, suplimente și sănătate apreciate în România pentru raportul bun dintre calitate și preț.",
    "Herbagetica are în acest moment 1 ofertă activă, cum este „Starea de bine cu Herbagetica vine! 3 vacanțe în Maldive + premii z…”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
    "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Herbagetica, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
+  ],
+  "sursa": "data-template"
+ },
+ "nobilacasa.ro": {
+  "titlu": "Despre codurile de reducere Nobilacasa",
+  "paragrafe": [
+   "Nobilacasa este un magazin online din categoria casă, mobilier și grădină, unde găsești o gamă variată de produse la prețuri competitive.",
+   "Chiar acum, Nobilacasa are 1 ofertă activă pe AmCupon.ro, printre care „REDUCERI COMBO”. Lista se actualizează automat de mai multe ori pe zi, direct din rețelele de afiliere.",
+   "Folosirea unui cod Nobilacasa este simplă: îl copiezi de pe AmCupon.ro, îl aplici în coș la câmpul „Cod promoțional”, iar reducerea se scade automat. Serviciul este 100% gratuit pentru tine."
   ],
   "sursa": "data-template"
  },
@@ -4859,6 +4850,15 @@
   ],
   "sursa": "data-template"
  },
+ "pfarma.ro": {
+  "titlu": "Despre codurile de reducere Pfarma",
+  "paragrafe": [
+   "Pfarma se numără printre magazinele de farmacie, suplimente și sănătate apreciate în România pentru raportul bun dintre calitate și preț.",
+   "Codurile Pfarma apar și dispar după campaniile magazinului. Pe AmCupon.ro preluăm automat ofertele de farmacie, suplimente și sănătate și le publicăm aici de îndată ce apar.",
+   "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Pfarma, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
+  ],
+  "sursa": "data-template"
+ },
  "estel.ro": {
   "titlu": "Despre codurile de reducere Estel",
   "paragrafe": [
@@ -4892,15 +4892,6 @@
    "Answear este un magazin online din categoria modă, haine și accesorii, unde găsești o gamă variată de produse la prețuri competitive.",
    "În acest moment nu există un cod activ pentru Answear. Pagina se actualizează automat de trei ori pe zi: adaug-o la favorite ca să prinzi următoarea reducere de modă, haine și accesorii.",
    "Ca să economisești, copiază codul Answear de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
-  ],
-  "sursa": "data-template"
- },
- "scule365.ro": {
-  "titlu": "Despre codurile de reducere Scule365",
-  "paragrafe": [
-   "Pe Scule365 descoperi casă, mobilier și grădină, cu o ofertă care se înnoiește frecvent de-a lungul anului.",
-   "Pe AmCupon.ro preluăm automat, de trei ori pe zi, promoțiile Scule365 din rețeaua de afiliere și le publicăm aici de îndată ce apar. Salvează pagina la favorite și revino când ai nevoie de casă, mobilier și grădină.",
-   "Folosirea unui cod Scule365 este simplă: îl copiezi de pe AmCupon.ro, îl aplici în coș la câmpul „Cod promoțional”, iar reducerea se scade automat. Serviciul este 100% gratuit pentru tine."
   ],
   "sursa": "data-template"
  },
@@ -6953,15 +6944,6 @@
    "Fabricadegratare se numără printre magazinele de casă, mobilier și grădină apreciate în România pentru raportul bun dintre calitate și preț.",
    "Pe AmCupon.ro preluăm automat, de trei ori pe zi, promoțiile Fabricadegratare din rețeaua de afiliere și le publicăm aici de îndată ce apar. Salvează pagina la favorite și revino când ai nevoie de casă, mobilier și grădină.",
    "Folosirea unui cod Fabricadegratare este simplă: îl copiezi de pe AmCupon.ro, îl aplici în coș la câmpul „Cod promoțional”, iar reducerea se scade automat. Serviciul este 100% gratuit pentru tine."
-  ],
-  "sursa": "data-template"
- },
- "bigiottos.com": {
-  "titlu": "Despre codurile de reducere Bigiottos",
-  "paragrafe": [
-   "Pe Bigiottos descoperi modă, haine și accesorii, cu o ofertă care se înnoiește frecvent de-a lungul anului.",
-   "În acest moment nu există un cod activ pentru Bigiottos. Pagina se actualizează automat de trei ori pe zi: adaug-o la favorite ca să prinzi următoarea reducere de modă, haine și accesorii.",
-   "Ca să economisești, copiază codul Bigiottos de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
   ],
   "sursa": "data-template"
  },

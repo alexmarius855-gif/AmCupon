@@ -1,13 +1,13 @@
 {
   "generat": "2026-12-05",
-  "total_magazine": 425,
-  "cu_promotie": 62,
-  "cu_cod_real": 14,
+  "total_magazine": 424,
+  "cu_promotie": 61,
+  "cu_cod_real": 13,
   "doar_oferta": 48,
-  "procent_cu_promotie": 14.6,
-  "procent_cu_cod": 3.3,
-  "reducere_mediana_generala": 25,
-  "magazine_cu_procent_declarat": 39,
+  "procent_cu_promotie": 14.4,
+  "procent_cu_cod": 3.1,
+  "reducere_mediana_generala": 25.0,
+  "magazine_cu_procent_declarat": 38,
   "categorii": [
     {
       "slug": "carti-educatie",
@@ -22,7 +22,7 @@
       "slug": "sanatate",
       "nume": "Sănătate & farmacie",
       "magazine": 37,
-      "cu_promotie": 9,
+      "cu_promotie": 8,
       "reducere_mediana": 33,
       "reducere_max": 70,
       "esantion": 5
@@ -30,11 +30,11 @@
     {
       "slug": "casa-gradina",
       "nume": "Casă & grădină",
-      "magazine": 91,
+      "magazine": 90,
       "cu_promotie": 12,
-      "reducere_mediana": 20,
+      "reducere_mediana": 20.0,
       "reducere_max": 70,
-      "esantion": 9
+      "esantion": 8
     },
     {
       "slug": "marketplace",
@@ -156,7 +156,7 @@
   ],
   "criteriu": "domeniu .ro",
   "international": {
-    "total": 494,
+    "total": 493,
     "cu_promotie": 58,
     "cu_cod": 37
   },
@@ -214,7 +214,7 @@
         {
           "slug": "casa-gradina",
           "nume": "Casă & grădină",
-          "promotii": 34
+          "promotii": 33
         },
         {
           "slug": "carti-educatie",

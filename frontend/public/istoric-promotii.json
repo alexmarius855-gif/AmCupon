@@ -672,8 +672,8 @@
    "magazine": 115
   },
   "2026-12-05": {
-   "promotii": 210,
-   "magazine": 118
+   "promotii": 208,
+   "magazine": 117
   }
  },
  "magazine": {
@@ -8889,7 +8889,7 @@
     "prima": "2026-12-03",
     "ultima": "2026-12-05",
     "expira": "2026-12-06",
-    "activa": true
+    "activa": false
    },
    {
     "k": "cofblack2020reducerelatot|black20",
@@ -9922,7 +9922,7 @@
     "prima": "2026-11-29",
     "ultima": "2026-12-05",
     "expira": "2026-12-06",
-    "activa": true
+    "activa": false
    },
    {
     "k": "ofertasaptamanii2329nov2026|",

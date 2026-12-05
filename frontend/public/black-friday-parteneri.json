@@ -5,7 +5,7 @@
   {
    "slug": "casa-gradina",
    "nume": "casă și grădină",
-   "campanii": 24
+   "campanii": 23
   },
   {
    "slug": "fashion",
@@ -908,16 +908,6 @@
    "descriere": "Green is the new Black Friday la Re-Bloom! De ce să profiți de ofertele Re-Bloom: Economii substanțiale: Aceleași produse de calitate la o fracțiune din prețul clasic de retail. Shopping sustenabil: Fiecare comandă susține economia circulară și oferă o nouă viață produselor. Siguranță totală: Garanție legală inclusă și drept de retur în 30 de zile. Ofertele sunt valabile în limita stocului disponibil. Cumpără inteligent și sustenabil!",
    "are_cod": false,
    "categorie": "cadouri-flori"
-  },
-  {
-   "magazin": "scule365.ro",
-   "nume": "Scule365",
-   "start": "2026-11-06",
-   "final": "2026-11-08",
-   "nota": "Black Friday 2026 Scule265",
-   "descriere": "Black Friday Scule365 începe pe 6 noiembrie și vine cu peste 290 de motive de cumpărat. Drujbe, autofiletante, flexuri, aparate de sudură și multe altele intră în campanie cu reduceri de până la 73%. Pe scurt: mai puțin la preț, mai mult în atelier.",
-   "are_cod": false,
-   "categorie": "casa-gradina"
   },
   {
    "magazin": "sportdepot.ro",
