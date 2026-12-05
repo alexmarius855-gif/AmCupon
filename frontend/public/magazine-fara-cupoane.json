@@ -115,11 +115,6 @@
   "destinatie": "/categorii/beauty"
  },
  {
-  "magazin": "petmart.ro",
-  "categorie_slug": "pet-supplies",
-  "destinatie": "/categorii/pet-supplies"
- },
- {
   "magazin": "sofiline.ro",
   "categorie_slug": "fashion",
   "destinatie": "/categorii/fashion"

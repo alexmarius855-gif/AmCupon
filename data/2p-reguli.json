@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-12-04",
+"actualizat": "2026-12-05",
 "magazine": {
 "10qaroma.ro": {
 "cupoane": "yes",
@@ -224,11 +224,6 @@
 "autogedal.ro": {
 "cupoane": "yes",
 "google_ads": "maybe",
-"cashback": "yes"
-},
-"autokids.ro": {
-"cupoane": "yes",
-"google_ads": "no",
 "cashback": "yes"
 },
 "automobilus.ro": {
@@ -1261,11 +1256,6 @@
 "google_ads": "no",
 "cashback": "maybe"
 },
-"kivi.ro": {
-"cupoane": "yes",
-"google_ads": "yes",
-"cashback": "yes"
-},
 "krista.ro": {
 "cupoane": "no",
 "google_ads": "yes",
@@ -1327,11 +1317,6 @@
 "cashback": "no"
 },
 "librarie.net": {
-"cupoane": "yes",
-"google_ads": "yes",
-"cashback": "yes"
-},
-"librex.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"
@@ -1871,11 +1856,6 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
-"petmart.ro": {
-"cupoane": "no",
-"google_ads": "no",
-"cashback": "no"
-},
 "petmax.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
@@ -2019,6 +1999,11 @@
 "reincarcareprepay.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
+"cashback": "yes"
+},
+"remediumfarm.ro": {
+"cupoane": "yes",
+"google_ads": "no",
 "cashback": "yes"
 },
 "republicabio.ro": {

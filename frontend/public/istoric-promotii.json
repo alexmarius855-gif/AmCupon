@@ -672,7 +672,7 @@
    "magazine": 115
   },
   "2026-12-05": {
-   "promotii": 214,
+   "promotii": 210,
    "magazine": 118
   }
  },
@@ -6634,7 +6634,7 @@
     "prima": "2026-12-01",
     "ultima": "2026-12-05",
     "expira": "2026-12-05",
-    "activa": true
+    "activa": false
    },
    {
     "k": "klaiyiblackfridaymegasale2026|bf25",
@@ -8287,6 +8287,15 @@
   ],
   "mobilstore.ro": [
    {
+    "k": "cadouridecraciun10cucodulcraciun10|craciun10",
+    "titlu": "Cadouri de Crăciun: -10% cu codul CRACIUN10",
+    "cod": true,
+    "prima": "2026-12-05",
+    "ultima": "2026-12-05",
+    "expira": "2026-12-21",
+    "activa": true
+   },
+   {
     "k": "blackweekendmobilstore20laaccesorii2729nov|",
     "titlu": "Black Weekend MobilStore: -20% la accesorii (27–29 nov)",
     "cod": false,
@@ -9403,7 +9412,7 @@
     "prima": "2026-11-27",
     "ultima": "2026-12-05",
     "expira": "2026-12-05",
-    "activa": true
+    "activa": false
    },
    {
     "k": "temptationcruise20272028200onboardcreditoriginalresorts|cyber200",
@@ -9412,7 +9421,7 @@
     "prima": "2026-11-27",
     "ultima": "2026-12-05",
     "expira": "2026-12-05",
-    "activa": true
+    "activa": false
    },
    {
     "k": "temptationcruise20272028100onboardcreditoriginalresorts|cyber100",
@@ -9421,7 +9430,7 @@
     "prima": "2026-11-27",
     "ultima": "2026-12-05",
     "expira": "2026-12-05",
-    "activa": true
+    "activa": false
    },
    {
     "k": "desiresanjuansoutherncaribbeancruise400onboardcreditoriginalresorts|cyber400",
@@ -9430,7 +9439,7 @@
     "prima": "2026-11-27",
     "ultima": "2026-12-05",
     "expira": "2026-12-05",
-    "activa": true
+    "activa": false
    },
    {
     "k": "sexysunnyholidaysmonthattemptationcancunresortoriginalresorts|sshol",
