@@ -91,6 +91,11 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
+"albirea-dintilor.com": {
+"cupoane": "maybe",
+"google_ads": "maybe",
+"cashback": "maybe"
+},
 "aldoshoes.com.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
@@ -248,6 +253,11 @@
 },
 "bagno.ro": {
 "cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
+"bagstodoor.ro": {
+"cupoane": "no",
 "google_ads": "yes",
 "cashback": "yes"
 },
@@ -777,6 +787,11 @@
 "cashback": "yes"
 },
 "enjoy-puzzle.com": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
+"erecta.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"
@@ -1373,7 +1388,7 @@
 },
 "longevity-boost.com": {
 "cupoane": "yes",
-"google_ads": "yes",
+"google_ads": "maybe",
 "cashback": "maybe"
 },
 "longlash.ro": {
@@ -2439,6 +2454,11 @@
 "xkids.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
+"cashback": "yes"
+},
+"xxxlutz.ro": {
+"cupoane": "yes",
+"google_ads": "maybe",
 "cashback": "yes"
 },
 "yny.ro": {
