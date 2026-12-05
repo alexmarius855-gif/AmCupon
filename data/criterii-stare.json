@@ -3697,7 +3697,7 @@
 "titlu": "Televizoare de 75 inch",
 "nota": null,
 "in_text": "\\b75\\s*(inch|\\\")",
-"actualizat": "2026-11-29",
+"actualizat": "2026-12-05",
 "feeduri": [
 {
 "id": 235,
@@ -3742,17 +3742,6 @@
 "verificat": "2026-11-05"
 },
 {
-"titlu": "Televizor smart Samsung - 75U8072H, 75\", 4K, LED, Crystal UHD, Vision AI, Crystal Processor 4K, MetalStream Design, negr",
-"pret": 3285.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_samsung_75u8072h_75_led_crystal_uhd_vision_ai_cheren_1784804874_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-samsung-75u8072h-75-led-crystal-uhd-vision-ai-negru%2F",
-"magazin": "ozone.ro",
-"id": "iDU7h6eEVmSx",
-"brand": "Samsung",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-samsung-75u8072h-75-led-crystal-uhd-vision-ai-negru/",
-"pret_vechi": null
-},
-{
 "titlu": "Televizor LED LG 190 cm (75inch) 75NU85CB6LA, Ultra HD 4K, Smart TV, WiFi, CI",
 "pret": 3299.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4318%2F4318040%2Foverlay_fa56b0a77968d3fe5e293a6c31fbc043.jpeg&type=auto&width=500&sign=ALdgDWdFoFelK1XcYoJocRnpblGH2wqacX5OzIKRBQk",
@@ -3777,6 +3766,17 @@
 "verificat": "2026-11-05"
 },
 {
+"titlu": "Televizor LED Samsung 190 cm (75inch) UE75U8072HUXXH, ultra HD 4K, Smart TV, WiFi, CI+",
+"pret": 3427.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4313%2F4313218%2Ftelevizor-led-samsung-190-cm-6a96c26c4722f.JPG&type=auto&width=500&sign=M2sGClvM6LN2eUG0hLf1tW6OTRcXXbDKYj8STrU-NUM",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsamsung-televizor-led-samsung-190-cm-75-ue75u8072huxxh-ultra-hd-4k-smart-tv-wifi-ci-4313218.html",
+"magazin": "evomag.ro",
+"id": "khx6RmmGuCsI",
+"brand": "Samsung",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-led-samsung-190-cm-75-ue75u8072huxxh-ultra-hd-4k-smart-tv-wifi-ci-4313218.html",
+"pret_vechi": 3565.99
+},
+{
 "titlu": "Televizor QLED Samsung 190 cm (75inch) QE75QEF1AUXXH, Ultra HD 4K, Smart TV, WiFi, CI+",
 "pret": 3499.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4322%2F4322525%2Ftelevizor-qled-samsung-190-cm-6af163daf3fe8.JPG&type=auto&width=500&sign=-dJGKRX9yJ6s2vJJ3Ff7H1HNrbRUDrP-mAbKnZLhS94",
@@ -3788,48 +3788,25 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor LED Samsung 190 cm (75inch) UE75U8072HUXXH, ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 3554.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4313%2F4313218%2Ftelevizor-led-samsung-190-cm-6a96c26c4722f.JPG&type=auto&width=500&sign=M2sGClvM6LN2eUG0hLf1tW6OTRcXXbDKYj8STrU-NUM",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsamsung-televizor-led-samsung-190-cm-75-ue75u8072huxxh-ultra-hd-4k-smart-tv-wifi-ci-4313218.html",
-"magazin": "evomag.ro",
-"id": "khx6RmmGuCsI",
-"brand": "Samsung",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-led-samsung-190-cm-75-ue75u8072huxxh-ultra-hd-4k-smart-tv-wifi-ci-4313218.html",
-"pret_vechi": null
-},
-{
-"titlu": "Televizor Mini LED TCL 190 cm (75inch) 75C69KS, Ultra HD 4K, Smart TV, WiFi, CI+",
+"titlu": "Televizor MiniLED Samsung 190 cm (75inch) UE75M1EHAUXXH, Ultra HD 4K, Smart TV, WiFi, CI+",
 "pret": 3599.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4299%2F4299990%2Ftelevizor-mini-led-tcl-190-cm-6a1ec125c856a.JPG&type=auto&width=500&sign=fbXGl0TJfz1rAHf06aO2D7mdO8eR82Mn71Ts5Cy5YX8",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Ftcl-televizor-mini-led-tcl-190-cm-75-75c69ks-ultra-hd-4k-smart-tv-wifi-ci-4299990.html",
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4322%2F4322528%2Ftelevizor-miniled-samsung-190-6af1696479f27.JPG&type=auto&width=500&sign=G5XR_Pes8NsRwYA5NgB1nwZjAlc9IQastrYflcFVJxM",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsamsung-televizor-miniled-samsung-190-cm-75-ue75m1ehauxxh-ultra-hd-4k-smart-tv-wifi-ci-4322528.html",
 "magazin": "evomag.ro",
-"id": "pTSUQ6TkXhhd",
-"brand": "TCL",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/tcl-televizor-mini-led-tcl-190-cm-75-75c69ks-ultra-hd-4k-smart-tv-wifi-ci-4299990.html",
-"pret_vechi": null,
-"verificat": "2026-11-05"
+"id": "W0y_WGJCGQ3E",
+"brand": "Samsung",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-miniled-samsung-190-cm-75-ue75m1ehauxxh-ultra-hd-4k-smart-tv-wifi-ci-4322528.html",
+"pret_vechi": 3999.99
 },
 {
-"titlu": "Televizor Smart Hisense – 75E7S Pro, 75\", QLED, 4K, 144Hz AMD FreeSync Premium, Dolby Vision IQ, HDR 10+, VIDAA Smart OS",
+"titlu": "Televizor inteligent METZ - 75MNH7000Z, 75'', QD-Mini LED, 4K, 120 Hz, negru",
 "pret": 3709.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_hisense_75e7s_pro_75_qled_4k_144hz_amd_freesync_premium_dolby_vision_iq_hdr_10_vidaa_1791971127_6.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-hisense-75e7s-pro-75-qled-4k-144hz-negru%2F",
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_metz_75mnh7000z_75_qd_mini_led_4k_120_hz_cheren_1795701132_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-inteligent-metz-75mnh7000z-75-qd-mini-led-4k-120-hz-negru%2F",
 "magazin": "ozone.ro",
-"id": "Hb2o43ejG8H5",
-"brand": "Hisense",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-hisense-75e7s-pro-75-qled-4k-144hz-negru/",
-"pret_vechi": null
-},
-{
-"titlu": "Televizor smart Hisense - 75E7S, 75\", 4K, QLED, HDR10+, Dolby Atmos-Vision IQ, 2x15W, HomeOS U9.5, negru",
-"pret": 3709.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_hisense_75e7s_75_4k_qled_hdr10_dolby_atmos_vision_iq_2x15w_homeos_u9_5_cheren_1791970811_5.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-hisense-75e7s-75-qled-4k-negru%2F",
-"magazin": "ozone.ro",
-"id": "nuMVZPjNmFjP",
-"brand": "Hisense",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-hisense-75e7s-75-qled-4k-negru/",
+"id": "UDuh3G2aIvI4",
+"brand": "METZ",
+"url_magazin": "https://www.ozone.ro/product/televizor-inteligent-metz-75mnh7000z-75-qd-mini-led-4k-120-hz-negru/",
 "pret_vechi": null
 },
 {
@@ -3845,39 +3822,6 @@
 "verificat": "2026-11-05"
 },
 {
-"titlu": "Televizor smart Hisense - 75E8S, 75\", 4K, ULED MiniLED 144Hz, Quantum Dot, Devialet sound tuning 40W, VIDAA (HomeOS U9),",
-"pret": 3974.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_hisense_75e8s_75_mini_led_4k_144hz_cheren_1791971633_7.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-hisense-75e8s-75-mini-led-4k-144hz-negru%2F",
-"magazin": "ozone.ro",
-"id": "PoQMduGP0nVY",
-"brand": "Hisense",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-hisense-75e8s-75-mini-led-4k-144hz-negru/",
-"pret_vechi": null
-},
-{
-"titlu": "Televizor smart TCL - 75QLED810, 75'', QLED, 4K UHD, AiPQ Pro, 144Hz Game Accelerator, ONKYO 2.1 Hi-Fi System, negru",
-"pret": 4081.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tcl_75qled810k_75_qled_4k_uhd_cheren_1780378803_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-tcl-75qled810k-75-qled-4k-uhd-aipq-pro-144hz-game-accelerator-sistem-audio-onkyo-2-1-hi-fi-negru%2F",
-"magazin": "ozone.ro",
-"id": "K1jS0MEXmWH0",
-"brand": "TCL",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-tcl-75qled810k-75-qled-4k-uhd-aipq-pro-144hz-game-accelerator-sistem-audio-onkyo-2-1-hi-fi-negru/",
-"pret_vechi": null
-},
-{
-"titlu": "Televizor smart Samsung - UE75M70HAU, 75'', Mini LED, 4K, negru",
-"pret": 4346.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_samsung_ue75m70hau_75_mini_led_4k_cheren_1787037889_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-samsung-ue75m70hau-75-mini-led-4k-negru%2F",
-"magazin": "ozone.ro",
-"id": "n-zokq5bo5Bm",
-"brand": "Samsung",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-samsung-ue75m70hau-75-mini-led-4k-negru/",
-"pret_vechi": null
-},
-{
 "titlu": "Samsung Televizor LED Smart TV, Samsung LH75BEFHLGUXEN, 75 inch, 4k, 3840 x 2160 pixeli, HDMI, USB 2.0, WiFi, Bluetooth,",
 "pret": 4599.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/369650/full/samsung-televizor-led-smart-tv-samsung-lh75befhlguxen-75-inch-4k-3840-x-2160-pixeli-hdmi-usb-2-0-wifi-bluetooth-negru-1058462.png",
@@ -3888,28 +3832,6 @@
 "url_magazin": "https://www.dwyn.ro/monitoare-lcd-led/samsung/369650-televizor-led-smart-tv-samsung-lh75befhlguxen-75-inch-4k-3840-x-2160-pixeli-hdmi-usb-2-0-wifi-bluetooth-negru/",
 "pret_vechi": null,
 "verificat": "2026-11-04"
-},
-{
-"titlu": "Televizor smart TCL - 75P7L, 75'', 4K, QLED Premium, ONKYO 2.0 Hi-Fi, Google TV, gri",
-"pret": 4611.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tcl_75p7l_75_4k_qled_premium_onkyo_2_0_hi_fi_google_tv_siv_1780860063_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-tcl-p7l-75p7l-75-qled-4k-gri%2F",
-"magazin": "ozone.ro",
-"id": "dcDXOq4RurtL",
-"brand": "TCL",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-tcl-p7l-75p7l-75-qled-4k-gri/",
-"pret_vechi": null
-},
-{
-"titlu": "Televizor Smart TCL - 75Q6C, 75'', 4K, QD-Mini LED, AMD FreeSync Pro 144Hz, ONKYO 2.1 2x10W+SubWoof.1x20W, Google TV, ne",
-"pret": 4771.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tcl_q6c_75_qd_mini_led_4k_144_hz_cheren_1784716784_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-tcl-q6c-75-qd-mini-led-4k-144-hz-negru%2F",
-"magazin": "ozone.ro",
-"id": "HW8dv3-VZx4-",
-"brand": "TCL",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-tcl-q6c-75-qd-mini-led-4k-144-hz-negru/",
-"pret_vechi": null
 },
 {
 "titlu": "Philips Televizor Philips 75HFL6214U-12, LED 4K Ultra HD, 75 inch, 189 cm, 3840x2160 pixeli, Android tv OS, clasa energe",
@@ -3949,7 +3871,7 @@
 "titlu": "Televizoare OLED",
 "nota": null,
 "in_text": "\\bOLED\\b",
-"actualizat": "2026-11-29",
+"actualizat": "2026-12-05",
 "feeduri": [
 {
 "id": 1539,
@@ -3982,14 +3904,14 @@
 "verificat": "2026-11-05"
 },
 {
-"titlu": "Televizor smart LG - OLED48C61LA, 48'', 4K, OLED evo, Alpha 11 AI 4K Gen3, 120Hz (up to 165Hz VRR), negru",
-"pret": 4505.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_oled48c61la_48_oled_evo_4k_120hz_cheren_1782192162_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-oled48c61la-48-oled-evo-4k-120hz-negru%2F",
+"titlu": "Televizor smart LG - OLED42C61LA, 42'', 4K, OLED evo, Alpha 11 AI 4K Gen3, 120Hz (up to 165Hz VRR), negru",
+"pret": 4240.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_oled42c61la_42_oled_evo_4k_120hz_cheren_1782191792_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-oled42c61la-42-oled-evo-4k-120hz-negru%2F",
 "magazin": "ozone.ro",
-"id": "HVxSlR4tHYrY",
+"id": "UzPwxMGSqkLQ",
 "brand": "LG",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-oled48c61la-48-oled-evo-4k-120hz-negru/",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-oled42c61la-42-oled-evo-4k-120hz-negru/",
 "pret_vechi": null
 },
 {
@@ -4004,36 +3926,25 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor Smart Philips – 55OLED761/12, 55” 4K, OLED, rată de reîmprospătare nativă de 120 Hz, procesor P5 AI Perfect Pi",
-"pret": 4717.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_55oled761_12_55_4k_oled_ambilight_metalen_1794320960_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-philips-55oled761-12-55-4k-oled-ambilight-negru%2F",
-"magazin": "ozone.ro",
-"id": "01X0uTDaQTjk",
-"brand": "Philips",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-philips-55oled761-12-55-4k-oled-ambilight-negru/",
-"pret_vechi": null
-},
-{
-"titlu": "Televizor smart LG - OLED42C61LA, 42'', 4K, OLED evo, Alpha 11 AI 4K Gen3, 120Hz (up to 165Hz VRR), negru",
+"titlu": "Televizor smart LG - OLED48C61LA, 48'', 4K, OLED evo, Alpha 11 AI 4K Gen3, 120Hz (up to 165Hz VRR), negru",
 "pret": 4771.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_oled42c61la_42_oled_evo_4k_120hz_cheren_1782191792_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-oled42c61la-42-oled-evo-4k-120hz-negru%2F",
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_oled48c61la_48_oled_evo_4k_120hz_cheren_1782192162_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-oled48c61la-48-oled-evo-4k-120hz-negru%2F",
 "magazin": "ozone.ro",
-"id": "UzPwxMGSqkLQ",
+"id": "HVxSlR4tHYrY",
 "brand": "LG",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-oled42c61la-42-oled-evo-4k-120hz-negru/",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-oled48c61la-48-oled-evo-4k-120hz-negru/",
 "pret_vechi": null
 },
 {
-"titlu": "Televizor OLED LG 139 cm (55inch) 55C6ELB, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 4999.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4322%2F4322558%2Ftelevizor-oled-lg-139-cm-55-6af184c40de14.JPG&type=auto&width=500&sign=OycLwOMNeY6gCSUETiha9bVqAHX24VuUwoPeWCRrWWU",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Flg-televizor-oled-lg-139-cm-55-55c6elb-ultra-hd-4k-smart-tv-wifi-ci-4322558.html",
+"titlu": "Televizor OLED LG 122 cm (48inch) OLED48C52LA, Ultra HD 4K, Smart TV, WiFi, CI",
+"pret": 4899.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4254%2F4254480%2Foled-tv-4k-48121cm-lg-48c5-68ee16af8fcd1.JPG&type=auto&width=500&sign=t7QiWBUUX29cfzcdiv-oO5ckFjgVlUDlSN5-xY6xhLU",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Flg-televizor-oled-lg-122-cm-48-oled48c52la-ultra-hd-4k-smart-tv-wifi-ci-4254480.html",
 "magazin": "evomag.ro",
-"id": "FnnoOjKBwEnR",
+"id": "eiUzUhVPPJEn",
 "brand": "LG",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/lg-televizor-oled-lg-139-cm-55-55c6elb-ultra-hd-4k-smart-tv-wifi-ci-4322558.html",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/lg-televizor-oled-lg-122-cm-48-oled48c52la-ultra-hd-4k-smart-tv-wifi-ci-4254480.html",
 "pret_vechi": null
 },
 {
@@ -4061,26 +3972,26 @@
 "verificat": "2026-11-05"
 },
 {
-"titlu": "Televizor smart LG - OLED55C61LA, 55\", OLED evo, 4K, up to 165Hz VRR/Native 120Hz, Alpha 11 AI 4K Gen3, NVIDIA G-SYNC, 4",
+"titlu": "Televizor smart LG - OLED48G63LS, 48'', OLED evo, 4K, 165Hz, negru",
 "pret": 5309.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_oled55c61la_55_oled_evo_4k_120hz_cheren_1782192171_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-oled55c61la-55-oled-evo-4k-120hz-negru%2F",
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_oled48g63ls_oled_evo_48_4k_165hz_cheren_1789566689_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-oled48g63ls-48-oled-evo-4k-165hz-negru%2F",
 "magazin": "ozone.ro",
-"id": "Rf_1k895avV2",
+"id": "f9djCLhHKFHn",
 "brand": "LG",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-oled55c61la-55-oled-evo-4k-120hz-negru/",
-"pret_vechi": 7959.99
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-oled48g63ls-48-oled-evo-4k-165hz-negru/",
+"pret_vechi": null
 },
 {
-"titlu": "Sony Televizor Sony BRAVIA 6 OLED 55A65, Model 2026, 139 cm, Smart Google TV, 4K Ultra HD, 120Hz, Clasa F, Wi-Fi, Negru",
-"pret": 5469.0,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/478414/full/sony-televizor-sony-bravia-6-oled-55a65-model-2026-139-cm-smart-google-tv-4k-ultra-hd-120hz-clasa-f-wi-fi-negru-1502344.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fsony%2F478414-televizor-sony-bravia-6-oled-55a65-model-2026-139-cm-smart-google-tv-4k-ultra-hd-120hz-clasa-f-wi-fi-negru%2F",
-"magazin": "dwyn.ro",
-"id": "PvYNiRHgYMP_",
-"brand": "Sony",
-"url_magazin": "https://www.dwyn.ro/televizoare/sony/478414-televizor-sony-bravia-6-oled-55a65-model-2026-139-cm-smart-google-tv-4k-ultra-hd-120hz-clasa-f-wi-fi-negru/",
-"pret_vechi": null
+"titlu": "Televizor OLED LG 106 cm (42inch) OLED42C68LA, Ultra HD 4K, Smart TV, WiFi, CI",
+"pret": 5455.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4317%2F4317377%2Flg-oled42c68laaeu-6abba3d7c83b1.JPG&type=auto&width=500&sign=BOiqz-gtp3xD79m6yN8GemYboPbY8yOKBdsyBiN09cI",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Flg-televizor-oled-lg-106-cm-42-oled42c68la-ultra-hd-4k-smart-tv-wifi-ci-4317377.html",
+"magazin": "evomag.ro",
+"id": "HvxL22fzJJ6r",
+"brand": "LG",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/lg-televizor-oled-lg-106-cm-42-oled42c68la-ultra-hd-4k-smart-tv-wifi-ci-4317377.html",
+"pret_vechi": 5860.99
 },
 {
 "titlu": "Televizor OLED Samsung 139 cm (55inch) QE55S85HAEXXH, Ultra HD 4K, Smart TV, WiFi, CI+",
@@ -4096,7 +4007,7 @@
 },
 {
 "titlu": "Televizor OLED Philips 139 cm (55inch) 55OLED761/12, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 5736.99,
+"pret": 5749.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4307%2F4307953%2Ftelewizor-55-cali-oled-55oled7-6a69e45575dff.JPG&type=auto&width=500&sign=bSHa8i0TQTZGoJw_mptWL4-BcNF5W8J-yCc8g2HykFM",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fphilips-televizor-oled-philips-139-cm-55-55oled761-12-ultra-hd-4k-smart-tv-wifi-ci-4307953.html",
 "magazin": "evomag.ro",
@@ -4106,14 +4017,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor OLED LG 122 cm (48inch) OLED48C61LA, Ultra HD 4K, SMart TV, WiFi, CI+",
-"pret": 5754.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4316%2F4316014%2Ftv-oled48c61la-lg-6aab8407d4421.JPG&type=auto&width=500&sign=hVEISAi96TztSP-ykhIGgM6P39Xz2A2h8fIdDIY0cDs",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Flg-televizor-oled-lg-122-cm-48-oled48c61la-ultra-hd-4k-smart-tv-wifi-ci-4316014.html",
-"magazin": "evomag.ro",
-"id": "QO1ajk-U-saX",
-"brand": "LG",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/lg-televizor-oled-lg-122-cm-48-oled48c61la-ultra-hd-4k-smart-tv-wifi-ci-4316014.html",
+"titlu": "Samsung Televizor SAMSUNG OLED 48S85H, 120 cm, Smart, 4K Ultra HD, 120 Hz, Clasa G (Model 2026)",
+"pret": 5805.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/455341/full/samsung-televizor-samsung-oled-48s85h-120-cm-smart-4k-ultra-hd-120-hz-clasa-g-model-2026-1453087.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fsamsung%2F455341-televizor-samsung-oled-48s85h-120-cm-smart-4k-ultra-hd-120-hz-clasa-g-model-2026%2F",
+"magazin": "dwyn.ro",
+"id": "Uezw_0Ze9FZx",
+"brand": "Samsung",
+"url_magazin": "https://www.dwyn.ro/televizoare/samsung/455341-televizor-samsung-oled-48s85h-120-cm-smart-4k-ultra-hd-120-hz-clasa-g-model-2026/",
 "pret_vechi": null
 },
 {
@@ -4128,36 +4039,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor smart LG - OLED48G63LS, 48'', OLED evo, 4K, 165Hz, negru",
-"pret": 5839.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_oled48g63ls_oled_evo_48_4k_165hz_cheren_1789566689_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-oled48g63ls-48-oled-evo-4k-165hz-negru%2F",
-"magazin": "ozone.ro",
-"id": "f9djCLhHKFHn",
-"brand": "LG",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-oled48g63ls-48-oled-evo-4k-165hz-negru/",
-"pret_vechi": null
-},
-{
 "titlu": "Televizor smart Sony - BRAVIA 6, 48\", OLED, 4K, 120Hz, Dolby Vision, HLG, Triluminos Pro™, 40W (RMS), Google TV, negru",
 "pret": 5839.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_sony_bravia_6_48_oled_4k_120hz_cheren_1788526420_0.jpg",
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_sony_bravia_6_48_oled_4k_120hz_dolby_vision_hlg_triluminos_pro_40w_rms_google_tv_che_1795683823_18.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-sony-bravia-6-48-oled-4k-120hz-dolby-vision-hlg-triluminos-protm-40w-rms-google-tv-negru%2F",
 "magazin": "ozone.ro",
 "id": "kPLvZzYOBlaQ",
 "brand": "Sony",
 "url_magazin": "https://www.ozone.ro/product/televizor-smart-sony-bravia-6-48-oled-4k-120hz-dolby-vision-hlg-triluminos-protm-40w-rms-google-tv-negru/",
-"pret_vechi": null
-},
-{
-"titlu": "Televizor smart Sony - BRAVIA 6, 55'', OLED, 4K, 120Hz, Dolby Vision, HLG, Triluminos Pro™, 40W (RMS), Google TV, negru",
-"pret": 6369.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_sony_bravia_6_55_oled_4k_120hz_dolby_vision_hlg_triluminos_pro_40w_rms_google_tv_che_1793000860_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-sony-bravia-6-55-oled-4k-120hz-dolby-vision-hlg-triluminos-protm-40w-rms-google-tv-negru%2F",
-"magazin": "ozone.ro",
-"id": "LFDC4FfkQOaA",
-"brand": "Sony",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-sony-bravia-6-55-oled-4k-120hz-dolby-vision-hlg-triluminos-protm-40w-rms-google-tv-negru/",
 "pret_vechi": null
 },
 {
@@ -4194,36 +4083,25 @@
 "pret_vechi": null
 },
 {
-"titlu": "Sony Televizor Sony BRAVIA 6 OLED 65A65, Model 2026, 164 cm, Smart Google TV, 4K Ultra HD, 120Hz, Clasa F, Wi-Fi, Negru",
-"pret": 7299.0,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/478393/full/sony-televizor-sony-bravia-6-oled-65a65-model-2026-164-cm-smart-google-tv-4k-ultra-hd-120hz-clasa-f-wi-fi-negru-1502302.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fsony%2F478393-televizor-sony-bravia-6-oled-65a65-model-2026-164-cm-smart-google-tv-4k-ultra-hd-120hz-clasa-f-wi-fi-negru%2F",
+"titlu": "Philips Televizor OLED Philips 139 cm 55 55OLED761/12, Ultra HD 4K, Smart TV, WiFi, CI+, Negru",
+"pret": 6997.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/438556/full/philips-televizor-oled-philips-139-cm-55-55oled761-12-ultra-hd-4k-smart-tv-wifi-ci-plus-negru-1422613.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fphilips%2F438556-televizor-oled-philips-139-cm-55-55oled761-12-ultra-hd-4k-smart-tv-wifi-ci-plus-negru%2F",
 "magazin": "dwyn.ro",
-"id": "pI8byxLo4itZ",
-"brand": "Sony",
-"url_magazin": "https://www.dwyn.ro/televizoare/sony/478393-televizor-sony-bravia-6-oled-65a65-model-2026-164-cm-smart-google-tv-4k-ultra-hd-120hz-clasa-f-wi-fi-negru/",
+"id": "_Nd1La3c67k0",
+"brand": "Philips",
+"url_magazin": "https://www.dwyn.ro/televizoare/philips/438556-televizor-oled-philips-139-cm-55-55oled761-12-ultra-hd-4k-smart-tv-wifi-ci-plus-negru/",
 "pret_vechi": null
 },
 {
-"titlu": "Televizor smart Sony - BRAVIA 6, 65\", OLED, 4K, 120Hz, Dolby Vision, HLG, Triluminos Pro™, 40W (RMS), Google TV, negru",
-"pret": 7319.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_sony_bravia_6_65_oled_4k_120hz_cheren_1788526582_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-sony-bravia-6-65-oled-4k-120hz-dolby-vision-hlg-triluminos-protm-40w-rms-google-tv-negru%2F",
-"magazin": "ozone.ro",
-"id": "wxixB7CPtiex",
-"brand": "Sony",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-sony-bravia-6-65-oled-4k-120hz-dolby-vision-hlg-triluminos-protm-40w-rms-google-tv-negru/",
-"pret_vechi": null
-},
-{
-"titlu": "LG Televizor LG OLED Evo 55C62LA, 138 cm, Smart, 4k Ultra HD, 165 Hz, Clasa F (Model 2026)",
-"pret": 7654.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/455401/full/lg-televizor-lg-oled-evo-55c62la-138-cm-smart-4k-ultra-hd-165-hz-clasa-f-model-2026-1455517.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Flg%2F455401-televizor-lg-oled-evo-55c62la-138-cm-smart-4k-ultra-hd-165-hz-clasa-f-model-2026%2F",
+"titlu": "Samsung Televizor SAMSUNG OLED 48S95H, 120 cm, Smart, 4K Ultra HD, 165 Hz, Clasa F (Model 2026)",
+"pret": 7287.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/455281/full/samsung-televizor-samsung-oled-48s95h-120-cm-smart-4k-ultra-hd-165-hz-clasa-f-model-2026-1453294.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fsamsung%2F455281-televizor-samsung-oled-48s95h-120-cm-smart-4k-ultra-hd-165-hz-clasa-f-model-2026%2F",
 "magazin": "dwyn.ro",
-"id": "u-eWOwynNmAn",
-"brand": "LG",
-"url_magazin": "https://www.dwyn.ro/televizoare/lg/455401-televizor-lg-oled-evo-55c62la-138-cm-smart-4k-ultra-hd-165-hz-clasa-f-model-2026/",
+"id": "-G-BxPvgeuKi",
+"brand": "Samsung",
+"url_magazin": "https://www.dwyn.ro/televizoare/samsung/455281-televizor-samsung-oled-48s95h-120-cm-smart-4k-ultra-hd-165-hz-clasa-f-model-2026/",
 "pret_vechi": null
 }
 ],
@@ -4240,7 +4118,7 @@
 "titlu": "Televizoare QLED",
 "nota": null,
 "in_text": "\\bQLED\\b",
-"actualizat": "2026-11-29",
+"actualizat": "2026-12-05",
 "feeduri": [
 {
 "id": 8969,
@@ -4257,25 +4135,25 @@
 ],
 "produse": [
 {
-"titlu": "Televizor Smart Metz – 40MQH7030Z, 40\", QLED+, Full HD, Google TV, negru",
-"pret": 1003.99,
+"titlu": "Televizor QLED Coocaa 80 cm (32inch) 32CGQH40Z, HD Ready, Smart TV, WiFi, CI",
+"pret": 1010.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4317%2F4317447%2Foverlay_65bdc5e9f7c105cd9729850e22ff277e.png&type=auto&width=500&sign=tRHM4TJaY6jkoxoFXmAZuwo9ZPuS9T7ou4SIkTZ8agw",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fcoocaa-televizor-qled-coocaa-80-cm-32-32cgqh40z-hd-ready-smart-tv-wifi-ci-4317447.html",
+"magazin": "evomag.ro",
+"id": "BBNtbOv-OkKl",
+"brand": "Coocaa",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/coocaa-televizor-qled-coocaa-80-cm-32-32cgqh40z-hd-ready-smart-tv-wifi-ci-4317447.html",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart METZ - 40MQH7030Z, 40\", QLED+, 2K FHD, HDR10, Dolby Digital Plus 20W, Google TV, negru",
+"pret": 1056.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_metz_40mqh7030z_40_qled_fhd_google_tv_cheren_1792745370_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-metz-40mqh7030z-40-qled-full-hd-google-tv-negru%2F",
 "magazin": "ozone.ro",
 "id": "Aax4XJPHImDc",
 "brand": "METZ",
 "url_magazin": "https://www.ozone.ro/product/televizor-smart-metz-40mqh7030z-40-qled-full-hd-google-tv-negru/",
-"pret_vechi": 1109.99
-},
-{
-"titlu": "Televizor smart TCL – 32S5L, 32\", 2K, QLED, FHD, Dolby Audio 2x8 W, Android TV, negru",
-"pret": 1056.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tcl_32s5l_32_qled_fhd_cheren_1789480640_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-tcl-32s5l-32-qled-fhd-negru%2F",
-"magazin": "ozone.ro",
-"id": "_vafxJUzdNEb",
-"brand": "TCL",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-tcl-32s5l-32-qled-fhd-negru/",
 "pret_vechi": null
 },
 {
@@ -4325,25 +4203,25 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor inteligent Philips - 32PQS6901/12, 32'', QLED, FHD, Titan OS, negru",
+"titlu": "Televizor inteligent METZ - 43MQH7030Z, 43\", QLED+, Full HD, Google TV, negru",
 "pret": 1162.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_32pqs6901_12_32_qled_fhd_titan_os_cheren_1790750760_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-inteligent-philips-32pqs6901-12-32-qled-fhd-titan-os-negru%2F",
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_metz_43mqh7030z_43_qled_full_hd_google_tv_cheren_1795700868_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-inteligent-metz-43mqh7030z-43-qled-full-hd-google-tv-negru%2F",
 "magazin": "ozone.ro",
-"id": "JO6SRfAYmTQd",
-"brand": "Philips",
-"url_magazin": "https://www.ozone.ro/product/televizor-inteligent-philips-32pqs6901-12-32-qled-fhd-titan-os-negru/",
+"id": "3cr-mCa81NCC",
+"brand": "METZ",
+"url_magazin": "https://www.ozone.ro/product/televizor-inteligent-metz-43mqh7030z-43-qled-full-hd-google-tv-negru/",
 "pret_vechi": null
 },
 {
-"titlu": "Televizor smart Tesla - Q40E665GFS, 40\", 2K, QLED, FHD, 2x10W Dolby Audio, Google TV, gri",
-"pret": 1215.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tesla_q40e665gfs_40_qled_fhd_google_tv_siv_1786978975_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-tesla-q40e665gfs-40-2k-qled-fhd-2x10w-dolby-audio-google-tv-gri%2F",
+"titlu": "Televizor smart Tesla - Q43E665GFS, 43'', QLED, 2K, FHD, Dolby Vision, HDR10, Google TV, gri",
+"pret": 1162.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tesla_q43e655gus_43_qled_fhd_siv_1777987828_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-tesla-q43e655gus-43-qled-fhd-gri%2F",
 "magazin": "ozone.ro",
-"id": "jY-6UFPBOoFu",
+"id": "kMuylyM-4gGY",
 "brand": "Tesla",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-tesla-q40e665gfs-40-2k-qled-fhd-2x10w-dolby-audio-google-tv-gri/",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-tesla-q43e655gus-43-qled-fhd-gri/",
 "pret_vechi": null
 },
 {
@@ -4355,17 +4233,6 @@
 "id": "CxoxvMmnHzf_",
 "brand": "COOCAA",
 "url_magazin": "https://www.dwyn.ro/televizoare/coocaa/480196-televizor-qled-coocaa-100-cm-full-hd-smart-tivo-hdr10-dolby-audio-negru/",
-"pret_vechi": null
-},
-{
-"titlu": "Televizor QLED Coocaa 101 cm (40inch) 40CTQH38Z, Full HD, Smart TV, WiFi, CI",
-"pret": 1233.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4317%2F4317451%2Foverlay_9d54cf0673a6f487a9bfd7137fcd5fcb.png&type=auto&width=500&sign=_r02bI2l7t6LA2UuLK3V60HGjkt0xq-_fCoCLy1Zhmk",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fcoocaa-televizor-qled-coocaa-101-cm-40-40ctqh38z-full-hd-smart-tv-wifi-ci-4317451.html",
-"magazin": "evomag.ro",
-"id": "jkI-8Nuwu8dy",
-"brand": "Coocaa",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/coocaa-televizor-qled-coocaa-101-cm-40-40ctqh38z-full-hd-smart-tv-wifi-ci-4317451.html",
 "pret_vechi": null
 },
 {
@@ -4393,6 +4260,17 @@
 "verificat": "2026-11-04"
 },
 {
+"titlu": "Televizor inteligent Philips - 32PQS6901/12, 32'', QLED, FHD, Titan OS, negru",
+"pret": 1268.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_32pqs6901_12_32_qled_fhd_titan_os_cheren_1790750760_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-inteligent-philips-32pqs6901-12-32-qled-fhd-titan-os-negru%2F",
+"magazin": "ozone.ro",
+"id": "JO6SRfAYmTQd",
+"brand": "Philips",
+"url_magazin": "https://www.ozone.ro/product/televizor-inteligent-philips-32pqs6901-12-32-qled-fhd-titan-os-negru/",
+"pret_vechi": null
+},
+{
 "titlu": "Televizor Smart Hisense - 40A5S, 40\", QLED, 2K FHD, VIDAA Smart OS, Dolby Atmos 2x7W, negru",
 "pret": 1268.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_hisense_40a5s_40_qled_2k_fhd_vidaa_smart_os_dolby_atmos_2x7w_cheren_1791973936_5.jpg",
@@ -4404,8 +4282,19 @@
 "pret_vechi": null
 },
 {
+"titlu": "Smart televizor Tesla - Q43E655GUS, 43'', 4K, QLED, UHD, HDR10, Dolby vision, 2x10W, Google TV, gri",
+"pret": 1268.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tesla_q43e655gus_43_qled_4k_uhd_siv_1761026961_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-tesla-q43e655gus-43-qled-4k-uhd-gri%2F",
+"magazin": "ozone.ro",
+"id": "BFDadLFZrvkg",
+"brand": "Tesla",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-tesla-q43e655gus-43-qled-4k-uhd-gri/",
+"pret_vechi": null
+},
+{
 "titlu": "Televizor Qled CHiQ 101 cm (40inch) L40QM10V, Full HD, Smart TV, WiFi, CI",
-"pret": 1287.99,
+"pret": 1299.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4320%2F4320716%2Fl40qm10v-6ae04957e88fe.JPG&type=auto&width=500&sign=IJfU2i38yJkWiinB_teZGZ8frJ5Gj08J9EqXdd5-xFs",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fchiq-televizor-qled-chiq-101-cm-40-l40qm10v-full-hd-smart-tv-wifi-ci-4320716.html",
 "magazin": "evomag.ro",
@@ -4415,14 +4304,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor QLED Sharp 101 cm (40inch) 40HF3865E, Full HD, Smart TV, WiFi",
-"pret": 1308.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4321%2F4321215%2Fqled-tv-40-sharp-fhd-gtv-40hf-6ae481808f5ce.JPG&type=auto&width=500&sign=a-0Z5eSyOO-usA38Px8lWRVwGJqoGSgaTi6yqtrLRNM",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsharp-televizor-qled-sharp-101-cm-40-40hf3865e-full-hd-smart-tv-wifi-4321215.html",
+"titlu": "Televizor QLED Coocaa 101 cm (40inch) 40CGQH40Z, Full HD, Smart TV, WiFi, CI",
+"pret": 1306.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4317%2F4317446%2Foverlay_dd8532a370245de45608d3f9b15b8225.png&type=auto&width=500&sign=9ThvYCo10vvt0qAjeKV6bbs_j4Lf-mkS_Gn4caVJRyA",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fcoocaa-televizor-qled-coocaa-101-cm-40-40cgqh40z-full-hd-smart-tv-wifi-ci-4317446.html",
 "magazin": "evomag.ro",
-"id": "ZX66XvWP8Wjo",
-"brand": "Sharp",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/sharp-televizor-qled-sharp-101-cm-40-40hf3865e-full-hd-smart-tv-wifi-4321215.html",
+"id": "IYwLBRFMOV3y",
+"brand": "Coocaa",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/coocaa-televizor-qled-coocaa-101-cm-40-40cgqh40z-full-hd-smart-tv-wifi-ci-4317446.html",
 "pret_vechi": null
 },
 {
@@ -4461,27 +4350,15 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Televizor Smart METZ – 43MQF7500Z, 43\", QLED+, 4K, 120 Hz Turbo Mode, Dolby Vision și Dolby Atmos, S AI Engine, 2 x 10 W",
+"titlu": "Televizor smart Hisense - 43E7S, 43\", 4K, QLED, Dolby Vision IQ, HDR10+, 2x10W Dolby Atmos, negru",
 "pret": 1374.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_metz_43mqf7500z_43_qled_4k_google_tv_cheren_1781862426_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-metz-43mqf7500z-43-qled-4k-google-tv-negru%2F",
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_hisense_43e7s_43_4k_qled_dolby_vision_iq_hdr10_2x10w_dolby_atmos_cheren_1791970618_6.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-hisense-43e7s-43-qled-4k-negru%2F",
 "magazin": "ozone.ro",
-"id": "o5c0thRDgye3",
-"brand": "METZ",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-metz-43mqf7500z-43-qled-4k-google-tv-negru/",
+"id": "G_33B8VGVatV",
+"brand": "Hisense",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-hisense-43e7s-43-qled-4k-negru/",
 "pret_vechi": null
-},
-{
-"titlu": "Sharp Televizor Sharp QLED 40HF3865E, 101 cm, Smart Google TV, Full HD, Clasa E, Negru",
-"pret": 1380.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/478411/full/sharp-televizor-sharp-qled-40hf3865e-101-cm-smart-google-tv-full-hd-clasa-e-1502890.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fsharp%2F478411-televizor-sharp-qled-40hf3865e-101-cm-smart-google-tv-full-hd-clasa-e-negru%2F",
-"magazin": "dwyn.ro",
-"id": "4hkJkJgzr2S1",
-"brand": "Sharp",
-"url_magazin": "https://www.dwyn.ro/televizoare/sharp/478411-televizor-sharp-qled-40hf3865e-101-cm-smart-google-tv-full-hd-clasa-e-negru/",
-"pret_vechi": null,
-"verificat": "2026-11-04"
 },
 {
 "titlu": "COOCAA Televizor Coocaa QLED 43CGQH40Z, 108 cm, FHD, Smart TV, Negru",
@@ -4496,24 +4373,13 @@
 },
 {
 "titlu": "Televizor QLED Coocaa 109 cm (43inch) 43CGQH40Z, Full HD, Smart TV, WiFi, CI",
-"pret": 1449.99,
+"pret": 1450.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4317%2F4317445%2Foverlay_53b2e6c4a5ef9f292e5133d8dbb7f5cf.png&type=auto&width=500&sign=KLvdBjcPgmflBGRdwsp2uY2Z316RDs5_7CbZXl5RZAA",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fcoocaa-televizor-qled-coocaa-109-cm-43-43cgqh40z-full-hd-smart-tv-wifi-ci-4317445.html",
 "magazin": "evomag.ro",
 "id": "JJ_3uRzCOfR-",
 "brand": "Coocaa",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/coocaa-televizor-qled-coocaa-109-cm-43-43cgqh40z-full-hd-smart-tv-wifi-ci-4317445.html",
-"pret_vechi": null
-},
-{
-"titlu": "Televizor smart Philips - 40PQS6901/12, 40\", QLED, FHD, negru",
-"pret": 1480.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_40pqs6901_12_40_qled_fhd_cheren_1787753013_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-philips-40pqs6901-12-40-qled-fhd-negru%2F",
-"magazin": "ozone.ro",
-"id": "Hw0ToPH8B2GM",
-"brand": "Philips",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-philips-40pqs6901-12-40-qled-fhd-negru/",
 "pret_vechi": null
 },
 {
@@ -4525,6 +4391,17 @@
 "id": "jJGZrghzCXi6",
 "brand": "TCL",
 "url_magazin": "https://www.dwyn.ro/televizoare/tcl/478744-televizor-tcl-qled-50s5l-126-cm-smart-android-tv-full-hd-clasa-f-model-2026-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "TCL Televizor TCL QLED 43QLED780L, 108 cm, Smart Google TV, 4K, (Model 2026), Negru",
+"pret": 1489.0,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/478774/full/tcl-televizor-tcl-qled-43qled780l-108-cm-smart-google-tv-4k-model-2026-negru-1509010.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Ftcl%2F478774-televizor-tcl-qled-43qled780l-108-cm-smart-google-tv-4k-model-2026-negru%2F",
+"magazin": "dwyn.ro",
+"id": "dX1-km0wDo8S",
+"brand": "TCL",
+"url_magazin": "https://www.dwyn.ro/televizoare/tcl/478774-televizor-tcl-qled-43qled780l-108-cm-smart-google-tv-4k-model-2026-negru/",
 "pret_vechi": null
 }
 ],
@@ -4541,7 +4418,7 @@
 "titlu": "Televizoare sub 2.000 lei",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-29",
+"actualizat": "2026-12-05",
 "feeduri": [
 {
 "id": 8969,
@@ -4554,8 +4431,19 @@
 ],
 "produse": [
 {
+"titlu": "Televizor Metz – 32MTH2000Z, 32'', DLED, HD Ready, 2x8W Dolby Digital Plus, negru",
+"pret": 578.49,
+"imagine": "https://www.ozone.ro/media/catalog/product/t/e/televizor_metz_32mth2000z_32_dled_hd_ready_cheren_1781862688_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-metz-32mth2000z-32-dled-hd-ready-negru%2F",
+"magazin": "ozone.ro",
+"id": "Ddtv_3XsCj2n",
+"brand": "METZ",
+"url_magazin": "https://www.ozone.ro/product/televizor-metz-32mth2000z-32-dled-hd-ready-negru/",
+"pret_vechi": null
+},
+{
 "titlu": "Televizor Tesla - 40E365BF, 40\", DLED, 2K FHD, 2x10W box speakers, Hotel Mode, negru",
-"pret": 843.85,
+"pret": 684.65,
 "imagine": "https://www.ozone.ro/media/catalog/product/t/e/televizor_tesla_40e365bf_40_dled_fhd_cheren_1790679095_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-tesla-40e365bf-40-dled-fhd-negru%2F",
 "magazin": "ozone.ro",
@@ -4565,8 +4453,30 @@
 "pret_vechi": null
 },
 {
+"titlu": "Televizor inteligent Philips – 24PHS6050/12, 24'', HD, DLED, negru",
+"pret": 790.75,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_24phs6050_12_24_hd_dled_cheren_1781158768_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-inteligent-philips-24phs6050-12-24-hd-dled-negru%2F",
+"magazin": "ozone.ro",
+"id": "4tVhGdiMUlSj",
+"brand": "Philips",
+"url_magazin": "https://www.ozone.ro/product/televizor-inteligent-philips-24phs6050-12-24-hd-dled-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart Xiaomi – A Pro 2026, 32'', QLED, HD Ready, 20W Xiaomi Sound, Dolby Audio, Google TV, Dark Gray, negru",
+"pret": 822.59,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_xiaomi_a_pro_o39pb_32_qled_hd_ready_cheren_1784524717_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-xiaomi-a-pro-2026-32-qled-hd-ready-20w-xiaomi-sound-dolby-audio-google-tv-dark-gray-negru%2F",
+"magazin": "ozone.ro",
+"id": "RMVwoguOgblr",
+"brand": "Xiaomi",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-xiaomi-a-pro-2026-32-qled-hd-ready-20w-xiaomi-sound-dolby-audio-google-tv-dark-gray-negru/",
+"pret_vechi": 896.89
+},
+{
 "titlu": "Televizor smart LG - 32LB651C6LA, 32\", LED, HD, 10 W, AI Sound Pro, webOS 26, negru",
-"pret": 928.75,
+"pret": 896.89,
 "imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_32lb651c6la_32_led_hd_cheren_1791893756_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-32lb651c6la-32-led-hd-negru%2F",
 "magazin": "ozone.ro",
@@ -4576,47 +4486,36 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor Smart Metz – 40MQH7030Z, 40\", QLED+, Full HD, Google TV, negru",
+"titlu": "Televizor smart Metz – 32MQH7000Z, 32\", QLED+, HD, Google TV, negru",
+"pret": 896.89,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_metz_32mqh7000z_32_qled_hd_google_tv_cheren_1787810956_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-metz-32mqh7000z-32-qled-hd-google-tv-negru%2F",
+"magazin": "ozone.ro",
+"id": "jF3NPU3GprZf",
+"brand": "METZ",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-metz-32mqh7000z-32-qled-hd-google-tv-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor Smart Hisense - 32A5S, 32'', 2К FHD, QLED, Dolby Atmos 2x7W, DTS Virtual X, negru",
+"pret": 949.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_hisense_32a5s_32_2k_fhd_qled_dolby_atmos_2x7w_dts_virtual_x_cheren_1791973931_6.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-hisense-32a5s-32-qled-fhd-negru%2F",
+"magazin": "ozone.ro",
+"id": "x4bZoAa25px6",
+"brand": "Hisense",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-hisense-32a5s-32-qled-fhd-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart Philips – 32PFS6050/12, 32\", FHD, DLED, negru",
 "pret": 1003.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_metz_40mqh7030z_40_qled_fhd_google_tv_cheren_1792745370_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-metz-40mqh7030z-40-qled-full-hd-google-tv-negru%2F",
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_32pfs6050_12_32_fhd_dled_cheren_1787752574_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-philips-32pfs6050-12-32-fhd-dled-negru%2F",
 "magazin": "ozone.ro",
-"id": "Aax4XJPHImDc",
-"brand": "METZ",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-metz-40mqh7030z-40-qled-full-hd-google-tv-negru/",
-"pret_vechi": 1109.99
-},
-{
-"titlu": "Televizor inteligent Philips - 32PQS6901/12, 32'', QLED, FHD, Titan OS, negru",
-"pret": 1162.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_32pqs6901_12_32_qled_fhd_titan_os_cheren_1790750760_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-inteligent-philips-32pqs6901-12-32-qled-fhd-titan-os-negru%2F",
-"magazin": "ozone.ro",
-"id": "JO6SRfAYmTQd",
+"id": "EGMAK4ffKxat",
 "brand": "Philips",
-"url_magazin": "https://www.ozone.ro/product/televizor-inteligent-philips-32pqs6901-12-32-qled-fhd-titan-os-negru/",
-"pret_vechi": null
-},
-{
-"titlu": "Televizor smart portabil METZ - 24MPE7300Z, 24'', LED, FHD, roz",
-"pret": 1374.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/p/o/portativen_smart_televizor_metz_24mpe7300z_24_led_fhd_rozov_1756156169_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-portabil-metz-24mpe7300z-24-led-fhd-roz%2F",
-"magazin": "ozone.ro",
-"id": "sjVGGbG1pnoR",
-"brand": "METZ",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-portabil-metz-24mpe7300z-24-led-fhd-roz/",
-"pret_vechi": null
-},
-{
-"titlu": "Televizor smart LG - 43NU850B3LA, 43\", 4K UHD, negru",
-"pret": 1480.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_43nu850b3la_43_4k_uhd_cheren_1793873327_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-43nu850b3la-43-4k-uhd-negru%2F",
-"magazin": "ozone.ro",
-"id": "s6bLYcdiAdjN",
-"brand": "LG",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-43nu850b3la-43-4k-uhd-negru/",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-philips-32pfs6050-12-32-fhd-dled-negru/",
 "pret_vechi": null
 },
 {
@@ -4628,30 +4527,8 @@
 "id": "U4Q060qMFzBs",
 "brand": "TCL",
 "url_magazin": "https://infinity.ro/televizor-smart-tcl-32v4c-80-cm-hd-clasa-f-9020734/p?utm_source=2performant",
-"pret_vechi": 2008.65,
+"pret_vechi": 2042.95,
 "verificat": "2026-11-04"
-},
-{
-"titlu": "Televizor smart LG - 43QNED70B3C, 43\", 4K, QNED, MiniLED, Alpha 7 AI Processor 4K Gen9, webOS 26 ThinQ, negru",
-"pret": 1692.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_43qned70b3c_43_qned_miniled_4k_cheren_1793974118_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-43qned70b3c-43-qned-miniled-4k-negru%2F",
-"magazin": "ozone.ro",
-"id": "1RD5YQaZ58OV",
-"brand": "LG",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-43qned70b3c-43-qned-miniled-4k-negru/",
-"pret_vechi": 1746.99
-},
-{
-"titlu": "Televizor smart METZ - 55MQF7500Z, 55'', QLED+, 4K UHD, 120Hz, Dolby Vision-Atmos, Google TV, negru",
-"pret": 1799.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_metz_55mqf7500z_55_qled_4k_uhd_cheren_1760966914_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-metz-55mqf7500z-55-qled-120hz-4k-uhd-negru%2F",
-"magazin": "ozone.ro",
-"id": "ynZhSQ5eh-wX",
-"brand": "METZ",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-metz-55mqf7500z-55-qled-120hz-4k-uhd-negru/",
-"pret_vechi": null
 }
 ],
 "magazine": [
@@ -4666,7 +4543,7 @@
 "titlu": "Espressoare automate",
 "nota": null,
 "in_text": "\\bautomat\\w*\\b",
-"actualizat": "2026-11-29",
+"actualizat": "2026-12-05",
 "feeduri": [
 {
 "id": 9051,
@@ -4711,6 +4588,17 @@
 "verificat": "2026-11-04"
 },
 {
+"titlu": "Espressor Automat BEKO CaffeExperto CEG7302B, 2l, 1350W, 19 Bar, 6 tipuri de bauturi, Sistem spumare lapte, Negru-Argint",
+"pret": 1599.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-automat-beko-caffeexperto-ceg7302b-2l-1350w-19-bar-negru-argintiu-186438.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-automat-beko-caffeexperto-ceg7302b-2l-1350w-19-bar-negru-argintiu.html",
+"magazin": "brico.ro",
+"id": "8qJnLNYg1mwf",
+"brand": "BEKO",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-beko-caffeexperto-ceg7302b-2l-1350w-19-bar-negru-argintiu.html",
+"pret_vechi": 2267.0
+},
+{
 "titlu": "Espressor automat Krups My Coffee+ EA201BE0, 1690 W, 19 bari, 3 bauturi, rasnita metalica, 5 trepte macinare, rezervor a",
 "pret": 1629.0,
 "imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-automat-krups-my-coffee-ea201be0-1690-w-19-bari-3-bauturi-rasnita-metalica-5-trepte-macinare-rezervor-apa-1-5-l-duza-abur-panou-tac-226971.jpg",
@@ -4747,6 +4635,17 @@
 "verificat": "2026-11-04"
 },
 {
+"titlu": "Espressor automat Krups Sensation Milk EA912HF0, 1450W, 15 bari, 6 retete, 5 trepte rasnita, rezervor cafea 260g, rezerv",
+"pret": 1999.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-automat-krups-sensation-milk-ea912hf0-1450w-15-bari-6-retete-5-trepte-rasnita-rezervor-cafea-260g-rezervor-apa-detasabil-1-7l-3-trept-715011.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-automat-krups-sensation-milk-ea912hf0-1450w-15-bari-6-retete-5-trepte-rasnita-rezervor-cafea-260g-rezervor-apa-detasabil-1-7l-3-trept.html",
+"magazin": "brico.ro",
+"id": "qKDgj91s_lOP",
+"brand": "Krups",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-krups-sensation-milk-ea912hf0-1450w-15-bari-6-retete-5-trepte-rasnita-rezervor-cafea-260g-rezervor-apa-detasabil-1-7l-3-trept.html",
+"pret_vechi": null
+},
+{
 "titlu": "Espressor automat Krups Sensation EA910B10, 1450W, 15 bari, 5 retete, ecran tactil, rezervor cafea 260g, duza de abur, S",
 "pret": 1999.0,
 "imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-automat-krups-sensation-ea910b10-1450w-15-bari-5-retete-ecran-tactil-rezervor-cafea-260g-duza-de-abur-sistem-thermoblock-compact-n-652608.jpg",
@@ -4771,30 +4670,6 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Espressor automat Delonghi ECAM220.22.GB, Magnifica Start, tip espressor automat, purete w 1450, presiune bar 15",
-"pret": 2061.0,
-"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-automat-delonghi-ecam220-22-gb-magnifica-start-tip-espressor-automat-purete-w-1450-presiune-bar-15-679538.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-automat-delonghi-ecam220-22-gb-magnifica-start-tip-espressor-automat-purete-w-1450-presiune-bar-15.html",
-"magazin": "brico.ro",
-"id": "SvXVv9IQeLkl",
-"brand": "DeLonghi",
-"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-delonghi-ecam220-22-gb-magnifica-start-tip-espressor-automat-purete-w-1450-presiune-bar-15.html",
-"pret_vechi": 2576.0,
-"verificat": "2026-11-29"
-},
-{
-"titlu": "Espressor automat Krups Evidence Eco Design EA8968E0, 1450W, 15 bari, 5 retete, 5 trepte rasnita, rezervor cafea 260g, r",
-"pret": 2098.95,
-"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-automat-krups-evidence-eco-design-ea8968e0-1450w-15-bari-5-retete-5-trepte-rasnita-rezervor-cafea-260g-rezervor-apa-detasabil-2-3l-3-891210.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-automat-krups-evidence-eco-design-ea8968e0-1450w-15-bari-5-retete-5-trepte-rasnita-rezervor-cafea-260g-rezervor-apa-detasabil-2-3l-3.html",
-"magazin": "brico.ro",
-"id": "GNrKXJmRCWeB",
-"brand": "Krups",
-"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-krups-evidence-eco-design-ea8968e0-1450w-15-bari-5-retete-5-trepte-rasnita-rezervor-cafea-260g-rezervor-apa-detasabil-2-3l-3.html",
-"pret_vechi": 2549.0,
-"verificat": "2026-11-13"
-},
-{
 "titlu": "Espressor automat Philips EP1223/00, 1200, tip espressor automat, purete w 1500, calitate superioara pentru baia ta",
 "pret": 2175.0,
 "imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-automat-philips-ep1223-00-1200-tip-espressor-automat-purete-w-1500-calitate-superioara-pentru-baia-ta-748325.webp",
@@ -4803,7 +4678,7 @@
 "id": "A113cdHgCp8a",
 "brand": "Philips",
 "url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-philips-ep1223-00-1200-tip-espressor-automat-purete-w-1500-calitate-superioara-pentru-baia-ta.html",
-"pret_vechi": 2711.0,
+"pret_vechi": 2654.0,
 "verificat": "2026-11-04"
 },
 {
@@ -4843,7 +4718,7 @@
 "titlu": "Espressoare cu capsule",
 "nota": null,
 "in_text": "\\bcapsule\\b",
-"actualizat": "2026-11-29",
+"actualizat": "2026-12-05",
 "feeduri": [
 {
 "id": 9053,
@@ -4936,17 +4811,6 @@
 "verificat": "2026-11-05"
 },
 {
-"titlu": "Espressor cu capsule DeLonghi Small XS EDG210.A, 1400 W, 15 Bari, 0.8 L (Negru)",
-"pret": 248.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4319%2F4319299%2Fdelonghi-dolce-gusto-piccolo-6acf670be70fe.jpg&type=auto&width=500&sign=Z3ALmf6Nxa_QsQ-ZyeuT3CpD1JcMjfrvH4hF6BipuQI",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-cafea-aparate-si-espressoare-de-cafea-automate-si-manuale%2Fdelonghi-espressor-cu-capsule-delonghi-small-xs-edg210.a-1400-w-15-bari-0.8-l-negru-4319299.html",
-"magazin": "evomag.ro",
-"id": "Q52ztO4-9i3D",
-"brand": "Delonghi",
-"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-cafea-aparate-si-espressoare-de-cafea-automate-si-manuale/delonghi-espressor-cu-capsule-delonghi-small-xs-edg210.a-1400-w-15-bari-0.8-l-negru-4319299.html",
-"pret_vechi": 285.99
-},
-{
 "titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A3AF0, 1600W, 15 bari, rezervor apa 0.8L, bauturi reci cald",
 "pret": 279.0,
 "imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3af0-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-calde-gri-456709.jpg",
@@ -4981,6 +4845,28 @@
 "pret_vechi": null
 },
 {
+"titlu": "Espressor cu capsule DeLonghi Small XS EDG210.A, 1400 W, 15 Bari, 0.8 L (Negru)",
+"pret": 296.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4319%2F4319299%2Fdelonghi-dolce-gusto-piccolo-6acf670be70fe.jpg&type=auto&width=500&sign=Z3ALmf6Nxa_QsQ-ZyeuT3CpD1JcMjfrvH4hF6BipuQI",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-cafea-aparate-si-espressoare-de-cafea-automate-si-manuale%2Fdelonghi-espressor-cu-capsule-delonghi-small-xs-edg210.a-1400-w-15-bari-0.8-l-negru-4319299.html",
+"magazin": "evomag.ro",
+"id": "Q52ztO4-9i3D",
+"brand": "Delonghi",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-cafea-aparate-si-espressoare-de-cafea-automate-si-manuale/delonghi-espressor-cu-capsule-delonghi-small-xs-edg210.a-1400-w-15-bari-0.8-l-negru-4319299.html",
+"pret_vechi": null
+},
+{
+"titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A0131, 1600W, 15 bari, rezervor apa 0.8L, bauturi reci cald",
+"pret": 299.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a0131-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-calde-alb-rosu-642387.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-piccolo-xs-kp1a0131-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-calde-alb-rosu.html",
+"magazin": "brico.ro",
+"id": "sLeDLeLlxoce",
+"brand": "Krups",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-piccolo-xs-kp1a0131-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-calde-alb-rosu.html",
+"pret_vechi": null
+},
+{
 "titlu": "Espressor cu capsule Krups NESCAFE Dolce Gusto Piccolo XS KP1A35, 48 capsule incluse, 1600 W, 15 bar, Rezervor apa 0.8 L",
 "pret": 299.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4315%2F4315597%2Fespressor-cu-capsule-krups-nes-6aa908fba1e8b.jpg&type=auto&width=500&sign=6BSAUrLyzw6dPjqnIpwoZLd-5uSXePwNhN3AELRf7fI",
@@ -4992,16 +4878,16 @@
 "pret_vechi": 329.99
 },
 {
-"titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Mini Me 2 KP1433F0, 1600 W, 15 bari presiune, rezervor apa 0.8 L, oprire",
-"pret": 308.0,
-"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-mini-me-2-kp1433f0-1600-w-15-bari-presiune-rezervor-apa-0-8-l-oprire-automata-verde-576106.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-mini-me-2-kp1433f0-1600-w-15-bari-presiune-rezervor-apa-0-8-l-oprire-automata-verde.html",
+"titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A3B10, 1600W, 15 bari, functie eco, 0.8L, negru-gri",
+"pret": 309.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3b10-1600w-15-bari-functie-eco-0-8l-negru-gri-309666.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-piccolo-xs-kp1a3b10-1600w-15-bari-functie-eco-0-8l-negru-gri.html",
 "magazin": "brico.ro",
-"id": "sKYzApToYFiT",
+"id": "8JV6aWRzsQmG",
 "brand": "Krups",
-"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-mini-me-2-kp1433f0-1600-w-15-bari-presiune-rezervor-apa-0-8-l-oprire-automata-verde.html",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-piccolo-xs-kp1a3b10-1600w-15-bari-functie-eco-0-8l-negru-gri.html",
 "pret_vechi": null,
-"verificat": "2026-11-30"
+"verificat": "2026-11-04"
 },
 {
 "titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A3110, 1600W, 15 bari, capacitate rezervor 0.8 L, functie E",
@@ -5028,18 +4914,6 @@
 "verificat": "2026-11-30"
 },
 {
-"titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A3B10, 1600W, 15 bari, functie eco, 0.8L, negru-gri",
-"pret": 309.0,
-"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3b10-1600w-15-bari-functie-eco-0-8l-negru-gri-309666.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-piccolo-xs-kp1a3b10-1600w-15-bari-functie-eco-0-8l-negru-gri.html",
-"magazin": "brico.ro",
-"id": "8JV6aWRzsQmG",
-"brand": "Krups",
-"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-piccolo-xs-kp1a3b10-1600w-15-bari-functie-eco-0-8l-negru-gri.html",
-"pret_vechi": null,
-"verificat": "2026-11-04"
-},
-{
 "titlu": "Espressor cu capsule HEINNER HEMC-DD20WHBK, 1140 W, 20 bari, Rezervor apa 0.6 L, NTC, Oprire automata (Alb/Negru)",
 "pret": 309.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4311%2F4311834%2Foverlay_ae4df7efdfc1afc3ef70aed1e6d53c00.jpg&type=auto&width=500&sign=Gd_SUSRkfT2tltJRH-HhjiNcED-3Mso1bAM9imVsY4Y",
@@ -5053,7 +4927,7 @@
 },
 {
 "titlu": "KRUPS Espressor cu capsule Krups NESCAFÉ® Dolce Gusto Piccolo XS KP1A3B31, 1600W, 15 bari, functie eco, capacitate rezer",
-"pret": 320.99,
+"pret": 322.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202503142150/287915/full/krups-espressor-cu-capsule-krups-nescaf-dolce-gusto-piccolo-xs-kp1a3b31-1600w-15-bari-functie-eco-capacitate-rezervor-0-8l-negru-gri-696959.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcafetiera-espressor%2Fkrups%2F287915-espressor-cu-capsule-krups-nescaf-dolce-gusto-piccolo-xs-kp1a3b31-1600w-15-bari-functie-eco-capacitate-rezervor-0-8l-negru-gri%2F",
 "magazin": "dwyn.ro",
@@ -5064,7 +4938,7 @@
 },
 {
 "titlu": "KRUPS Espressor cu capsule KRUPS NESCAFÉ® Dolce Gusto® Piccolo XS KP1A3110, 15 bari presiune, 1600 W, capacitate rezervo",
-"pret": 327.99,
+"pret": 325.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202503142150/297177/full/krups-espressor-cu-capsule-krups-nescaf-dolce-gusto-piccolo-xs-kp1a3110-15-bari-presiune-1600-w-capacitate-rezervor-0-8-l-functie-eco-alb-735101.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcafetiera-espressor%2Fkrups%2F297177-espressor-cu-capsule-krups-nescaf-dolce-gusto-piccolo-xs-kp1a3110-15-bari-presiune-1600-w-capacitate-rezervor-0-8-l-functie-eco-alb%2F",
 "magazin": "dwyn.ro",
@@ -5133,16 +5007,15 @@
 "verificat": "2026-11-25"
 },
 {
-"titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Mini Me 2 KP1435F0, 1600 W, 15 bari presiune, rezervor apa 0.8 L, oprire",
-"pret": 382.2,
-"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-mini-me-2-kp1435f0-1600-w-15-bari-presiune-rezervor-apa-0-8-l-oprire-automata-rosu-840872.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-mini-me-2-kp1435f0-1600-w-15-bari-presiune-rezervor-apa-0-8-l-oprire-automata-rosu.html",
+"titlu": "Espressor cu capsule KRUPS NESCAFÉ Dolce Gusto Genio S KP243110, 1500W, 15 bari presiune, rezervor 0.8 L, functie XL, pe",
+"pret": 399.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-genio-s-kp243110-1500w-15-bari-presiune-rezervor-0-8-l-functie-xl-peste-30-retete-bauturi-765401.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-genio-s-kp243110-1500w-15-bari-presiune-rezervor-0-8-l-functie-xl-peste-30-retete-bauturi.html",
 "magazin": "brico.ro",
-"id": "PxBCYzETSgyD",
+"id": "2XgAwCZ1-DW5",
 "brand": "Krups",
-"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-mini-me-2-kp1435f0-1600-w-15-bari-presiune-rezervor-apa-0-8-l-oprire-automata-rosu.html",
-"pret_vechi": 399.0,
-"verificat": "2026-11-17"
+"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-genio-s-kp243110-1500w-15-bari-presiune-rezervor-0-8-l-functie-xl-peste-30-retete-bauturi.html",
+"pret_vechi": null
 }
 ],
 "magazine": [
@@ -5159,7 +5032,7 @@
 "titlu": "Laptopuri cu 16 GB RAM",
 "nota": null,
 "in_text": "\\b16 GB\\b",
-"actualizat": "2026-11-29",
+"actualizat": "2026-12-05",
 "feeduri": [
 {
 "id": 1539,
@@ -5172,47 +5045,69 @@
 ],
 "produse": [
 {
-"titlu": "Laptop Lenovo - IdeaPad Slim 3, 15.3'', WUXGA, 16GB/512GB, Cosmic Blue",
-"pret": 3019.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/l/a/laptop_lenovo_ideapad_slim_3_15_3_wuxga_16gb_512gb_cosmic_blue_1793695714_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-lenovo-ideapad-slim-3-15-3-wuxga-16gb-512gb-cosmic-blue%2F",
+"titlu": "Laptop Acer - Aspire Go AG15-44P, 15.6\", FHD, Ryzen 3 5400U, 16GB/512GB",
+"pret": 2648.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/l/a/laptop_acer_aspire_go_ag15_44p_15_6_fhd_ryzen_3_5400u_8gb_512gb_1790669771_0_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-acer-aspire-go-ag15-44p-15-6-fhd-ryzen-3-5400u-16gb-512gb%2F",
 "magazin": "ozone.ro",
-"id": "H4PbeRg70r0z",
-"brand": "Lenovo",
-"url_magazin": "https://www.ozone.ro/product/laptop-lenovo-ideapad-slim-3-15-3-wuxga-16gb-512gb-cosmic-blue/",
+"id": "2CDJq7rQlvgM",
+"brand": "Acer",
+"url_magazin": "https://www.ozone.ro/product/laptop-acer-aspire-go-ag15-44p-15-6-fhd-ryzen-3-5400u-16gb-512gb/",
 "pret_vechi": null
 },
 {
-"titlu": "Lenovo Laptop Lenovo V15 G5 IRL, Intel Core i5-13420H, 15.6 inch FHD, 16GB RAM, 512GB SSD, Free DOS, Negru",
-"pret": 4024.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/456145/full/lenovo-laptop-lenovo-v15-g5-irl-intel-core-i5-13420h-15-6-inch-fhd-16gb-ram-512gb-ssd-free-dos-negru-1558498.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Flenovo%2F456145-laptop-lenovo-v15-g5-irl-intel-core-i5-13420h-15-6-inch-fhd-16gb-ram-512gb-ssd-free-dos-negru%2F",
+"titlu": "Asus Laptop Asus P5 G2 PM5406CKA-LY1054, AMD Ryzen AI 5 330, 14 inch WUXGA, 16GB RAM, 512GB SSD, No OS, Gri",
+"pret": 4761.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/482968/full/asus-laptop-asus-p5-g2-pm5406cka-ly1054-amd-ryzen-ai-5-330-14-inch-wuxga-16gb-ram-512gb-ssd-no-os-gri-1592806.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fasus%2F482968-laptop-asus-p5-g2-pm5406cka-ly1054-amd-ryzen-ai-5-330-14-inch-wuxga-16gb-ram-512gb-ssd-no-os-gri%2F",
 "magazin": "dwyn.ro",
-"id": "OH2ZBsH-KbYD",
-"brand": "Lenovo",
-"url_magazin": "https://www.dwyn.ro/laptop-notebook/lenovo/456145-laptop-lenovo-v15-g5-irl-intel-core-i5-13420h-15-6-inch-fhd-16gb-ram-512gb-ssd-free-dos-negru/",
+"id": "qurQmNe-MxDi",
+"brand": "Asus",
+"url_magazin": "https://www.dwyn.ro/laptop-notebook/asus/482968-laptop-asus-p5-g2-pm5406cka-ly1054-amd-ryzen-ai-5-330-14-inch-wuxga-16gb-ram-512gb-ssd-no-os-gri/",
 "pret_vechi": null
 },
 {
 "titlu": "Laptop de gaming ASUS - TUF F16 FX607VJR-TU307, 16\", WUXGA, Core 7, 144Hz, RTX 3050, 16GB/512GB",
-"pret": 4240.99,
+"pret": 4771.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_asus_tuf_f16_fx607vjr_tu307_16_wuxga_core_7_144hz_rtx_3050_16gb_512gb_1794558807_9.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-asus-tuf-f16-fx607vjr-tu307-16-wuxga-core-7-144hz-rtx-3050%2F",
 "magazin": "ozone.ro",
 "id": "kiskxnGZbL5L",
 "brand": "ASUS",
 "url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-asus-tuf-f16-fx607vjr-tu307-16-wuxga-core-7-144hz-rtx-3050/",
-"pret_vechi": 4771.99
+"pret_vechi": null
 },
 {
-"titlu": "Laptop Lenovo - V15 G5, 15.6\", FHD, Core 5 210H, 16GB/512GB",
-"pret": 4240.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/l/a/laptop_lenovo_v15_g5_15_6_fhd_core_5_210h_16gb_512gb_1793261671_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-lenovo-v15-g5-15-6-fhd-core-5-210h-16gb-512gb%2F",
-"magazin": "ozone.ro",
-"id": "OPPwEqIcq-fT",
+"titlu": "Dell Laptop Dell Pro 15 Essential PV15250, procesor Intel Core i7-1355U, 15.6 inch, Full HD (1920x1080) 120Hz, RAM 16GB,",
+"pret": 4967.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/486268/full/dell-laptop-dell-pro-15-essential-pv15250-procesor-intel-core-i7-1355u-15-6-inch-full-hd-1920x1080-120hz-ram-16gb-ssd-512gb-intel-uhd-graphics-ubuntu-negru-1592287.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fdell%2F486268-laptop-dell-pro-15-essential-pv15250-procesor-intel-core-i7-1355u-15-6-inch-full-hd-1920x1080-120hz-ram-16gb-ssd-512gb-intel-uhd-graphics-ubuntu-negru%2F",
+"magazin": "dwyn.ro",
+"id": "t5WTqnEMLTEC",
+"brand": "Dell",
+"url_magazin": "https://www.dwyn.ro/laptop-notebook/dell/486268-laptop-dell-pro-15-essential-pv15250-procesor-intel-core-i7-1355u-15-6-inch-full-hd-1920x1080-120hz-ram-16gb-ssd-512gb-intel-uhd-graphics-ubuntu-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Lenovo Laptop Lenovo Yoga Slim 7 14AKP10, AMD Ryzen AI 5 330, 14 inch WUXGA, 16GB RAM, 512GB SSD, No OS, Albastru",
+"pret": 5191.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/486151/full/lenovo-laptop-lenovo-yoga-slim-7-14akp10-amd-ryzen-ai-5-330-14-inch-wuxga-16gb-ram-512gb-ssd-no-os-albastru-1592209.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Flenovo%2F486151-laptop-lenovo-yoga-slim-7-14akp10-amd-ryzen-ai-5-330-14-inch-wuxga-16gb-ram-512gb-ssd-no-os-albastru%2F",
+"magazin": "dwyn.ro",
+"id": "k0B75SJ1SIz-",
 "brand": "Lenovo",
-"url_magazin": "https://www.ozone.ro/product/laptop-lenovo-v15-g5-15-6-fhd-core-5-210h-16gb-512gb/",
+"url_magazin": "https://www.dwyn.ro/laptop-notebook/lenovo/486151-laptop-lenovo-yoga-slim-7-14akp10-amd-ryzen-ai-5-330-14-inch-wuxga-16gb-ram-512gb-ssd-no-os-albastru/",
+"pret_vechi": null
+},
+{
+"titlu": "HP Laptop HP 15-fd1021nq, Intel Core 5 120U, 15.6 inch FHD, 16GB RAM, 512GB SSD, Free DOS, Argintiu",
+"pret": 5291.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/454510/full/hp-laptop-hp-15-fd1021nq-intel-core-5-120u-15-6-inch-fhd-16gb-ram-512gb-ssd-free-dos-argintiu-1592380.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fhp%2F454510-laptop-hp-15-fd1021nq-intel-core-5-120u-15-6-inch-fhd-16gb-ram-512gb-ssd-free-dos-argintiu%2F",
+"magazin": "dwyn.ro",
+"id": "P99nRUHneSri",
+"brand": "HP",
+"url_magazin": "https://www.dwyn.ro/laptop-notebook/hp/454510-laptop-hp-15-fd1021nq-intel-core-5-120u-15-6-inch-fhd-16gb-ram-512gb-ssd-free-dos-argintiu/",
 "pret_vechi": null
 },
 {
@@ -5227,69 +5122,36 @@
 "pret_vechi": null
 },
 {
-"titlu": "HP Laptop HP Victus 15-fa3004nn, Intel Core 7 230H, 15.6 inch FHD, 16GB RAM, 1TB SSD, nVidia RTX 3050 6 GB, Free DOS, Ne",
-"pret": 6027.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/454249/full/hp-laptop-hp-victus-15-fa3004nn-intel-core-7-230h-15-6-inch-fhd-16gb-ram-1tb-ssd-nvidia-rtx-3050-6-gb-free-dos-negru-1573201.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fhp%2F454249-laptop-hp-victus-15-fa3004nn-intel-core-7-230h-15-6-inch-fhd-16gb-ram-1tb-ssd-nvidia-rtx-3050-6-gb-free-dos-negru%2F",
+"titlu": "HP Laptop HP 4 G2i, Intel Core 5 320, 16 inch WUXGA, 16GB RAM, 512GB SSD, Free DOS, Argintiu",
+"pret": 5522.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/483415/full/hp-laptop-hp-probook-4-g2i-16-intel-core-5-320-16gb-ddr5-ssd-512gb-ecran-ips-wuxga-freedos-argintiu-1594819.avif",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fhp%2F483415-laptop-hp-4-g2i-intel-core-5-320-16-inch-wuxga-16gb-ram-512gb-ssd-free-dos-argintiu%2F",
 "magazin": "dwyn.ro",
-"id": "MT9_SAwDD48E",
+"id": "gygyBJ0GsHIB",
 "brand": "HP",
-"url_magazin": "https://www.dwyn.ro/laptop-notebook/hp/454249-laptop-hp-victus-15-fa3004nn-intel-core-7-230h-15-6-inch-fhd-16gb-ram-1tb-ssd-nvidia-rtx-3050-6-gb-free-dos-negru/",
+"url_magazin": "https://www.dwyn.ro/laptop-notebook/hp/483415-laptop-hp-4-g2i-intel-core-5-320-16-inch-wuxga-16gb-ram-512gb-ssd-free-dos-argintiu/",
 "pret_vechi": null
 },
 {
-"titlu": "MSI Laptop Gaming MSI Cyborg C13WEO-295XRO, Intel Core i5-13420H, 15.6 inch FHD, 16GB RAM, 512GB SSD, nVidia RTX 5050 8G",
-"pret": 6113.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/478867/full/msi-laptop-gaming-msi-cyborg-c13weo-295xro-intel-core-i5-13420h-15-6-inch-fhd-16gb-ram-512gb-ssd-nvidia-rtx-5050-8gb-free-dos-gri-1571350.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fmsi%2F478867-laptop-gaming-msi-cyborg-c13weo-295xro-intel-core-i5-13420h-15-6-inch-fhd-16gb-ram-512gb-ssd-nvidia-rtx-5050-8gb-free-dos-gri%2F",
+"titlu": "Dell Laptop Dell Pro 15 Essential PV15250, procesor Intel Core i5-1334U, 15.6 inch, Full HD (1920x1080) 120Hz, RAM 16GB,",
+"pret": 5549.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/486262/full/dell-laptop-dell-pro-15-essential-pv15250-procesor-intel-core-i5-1334u-15-6-inch-full-hd-1920x1080-120hz-ram-16gb-ssd-512gb-intel-uhd-graphics-ubuntu-negru-1592221.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fdell%2F486262-laptop-dell-pro-15-essential-pv15250-procesor-intel-core-i5-1334u-15-6-inch-full-hd-1920x1080-120hz-ram-16gb-ssd-512gb-intel-uhd-graphics-ubuntu-negru%2F",
 "magazin": "dwyn.ro",
-"id": "l9UjGIYiZGqS",
-"brand": "MSI",
-"url_magazin": "https://www.dwyn.ro/laptop-notebook/msi/478867-laptop-gaming-msi-cyborg-c13weo-295xro-intel-core-i5-13420h-15-6-inch-fhd-16gb-ram-512gb-ssd-nvidia-rtx-5050-8gb-free-dos-gri/",
+"id": "gJneBz0ibYxm",
+"brand": "Dell",
+"url_magazin": "https://www.dwyn.ro/laptop-notebook/dell/486262-laptop-dell-pro-15-essential-pv15250-procesor-intel-core-i5-1334u-15-6-inch-full-hd-1920x1080-120hz-ram-16gb-ssd-512gb-intel-uhd-graphics-ubuntu-negru/",
 "pret_vechi": null
 },
 {
-"titlu": "Lenovo Laptop Lenovo ThinkPad E16 G3, Intel Core Ultra 5 225H, 16 inch WUXGA, 16GB RAM, 512GB SSD, Free DOS, Negru",
-"pret": 6167.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/482935/full/lenovo-laptop-lenovo-thinkpad-e16-g3-intel-core-ultra-5-225h-16-inch-wuxga-16gb-ram-512gb-ssd-free-dos-negru-1571386.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Flenovo%2F482935-laptop-lenovo-thinkpad-e16-g3-intel-core-ultra-5-225h-16-inch-wuxga-16gb-ram-512gb-ssd-free-dos-negru%2F",
+"titlu": "Acer Laptop Gaming Acer Nitro V 16 AI ANV16-I12-56EG, Intel Core 5 205H, 16 inch WUXGA, 16GB RAM, 512GB SSD, nVidia RTX",
+"pret": 5979.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/481111/full/acer-laptop-gaming-acer-nitro-v-16-ai-anv16-i12-56eg-intel-core-5-205h-16-inch-wuxga-16gb-ram-512gb-ssd-nvidia-rtx-3050-4gb-no-os-gri-1592692.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Facer%2F481111-laptop-gaming-acer-nitro-v-16-ai-anv16-i12-56eg-intel-core-5-205h-16-inch-wuxga-16gb-ram-512gb-ssd-nvidia-rtx-3050-4gb-no-os-gri%2F",
 "magazin": "dwyn.ro",
-"id": "vEdnnZsGuWzi",
-"brand": "Lenovo",
-"url_magazin": "https://www.dwyn.ro/laptop-notebook/lenovo/482935-laptop-lenovo-thinkpad-e16-g3-intel-core-ultra-5-225h-16-inch-wuxga-16gb-ram-512gb-ssd-free-dos-negru/",
-"pret_vechi": null
-},
-{
-"titlu": "HP Laptop HP ProBook 4 G2i 16, 16 inch, Intel Core 7 350, 16GB RAM, SSD 512GB, FreeDOS, Pike Silver",
-"pret": 6176.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/481216/full/hp-laptop-hp-probook-4-g2i-16-16-inch-intel-core-7-350-16gb-ram-ssd-512gb-freedos-pike-silver-1581733.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fhp%2F481216-laptop-hp-probook-4-g2i-16-16-inch-intel-core-7-350-16gb-ram-ssd-512gb-freedos-pike-silver%2F",
-"magazin": "dwyn.ro",
-"id": "ONvaMDSDzKXA",
-"brand": "HP",
-"url_magazin": "https://www.dwyn.ro/laptop-notebook/hp/481216-laptop-hp-probook-4-g2i-16-16-inch-intel-core-7-350-16gb-ram-ssd-512gb-freedos-pike-silver/",
-"pret_vechi": null
-},
-{
-"titlu": "Lenovo Laptop Lenovo IdeaPad Slim 5 16AGP11, AMD Ryzen AI 7 445, 16 inch WUXGA, 16GB RAM, 1TB SSD, No OS, Gri",
-"pret": 6259.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/454621/full/lenovo-laptop-lenovo-ideapad-slim-5-16agp11-amd-ryzen-ai-7-445-16-inch-wuxga-16gb-ram-1tb-ssd-no-os-gri-1571320.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Flenovo%2F454621-laptop-lenovo-ideapad-slim-5-16agp11-amd-ryzen-ai-7-445-16-inch-wuxga-16gb-ram-1tb-ssd-no-os-gri%2F",
-"magazin": "dwyn.ro",
-"id": "QsXqECujeUuN",
-"brand": "Lenovo",
-"url_magazin": "https://www.dwyn.ro/laptop-notebook/lenovo/454621-laptop-lenovo-ideapad-slim-5-16agp11-amd-ryzen-ai-7-445-16-inch-wuxga-16gb-ram-1tb-ssd-no-os-gri/",
-"pret_vechi": null
-},
-{
-"titlu": "HP Laptop HP ProBook 4 G2i 16, 16 inch, Intel Core 5 320, 16GB RAM, SSD 512GB, FreeDOS, Pike Silver",
-"pret": 6649.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/481222/full/hp-laptop-hp-probook-4-g2i-16-16-inch-intel-core-5-320-16gb-ram-ssd-512gb-freedos-pike-silver-1581703.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fhp%2F481222-laptop-hp-probook-4-g2i-16-16-inch-intel-core-5-320-16gb-ram-ssd-512gb-freedos-pike-silver%2F",
-"magazin": "dwyn.ro",
-"id": "m_FAEwUr06lM",
-"brand": "HP",
-"url_magazin": "https://www.dwyn.ro/laptop-notebook/hp/481222-laptop-hp-probook-4-g2i-16-16-inch-intel-core-5-320-16gb-ram-ssd-512gb-freedos-pike-silver/",
+"id": "-a4Rz6Lj2znW",
+"brand": "Acer",
+"url_magazin": "https://www.dwyn.ro/laptop-notebook/acer/481111-laptop-gaming-acer-nitro-v-16-ai-anv16-i12-56eg-intel-core-5-205h-16-inch-wuxga-16gb-ram-512gb-ssd-nvidia-rtx-3050-4gb-no-os-gri/",
 "pret_vechi": null
 },
 {
@@ -5327,7 +5189,7 @@
 "titlu": "Laptopuri cu 32 GB RAM",
 "nota": null,
 "in_text": "\\b32 GB\\b",
-"actualizat": "2026-11-29",
+"actualizat": "2026-12-05",
 "feeduri": [
 {
 "id": 1539,
@@ -5340,17 +5202,6 @@
 ],
 "produse": [
 {
-"titlu": "Laptop Acer - Aspire Lite 16 AL16-54P-54YH, 16'', WUXGA, Core 5, 32GB/512GB",
-"pret": 4346.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/l/a/laptop_acer_aspire_lite_16_al16_54p_54yh_16_wuxga_core_5_16gb_512gb_1789641366_0_2.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-acer-aspire-lite-16-al16-54p-54yh-16-wuxga-core-5-32gb-512gb%2F",
-"magazin": "ozone.ro",
-"id": "EubZJRTddQSt",
-"brand": "Acer",
-"url_magazin": "https://www.ozone.ro/product/laptop-acer-aspire-lite-16-al16-54p-54yh-16-wuxga-core-5-32gb-512gb/",
-"pret_vechi": null
-},
-{
 "titlu": "Laptop Acer - Aspire Lite 16 AL16-54P-77EK, 16'', WUXGA, Core i7, 32GB/512GB",
 "pret": 5149.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/l/a/laptop_acer_aspire_lite_16_al16_54p_77ek_16_wuxga_core_i7_16gb_512gb_1789653788_0_2.jpg",
@@ -5359,6 +5210,17 @@
 "id": "TYaHjLisJ6xL",
 "brand": "Acer",
 "url_magazin": "https://www.ozone.ro/product/laptop-acer-aspire-lite-16-al16-54p-77ek-16-wuxga-core-i7-32gb-512gb/",
+"pret_vechi": null
+},
+{
+"titlu": "Laptop HP - 250R G9, 15.6'', FHD, Core 7, 32GB/512GB, cenușă închisă",
+"pret": 5309.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/l/a/laptop_hp_250r_g9_15_6_fhd_core_7_16gb_512gb_dark_ash_1785244883_0_2.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-hp-250r-g9-15-6-fhd-core-7-32gb-512gb-cenusa-inchisa%2F",
+"magazin": "ozone.ro",
+"id": "xnzlzPJPia4C",
+"brand": "HP",
+"url_magazin": "https://www.ozone.ro/product/laptop-hp-250r-g9-15-6-fhd-core-7-32gb-512gb-cenusa-inchisa/",
 "pret_vechi": null
 },
 {
@@ -5374,7 +5236,7 @@
 },
 {
 "titlu": "Laptop de gaming ASUS - TUF F16 FX607VJR-TU307, 16\", WUXGA, Core 7, 144Hz, RTX 3050, 32GB/512GB",
-"pret": 5569.99,
+"pret": 6099.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_asus_tuf_f16_fx607vjr_tu307_16_wuxga_core_7_144hz_rtx_3050_1790230845_0_2.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-asus-tuf-f16-fx607vjr-tu307-16-wuxga-core-7-144hz-rtx-3050-32gb-512gb%2F",
 "magazin": "ozone.ro",
@@ -5385,7 +5247,7 @@
 },
 {
 "titlu": "Laptop de gaming MSI - Cyborg 15 A13VEK, 15.6'', FHD, 144Hz, i7, RTX 4050, 32GB/512GB",
-"pret": 6049.99,
+"pret": 6369.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_msi_cyborg_15_a13vek_15_6_fhd_144hz_i7_rtx_4050_1786964940_0_2.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-msi-cyborg-15-a13vek-15-6-fhd-144hz-i7-rtx-4050-32gb-512gb%2F",
 "magazin": "ozone.ro",
@@ -5395,30 +5257,19 @@
 "pret_vechi": null
 },
 {
-"titlu": "Laptop Lenovo - IdeaPad Slim 5, 14\", WUXGA, Ryzen 7, 32GB/512GB, albastru",
-"pret": 6529.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/l/a/laptop_lenovo_ideapad_slim_5_14_wuxga_ryzen_7_32gb_512gb_sin_1781761003_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-lenovo-ideapad-slim-5-14-wuxga-ryzen-7-32gb-512gb-sin%2F",
+"titlu": "Acer Laptop de gaming - Nitro V 15 ANV15-52-77S6, 15.6'', FHD, i7, 32GB/512GB",
+"pret": 7159.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_acer_nitro_v_15_anv15_52_77s6_15_6_fhd_i7_16gb_512gb_1795166407_4_2.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Facer-laptop-de-gaming-nitro-v-15-anv15-52-77s6-15-6-fhd-i7-32gb-512gb%2F",
 "magazin": "ozone.ro",
-"id": "DcZeO4gHCyXs",
-"brand": "Lenovo",
-"url_magazin": "https://www.ozone.ro/product/laptop-lenovo-ideapad-slim-5-14-wuxga-ryzen-7-32gb-512gb-sin/",
-"pret_vechi": null
-},
-{
-"titlu": "Laptop de gaming Acer - Nitro V 16 ANV16-42-R6RY, 16\", Ryzen 7, 180Hz, RTX 5050, 32GB/512GB",
-"pret": 7059.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_acer_nitro_v_16_anv16_42_r6ry_16_ryzen_7_180hz_rtx_5050_1787234205_0_2.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-acer-nitro-v-16-anv16-42-r6ry-16-ryzen-7-180hz-rtx-5050-32gb-512gb%2F",
-"magazin": "ozone.ro",
-"id": "4qN-pANejjaU",
+"id": "GoCtByDvLbJ0",
 "brand": "Acer",
-"url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-acer-nitro-v-16-anv16-42-r6ry-16-ryzen-7-180hz-rtx-5050-32gb-512gb/",
+"url_magazin": "https://www.ozone.ro/product/acer-laptop-de-gaming-nitro-v-15-anv15-52-77s6-15-6-fhd-i7-32gb-512gb/",
 "pret_vechi": null
 },
 {
 "titlu": "Asus Laptop Asus ExpertBook P5 P5405CAA-NZ0080, Intel Core Ultra 5 325, 14 inch WQXGA, 32GB RAM, 1TB SSD, No OS, Gri",
-"pret": 7277.99,
+"pret": 7276.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/454336/full/asus-laptop-asus-expertbook-p5-p5405caa-nz0080-intel-core-ultra-5-325-14-inch-wqxga-32gb-ram-1tb-ssd-no-os-gri-1542529.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fasus%2F454336-laptop-asus-expertbook-p5-p5405caa-nz0080-intel-core-ultra-5-325-14-inch-wqxga-32gb-ram-1tb-ssd-no-os-gri%2F",
 "magazin": "dwyn.ro",
@@ -5428,19 +5279,41 @@
 "pret_vechi": null
 },
 {
-"titlu": "Laptop de gaming ASUS - TUF Gaming A16 FA608UHI, 16'', WUXGA, 144Hz, Ryzen 7, RTX 5050, 32GB/512GB",
-"pret": 7429.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_asus_tuf_gaming_a16_fa608uhi_16_wuxga_144hz_ryzen_7_rtx_5050_1792652903_0_2.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-asus-tuf-gaming-a16-fa608uhi-16-wuxga-144hz-ryzen-7-rtx-5050-32gb-512gb%2F",
+"titlu": "Laptop HP - ProBook 4 G1a, 16'', WUXGA, Ryzen 7, 32GB/512GB",
+"pret": 7319.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/l/a/laptop_hp_probook_4_g1a_16_wuxga_ryzen_7_16gb_512gb_1781248180_0_2.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-hp-probook-4-g1a-16-wuxga-ryzen-7-32gb-512gb%2F",
 "magazin": "ozone.ro",
-"id": "zVxc2lTftH1p",
-"brand": "ASUS",
-"url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-asus-tuf-gaming-a16-fa608uhi-16-wuxga-144hz-ryzen-7-rtx-5050-32gb-512gb/",
+"id": "MvmtCvs4tEXu",
+"brand": "HP",
+"url_magazin": "https://www.ozone.ro/product/laptop-hp-probook-4-g1a-16-wuxga-ryzen-7-32gb-512gb/",
+"pret_vechi": null
+},
+{
+"titlu": "Laptop de gaming Acer - Nitro V 16 ANV16-42-R6RY, 16\", Ryzen 7, 180Hz, RTX 5050, 32GB/512GB",
+"pret": 7589.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_acer_nitro_v_16_anv16_42_r6ry_16_ryzen_7_180hz_rtx_5050_1787234205_0_2.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-acer-nitro-v-16-anv16-42-r6ry-16-ryzen-7-180hz-rtx-5050-32gb-512gb%2F",
+"magazin": "ozone.ro",
+"id": "4qN-pANejjaU",
+"brand": "Acer",
+"url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-acer-nitro-v-16-anv16-42-r6ry-16-ryzen-7-180hz-rtx-5050-32gb-512gb/",
+"pret_vechi": null
+},
+{
+"titlu": "Lenovo Laptop Lenovo IdeaPad Slim 5 14IPH11, Intel Core Ultra 7 355, 14 inch WUXGA, 32GB RAM, 1TB SSD, No OS, Verde",
+"pret": 9352.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/454561/full/lenovo-laptop-lenovo-ideapad-slim-5-14iph11-intel-core-ultra-7-355-14-inch-wuxga-32gb-ram-1tb-ssd-no-os-verde-1592392.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Flenovo%2F454561-laptop-lenovo-ideapad-slim-5-14iph11-intel-core-ultra-7-355-14-inch-wuxga-32gb-ram-1tb-ssd-no-os-verde%2F",
+"magazin": "dwyn.ro",
+"id": "9Fpj1MY2pi48",
+"brand": "Lenovo",
+"url_magazin": "https://www.dwyn.ro/laptop-notebook/lenovo/454561-laptop-lenovo-ideapad-slim-5-14iph11-intel-core-ultra-7-355-14-inch-wuxga-32gb-ram-1tb-ssd-no-os-verde/",
 "pret_vechi": null
 },
 {
 "titlu": "Apple Laptop Apple MacBook Air 13, Apple M5, 13.6 inch WQXGA, 32GB RAM, 512GB SSD, Mac OS, Negru",
-"pret": 9450.99,
+"pret": 9448.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/478948/full/apple-laptop-apple-macbook-air-13-apple-m5-13-6-inch-wqxga-32gb-ram-512gb-ssd-mac-os-negru-1558513.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fapple%2F478948-laptop-apple-macbook-air-13-apple-m5-13-6-inch-wqxga-32gb-ram-512gb-ssd-mac-os-negru%2F",
 "magazin": "dwyn.ro",
@@ -5450,41 +5323,19 @@
 "pret_vechi": null
 },
 {
-"titlu": "Apple Laptop Apple MacBook Air 13.6 inch Liquid Retina, Procesor Apple M5 10-core, 32GB RAM, 512GB SSD, Mac OS",
-"pret": 9521.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/426076/full/apple-ma13-m5-cpu-10-gpu-10-32gb-512-int-bk-z1l6000g1-timbru-verde-3-5-lei-1376416.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fapple%2F426076-laptop-apple-macbook-air-13-6-inch-liquid-retina-procesor-apple-m5-10-core-32gb-ram-512gb-ssd-mac-os%2F",
+"titlu": "Acer Laptop Acer Swift Go 16 AI SFG16-I71-97S0, Intel Core Ultra 9 386H, 16 inch WUXGA, 32GB RAM, 1TB SSD, Windows 11 Ho",
+"pret": 10652.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/456052/full/acer-laptop-acer-swift-go-16-ai-sfg16-i71-97s0-intel-core-ultra-9-386h-16-inch-wuxga-32gb-ram-1tb-ssd-windows-11-home-gri-1559323.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Facer%2F456052-laptop-acer-swift-go-16-ai-sfg16-i71-97s0-intel-core-ultra-9-386h-16-inch-wuxga-32gb-ram-1tb-ssd-windows-11-home-gri%2F",
 "magazin": "dwyn.ro",
-"id": "IrCSRIly1POe",
-"brand": "Apple",
-"url_magazin": "https://www.dwyn.ro/laptop-notebook/apple/426076-laptop-apple-macbook-air-13-6-inch-liquid-retina-procesor-apple-m5-10-core-32gb-ram-512gb-ssd-mac-os/",
-"pret_vechi": null
-},
-{
-"titlu": "Asus Laptop Asus Zenbook 14 UM3406GA cu procesor AMD Ryzen 7, 14 inch WUXGA OLED, 32 GB RAM, 1 TB SSD, Windows 11 Pro",
-"pret": 9992.33,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/426154/full/asus-as-14-r7-445-32-1tb-wuxga-oled-w11p-um3406ga-qd094x-timbru-verde-3-5-lei-1376659.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fasus%2F426154-laptop-asus-zenbook-14-um3406ga-cu-procesor-amd-ryzen-7-14-inch-wuxga-oled-32-gb-ram-1-tb-ssd-windows-11-pro%2F",
-"magazin": "dwyn.ro",
-"id": "I6U4wOk8ZdHa",
-"brand": "Asus",
-"url_magazin": "https://www.dwyn.ro/laptop-notebook/asus/426154-laptop-asus-zenbook-14-um3406ga-cu-procesor-amd-ryzen-7-14-inch-wuxga-oled-32-gb-ram-1-tb-ssd-windows-11-pro/",
-"pret_vechi": null
-},
-{
-"titlu": "Lenovo Laptop Lenovo Yoga 7 2-in-1 cu procesor AMD Ryzen AI 9 465, 16 inch, WUXGA, OLED, Touchscreen, 32GB RAM, 1TB SSD,",
-"pret": 10432.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/426682/full/lenovo-yg7-2-in-1-16t-r7-ai-445-32-1tb-uma-dos-83tf003hrm-timbru-verde-3-5-lei-1379782.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Flenovo%2F426682-laptop-lenovo-yoga-7-2-in-1-cu-procesor-amd-ryzen-ai-9-465-16-inch-wuxga-oled-touchscreen-32gb-ram-1tb-ssd-placa-video-integrata-auriu%2F",
-"magazin": "dwyn.ro",
-"id": "DC3VPzddCiY_",
-"brand": "Lenovo",
-"url_magazin": "https://www.dwyn.ro/laptop-notebook/lenovo/426682-laptop-lenovo-yoga-7-2-in-1-cu-procesor-amd-ryzen-ai-9-465-16-inch-wuxga-oled-touchscreen-32gb-ram-1tb-ssd-placa-video-integrata-auriu/",
+"id": "8UHM5wJUn9C8",
+"brand": "Acer",
+"url_magazin": "https://www.dwyn.ro/laptop-notebook/acer/456052-laptop-acer-swift-go-16-ai-sfg16-i71-97s0-intel-core-ultra-9-386h-16-inch-wuxga-32gb-ram-1tb-ssd-windows-11-home-gri/",
 "pret_vechi": null
 },
 {
 "titlu": "Lenovo Laptop Lenovo ThinkPad T14 G6, Intel Core ultra 5 228V, 14 inch WUXGA, 32GB RAM, 512GB SSD, Windows 11 Pro, Negru",
-"pret": 10905.99,
+"pret": 10902.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/454357/full/lenovo-laptop-lenovo-thinkpad-t14-g6-intel-core-ultra-5-228v-14-inch-wuxga-32gb-ram-512gb-ssd-windows-11-pro-negru-1573288.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Flenovo%2F454357-laptop-lenovo-thinkpad-t14-g6-intel-core-ultra-5-228v-14-inch-wuxga-32gb-ram-512gb-ssd-windows-11-pro-negru%2F",
 "magazin": "dwyn.ro",
@@ -5494,25 +5345,36 @@
 "pret_vechi": null
 },
 {
-"titlu": "MSI Laptop MSI Prestige 16 AI+ C3MG-264XRO, procesor Intel Core Ultra X7 358H, 16 inch, 2.8K, RAM 32GB, SSD 2TB, Intel A",
-"pret": 11513.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/478960/full/msi-laptop-msi-prestige-16-ai-plus-c3mg-264xro-procesor-intel-core-ultra-x7-358h-16-inch-2-8k-ram-32gb-ssd-2tb-intel-arc-b390-no-os-gri-inchis-1514683.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fmsi%2F478960-laptop-msi-prestige-16-ai-plus-c3mg-264xro-procesor-intel-core-ultra-x7-358h-16-inch-2-8k-ram-32gb-ssd-2tb-intel-arc-b390-no-os-gri-inchis%2F",
+"titlu": "Dell Laptop Dell Pro 3 14 P314260, Intel Core Ultra 5 335, 14 inch WUXGA, 32GB RAM, 1TB SSD, Windows 11 Pro, Negru",
+"pret": 11030.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/465547/full/dell-laptop-dell-pro-3-14-p314260-intel-core-ultra-5-335-14-inch-wuxga-32gb-ram-1tb-ssd-windows-11-pro-negru-1592677.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fdell%2F465547-laptop-dell-pro-3-14-p314260-intel-core-ultra-5-335-14-inch-wuxga-32gb-ram-1tb-ssd-windows-11-pro-negru%2F",
 "magazin": "dwyn.ro",
-"id": "EVcOYYXrqlwR",
-"brand": "MSI",
-"url_magazin": "https://www.dwyn.ro/laptop-notebook/msi/478960-laptop-msi-prestige-16-ai-plus-c3mg-264xro-procesor-intel-core-ultra-x7-358h-16-inch-2-8k-ram-32gb-ssd-2tb-intel-arc-b390-no-os-gri-inchis/",
+"id": "N5QExGaFX5Xu",
+"brand": "Dell",
+"url_magazin": "https://www.dwyn.ro/laptop-notebook/dell/465547-laptop-dell-pro-3-14-p314260-intel-core-ultra-5-335-14-inch-wuxga-32gb-ram-1tb-ssd-windows-11-pro-negru/",
 "pret_vechi": null
 },
 {
 "titlu": "Lenovo Laptop Lenovo ThinkPad X9-14 G1, Intel Core Ultra 5 228V, 14 inch WUXGA, 32GB RAM, 512GB SSD, Windows 11 Pro, Gri",
-"pret": 11655.99,
+"pret": 11652.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/454345/full/lenovo-laptop-lenovo-thinkpad-x9-14-g1-intel-core-ultra-5-228v-14-inch-wuxga-32gb-ram-512gb-ssd-windows-11-pro-gri-1573276.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Flenovo%2F454345-laptop-lenovo-thinkpad-x9-14-g1-intel-core-ultra-5-228v-14-inch-wuxga-32gb-ram-512gb-ssd-windows-11-pro-gri%2F",
 "magazin": "dwyn.ro",
 "id": "5w0NNvgXgfoF",
 "brand": "Lenovo",
 "url_magazin": "https://www.dwyn.ro/laptop-notebook/lenovo/454345-laptop-lenovo-thinkpad-x9-14-g1-intel-core-ultra-5-228v-14-inch-wuxga-32gb-ram-512gb-ssd-windows-11-pro-gri/",
+"pret_vechi": null
+},
+{
+"titlu": "Lenovo Laptop Lenovo ThinkPad E16 G4, Intel Core Ultra 7 355, 16 inch WUXGA, 32GB RAM, 1TB SSD, Free DOS, Negru",
+"pret": 11925.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/487228/full/lenovo-laptop-lenovo-thinkpad-e16-g4-intel-core-ultra-7-355-16-inch-wuxga-32gb-ram-1tb-ssd-free-dos-negru-1558585.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Flenovo%2F487228-laptop-lenovo-thinkpad-e16-g4-intel-core-ultra-7-355-16-inch-wuxga-32gb-ram-1tb-ssd-free-dos-negru%2F",
+"magazin": "dwyn.ro",
+"id": "29ng1ycPgwnN",
+"brand": "Lenovo",
+"url_magazin": "https://www.dwyn.ro/laptop-notebook/lenovo/487228-laptop-lenovo-thinkpad-e16-g4-intel-core-ultra-7-355-16-inch-wuxga-32gb-ram-1tb-ssd-free-dos-negru/",
 "pret_vechi": null
 }
 ],
@@ -5528,7 +5390,7 @@
 "titlu": "Laptopuri de gaming",
 "nota": null,
 "in_text": "\\bgaming\\b",
-"actualizat": "2026-11-29",
+"actualizat": "2026-12-05",
 "feeduri": [
 {
 "id": 5717,
@@ -5542,14 +5404,14 @@
 "produse": [
 {
 "titlu": "Laptop de gaming ASUS - TUF F16 FX607VJR-TU307, 16\", WUXGA, Core 7, 144Hz, RTX 3050, 16GB/512GB",
-"pret": 4240.99,
+"pret": 4771.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_asus_tuf_f16_fx607vjr_tu307_16_wuxga_core_7_144hz_rtx_3050_16gb_512gb_1794558807_9.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-asus-tuf-f16-fx607vjr-tu307-16-wuxga-core-7-144hz-rtx-3050%2F",
 "magazin": "ozone.ro",
 "id": "kiskxnGZbL5L",
 "brand": "ASUS",
 "url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-asus-tuf-f16-fx607vjr-tu307-16-wuxga-core-7-144hz-rtx-3050/",
-"pret_vechi": 4771.99
+"pret_vechi": null
 },
 {
 "titlu": "Laptop gaming MSI - Cyborg 15 A13VEK, 15.6'', i5, RTX4050, 24GB/512GB, negru",
@@ -5560,39 +5422,6 @@
 "id": "LvPlL1Rf-Pls",
 "brand": "MSI",
 "url_magazin": "https://www.ozone.ro/product/laptop-gaming-msi-cyborg-15-a13vek-15-6-i5-rtx4050-24gb-512gb-negru/",
-"pret_vechi": null
-},
-{
-"titlu": "Laptop de gaming Lenovo - LOQ 15ARP10E, 15.6'', FHD, Ryzen 5, 144Hz, 24GB/512GB",
-"pret": 5249.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_lenovo_loq_15arp10e_15_6_fhd_ryzen_5_144hz_1775122074_0_1.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-lenovo-loq-15arp10e-15-6-fhd-ryzen-5-144hz-24gb-512gb%2F",
-"magazin": "ozone.ro",
-"id": "qqINzEphkrWt",
-"brand": "Lenovo",
-"url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-lenovo-loq-15arp10e-15-6-fhd-ryzen-5-144hz-24gb-512gb/",
-"pret_vechi": null
-},
-{
-"titlu": "Laptop de gaming MSI - Cyborg 15 A13VEK, 15.6'', FHD, 144Hz, i7, RTX 4050, 24GB/512GB",
-"pret": 5309.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_msi_cyborg_15_a13vek_15_6_fhd_144hz_i7_rtx_4050_1786964940_0_1.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-msi-cyborg-15-a13vek-15-6-fhd-144hz-i7-rtx-4050-24gb-512gb%2F",
-"magazin": "ozone.ro",
-"id": "LyNRgVtjErvL",
-"brand": "MSI",
-"url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-msi-cyborg-15-a13vek-15-6-fhd-144hz-i7-rtx-4050-24gb-512gb/",
-"pret_vechi": null
-},
-{
-"titlu": "Laptop de gaming Acer – Nitro V 15 AI, 15.6'', FHD, Ryzen 7, 165Hz, negru, 24GB/512GB",
-"pret": 5469.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_acer_nitro_v_15_ai_15_6_fhd_ryzen_7_165hz_cheren_1782826884_0_1.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-acer-nitro-v-15-ai-15-6-fhd-ryzen-7-165hz-cheren-24gb-512gb%2F",
-"magazin": "ozone.ro",
-"id": "lTcrFJAsrJN1",
-"brand": "Acer",
-"url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-acer-nitro-v-15-ai-15-6-fhd-ryzen-7-165hz-cheren-24gb-512gb/",
 "pret_vechi": null
 },
 {
@@ -5607,6 +5436,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Laptop de gaming MSI - Cyborg 15 A13VEK, 15.6'', FHD, 144Hz, i7, RTX 4050, 24GB/512GB",
+"pret": 5839.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_msi_cyborg_15_a13vek_15_6_fhd_144hz_i7_rtx_4050_1786964940_0_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-msi-cyborg-15-a13vek-15-6-fhd-144hz-i7-rtx-4050-24gb-512gb%2F",
+"magazin": "ozone.ro",
+"id": "LyNRgVtjErvL",
+"brand": "MSI",
+"url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-msi-cyborg-15-a13vek-15-6-fhd-144hz-i7-rtx-4050-24gb-512gb/",
+"pret_vechi": null
+},
+{
 "titlu": "Laptop gaming MSI - Cyborg 15 A13VEK, 15.6'', i5, RTX4050, 32GB/512GB, negru",
 "pret": 5839.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_msi_cyborg_15_a13vek_15_6_i5_rtx4050_cheren_1777398996_0_2.jpg",
@@ -5618,14 +5458,36 @@
 "pret_vechi": null
 },
 {
-"titlu": "Laptop de gaming Acer - Nitro V 16 ANV16-42-R6RY, 16\", Ryzen 7, 180Hz, RTX 5050, 24GB/512GB",
+"titlu": "Laptop de gaming Acer – Nitro V 15 AI, 15.6'', FHD, Ryzen 7, 165Hz, negru, 32GB/512GB",
 "pret": 6259.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_acer_nitro_v_16_anv16_42_r6ry_16_ryzen_7_180hz_rtx_5050_1787234205_0_1.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-acer-nitro-v-16-anv16-42-r6ry-16-ryzen-7-180hz-rtx-5050-24gb-512gb%2F",
+"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_acer_nitro_v_15_ai_15_6_fhd_ryzen_7_165hz_cheren_1782826884_0_2.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-acer-nitro-v-15-ai-15-6-fhd-ryzen-7-165hz-cheren-32gb-512gb%2F",
 "magazin": "ozone.ro",
-"id": "z64IbR3U2HUn",
+"id": "TTVMYjaDl-ea",
 "brand": "Acer",
-"url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-acer-nitro-v-16-anv16-42-r6ry-16-ryzen-7-180hz-rtx-5050-24gb-512gb/",
+"url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-acer-nitro-v-15-ai-15-6-fhd-ryzen-7-165hz-cheren-32gb-512gb/",
+"pret_vechi": null
+},
+{
+"titlu": "Acer Laptop de gaming - Nitro V 15 ANV15-52-77S6, 15.6'', FHD, i7, 24GB/512GB",
+"pret": 6369.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_acer_nitro_v_15_anv15_52_77s6_15_6_fhd_i7_16gb_512gb_1795166407_4_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Facer-laptop-de-gaming-nitro-v-15-anv15-52-77s6-15-6-fhd-i7-24gb-512gb%2F",
+"magazin": "ozone.ro",
+"id": "sx-Uh9OVkOnL",
+"brand": "Acer",
+"url_magazin": "https://www.ozone.ro/product/acer-laptop-de-gaming-nitro-v-15-anv15-52-77s6-15-6-fhd-i7-24gb-512gb/",
+"pret_vechi": null
+},
+{
+"titlu": "Laptop de gaming ASUS - TUF Gaming A16 FA608UHI, 16'', WUXGA, 144Hz, Ryzen 7, RTX 5050, 24GB/512GB",
+"pret": 6899.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_asus_tuf_gaming_a16_fa608uhi_16_wuxga_144hz_ryzen_7_rtx_5050_1792652903_0_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-asus-tuf-gaming-a16-fa608uhi-16-wuxga-144hz-ryzen-7-rtx-5050-24gb-512gb%2F",
+"magazin": "ozone.ro",
+"id": "fPUGtp9Xl9AA",
+"brand": "ASUS",
+"url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-asus-tuf-gaming-a16-fa608uhi-16-wuxga-144hz-ryzen-7-rtx-5050-24gb-512gb/",
 "pret_vechi": null
 }
 ],
@@ -5640,7 +5502,7 @@
 "titlu": "Laptopuri cu Intel Core i7",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-29",
+"actualizat": "2026-12-05",
 "feeduri": [
 {
 "id": 1096,
@@ -5658,13 +5520,13 @@
 "produse": [
 {
 "titlu": "Laptop Dell Pro 15 Essential PV15250 (Procesor Intel® Core™ i7-1355U (12M Cache, up to 5.00 GHz) 15.6inch FHD, 16GB, 1TB",
-"pret": 4399.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4293%2F4293833%2Flaptop-dell-pro-15-essential-p-69170fb9bc25d.png&type=auto&width=500&sign=pMw_DcJqdTwmo9MEu7eVcmpxLt5s3SUPxf34g7171og",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fportabile-laptopuri-notebook%2Fdell-laptop-dell-pro-15-essential-pv15250-procesor-intel-core-i7-1355u-12m-cache-up-to-5.00-ghz-15.6-fhd-16gb-1tb-ssd-intel-iris-xe-graphics-ubuntu-negru-4293833.html",
+"pret": 5549.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4293%2F4293834%2Flaptop-dell-pro-15-essential-p-69170fb9bc25d.png&type=auto&width=500&sign=qqWxNr3S4g-Xh7BVh5ZnibkFPurR7XkQo7FE5007oeQ",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fportabile-laptopuri-notebook%2Fdell-laptop-dell-pro-15-essential-pv15250-procesor-intel-core-i7-1355u-12m-cache-up-to-5.00-ghz-15.6-fhd-16gb-1tb-ssd-intel-iris-xe-graphics-windows-11-pro-negru-4293834.html",
 "magazin": "evomag.ro",
-"id": "mU8SopcC2SEA",
+"id": "yy6gzfDYkKID",
 "brand": "Dell",
-"url_magazin": "https://www.evomag.ro/portabile-laptopuri-notebook/dell-laptop-dell-pro-15-essential-pv15250-procesor-intel-core-i7-1355u-12m-cache-up-to-5.00-ghz-15.6-fhd-16gb-1tb-ssd-intel-iris-xe-graphics-ubuntu-negru-4293833.html",
+"url_magazin": "https://www.evomag.ro/portabile-laptopuri-notebook/dell-laptop-dell-pro-15-essential-pv15250-procesor-intel-core-i7-1355u-12m-cache-up-to-5.00-ghz-15.6-fhd-16gb-1tb-ssd-intel-iris-xe-graphics-windows-11-pro-negru-4293834.html",
 "pret_vechi": null
 },
 {
@@ -5687,7 +5549,7 @@
 "id": "hcxHMQAI-mE-",
 "brand": "Lenovo",
 "url_magazin": "https://www.evomag.ro/portabile-laptopuri-notebook/lenovo-laptop-gaming-lenovo-legion-5-15irx10-procesor-intel-core-i7-14700hx-33m-cache-up-to-5.50-gh-15.1-wqxga-oled-165hz-16gb-ddr5-512gb-ssd-nvidia-geforce-rtx-5050-8gb-negru-4319894.html",
-"pret_vechi": null,
+"pret_vechi": 10799.99,
 "verificat": "2026-11-05"
 },
 {
@@ -5704,7 +5566,7 @@
 },
 {
 "titlu": "Laptop Gaming MSI Crosshair 16 HX E14WGK (Procesor Intel® Core™ i7-14650HX (30M Cache, up to 5.20 GHz) 16inch QHD+ 240Hz",
-"pret": 9799.99,
+"pret": 11299.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4322%2F4322421%2Fcrosshair-16-i7-14650hx-16-512-6aed8b287a222.jpg&type=auto&width=500&sign=8nEnynuC0xXFbQt1FGPlE1fYgQeEbvwS4CBye060hzY",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fportabile-laptopuri-notebook%2Fmsi-laptop-gaming-msi-crosshair-16-hx-e14wgk-procesor-intel-core-i7-14650hx-30m-cache-up-to-5.20-ghz-16-qhd-240hz-16gb-ddr5-512gb-ssd-nvidia-geforce-rtx-5070-8gb-negru-4322421.html",
 "magazin": "evomag.ro",
@@ -5714,8 +5576,19 @@
 "pret_vechi": null
 },
 {
+"titlu": "Laptop Gaming Acer Predator Helios Neo 16 PHN16 (Procesor Intel® Core™ i7-14650HX (30M Cache, up to 5.20 GHz), 16inch WU",
+"pret": 11499.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4325%2F4325484%2Fd53bc8f3aac234a233a2770f6838f7b6.png&type=auto&width=500&sign=gBiUG0hL4MeFaMmBkYp5h0mIdd2sB525BafL6Kxl3bw",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fportabile-laptopuri-notebook%2Facer-laptop-gaming-acer-predator-helios-neo-16-phn16-procesor-intel-core-i7-14650hx-30m-cache-up-to-5.20-ghz-16-wuxga-16gb-ddr5-512gb-ssd-nvidia-geforce-rtx-5060-8gb-dlss-3.0-negru-4325484.html",
+"magazin": "evomag.ro",
+"id": "IMJ4pnkoeWNx",
+"brand": "Acer",
+"url_magazin": "https://www.evomag.ro/portabile-laptopuri-notebook/acer-laptop-gaming-acer-predator-helios-neo-16-phn16-procesor-intel-core-i7-14650hx-30m-cache-up-to-5.20-ghz-16-wuxga-16gb-ddr5-512gb-ssd-nvidia-geforce-rtx-5060-8gb-dlss-3.0-negru-4325484.html",
+"pret_vechi": null
+},
+{
 "titlu": "Laptop Gaming ASUS TUF F16 FX610JP (Procesor Intel® Core™ i7-14650HX (30M Cache, up to 5.2 GHz), 16inch FHD+ 144Hz, 16GB",
-"pret": 12199.99,
+"pret": 12099.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4322%2F4322786%2Flaptop-gaming-asus-tuf-f16-fx6-6a9927d0be0c3.jpg&type=auto&width=500&sign=97Y2CNJQg6wZos08butgO1LFv2-jFQ-1tzrnqvotdaA",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fportabile-laptopuri-notebook%2Fasus-laptop-gaming-asus-tuf-f16-fx610jp-procesor-intel-core-i7-14650hx-30m-cache-up-to-5.2-ghz-16-fhd-144hz-16gb-512gb-ssd-nvidia-geforce-rtx-5070-8gb-negru-4322786.html",
 "magazin": "evomag.ro",
@@ -5723,18 +5596,6 @@
 "brand": "ASUS",
 "url_magazin": "https://www.evomag.ro/portabile-laptopuri-notebook/asus-laptop-gaming-asus-tuf-f16-fx610jp-procesor-intel-core-i7-14650hx-30m-cache-up-to-5.2-ghz-16-fhd-144hz-16gb-512gb-ssd-nvidia-geforce-rtx-5070-8gb-negru-4322786.html",
 "pret_vechi": null
-},
-{
-"titlu": "Laptop Gaming ASUS ROG Strix G16 G615JPR (Procesor Intel® Core™ i7-14650HX (30M Cache, up to 5.2 GHz), 16inch 2.5K 240Hz",
-"pret": 12799.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4321%2F4321929%2Flaptop-gaming-asus-rog-strix-g-6ae9f034386e0.jpg&type=auto&width=500&sign=zBvHdHOiA1ivrkVzq0NA8e0E4ltt1fC5ti2BTatXRzA",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fportabile-laptopuri-notebook%2Fasus-laptop-gaming-asus-rog-strix-g16-g615jpr-procesor-intel-core-i7-14650hx-30m-cache-up-to-5.2-ghz-16-2.5k-240hz-16gb-512gb-ssd-nvidia-geforce-rtx-5070-8gb-negru-gri-4321929.html",
-"magazin": "evomag.ro",
-"id": "8MFM3wmJBXwl",
-"brand": "ASUS",
-"url_magazin": "https://www.evomag.ro/portabile-laptopuri-notebook/asus-laptop-gaming-asus-rog-strix-g16-g615jpr-procesor-intel-core-i7-14650hx-30m-cache-up-to-5.2-ghz-16-2.5k-240hz-16gb-512gb-ssd-nvidia-geforce-rtx-5070-8gb-negru-gri-4321929.html",
-"pret_vechi": null,
-"verificat": "2026-11-05"
 }
 ],
 "magazine": [
@@ -5748,7 +5609,7 @@
 "titlu": "Laptopuri cu Intel Core i5",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-29",
+"actualizat": "2026-12-05",
 "feeduri": [
 {
 "id": 1096,
@@ -5773,14 +5634,14 @@
 "verificat": "2026-11-05"
 },
 {
-"titlu": "Laptop Gaming MSI Cyborg 15 C13WEO (Procesor Intel® Core™ i5-13420H (12M Cache, up to 4.60 GHz) 15.6inch FHD 144Hz, 16GB",
-"pret": 6099.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4322%2F4322414%2Flaptop-gaming-msi-cyborg-15-c1-6aed862a1a6e8.jpg&type=auto&width=500&sign=2ivpcY2sHGr_gDkfoC_9BNZgFqCUqZLzC39Yarl6x2I",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fportabile-laptopuri-notebook%2Fmsi-laptop-gaming-msi-cyborg-15-c13weo-procesor-intel-core-i5-13420h-12m-cache-up-to-4.60-ghz-15.6-fhd-144hz-16gb-ddr4-512gb-ssd-nvidia-geforce-rtx-5050-8gb-negru-4322414.html",
+"titlu": "Laptop Gaming ASUS TUF F16 FX610JH (Procesor Intel® Core™ i5-14450HX (20M Cache, up to 4.80 GHz), 16inch FHD+ 144Hz, 16G",
+"pret": 5999.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4313%2F4313556%2Flaptop-gaming-asus-tuf-f16-fx6-6a9927d0be0c3.jpg&type=auto&width=500&sign=LgS3rPxKI9nQFdYfIQMSA8fOehtFJ3H039AKZTbSuZI",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fportabile-laptopuri-notebook%2Fasus-laptop-gaming-asus-tuf-f16-fx610jh-procesor-intel-core-i5-14450hx-20m-cache-up-to-4.80-ghz-16-fhd-144hz-16gb-512gb-ssd-nvidia-geforce-rtx-5050-8gb-negru-4313556.html",
 "magazin": "evomag.ro",
-"id": "pWFRn3-VSvx3",
-"brand": "MSI",
-"url_magazin": "https://www.evomag.ro/portabile-laptopuri-notebook/msi-laptop-gaming-msi-cyborg-15-c13weo-procesor-intel-core-i5-13420h-12m-cache-up-to-4.60-ghz-15.6-fhd-144hz-16gb-ddr4-512gb-ssd-nvidia-geforce-rtx-5050-8gb-negru-4322414.html",
+"id": "0Eve3zkG_zGM",
+"brand": "ASUS",
+"url_magazin": "https://www.evomag.ro/portabile-laptopuri-notebook/asus-laptop-gaming-asus-tuf-f16-fx610jh-procesor-intel-core-i5-14450hx-20m-cache-up-to-4.80-ghz-16-fhd-144hz-16gb-512gb-ssd-nvidia-geforce-rtx-5050-8gb-negru-4313556.html",
 "pret_vechi": null
 },
 {
@@ -5796,25 +5657,25 @@
 "verificat": "2026-11-05"
 },
 {
-"titlu": "Laptop Lenovo V15 G5 IRL (Procesor Intel® Core™ i5-13420H (12M Cache, up to 4.60 GHz), 15.6inch FHD, 16GB DDR5, 512GB SS",
-"pret": 6544.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4323%2F4323114%2Flaptop-v15-g5-irl-i5-13420h-15-6a85a52772694.jpg&type=auto&width=500&sign=GqEWH_fkHx_LbNgOgFiN_ZuTNjFugDtK2zuT6UKEVAU",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fportabile-laptopuri-notebook%2Flenovo-laptop-lenovo-v15-g5-irl-procesor-intel-core-i5-13420h-12m-cache-up-to-4.60-ghz-15.6-fhd-16gb-ddr5-512gb-ssd-intel-uhd-graphics-windows-11-pro-negru-4323114.html",
+"titlu": "Laptop Gaming MSI Cyborg 15 C13WEO (Procesor Intel® Core™ i5-13420H (12M Cache, up to 4.60 GHz) 15.6inch FHD 144Hz, 16GB",
+"pret": 7399.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4322%2F4322414%2Flaptop-gaming-msi-cyborg-15-c1-6aed862a1a6e8.jpg&type=auto&width=500&sign=2ivpcY2sHGr_gDkfoC_9BNZgFqCUqZLzC39Yarl6x2I",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fportabile-laptopuri-notebook%2Fmsi-laptop-gaming-msi-cyborg-15-c13weo-procesor-intel-core-i5-13420h-12m-cache-up-to-4.60-ghz-15.6-fhd-144hz-16gb-ddr4-512gb-ssd-nvidia-geforce-rtx-5050-8gb-negru-4322414.html",
 "magazin": "evomag.ro",
-"id": "cV7lidOrDVs0",
-"brand": "Lenovo",
-"url_magazin": "https://www.evomag.ro/portabile-laptopuri-notebook/lenovo-laptop-lenovo-v15-g5-irl-procesor-intel-core-i5-13420h-12m-cache-up-to-4.60-ghz-15.6-fhd-16gb-ddr5-512gb-ssd-intel-uhd-graphics-windows-11-pro-negru-4323114.html",
+"id": "pWFRn3-VSvx3",
+"brand": "MSI",
+"url_magazin": "https://www.evomag.ro/portabile-laptopuri-notebook/msi-laptop-gaming-msi-cyborg-15-c13weo-procesor-intel-core-i5-13420h-12m-cache-up-to-4.60-ghz-15.6-fhd-144hz-16gb-ddr4-512gb-ssd-nvidia-geforce-rtx-5050-8gb-negru-4322414.html",
 "pret_vechi": null
 },
 {
-"titlu": "Laptop Gaming ASUS TUF F16 FX610JH (Procesor Intel® Core™ i5-14450HX (20M Cache, up to 4.80 GHz), 16inch FHD+ 144Hz, 16G",
-"pret": 7899.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4318%2F4318062%2Flaptop-gaming-asus-tuf-f16-fx6-6a9927d0be0c3.jpg&type=auto&width=500&sign=422K3FicievUrfDXlkbo7EDXuhZgTtMORFK_CTsmcuw",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fportabile-laptopuri-notebook%2Fasus-laptop-gaming-asus-tuf-f16-fx610jh-procesor-intel-core-i5-14450hx-20m-cache-up-to-4.80-ghz-16-fhd-144hz-16gb-512gb-ssd-nvidia-geforce-rtx-5050-8gb-negru-4318062.html",
+"titlu": "Laptop Gaming ASUS TUF F16 FX608JMI (Procesor Intel® Core™ i5-14450HX (20M Cache, up to 4.80 GHz), 16inch FHD+ 165Hz, 16",
+"pret": 9899.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4315%2F4315435%2Flaptop-gaming-asus-tuf-f16-fx6-6863cde985316.jpg&type=auto&width=500&sign=bmDXw1a_FcMAe6GWkYhlPtst4kj-kyu_VMYIFSzona4",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fportabile-laptopuri-notebook%2Fasus-laptop-gaming-asus-tuf-f16-fx608jmi-procesor-intel-core-i5-14450hx-20m-cache-up-to-4.80-ghz-16-fhd-165hz-16gb-512gb-ssd-nvidia-geforce-rtx-5060-8gb-negru-gri-4315435.html",
 "magazin": "evomag.ro",
-"id": "bXq_0Y6deqmw",
+"id": "0bE3LL3Ro5gV",
 "brand": "ASUS",
-"url_magazin": "https://www.evomag.ro/portabile-laptopuri-notebook/asus-laptop-gaming-asus-tuf-f16-fx610jh-procesor-intel-core-i5-14450hx-20m-cache-up-to-4.80-ghz-16-fhd-144hz-16gb-512gb-ssd-nvidia-geforce-rtx-5050-8gb-negru-4318062.html",
+"url_magazin": "https://www.evomag.ro/portabile-laptopuri-notebook/asus-laptop-gaming-asus-tuf-f16-fx608jmi-procesor-intel-core-i5-14450hx-20m-cache-up-to-4.80-ghz-16-fhd-165hz-16gb-512gb-ssd-nvidia-geforce-rtx-5060-8gb-negru-gri-4315435.html",
 "pret_vechi": null
 }
 ],
@@ -5829,7 +5690,7 @@
 "titlu": "Laptopuri cu AMD Ryzen 7",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-29",
+"actualizat": "2026-12-05",
 "feeduri": [
 {
 "id": 8969,
@@ -5842,17 +5703,6 @@
 ],
 "produse": [
 {
-"titlu": "Laptop Lenovo - IdeaPad Slim 3, 15.6'', FHD, Ryzen 7, 16GB/512GB",
-"pret": 3338.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/l/a/laptop_lenovo_ideapad_slim_3_15_6_fhd_ryzen_7_16gb_512gb_1781708108_0_2.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-lenovo-ideapad-slim-3-15-6-fhd-ryzen-7-16gb-512gb-1011807%2F",
-"magazin": "ozone.ro",
-"id": "bgT1WRPzlq28",
-"brand": "Lenovo",
-"url_magazin": "https://www.ozone.ro/product/laptop-lenovo-ideapad-slim-3-15-6-fhd-ryzen-7-16gb-512gb-1011807/",
-"pret_vechi": null
-},
-{
 "titlu": "Laptop ASUS - Vivobook M1502NAQ, 15.6'', FHD, Ryzen 7, 24GB/512GB",
 "pret": 4240.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/l/a/laptop_asus_vivobook_m1502naq_15_6_fhd_ryzen_7_16gb_512gb_1774881794_0_1.jpg",
@@ -5864,36 +5714,47 @@
 "pret_vechi": null
 },
 {
-"titlu": "Asus Laptop Asus M1652XA-MB028, AMD Ryzen 7 7840HS, 16 inch WUXGA, 8GB RAM, 512GB SSD, No OS, Argintiu",
-"pret": 4612.95,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/486169/full/asus-laptop-asus-m1652xa-mb028-amd-ryzen-7-7840hs-16-inch-wuxga-8gb-ram-512gb-ssd-no-os-argintiu-1572982.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fasus%2F486169-laptop-asus-m1652xa-mb028-amd-ryzen-7-7840hs-16-inch-wuxga-8gb-ram-512gb-ssd-no-os-argintiu%2F",
-"magazin": "dwyn.ro",
-"id": "qA-8DaRM1wb_",
-"brand": "Asus",
-"url_magazin": "https://www.dwyn.ro/laptop-notebook/asus/486169-laptop-asus-m1652xa-mb028-amd-ryzen-7-7840hs-16-inch-wuxga-8gb-ram-512gb-ssd-no-os-argintiu/",
-"pret_vechi": null
-},
-{
-"titlu": "Laptop de gaming Acer - Nitro ANV15-42-R1UL, 15.6'', FHD, Ryzen 7, 165Hz",
-"pret": 5309.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_acer_nitro_anv15_42_r1ul_15_6_fhd_ryzen_7_165hz_1775044940_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-acer-nitro-anv15-42-r1ul-15-6-fhd-ryzen-7-165hz%2F",
+"titlu": "Laptop de gaming Acer – Nitro V 15 AI, 15.6'', FHD, Ryzen 7, 165Hz, negru, 16GB/512GB",
+"pret": 4877.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_acer_nitro_v_15_ai_15_6_fhd_ryzen_7_165hz_cheren_1782826884_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-acer-nitro-v-15-ai-15-6-fhd-ryzen-7-165-hz-negru%2F",
 "magazin": "ozone.ro",
-"id": "VUzpCi-TjjEO",
+"id": "-Xb_hJwPrcNa",
 "brand": "Acer",
-"url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-acer-nitro-anv15-42-r1ul-15-6-fhd-ryzen-7-165hz/",
+"url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-acer-nitro-v-15-ai-15-6-fhd-ryzen-7-165-hz-negru/",
 "pret_vechi": null
 },
 {
-"titlu": "Laptop de gaming Acer – Nitro V 15 AI, 15.6'', FHD, Ryzen 7, 165Hz, negru, 24GB/512GB",
+"titlu": "Laptop de gaming ASUS TUF Gaming A16, 16\", WUXGA, 144 Hz, Ryzen 7, 16 GB RAM / 512 GB SSD",
 "pret": 5469.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_acer_nitro_v_15_ai_15_6_fhd_ryzen_7_165hz_cheren_1782826884_0_1.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-acer-nitro-v-15-ai-15-6-fhd-ryzen-7-165hz-cheren-24gb-512gb%2F",
+"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_asus_tuf_gaming_a16_16_wuxga_144hz_ryzen_7_16gb_512gb_1794558954_5.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-asus-tuf-gaming-a16-16-wuxga-144hz-ryzen-7%2F",
 "magazin": "ozone.ro",
-"id": "lTcrFJAsrJN1",
-"brand": "Acer",
-"url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-acer-nitro-v-15-ai-15-6-fhd-ryzen-7-165hz-cheren-24gb-512gb/",
+"id": "iVnQPGdDxZ7U",
+"brand": "ASUS",
+"url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-asus-tuf-gaming-a16-16-wuxga-144hz-ryzen-7/",
+"pret_vechi": null
+},
+{
+"titlu": "Lenovo Laptop Lenovo IdeaPad Slim 3 15ABR8, AMD Ryzen 7 5825U, 16GB DDR4, SSD 1TB, Radeon Graphics, IPS Full HD 15.6 inc",
+"pret": 5691.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/454603/full/lenovo-laptop-lenovo-ideapad-slim-3-15abr8-amd-ryzen-7-5825u-16gb-ddr4-ssd-1tb-radeon-graphics-ips-full-hd-15-6-inch-gri-1595791.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Flenovo%2F454603-laptop-lenovo-ideapad-slim-3-15abr8-amd-ryzen-7-5825u-16gb-ddr4-ssd-1tb-radeon-graphics-ips-full-hd-15-6-inch-gri%2F",
+"magazin": "dwyn.ro",
+"id": "AEMyIZhQLPth",
+"brand": "Lenovo",
+"url_magazin": "https://www.dwyn.ro/laptop-notebook/lenovo/454603-laptop-lenovo-ideapad-slim-3-15abr8-amd-ryzen-7-5825u-16gb-ddr4-ssd-1tb-radeon-graphics-ips-full-hd-15-6-inch-gri/",
+"pret_vechi": null
+},
+{
+"titlu": "Lenovo Laptop Lenovo IdeaPad Slim 3 16ARP10, AMD Ryzen 7 7735HS, 16GB DDR5, SSD 1TB, Radeon 680M, IPS WUXGA 16 inch, Gri",
+"pret": 5855.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/454558/full/lenovo-laptop-lenovo-ideapad-slim-3-16arp10-amd-ryzen-7-7735hs-16gb-ddr5-ssd-1tb-radeon-680m-ips-wuxga-16-inch-gri-1595926.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Flenovo%2F454558-laptop-lenovo-ideapad-slim-3-16arp10-amd-ryzen-7-7735hs-16gb-ddr5-ssd-1tb-radeon-680m-ips-wuxga-16-inch-gri%2F",
+"magazin": "dwyn.ro",
+"id": "uhwArBFJTzId",
+"brand": "Lenovo",
+"url_magazin": "https://www.dwyn.ro/laptop-notebook/lenovo/454558-laptop-lenovo-ideapad-slim-3-16arp10-amd-ryzen-7-7735hs-16gb-ddr5-ssd-1tb-radeon-680m-ips-wuxga-16-inch-gri/",
 "pret_vechi": null
 },
 {
@@ -5908,8 +5769,30 @@
 "pret_vechi": null
 },
 {
+"titlu": "Lenovo Laptop Lenovo IdeaPad Slim 3 14ARP10, AMD Ryzen 7 7735HS, 16GB DDR5, SSD 1TB, Radeon 680M, OLED WUXGA 14 inch, Al",
+"pret": 6161.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/454522/full/lenovo-laptop-lenovo-ideapad-slim-3-14arp10-amd-ryzen-7-7735hs-16gb-ddr5-ssd-1tb-radeon-680m-oled-wuxga-14-inch-albastru-1595767.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Flenovo%2F454522-laptop-lenovo-ideapad-slim-3-14arp10-amd-ryzen-7-7735hs-16gb-ddr5-ssd-1tb-radeon-680m-oled-wuxga-14-inch-albastru%2F",
+"magazin": "dwyn.ro",
+"id": "-xqJSMFRsfYo",
+"brand": "Lenovo",
+"url_magazin": "https://www.dwyn.ro/laptop-notebook/lenovo/454522-laptop-lenovo-ideapad-slim-3-14arp10-amd-ryzen-7-7735hs-16gb-ddr5-ssd-1tb-radeon-680m-oled-wuxga-14-inch-albastru/",
+"pret_vechi": null
+},
+{
+"titlu": "Asus Laptop ASUS ExpertBook P1, AMD Ryzen 7 170, 15.6 inch Full HD, 16GB DDR5, SSD 512GB, Radeon 680M, No OS, Misty Grey",
+"pret": 6241.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/454471/full/asus-laptop-asus-expertbook-p1-amd-ryzen-7-170-15-6-inch-full-hd-16gb-ddr5-ssd-512gb-radeon-680m-no-os-misty-grey-1593457.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fasus%2F454471-laptop-asus-expertbook-p1-amd-ryzen-7-170-15-6-inch-full-hd-16gb-ddr5-ssd-512gb-radeon-680m-no-os-misty-grey%2F",
+"magazin": "dwyn.ro",
+"id": "V7P6BE_y9VtG",
+"brand": "Asus",
+"url_magazin": "https://www.dwyn.ro/laptop-notebook/asus/454471-laptop-asus-expertbook-p1-amd-ryzen-7-170-15-6-inch-full-hd-16gb-ddr5-ssd-512gb-radeon-680m-no-os-misty-grey/",
+"pret_vechi": null
+},
+{
 "titlu": "Laptop de gaming ASUS - TUF Gaming A16, 16'', WUXGA, 144Hz, Ryzen 7, 24GB/512GB",
-"pret": 6099.99,
+"pret": 6369.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_asus_tuf_gaming_a16_16_wuxga_144hz_ryzen_7_1781702628_0_1.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-asus-tuf-gaming-a16-16-wuxga-144hz-ryzen-7-24gb-512gb%2F",
 "magazin": "ozone.ro",
@@ -5930,25 +5813,69 @@
 "pret_vechi": null
 },
 {
-"titlu": "Laptop de gaming ASUS - TUF Gaming A16 FA608UHI, 16\", WUXGA, 144Hz, Ryzen 7, RTX 5050, 16GB/512GB",
-"pret": 6469.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_asus_tuf_gaming_a16_fa608uhi_16_wuxga_144hz_ryzen_7_rtx_5050_1792652903_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-asus-tuf-gaming-a16-fa608uhi-16-wuxga-144hz-ryzen-7-rtx-5050%2F",
+"titlu": "Laptop Lenovo - ThinkBook 16 G9 AHP, 16'', FHD+, Ryzen 7, 32GB/512GB",
+"pret": 6579.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/l/a/laptop_lenovo_thinkbook_16_g9_ahp_16_fhd_ryzen_7_32gb_512gb_1776259302_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-lenovo-thinkbook-16-g9-ahp-16-fhd-ryzen-7-32gb-512gb%2F",
 "magazin": "ozone.ro",
-"id": "JbkrDkjoOqJO",
-"brand": "ASUS",
-"url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-asus-tuf-gaming-a16-fa608uhi-16-wuxga-144hz-ryzen-7-rtx-5050/",
-"pret_vechi": 6849.99
+"id": "JuQNhmtxrLpN",
+"brand": "Lenovo",
+"url_magazin": "https://www.ozone.ro/product/laptop-lenovo-thinkbook-16-g9-ahp-16-fhd-ryzen-7-32gb-512gb/",
+"pret_vechi": null
 },
 {
-"titlu": "Gigabyte Laptop Gaming GIGABYTE A18, AMD Ryzen 7 260, 18 inch WQXGA, 16GB RAM, 512GB SSD, nVidia RTX 5050 8GB, Windows 1",
-"pret": 8121.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/356687/full/gigabyte-laptop-gaming-gigabyte-a18-amd-ryzen-7-260-18-inch-wqxga-16gb-ram-512gb-ssd-nvidia-rtx-5050-8gb-windows-11-home-negru-1071902.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fgigabyte%2F356687-laptop-gaming-gigabyte-a18-amd-ryzen-7-260-18-inch-wqxga-16gb-ram-512gb-ssd-nvidia-rtx-5050-8gb-windows-11-home-negru%2F",
+"titlu": "Laptop de gaming Lenovo - LOQ Essential 15ARP11, 15.6'', FHD, Ryzen 7, 144Hz, 16GB/512GB",
+"pret": 6629.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_lenovo_loq_essential_15arp11_15_6_fhd_ryzen_7_144hz_1775118874_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-lenovo-loq-essential-15arp11-15-6-fhd-ryzen-7-144hz%2F",
+"magazin": "ozone.ro",
+"id": "cMGqxGBV4Y9a",
+"brand": "Lenovo",
+"url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-lenovo-loq-essential-15arp11-15-6-fhd-ryzen-7-144hz/",
+"pret_vechi": null
+},
+{
+"titlu": "Lenovo Laptop convertibil Lenovo IdeaPad 5 2-in-1 15AHP11, AMD Ryzen 7 250, 16GB DDR5, SSD 1TB, Radeon 780M, IPS WUXGA T",
+"pret": 6997.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/454528/full/lenovo-laptop-convertibil-lenovo-ideapad-5-2-in-1-15ahp11-amd-ryzen-7-250-16gb-ddr5-ssd-1tb-radeon-780m-ips-wuxga-touch-stylus-gri-1595719.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Flenovo%2F454528-laptop-convertibil-lenovo-ideapad-5-2-in-1-15ahp11-amd-ryzen-7-250-16gb-ddr5-ssd-1tb-radeon-780m-ips-wuxga-touch-stylus-gri%2F",
 "magazin": "dwyn.ro",
-"id": "InKt24eYCKrK",
-"brand": "Gigabyte",
-"url_magazin": "https://www.dwyn.ro/laptop-notebook/gigabyte/356687-laptop-gaming-gigabyte-a18-amd-ryzen-7-260-18-inch-wqxga-16gb-ram-512gb-ssd-nvidia-rtx-5050-8gb-windows-11-home-negru/",
+"id": "uRzffwcKeFgT",
+"brand": "Lenovo",
+"url_magazin": "https://www.dwyn.ro/laptop-notebook/lenovo/454528-laptop-convertibil-lenovo-ideapad-5-2-in-1-15ahp11-amd-ryzen-7-250-16gb-ddr5-ssd-1tb-radeon-780m-ips-wuxga-touch-stylus-gri/",
+"pret_vechi": null
+},
+{
+"titlu": "Asus Laptop Gaming ASUS TUF A16, AMD Ryzen 7 170, 16 inch WUXGA IPS 144Hz, 16GB DDR5, SSD 512GB, GeForce RTX 4050 6GB, M",
+"pret": 7308.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/454468/full/asus-laptop-gaming-asus-tuf-a16-amd-ryzen-7-170-16-inch-wuxga-ips-144hz-16gb-ddr5-ssd-512gb-geforce-rtx-4050-6gb-mecha-gray-1594093.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fasus%2F454468-laptop-gaming-asus-tuf-a16-amd-ryzen-7-170-16-inch-wuxga-ips-144hz-16gb-ddr5-ssd-512gb-geforce-rtx-4050-6gb-mecha-gray%2F",
+"magazin": "dwyn.ro",
+"id": "D6EWUTU8ie09",
+"brand": "Asus",
+"url_magazin": "https://www.dwyn.ro/laptop-notebook/asus/454468-laptop-gaming-asus-tuf-a16-amd-ryzen-7-170-16-inch-wuxga-ips-144hz-16gb-ddr5-ssd-512gb-geforce-rtx-4050-6gb-mecha-gray/",
+"pret_vechi": null
+},
+{
+"titlu": "HP Laptop HP 200 G2a 16, AMD Ryzen 7 250, 24GB DDR5, SSD 512GB, Radeon 780M, ecran IPS WUXGA, FreeDOS, Argintiu",
+"pret": 7393.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/457003/full/hp-nb-200-g2a-r7-250-16-24-512gb-dos-dw7e3et-hp-1453678.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fhp%2F457003-laptop-hp-200-g2a-16-amd-ryzen-7-250-24gb-ddr5-ssd-512gb-radeon-780m-ecran-ips-wuxga-freedos-argintiu%2F",
+"magazin": "dwyn.ro",
+"id": "5RKYVT8Un9tD",
+"brand": "HP",
+"url_magazin": "https://www.dwyn.ro/laptop-notebook/hp/457003-laptop-hp-200-g2a-16-amd-ryzen-7-250-24gb-ddr5-ssd-512gb-radeon-780m-ecran-ips-wuxga-freedos-argintiu/",
+"pret_vechi": null
+},
+{
+"titlu": "Asus Laptop ASUS ExpertBook P3 G2 PM3606CHA, procesor AMD Ryzen 7 8840HS pana la 5.1GHz, 16 inch, WUXGA, 16GB DDR5, 512G",
+"pret": 8258.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/478279/full/asus-laptop-asus-expertbook-p3-g2-pm3606cha-procesor-amd-ryzen-7-8840hs-pana-la-5-1ghz-16-inch-wuxga-16gb-ddr5-512gb-ssd-amd-radeon-780m-no-os-gri-1592104.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fasus%2F478279-laptop-asus-expertbook-p3-g2-pm3606cha-procesor-amd-ryzen-7-8840hs-pana-la-5-1ghz-16-inch-wuxga-16gb-ddr5-512gb-ssd-amd-radeon-780m-no-os-gri%2F",
+"magazin": "dwyn.ro",
+"id": "BZFW3-XC5Dqu",
+"brand": "Asus",
+"url_magazin": "https://www.dwyn.ro/laptop-notebook/asus/478279-laptop-asus-expertbook-p3-g2-pm3606cha-procesor-amd-ryzen-7-8840hs-pana-la-5-1ghz-16-inch-wuxga-16gb-ddr5-512gb-ssd-amd-radeon-780m-no-os-gri/",
 "pret_vechi": null
 }
 ],
@@ -5976,7 +5903,7 @@
 "titlu": "Telefoane cu 256 GB",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-29",
+"actualizat": "2026-12-05",
 "feeduri": [
 {
 "id": 1539,
@@ -6049,17 +5976,6 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "Motorola Telefon mobil Motorola G86, 6.67 inch, Dual SIM, 256GB, 8GB RAM, 5G, Pantone Spellbound",
-"pret": 1582.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202508191322/325864/full/motorola-telefon-mobil-motorola-g86-dual-sim-256gb-8gb-ram-5g-pantone-spellbound-814603.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fmotorola%2F325864-telefon-mobil-motorola-g86-6-67-inch-dual-sim-256gb-8gb-ram-5g-pantone-spellbound%2F",
-"magazin": "dwyn.ro",
-"id": "5_r04-6oCHSq",
-"brand": "Motorola",
-"url_magazin": "https://www.dwyn.ro/telefoane-gsm/motorola/325864-telefon-mobil-motorola-g86-6-67-inch-dual-sim-256gb-8gb-ram-5g-pantone-spellbound/",
-"pret_vechi": null
-},
-{
 "titlu": "Motorola Telefon mobil Motorola edge 70 fusion, Dual SIM, 256GB, 8GB RAM, 5G, Pantone Orient, Albastru-Violet",
 "pret": 1669.0,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/446971/full/motorola-telefon-mobil-motorola-edge-70-fusion-dual-sim-256gb-12gb-ram-5g-7000-mah-pantone-orient-albastru-violet-1441192.jpg",
@@ -6082,6 +5998,17 @@
 "url_magazin": "https://www.dwyn.ro/telefoane-gsm/realme/480313-telefon-mobil-realme-16-5g-dual-sim-8gb-ram-256gb-amoled-6-57-inch-120-hz-camere-50-mp-6550-mah-negru-air-black/",
 "pret_vechi": null,
 "verificat": "2026-11-04"
+},
+{
+"titlu": "VIVO Telefon mobil vivo V70 Lite 5G Dual SIM, 6GB RAM, 256GB, AMOLED 6.77 inch 120 Hz, camera Sony 50 MP, incarcare 90 W",
+"pret": 1842.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/480286/full/vivo-telefon-mobil-vivo-v70-lite-5g-dual-sim-6gb-ram-256gb-amoled-6-77-inch-120-hz-camera-sony-50-mp-incarcare-90-w-negru-elegant-black-1518700.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fvivo%2F480286-telefon-mobil-vivo-v70-lite-5g-dual-sim-6gb-ram-256gb-amoled-6-77-inch-120-hz-camera-sony-50-mp-incarcare-90-w-negru-elegant-black%2F",
+"magazin": "dwyn.ro",
+"id": "VbOXKdZNbnfk",
+"brand": "VIVO",
+"url_magazin": "https://www.dwyn.ro/telefoane-gsm/vivo/480286-telefon-mobil-vivo-v70-lite-5g-dual-sim-6gb-ram-256gb-amoled-6-77-inch-120-hz-camera-sony-50-mp-incarcare-90-w-negru-elegant-black/",
+"pret_vechi": null
 }
 ],
 "magazine": [

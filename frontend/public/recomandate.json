@@ -8,14 +8,6 @@
   "oferta": "Cadouri de Craciun Giftera.ro – seturi cu lantisor si mesaj pentru cei"
  },
  {
-  "magazin": "uniquestore.ro",
-  "nume": "Uniquestore",
-  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11507/medium/11507.png",
-  "categorie": "Fashion",
-  "are_cod": true,
-  "oferta": "Extra 15% cu codul \"SALE\""
- },
- {
   "magazin": "femieko.ro",
   "nume": "Femieko",
   "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/10996/medium/10996.png",
@@ -30,6 +22,14 @@
   "categorie": "Marketplace",
   "are_cod": true,
   "oferta": "Reducere de 10% la toate produsele Intimplay.ro"
+ },
+ {
+  "magazin": "mobilstore.ro",
+  "nume": "Mobilstore",
+  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14674/medium/14674.png",
+  "categorie": "Electronice & IT",
+  "are_cod": true,
+  "oferta": "Cadouri de Crăciun: -10% cu codul CRACIUN10"
  },
  {
   "magazin": "intimax.ro",

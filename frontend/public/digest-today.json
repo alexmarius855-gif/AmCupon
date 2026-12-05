@@ -1,7 +1,7 @@
 {
-  "data": "2026-12-04",
-  "data_afisata": "4 decembrie 2026",
-  "titlu": "Radarul AmCupon — 4 decembrie 2026",
+  "data": "2026-12-05",
+  "data_afisata": "5 decembrie 2026",
+  "titlu": "Radarul AmCupon — 5 decembrie 2026",
   "intro": "Selecția de azi e făcută automat din ofertele active, după reducere, cod și termen. Primele sunt Iaohi și Nobilacasa, dar mai jos ai toată selecția. Ofertele vin de la magazine prin rețeaua de afiliere; nu le încercăm în coș, așa că citește condițiile înainte să comanzi. Cele care expiră curând sunt marcate.",
   "picks": [
     {
@@ -15,8 +15,8 @@
       "descriere": "Black Friday is in full swing, and Cyber Monday Week is just around the corner. Now is the perfect time to step up your promotions and maximize your affiliate earnings during the biggest shopping season of the year. We're excited to announce that AOHi's",
       "cod": "20BFCM",
       "url": "https://amcupon.ro/cod-reducere/iaohi.com",
-      "zile_ramase": 2,
-      "take": "Grăbește-te: expiră în 2 zile. Ofertă activă — bună dacă te încadrezi în categorie."
+      "zile_ramase": 1,
+      "take": "Grăbește-te: expiră în 1 zi. Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
       "scor": 100,
@@ -29,34 +29,6 @@
       "descriere": "Folosește codul de reducere și bucură-te de 20% REDUCERE la toate articolele cu preț întreg, la comenzile de peste 200 lei. Moșul vine cu 20% REDUCERE! Cadouri care aduc zâmbete, produse care îți fac casa mai frumoasă și branduri internaționale pe care le adori. Acum, la prețuri și mai tentante! Valabil doar între 3 și 6 decembrie! Fii Moș Crăciun pentru cei dragi, dar nu uita să te răsfeți și pe tine!",
       "cod": "SANTA20",
       "url": "https://amcupon.ro/cod-reducere/nobilacasa.ro",
-      "zile_ramase": 2,
-      "take": "Grăbește-te: expiră în 2 zile. Ofertă activă — bună dacă te încadrezi în categorie."
-    },
-    {
-      "scor": 100,
-      "magazin": "original-group.com",
-      "nume_afisat": "Original Group",
-      "categorie": "Călătorii",
-      "categorie_slug": "calatorii",
-      "logo_url": "https://www.google.com/s2/favicons?domain=original-group.com&sz=128",
-      "titlu": "Temptation Cruise 2027/2028 - $100 Onboard Credit | Original Resorts",
-      "descriere": "Receive a $100 USD onboard credit when booking an Ocean View category on select Temptation Cruise sailings in October 2027 and November 2028. Terms and Conditions:\nBooking Window: Nov 27 - Dec 04, 2026. Valid for Temptation Cruise October 2027 & No",
-      "cod": "CYBER100",
-      "url": "https://amcupon.ro/cod-reducere/original-group.com",
-      "zile_ramase": 1,
-      "take": "Grăbește-te: expiră în 1 zi. Ofertă activă — bună dacă te încadrezi în categorie."
-    },
-    {
-      "scor": 100,
-      "magazin": "klaiyihair.com",
-      "nume_afisat": "Klaiyihair",
-      "categorie": "Beauty & Îngrijire",
-      "categorie_slug": "beauty",
-      "logo_url": "https://www.google.com/s2/favicons?domain=klaiyihair.com&sz=128",
-      "titlu": "Up To $70 OFF With Code: CM70",
-      "descriere": "22% OFF Sitewide — Code: CM22 $40 OFF Orders Over $169 — Code: CM40 $70 OFF Orders Over $279 — Code: CM70",
-      "cod": "CM70",
-      "url": "https://amcupon.ro/cod-reducere/klaiyihair.com",
       "zile_ramase": 1,
       "take": "Grăbește-te: expiră în 1 zi. Ofertă activă — bună dacă te încadrezi în categorie."
     },
@@ -71,22 +43,50 @@
       "descriere": "Runs: 11/23/2026 - 12/7/2026 Coupon: SITEWIDE30",
       "cod": "SITEWIDE30",
       "url": "https://amcupon.ro/cod-reducere/networksolutions.com",
-      "zile_ramase": 4,
-      "take": "Grăbește-te: expiră în 4 zile. Ofertă activă — bună dacă te încadrezi în categorie."
+      "zile_ramase": 3,
+      "take": "Grăbește-te: expiră în 3 zile. Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
       "scor": 100,
-      "magazin": "flextail.com",
-      "nume_afisat": "Flextail",
+      "magazin": "sisterparty.com",
+      "nume_afisat": "Sisterparty",
       "categorie": "Marketplace",
       "categorie_slug": "marketplace",
-      "logo_url": "https://www.google.com/s2/favicons?domain=flextail.com&sz=128",
-      "titlu": "BLACK FRIDAY -- UP TO 45% OFF",
-      "descriere": "Extra 12% OFF on Any order",
-      "cod": "BF12",
-      "url": "https://amcupon.ro/cod-reducere/flextail.com",
+      "logo_url": "https://www.google.com/s2/favicons?domain=sisterparty.com&sz=128",
+      "titlu": "Cyber Monday save more now: $15 OFF OVER $99, CODE: BF261",
+      "descriere": "Cyber Monday save more now: $15 OFF OVER $99, CODE: BF261",
+      "cod": "BF261",
+      "url": "https://amcupon.ro/cod-reducere/sisterparty.com",
+      "zile_ramase": 7,
+      "take": "Ofertă activă — bună dacă te încadrezi în categorie."
+    },
+    {
+      "scor": 100,
+      "magazin": "cllix.com",
+      "nume_afisat": "Cllix",
+      "categorie": "Călătorii",
+      "categorie_slug": "calatorii",
+      "logo_url": "https://www.google.com/s2/favicons?domain=cllix.com&sz=128",
+      "titlu": "Summer 2026 - Sale- 20% Off -CLLIX Apartments and Hotels: Arise",
+      "descriere": "Book your stay Summer 2026 - 20% Off on ALL RATE PLANS. Participating Properties: All CLLIX properties are included, except: 1 Bedroom River View Executive at Spire Residences by CLLIX Hedge Apartments by CLLIX CLLIX Australia 108 Apartments C",
+      "cod": "SUMMERCLLIX26",
+      "url": "https://amcupon.ro/cod-reducere/cllix.com",
       "zile_ramase": 6,
       "take": "Ofertă activă — bună dacă te încadrezi în categorie."
+    },
+    {
+      "scor": 75,
+      "magazin": "noriel.ro",
+      "nume_afisat": "Noriel",
+      "categorie": "Copii & Familie",
+      "categorie_slug": "copii",
+      "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/7926/medium/7926.png",
+      "titlu": "20% reducere la comenzi Lego de minimum 149 Lei | 3-6.12.2026",
+      "descriere": "Weekendul LEGO tine 4 zile! Ai 20% reducere la seturile LEGO in valoare de peste 149 lei. Mai multe piese, mai multe constructii si mult mai multa distractie! Profita de oferta de joi pana duminica, in magazinele Noriel si pe noriel.ro Promotie valabila in perioada 3-6.12.2026, in limita stocului disponibil. Oferta nu se cumuleaza cu articolele aflate in alte campanii promotionale.",
+      "cod": "",
+      "url": "https://amcupon.ro/cod-reducere/noriel.ro",
+      "zile_ramase": 1,
+      "take": "Grăbește-te: expiră în 1 zi. Ofertă activă — bună dacă te încadrezi în categorie."
     }
   ],
   "outro": "Revino mâine la Radar: selecția se reface în fiecare dimineață, din ofertele active atunci.",

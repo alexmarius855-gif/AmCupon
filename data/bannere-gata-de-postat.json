@@ -1,5 +1,44 @@
 [
   {
+    "id": 276859,
+    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/276818/original/276818.jpg",
+    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=17ce706bc&aff_code=541547473&campaign_unique=4b9a6d5ea",
+    "landing_raw": "https://www.kitunghii.ro",
+    "width": 1200,
+    "height": 1200,
+    "merchant": "kitunghii.ro",
+    "merchant_slug": "kitunghii-ro",
+    "name": "-80% STAR XMAS, CELEBRITY SECRET BAG GRATUIT",
+    "category": "-80% STAR XMAS, CELEBRITY SECRET BAG GRATUIT",
+    "b_type": "image"
+  },
+  {
+    "id": 276846,
+    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/276805/original/276805.png",
+    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=d3c6b08a8&aff_code=541547473&campaign_unique=9a6f02fef",
+    "landing_raw": "https://www.libris.ro/lp/englishreading",
+    "width": 1080,
+    "height": 1080,
+    "merchant": "libris.ro ",
+    "merchant_slug": "libris-ro",
+    "name": "Weekend English Books -20% -50% Idei de cadouri pentru tine și cei dragi!",
+    "category": "Weekend English Books -20% -50% Idei de cadouri pentru tine și cei dragi!",
+    "b_type": "image"
+  },
+  {
+    "id": 276845,
+    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/276804/original/276804.jpg",
+    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=bc8cbbabc&aff_code=541547473&campaign_unique=cc08e2536",
+    "landing_raw": "https://www.pensulemachiaj.ro",
+    "width": 1200,
+    "height": 1200,
+    "merchant": "pensulemachiaj.ro",
+    "merchant_slug": "pensulemachiaj-ro",
+    "name": "-80% STAR XMAS,SECRET CELEBRITY BAG GRATUIT",
+    "category": "-80% STAR XMAS,SECRET CELEBRITY BAG GRATUIT",
+    "b_type": "image"
+  },
+  {
     "id": 276832,
     "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/276791/original/276791.jpg",
     "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=c12d38c4c&aff_code=541547473&campaign_unique=44ad2ee96",
@@ -65,19 +104,6 @@
     "b_type": "image"
   },
   {
-    "id": 276704,
-    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/276663/original/276663.jpg",
-    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=d70222bd9&aff_code=541547473&campaign_unique=cc08e2536",
-    "landing_raw": "https://www.pensulemachiaj.ro",
-    "width": 1200,
-    "height": 1200,
-    "merchant": "pensulemachiaj.ro",
-    "merchant_slug": "pensulemachiaj-ro",
-    "name": "-80% STAR XMAS,SECRET CELEBRITY BAG GRATUIT",
-    "category": "-80% STAR XMAS,SECRET CELEBRITY BAG GRATUIT",
-    "b_type": "image"
-  },
-  {
     "id": 276689,
     "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/276648/original/276648.jpg",
     "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=456b1f36d&aff_code=541547473&campaign_unique=27ec4b078",
@@ -127,58 +153,6 @@
     "merchant_slug": "kitunghii-ro",
     "name": "-80% BLACK FRIDAY,SECRET BEAUTY BAG GRATUIT",
     "category": "-80% BLACK FRIDAY,SECRET BEAUTY BAG GRATUIT",
-    "b_type": "image"
-  },
-  {
-    "id": 274977,
-    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/274936/original/274936.jpg",
-    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=953f54140&aff_code=541547473&campaign_unique=44ad2ee96",
-    "landing_raw": "https://www.petit-bebe.ro/the-original-black-friday-pana-la-35.html",
-    "width": 1200,
-    "height": 1200,
-    "merchant": "petit-bebe.ro",
-    "merchant_slug": "petit-bebe-ro",
-    "name": "Black Friday",
-    "category": "Black Friday",
-    "b_type": "image"
-  },
-  {
-    "id": 274968,
-    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/274927/original/274927.JPG",
-    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=5df8b05c3&aff_code=541547473&campaign_unique=313128750",
-    "landing_raw": "https://www.edituradiana.ro/",
-    "width": 668,
-    "height": 672,
-    "merchant": "edituradiana.ro",
-    "merchant_slug": "edituradiana-ro",
-    "name": "Roata lui Moș Crăciun 2026",
-    "category": "Roata lui Moș Crăciun 2026",
-    "b_type": "image"
-  },
-  {
-    "id": 274966,
-    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/274925/original/274925.JPG",
-    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=30544ca8e&aff_code=541547473&campaign_unique=313128750",
-    "landing_raw": "https://www.edituradiana.ro/",
-    "width": 763,
-    "height": 709,
-    "merchant": "edituradiana.ro",
-    "merchant_slug": "edituradiana-ro",
-    "name": "Provocarea LOGICO!",
-    "category": "Provocarea LOGICO!",
-    "b_type": "image"
-  },
-  {
-    "id": 274963,
-    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/274922/original/274922.jpg",
-    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=be6c50d03&aff_code=541547473&campaign_unique=bb3071a7d",
-    "landing_raw": "https://noriel.ro/",
-    "width": 1200,
-    "height": 1200,
-    "merchant": "noriel.ro ",
-    "merchant_slug": "noriel-ro",
-    "name": "Lego",
-    "category": "Lego",
     "b_type": "image"
   }
 ]
