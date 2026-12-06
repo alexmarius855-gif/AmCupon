@@ -1,6 +1,6 @@
 {
 "_nota": "Generat de scripts/criterii_produse.py. Doar pagini aprobate, doar produse cu pretul confirmat pe site-ul magazinului.",
-"actualizat": "2026-12-05",
+"actualizat": "2026-12-06",
 "criterii": [
 {
 "slug": "monitor-27-inch",
@@ -76,88 +76,6 @@
 ],
 "magazine": [
 "1cctv.ro"
-],
-"publicat": true
-},
-{
-"slug": "monitor-gaming",
-"tema": "monitoare",
-"tema_nume": "Monitoare",
-"titlu": "Monitoare de gaming",
-"nota": null,
-"in_text": null,
-"actualizat": "2026-12-05",
-"feeduri": [
-{
-"id": 8969,
-"magazin": "ozone.ro"
-},
-{
-"id": 8937,
-"magazin": "dacris.net"
-},
-{
-"id": 8527,
-"magazin": "1cctv.ro"
-},
-{
-"id": 9391,
-"magazin": "interlink.ro"
-}
-],
-"produse": [
-{
-"titlu": "Monitor Gaming GIGABYTE GS24F14, 23.8\", 1920 x 1080 pixeli, Black, 2 ani Garantie",
-"pret": 479.29,
-"imagine": "http://1cctv.ro/168458/monitor-gaming-gigabyte-gs24f14-238-1920-x-1080-pixeli-black-2-ani-garantie.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43547-monitor-gaming-gigabyte-gs24f14-238-1920-x-1080-pixeli-black-2-ani-garantie.html%3Futm_source%3D2performant",
-"magazin": "1cctv.ro",
-"id": "ucBVVIqPDUZV",
-"brand": "GIGABYTE",
-"url_magazin": "https://1cctv.ro/ro/monitoare/43547-monitor-gaming-gigabyte-gs24f14-238-1920-x-1080-pixeli-black-2-ani-garantie.html?utm_source=2performant",
-"pret_vechi": null,
-"verificat": "2026-11-29"
-},
-{
-"titlu": "GIGABYTE Gaming Monitor 24,5 GS25F14 GIGABYTE Gaming Monitor 24,5` GS25F14",
-"pret": 515.57,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1062976/3dbb0cdf5e400b8456b7ee65443a47c1.png.png?v=639138846695100000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fgs25f14-gigabyte-gaming-monitor-24-5--gs25f14%2Fp%3FskuId%3D246478",
-"magazin": "dacris.net",
-"id": "lnPaLBeVyAG4",
-"brand": "Gigabyte",
-"url_magazin": "https://www.dacris.net/gs25f14-gigabyte-gaming-monitor-24-5--gs25f14/p?skuId=246478",
-"pret_vechi": null,
-"verificat": "2026-11-25"
-},
-{
-"titlu": "GIGABYTE GS27QCA Gaming Monitor",
-"pret": 951.36,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/767054/GIGABYTE-GS27QCA-Gaming-Monitor-0.jpg?v=638962931953200000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fgs27qca-gigabyte-gs27qca-gaming-monitor%2Fp%3FskuId%3D229761",
-"magazin": "dacris.net",
-"id": "4d9BDvOdr9c9",
-"brand": "Gigabyte",
-"url_magazin": "https://www.dacris.net/gs27qca-gigabyte-gs27qca-gaming-monitor/p?skuId=229761",
-"pret_vechi": null,
-"verificat": "2026-12-05"
-},
-{
-"titlu": "Monitor Gaming Gigabyte G27Q3 EK",
-"pret": 1343.15,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1075046/aa4d65887f60af5d107984544ef0e284.png.png?v=639181185189670000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fg27q3-monitor-gaming-gigabyte-g27q3-ek%2Fp%3FskuId%3D250154",
-"magazin": "dacris.net",
-"id": "V5g3iAdzgsyA",
-"brand": "Gigabyte",
-"url_magazin": "https://www.dacris.net/g27q3-monitor-gaming-gigabyte-g27q3-ek/p?skuId=250154",
-"pret_vechi": null,
-"verificat": "2026-11-29"
-}
-],
-"magazine": [
-"1cctv.ro",
-"dacris.net"
 ],
 "publicat": true
 },

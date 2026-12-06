@@ -100,11 +100,6 @@
   "destinatie": "/categorii/books"
  },
  {
-  "magazin": "mobcub.ro",
-  "categorie_slug": "home-garden",
-  "destinatie": "/categorii/home-garden"
- },
- {
   "magazin": "myown.ro",
   "categorie_slug": "fashion",
   "destinatie": "/categorii/fashion"

@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-12-05",
+"actualizat": "2026-12-06",
 "magazine": {
 "10qaroma.ro": {
 "cupoane": "yes",
@@ -1515,11 +1515,6 @@
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"
-},
-"mobcub.ro": {
-"cupoane": "no",
-"google_ads": "no",
-"cashback": "no"
 },
 "mobidea.ro": {
 "cupoane": "yes",
