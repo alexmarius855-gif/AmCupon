@@ -1,37 +1,9 @@
 {
-  "data": "2026-12-05",
-  "data_afisata": "5 decembrie 2026",
-  "titlu": "Radarul AmCupon — 5 decembrie 2026",
-  "intro": "Selecția de azi e făcută automat din ofertele active, după reducere, cod și termen. Primele sunt Iaohi și Nobilacasa, dar mai jos ai toată selecția. Ofertele vin de la magazine prin rețeaua de afiliere; nu le încercăm în coș, așa că citește condițiile înainte să comanzi. Cele care expiră curând sunt marcate.",
+  "data": "2026-12-06",
+  "data_afisata": "6 decembrie 2026",
+  "titlu": "Radarul AmCupon — 6 decembrie 2026",
+  "intro": "Selecția de azi e făcută automat din ofertele active, după reducere, cod și termen. Primele sunt Networksolutions și Sisterparty, dar mai jos ai toată selecția. Ofertele vin de la magazine prin rețeaua de afiliere; nu le încercăm în coș, așa că citește condițiile înainte să comanzi. Cele care expiră curând sunt marcate.",
   "picks": [
-    {
-      "scor": 100,
-      "magazin": "iaohi.com",
-      "nume_afisat": "Iaohi",
-      "categorie": "Electronice & IT",
-      "categorie_slug": "electronice",
-      "logo_url": "https://www.google.com/s2/favicons?domain=iaohi.com&sz=128",
-      "titlu": "AOHi Black Friday & Cyber Monday: Exclusive 20% OFF Code Now Active",
-      "descriere": "Black Friday is in full swing, and Cyber Monday Week is just around the corner. Now is the perfect time to step up your promotions and maximize your affiliate earnings during the biggest shopping season of the year. We're excited to announce that AOHi's",
-      "cod": "20BFCM",
-      "url": "https://amcupon.ro/cod-reducere/iaohi.com",
-      "zile_ramase": 1,
-      "take": "Grăbește-te: expiră în 1 zi. Ofertă activă — bună dacă te încadrezi în categorie."
-    },
-    {
-      "scor": 100,
-      "magazin": "nobilacasa.ro",
-      "nume_afisat": "Nobilacasa",
-      "categorie": "Casă & Grădină",
-      "categorie_slug": "casa-gradina",
-      "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11677/medium/11677.jpg",
-      "titlu": "Cod: SANTA20= 20% reducere la TOT",
-      "descriere": "Folosește codul de reducere și bucură-te de 20% REDUCERE la toate articolele cu preț întreg, la comenzile de peste 200 lei. Moșul vine cu 20% REDUCERE! Cadouri care aduc zâmbete, produse care îți fac casa mai frumoasă și branduri internaționale pe care le adori. Acum, la prețuri și mai tentante! Valabil doar între 3 și 6 decembrie! Fii Moș Crăciun pentru cei dragi, dar nu uita să te răsfeți și pe tine!",
-      "cod": "SANTA20",
-      "url": "https://amcupon.ro/cod-reducere/nobilacasa.ro",
-      "zile_ramase": 1,
-      "take": "Grăbește-te: expiră în 1 zi. Ofertă activă — bună dacă te încadrezi în categorie."
-    },
     {
       "scor": 100,
       "magazin": "networksolutions.com",
@@ -43,8 +15,8 @@
       "descriere": "Runs: 11/23/2026 - 12/7/2026 Coupon: SITEWIDE30",
       "cod": "SITEWIDE30",
       "url": "https://amcupon.ro/cod-reducere/networksolutions.com",
-      "zile_ramase": 3,
-      "take": "Grăbește-te: expiră în 3 zile. Ofertă activă — bună dacă te încadrezi în categorie."
+      "zile_ramase": 2,
+      "take": "Grăbește-te: expiră în 2 zile. Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
       "scor": 100,
@@ -57,7 +29,7 @@
       "descriere": "Cyber Monday save more now: $15 OFF OVER $99, CODE: BF261",
       "cod": "BF261",
       "url": "https://amcupon.ro/cod-reducere/sisterparty.com",
-      "zile_ramase": 7,
+      "zile_ramase": 6,
       "take": "Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
@@ -71,22 +43,50 @@
       "descriere": "Book your stay Summer 2026 - 20% Off on ALL RATE PLANS. Participating Properties: All CLLIX properties are included, except: 1 Bedroom River View Executive at Spire Residences by CLLIX Hedge Apartments by CLLIX CLLIX Australia 108 Apartments C",
       "cod": "SUMMERCLLIX26",
       "url": "https://amcupon.ro/cod-reducere/cllix.com",
-      "zile_ramase": 6,
-      "take": "Ofertă activă — bună dacă te încadrezi în categorie."
+      "zile_ramase": 5,
+      "take": "Grăbește-te: expiră în 5 zile. Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
       "scor": 75,
-      "magazin": "noriel.ro",
-      "nume_afisat": "Noriel",
-      "categorie": "Copii & Familie",
-      "categorie_slug": "copii",
-      "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/7926/medium/7926.png",
-      "titlu": "20% reducere la comenzi Lego de minimum 149 Lei | 3-6.12.2026",
-      "descriere": "Weekendul LEGO tine 4 zile! Ai 20% reducere la seturile LEGO in valoare de peste 149 lei. Mai multe piese, mai multe constructii si mult mai multa distractie! Profita de oferta de joi pana duminica, in magazinele Noriel si pe noriel.ro Promotie valabila in perioada 3-6.12.2026, in limita stocului disponibil. Oferta nu se cumuleaza cu articolele aflate in alte campanii promotionale.",
+      "magazin": "libris.ro",
+      "nume_afisat": "Libris",
+      "categorie": "Cărți & Educație",
+      "categorie_slug": "carti-educatie",
+      "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/9868/medium/9868.gif",
+      "titlu": "Weekend English Books -20% -50% Idei de cadouri pentru tine și cei dragi!",
+      "descriere": "",
       "cod": "",
-      "url": "https://amcupon.ro/cod-reducere/noriel.ro",
+      "url": "https://amcupon.ro/cod-reducere/libris.ro",
       "zile_ramase": 1,
       "take": "Grăbește-te: expiră în 1 zi. Ofertă activă — bună dacă te încadrezi în categorie."
+    },
+    {
+      "scor": 70,
+      "magazin": "dhgate.com",
+      "nume_afisat": "Dhgate",
+      "categorie": "Fashion",
+      "categorie_slug": "fashion",
+      "logo_url": "https://www.dhgate.com/favicon.ico",
+      "titlu": "DH2026DECSAVE6",
+      "descriere": "Save $6 on orders over $50 using coupon DH2026DECSAVE6 at DHgate.",
+      "cod": "DH2026DECSAVE6",
+      "url": "https://amcupon.ro/cod-reducere/dhgate.com",
+      "zile_ramase": 25,
+      "take": "Bun de prins dacă oricum voiai să-ți reîmprospătezi garderoba."
+    },
+    {
+      "scor": 70,
+      "magazin": "orbitmobile.com",
+      "nume_afisat": "Orbitmobile",
+      "categorie": "Servicii",
+      "categorie_slug": "servicii",
+      "logo_url": "https://www.google.com/s2/favicons?domain=orbitmobile.com&sz=128",
+      "titlu": "Quber Savings",
+      "descriere": "Quber Savings",
+      "cod": "QUBER10",
+      "url": "https://amcupon.ro/cod-reducere/orbitmobile.com",
+      "zile_ramase": 329,
+      "take": "Ofertă activă — bună dacă te încadrezi în categorie."
     }
   ],
   "outro": "Revino mâine la Radar: selecția se reface în fiecare dimineață, din ofertele active atunci.",

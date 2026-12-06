@@ -4644,7 +4644,8 @@
 "id": "qKDgj91s_lOP",
 "brand": "Krups",
 "url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-krups-sensation-milk-ea912hf0-1450w-15-bari-6-retete-5-trepte-rasnita-rezervor-cafea-260g-rezervor-apa-detasabil-1-7l-3-trept.html",
-"pret_vechi": null
+"pret_vechi": null,
+"verificat": "2026-12-06"
 },
 {
 "titlu": "Espressor automat Krups Sensation EA910B10, 1450W, 15 bari, 5 retete, ecran tactil, rezervor cafea 260g, duza de abur, S",
@@ -9772,7 +9773,7 @@
 "titlu": "Aparate de aer condiționat de 18000 BTU",
 "nota": null,
 "in_text": "\\b18000\\s*BTU\\b",
-"actualizat": "2026-11-30",
+"actualizat": "2026-12-06",
 "feeduri": [
 {
 "id": 4152,
@@ -9803,6 +9804,17 @@
 "url_magazin": "https://www.dwyn.ro/aparate-de-aer-conditionat/samus/271487-aparat-de-aer-conditionat-samus-acs-18k01-wifi-18000btu/",
 "pret_vechi": null,
 "verificat": "2026-11-04"
+},
+{
+"titlu": "Aparat aer conditionat Nobus CS51-V3G 18000 BTU, Clasa A++/A+, Inverter, Wi-Fi inclus, model 2025",
+"pret": 2531.85,
+"imagine": "https://cdn.contentspeed.ro/fornello.websales.ro/cs-content/cs-photos/products/original/aparat-aer-conditionat-nobus-cs35-v3g-12000-btu-c_7292_1_17519677539229.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.fornello.ro%2Fincalzire%2Faparate-de-aer-conditionat%2Faparat-aer-conditionat-nobus-cs51-v3g-18000-btu-clasa-a-%2Fa-inverter-wi-fi-inclus-model-2025-cs51-v3g.html",
+"magazin": "fornello.ro",
+"id": "uBit6eLWtjHJ",
+"brand": "Nobus",
+"url_magazin": "https://www.fornello.ro/incalzire/aparate-de-aer-conditionat/aparat-aer-conditionat-nobus-cs51-v3g-18000-btu-clasa-a-/a-inverter-wi-fi-inclus-model-2025-cs51-v3g.html",
+"pret_vechi": null
 },
 {
 "titlu": "TCL Aparat de aer conditionat TCL Elite TAC-18CHSD/XA73IS, 18000 BTU, A++/A+, Inverter, Functie Incalzire, Functie ECO,",
@@ -9950,7 +9962,8 @@
 ],
 "magazine": [
 "agroclima.ro",
-"dwyn.ro"
+"dwyn.ro",
+"fornello.ro"
 ]
 },
 {
@@ -9960,7 +9973,7 @@
 "titlu": "Aparate de aer condiționat de 24000 BTU",
 "nota": null,
 "in_text": "\\b24000\\s*BTU\\b",
-"actualizat": "2026-11-30",
+"actualizat": "2026-12-06",
 "feeduri": [
 {
 "id": 4152,
@@ -9980,6 +9993,17 @@
 }
 ],
 "produse": [
+{
+"titlu": "Aer conditionat Fornello BluStar FAN 24 CB, 24000 BTU, clasa energetica A++",
+"pret": 2799.0,
+"imagine": "https://cdn.contentspeed.ro/fornello.websales.ro/cs-content/cs-photos/products/original/aer-conditionat-fornello-blue-star-fan-24-cb-2400_6713_2_17458197337114.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.fornello.ro%2Fincalzire%2Faparate-de-aer-conditionat%2Faer-conditionat-fornello-blustar-fan-24-cb-24000-btu-clasa-energetica-a-blustar-cb24.html",
+"magazin": "fornello.ro",
+"id": "YuP95iptkhyG",
+"brand": "Fornello",
+"url_magazin": "https://www.fornello.ro/incalzire/aparate-de-aer-conditionat/aer-conditionat-fornello-blustar-fan-24-cb-24000-btu-clasa-energetica-a-blustar-cb24.html",
+"pret_vechi": null
+},
 {
 "titlu": "Aparat de aer conditionat Heinner HAC-CR24WHN, 24000 BTU, Inverter, Clasa A++ (Alb)",
 "pret": 2869.99,
@@ -10003,6 +10027,17 @@
 "url_magazin": "https://www.agroclima.ro/aparat-aer-conditionat-si-montaj/aparat-aer-conditionat-24000-btu-eurocool.html",
 "pret_vechi": null,
 "verificat": "2026-11-04"
+},
+{
+"titlu": "Aparat aer conditionat Nobus CS70-V3G 24000 BTU, Clasa A++/A+, Inverter, Wi-Fi inclus, model 2025",
+"pret": 3406.3,
+"imagine": "https://cdn.contentspeed.ro/fornello.websales.ro/cs-content/cs-photos/products/original/aparat-aer-conditionat-nobus-cs51-v3g-18000-btu-c_7293_1_17519679211116.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.fornello.ro%2Fincalzire%2Faparate-de-aer-conditionat%2Faparat-aer-conditionat-nobus-cs70-v3g-24000-btu-clasa-a-%2Fa-inverter-wi-fi-inclus-model-2025-cs70-v3g.html",
+"magazin": "fornello.ro",
+"id": "oaWT7T0cdwKn",
+"brand": "Nobus",
+"url_magazin": "https://www.fornello.ro/incalzire/aparate-de-aer-conditionat/aparat-aer-conditionat-nobus-cs70-v3g-24000-btu-clasa-a-/a-inverter-wi-fi-inclus-model-2025-cs70-v3g.html",
+"pret_vechi": null
 },
 {
 "titlu": "TCL Aparat de aer conditionat TCL Elite TAC-24CHSD/XA73IS, 24000 BTU, A++/A+, Inverter, Functie Incalzire, Functie ECO,",
@@ -10183,18 +10218,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Aer conditionat TCL Breeze In TAC-24CHSD/UG11V3AH, Hyperinverter, Clasa A+++/A++, Wi-Fi, 24000 BTU, Autocuratare, Autodi",
-"pret": 4330.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4231%2F4231050%2Faparat-de-aer-conditionat-tcl-685d04b0b9560.jpg&type=auto&width=500&sign=Vi3ZgWo6u58xGPLfvSFwdz0QRW3-hNuJRkzEv6L579M",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-racire-aparate-de-aer-conditionat%2Ftcl-aer-conditionat-tcl-breeze-in-tac-24chsd-ug11v3ah-hyperinverter-clasa-a-a-wi-fi-24000-btu-autocuratare-autodiagnosticare-alb-4231050.html",
-"magazin": "evomag.ro",
-"id": "AKjiWImEqJvU",
-"brand": "TCL",
-"url_magazin": "https://www.evomag.ro/electrocasnice-racire-aparate-de-aer-conditionat/tcl-aer-conditionat-tcl-breeze-in-tac-24chsd-ug11v3ah-hyperinverter-clasa-a-a-wi-fi-24000-btu-autocuratare-autodiagnosticare-alb-4231050.html",
-"pret_vechi": null,
-"verificat": "2026-11-06"
-},
-{
 "titlu": "Aer condiționat tip casetă TCL 24000 BTU, Inverter, R32, răcire și încălzire",
 "pret": 6055.37,
 "imagine": "https://gomagcdn.ro/domains2/agroclima.ro/files/product/original/aer-conditionat-tip-caseta-tcl-12000-btu-inverter-a-r32-racire-si-incalzire-92279963666655.png",
@@ -10210,7 +10233,8 @@
 "magazine": [
 "agroclima.ro",
 "dwyn.ro",
-"evomag.ro"
+"evomag.ro",
+"fornello.ro"
 ]
 },
 {
@@ -20766,7 +20790,7 @@
 "titlu": "Puzzle de 500 de piese",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-30",
+"actualizat": "2026-12-06",
 "feeduri": [
 {
 "id": 1528,
@@ -20907,28 +20931,6 @@
 "verificat": "2026-11-14"
 },
 {
-"titlu": "Puzzle cu Flori, 500 de Piese, Multicolor, pentru Adulti",
-"pret": 45.31,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/274907634/0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fpuzzle-cu-flori-500-de-piese-multicolor-pentru-adul%C8%9Bi-9360575%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "5XfXm-WuyM7e",
-"brand": "OEM",
-"url_magazin": "https://infinity.ro/puzzle-cu-flori-500-de-piese-multicolor-pentru-adulți-9360575/p?utm_source=2performant",
-"pret_vechi": 60.41
-},
-{
-"titlu": "Puzzle 500 de piese, Big Ben si cabina telefonica rosie",
-"pret": 45.31,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/274907516/3.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fpuzzle-500-de-piese-big-ben-%C8%99i-cabin%C4%83-telefonic%C4%83-ro%C8%99ie-9360535%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "rI_LP83rSpDS",
-"brand": "OEM",
-"url_magazin": "https://infinity.ro/puzzle-500-de-piese-big-ben-și-cabină-telefonică-roșie-9360535/p?utm_source=2performant",
-"pret_vechi": 60.41
-},
-{
 "titlu": "Puzzle 500 piese - Panorama - Orasul Kotor Muntenegru | Trefl",
 "pret": 47.0,
 "imagine": "https://product-images.dc5.ro/684200048-0.jpeg",
@@ -20973,6 +20975,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Puzzle clasic - Copacul Magic, 500 piese | Trefl",
+"pret": 54.0,
+"imagine": "https://product-images.dc5.ro/5425252855-9031384.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcarturesti.ro%2Fpuzzle%2Fpuzzle-clasic-copacul-magic-500-piese-5425252855",
+"magazin": "carturesti.ro",
+"id": "ghDPEjdKGKIo",
+"brand": "Trefl",
+"url_magazin": "https://carturesti.ro/puzzle/puzzle-clasic-copacul-magic-500-piese-5425252855",
+"pret_vechi": null
+},
+{
 "titlu": "Puzzle clasic - Premium Plus - Finders Keepers Ciuperci, 500 piese | Trefl",
 "pret": 54.0,
 "imagine": "https://product-images.dc5.ro/5425252831-9029311.webp",
@@ -21006,69 +21019,20 @@
 "pret_vechi": null
 },
 {
-"titlu": "Puzzle 500 piese - Bike near Notre Dame | Educa",
-"pret": 54.99,
-"imagine": "https://product-images.dc5.ro/1413624077-0.jpeg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcarturesti.ro%2Fpuzzle%2Fpuzzle-500-piese-bike-near-notre-dame-1413624077",
-"magazin": "carturesti.ro",
-"id": "8au9nRGUnAsi",
-"brand": "Educa",
-"url_magazin": "https://carturesti.ro/puzzle/puzzle-500-piese-bike-near-notre-dame-1413624077",
-"pret_vechi": null
-},
-{
-"titlu": "Puzzle cu Balerina Vintage, 500 de piese, Multicolor",
-"pret": 58.64,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/274907627/0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fpuzzle-cu-balerina-vintage-500-de-piese-multicolor-9360574%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "XMw2fRudEqtw",
-"brand": "OEM",
-"url_magazin": "https://infinity.ro/puzzle-cu-balerina-vintage-500-de-piese-multicolor-9360574/p?utm_source=2performant",
-"pret_vechi": 78.19,
-"verificat": "2026-11-14"
-},
-{
-"titlu": "Puzzle 500 piese, Manarola Cinque Terre, Multicolor, 50x70 cm",
-"pret": 60.41,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/274907535/2.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fpuzzle-500-piese-manarola-cinque-terre-multicolor-50x70-cm-9360541%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "-acmbucFabjU",
-"brand": "OEM",
-"url_magazin": "https://infinity.ro/puzzle-500-piese-manarola-cinque-terre-multicolor-50x70-cm-9360541/p?utm_source=2performant",
-"pret_vechi": null,
-"verificat": "2026-11-05"
-},
-{
-"titlu": "Puzzle cu inorog fluorescent, 500 piese, multicolor",
-"pret": 60.41,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/274907657/2.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fpuzzle-cu-inorog-fluorescent-500-piese-multicolor-9360583%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "zQCWpky2AYMq",
-"brand": "OEM",
-"url_magazin": "https://infinity.ro/puzzle-cu-inorog-fluorescent-500-piese-multicolor-9360583/p?utm_source=2performant",
-"pret_vechi": null,
-"verificat": "2026-11-05"
-},
-{
-"titlu": "Puzzle de Craciun cu Model Grinch, 500 piese, 508x360 mm",
-"pret": 60.41,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/274907673/2.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fpuzzle-de-craciun-cu-model-grinch-500-piese-508x360-mm-9360590%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "kQTm2E_FYgAb",
-"brand": "OEM",
-"url_magazin": "https://infinity.ro/puzzle-de-craciun-cu-model-grinch-500-piese-508x360-mm-9360590/p?utm_source=2performant",
-"pret_vechi": null,
-"verificat": "2026-11-05"
+"titlu": "Puzzle Moomin, 500 piese",
+"pret": 72.24,
+"imagine": "https://static.cartepedia.ro/image/302607/imagine_url.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.cartepedia.ro%2Fcarte%2Fmoomin-puzzle-500-piese-421566.html",
+"magazin": "cartepedia.ro",
+"id": "dc0635999",
+"brand": "",
+"url_magazin": "https://www.cartepedia.ro/carte/moomin-puzzle-500-piese-421566.html",
+"pret_vechi": 84.99
 }
 ],
 "magazine": [
 "cartepedia.ro",
 "carturesti.ro",
-"infinity.ro",
 "ookee.ro"
 ]
 },
@@ -21079,7 +21043,7 @@
 "titlu": "Puzzle 3D",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-30",
+"actualizat": "2026-12-06",
 "feeduri": [
 {
 "id": 1528,
@@ -21111,14 +21075,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Puzzle 3D - National Geographic, Animale Salbatice - Capibara, 56 piese | CubicFun",
-"pret": 35.0,
-"imagine": "https://product-images.dc5.ro/4789789250-1.jpeg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcarturesti.ro%2Fpuzzle%2Fpuzzle-3d-national-geographic-animale-salbatice-capibara-56-piese-4789789250",
+"titlu": "Puzzle 3D - Blue Tit, 34 piese | Kikkerland",
+"pret": 37.0,
+"imagine": "https://product-images.dc5.ro/5398902062-9030586.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcarturesti.ro%2Fpuzzle%2Fpuzzle-3d-blue-tit-34-piese-5398902062",
 "magazin": "carturesti.ro",
-"id": "gsGISFWDz46I",
-"brand": "CubicFun",
-"url_magazin": "https://carturesti.ro/puzzle/puzzle-3d-national-geographic-animale-salbatice-capibara-56-piese-4789789250",
+"id": "cbiKu1ZmMYWx",
+"brand": "Kikkerland",
+"url_magazin": "https://carturesti.ro/puzzle/puzzle-3d-blue-tit-34-piese-5398902062",
 "pret_vechi": null
 },
 {
@@ -21133,17 +21097,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Puzzle 3D - Blue Tit, 34 piese | Kikkerland",
-"pret": 37.0,
-"imagine": "https://product-images.dc5.ro/5398902062-9030586.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcarturesti.ro%2Fpuzzle%2Fpuzzle-3d-blue-tit-34-piese-5398902062",
-"magazin": "carturesti.ro",
-"id": "cbiKu1ZmMYWx",
-"brand": "Kikkerland",
-"url_magazin": "https://carturesti.ro/puzzle/puzzle-3d-blue-tit-34-piese-5398902062",
-"pret_vechi": null
-},
-{
 "titlu": "Puzzle 3D - Woodpecker, 32 piese | Kikkerland",
 "pret": 37.0,
 "imagine": "https://product-images.dc5.ro/5398902053-9030553.png",
@@ -21152,17 +21105,6 @@
 "id": "PLDGoFRTvCUs",
 "brand": "Kikkerland",
 "url_magazin": "https://carturesti.ro/puzzle/puzzle-3d-woodpecker-32-piese-5398902053",
-"pret_vechi": null
-},
-{
-"titlu": "Puzzle 3D - European Goldfinch, 48 piese | Kikkerland",
-"pret": 37.0,
-"imagine": "https://cdn.dc5.ro/img-prod/5398902059-9020065.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcarturesti.ro%2Fpuzzle%2Fpuzzle-3d-european-goldfinch-48-piese-5398902059",
-"magazin": "carturesti.ro",
-"id": "UHMSZVAlV7vY",
-"brand": "Kikkerland",
-"url_magazin": "https://carturesti.ro/puzzle/puzzle-3d-european-goldfinch-48-piese-5398902059",
 "pret_vechi": null
 },
 {
@@ -21238,6 +21180,17 @@
 "verificat": "2026-11-05"
 },
 {
+"titlu": "Puzzle 3D - Harry Potter - Hogwarts Houses, 48 piese | Ugears",
+"pret": 44.5,
+"imagine": "https://product-images.dc5.ro/5129938755-1.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcarturesti.ro%2Fpuzzle%2Fpuzzle-3d-harry-potter-hogwarts-houses-48-piese-5129938755",
+"magazin": "carturesti.ro",
+"id": "t3Oj4WfZOQZB",
+"brand": "Ugears",
+"url_magazin": "https://carturesti.ro/puzzle/puzzle-3d-harry-potter-hogwarts-houses-48-piese-5129938755",
+"pret_vechi": 89.0
+},
+{
 "titlu": "Puzzle 3D mini bila: Disney Stitch Angel si Stitch",
 "pret": 47.52,
 "imagine": "https://www.libris.ro/img/pozeprod/47023/47022661-1-small-1.jpg?ver=1786452439",
@@ -21261,25 +21214,36 @@
 "pret_vechi": null
 },
 {
-"titlu": "Puzzle 3D 50 piese - Build ’n’ Sound - Elefant African | MierEdu",
-"pret": 65.08,
-"imagine": "https://product-images.dc5.ro/3894581747-1.jpeg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcarturesti.ro%2Fpuzzle%2Fpuzzle-3d-50-piese-build-n-sound-elefant-african-3894581747",
+"titlu": "Puzzle 3D - Cuddle - 80 piese | Hot Laser",
+"pret": 69.0,
+"imagine": "https://product-images.dc5.ro/5171022336-0.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcarturesti.ro%2Fpuzzle%2Fpuzzle-3d-cuddle-80-piese-5171022336",
 "magazin": "carturesti.ro",
-"id": "SbqhPnLb3W0h",
-"brand": "MierEdu",
-"url_magazin": "https://carturesti.ro/puzzle/puzzle-3d-50-piese-build-n-sound-elefant-african-3894581747",
+"id": "OasnREqOskgV",
+"brand": "Hot Laser",
+"url_magazin": "https://carturesti.ro/puzzle/puzzle-3d-cuddle-80-piese-5171022336",
 "pret_vechi": null
 },
 {
-"titlu": "Puzzle 3D - Capybara - 60 piese | Hot Laser",
+"titlu": "Puzzle 3D - African Mask - 63 piese | Hot Laser",
 "pret": 69.0,
-"imagine": "https://product-images.dc5.ro/5171022326-0.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcarturesti.ro%2Fpuzzle%2Fpuzzle-3d-capybara-60-piese-5171022326",
+"imagine": "https://product-images.dc5.ro/5171022316-0.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcarturesti.ro%2Fpuzzle%2Fpuzzle-3d-african-mask-63-piese-5171022316",
 "magazin": "carturesti.ro",
-"id": "pfzqy4KI3Fht",
+"id": "Owylp2ZPDT2l",
 "brand": "Hot Laser",
-"url_magazin": "https://carturesti.ro/puzzle/puzzle-3d-capybara-60-piese-5171022326",
+"url_magazin": "https://carturesti.ro/puzzle/puzzle-3d-african-mask-63-piese-5171022316",
+"pret_vechi": null
+},
+{
+"titlu": "Puzzle 3D - Lovers - 161 piese | Hot Laser",
+"pret": 69.0,
+"imagine": "https://cdn.dc5.ro/img-prod/5171022315-0.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcarturesti.ro%2Fpuzzle%2Fpuzzle-3d-lovers-161-piese-5171022315",
+"magazin": "carturesti.ro",
+"id": "2Qffdn5ZJ8NJ",
+"brand": "Hot Laser",
+"url_magazin": "https://carturesti.ro/puzzle/puzzle-3d-lovers-161-piese-5171022315",
 "pret_vechi": null
 },
 {
@@ -21341,7 +21305,7 @@
 "titlu": "Mașini cu telecomandă",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-30",
+"actualizat": "2026-12-06",
 "feeduri": [
 {
 "id": 8740,
@@ -21373,14 +21337,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Masina Acrobatica cu telecomanda si acumulatori Engros TP14",
-"pret": 44.99,
-"imagine": "https://bazarulonline.ro/images/detailed/9109/res_f5f539232053da6028b2932508705382.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fcarucior-pentru-papusi-cu-papusa-engros-tp13-clone",
+"titlu": "MASINA CU TELECOMANDA ENGROS",
+"pret": 45.0,
+"imagine": "https://bazarulonline.ro/images/detailed/12777/05b698f3a35564d05569701b023f2581.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fmasina-cu-telecomanda-engros-ro-21",
 "magazin": "bazarulonline.ro",
-"id": "4BvECiSSPnBO",
+"id": "521IroMC5xi1",
 "brand": "",
-"url_magazin": "https://bazarulonline.ro/carucior-pentru-papusi-cu-papusa-engros-tp13-clone",
+"url_magazin": "https://bazarulonline.ro/masina-cu-telecomanda-engros-ro-21",
 "pret_vechi": null
 },
 {
@@ -21439,14 +21403,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Masina Sport cu Telecomanda, Scara 1:20, 27 MHz, 20 cm, Rosu sau Galben Engros",
-"pret": 74.03,
-"imagine": "https://bazarulonline.ro/images/detailed/12408/masina-sport-cu-telecomanda-scara-1-20-27-mhz-20-cm-rosu-sau-galben.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fmasina-sport-cu-telecomanda-scara-1-20-27-mhz-20-cm-rosu-sau-galben-engros",
+"titlu": "Mașină de poliție metalică la scara 1:16, telecomandă, lumini și acumulator, 32,5 cm Engros",
+"pret": 65.99,
+"imagine": "https://bazarulonline.ro/images/detailed/12735/produs~101215491.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fmain-de-poliie-metalic-la-scara-1-16-telecomand-lumini-i-acumulator-32-5-cm-engros",
 "magazin": "bazarulonline.ro",
-"id": "-fU639ms59f_",
+"id": "7u-fZ1BsaOFo",
 "brand": "",
-"url_magazin": "https://bazarulonline.ro/masina-sport-cu-telecomanda-scara-1-20-27-mhz-20-cm-rosu-sau-galben-engros",
+"url_magazin": "https://bazarulonline.ro/main-de-poliie-metalic-la-scara-1-16-telecomand-lumini-i-acumulator-32-5-cm-engros",
 "pret_vechi": null
 },
 {
@@ -21472,6 +21436,17 @@
 "url_magazin": "https://infinity.ro/masina-cu-telecomanda-exost-rc-star-rush-1580685/p?utm_source=2performant",
 "pret_vechi": 107.81,
 "verificat": "2026-11-05"
+},
+{
+"titlu": "Masina RC Timebox, - Lamborghini 4WD pentru viteza si drift, Verde",
+"pret": 109.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/masina-rc-timebox-lamborghini-4wd-pentru-GS-743-VE-1.jpg?v=1793271122",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fmasina-rc-timebox-lamborghini-4wd-pentru-viteza-si-drift-model-cu-3-trepte-de-acceleratie-2-seturi-de-anvelope-obstacole-si-lumini-incluse-baterie-reincarcabila-cu-autonomie-extinsa-verde-1%3Fvariant%3D56981827453312",
+"magazin": "timebox.ro",
+"id": "RRe7rhe1FICE",
+"brand": "Timebox",
+"url_magazin": "https://timebox.ro/products/masina-rc-timebox-lamborghini-4wd-pentru-viteza-si-drift-model-cu-3-trepte-de-acceleratie-2-seturi-de-anvelope-obstacole-si-lumini-incluse-baterie-reincarcabila-cu-autonomie-extinsa-verde-1?variant=56981827453312",
+"pret_vechi": 209.99
 },
 {
 "titlu": "Masina Cu Telecomanda Bmw I5 Rosu Scara 1 La 24",
@@ -21579,17 +21554,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Masina cu telecomanda lamborghini sian portocaliu cu scara 1 la 24",
-"pret": 119.39,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/270053636/image-133dc66f1f5145008331d03976e44b4b.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fmasina-cu-telecomanda-lamborghini-sian-portocaliu-cu-scara-1-la-24-1856936%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "rDNftgrawW93",
-"brand": "Rastar",
-"url_magazin": "https://infinity.ro/masina-cu-telecomanda-lamborghini-sian-portocaliu-cu-scara-1-la-24-1856936/p?utm_source=2performant",
-"pret_vechi": null
-},
-{
 "titlu": "Masina cu telecomanda lamborghini galben cu scara 1 la 24",
 "pret": 119.39,
 "imagine": "https://infinityro.vteximg.com.br/arquivos/ids/214281240/image-39748eb8a9594a2b925b006b1754b662.jpg",
@@ -21614,22 +21578,33 @@
 "verificat": "2026-11-05"
 },
 {
-"titlu": "Masina cu telecomanda bentley continental gt negru cu scara 1 la 24",
-"pret": 119.39,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/266341024/image-ed90b245a03f443f88fe59e2430aa15d.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fmasina-cu-telecomanda-bentley-continental-gt-negru-cu-scara-1-la-24-1139674%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "-V-PLRXO8LE_",
-"brand": "Rastar 1:24",
-"url_magazin": "https://infinity.ro/masina-cu-telecomanda-bentley-continental-gt-negru-cu-scara-1-la-24-1139674/p?utm_source=2performant",
-"pret_vechi": 154.57,
-"verificat": "2026-11-14"
+"titlu": "Masina RC Van Off-Road 4WD pentru drift si viteza, Telecomanda 2.4GHz, Verde",
+"pret": 119.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/masina-rc-van-off-road-4wd-GS-745-VE-1.jpg?v=1792749275",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fmasina-rc-van-off-road-4wd-pentru-drift-si-viteza-telecomanda-2-4ghz-faruri-led-anvelope-interschimbabile-strada-off-road-set-obstacole-baterie-reincarcabila-potrivita-pentru-fete-si-baieti-verde%3Fvariant%3D56975552774528",
+"magazin": "timebox.ro",
+"id": "_xJhSKMstLpa",
+"brand": "Timebox",
+"url_magazin": "https://timebox.ro/products/masina-rc-van-off-road-4wd-pentru-drift-si-viteza-telecomanda-2-4ghz-faruri-led-anvelope-interschimbabile-strada-off-road-set-obstacole-baterie-reincarcabila-potrivita-pentru-fete-si-baieti-verde?variant=56975552774528",
+"pret_vechi": 249.99
+},
+{
+"titlu": "Masina cu Telecomanda Timebox, 1:20, 4x4, Tip Autobuz Scolar, Drift 360°, Rosu",
+"pret": 129.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/masina-cu-telecomanda-timebox-1-20-GS-523-M1-1.webp?v=1793198364",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fmasina-cu-telecomanda-timebox-tip-autobuz-scolarscara-120-4x4-drift-360-flip-90-spray-led-uri-muzica-si-baterii-reincarcabile-cadou-pentru-copii-3-ani-rosu%3Fvariant%3D56049106485632",
+"magazin": "timebox.ro",
+"id": "T7NzZ6by9ozc",
+"brand": "Timebox",
+"url_magazin": "https://timebox.ro/products/masina-cu-telecomanda-timebox-tip-autobuz-scolarscara-120-4x4-drift-360-flip-90-spray-led-uri-muzica-si-baterii-reincarcabile-cadou-pentru-copii-3-ani-rosu?variant=56049106485632",
+"pret_vechi": 209.9
 }
 ],
 "magazine": [
 "bazarulonline.ro",
 "infinity.ro",
-"ookee.ro"
+"ookee.ro",
+"timebox.ro"
 ]
 },
 {
@@ -21639,7 +21614,7 @@
 "titlu": "Mașinuțe electrice pentru copii",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-30",
+"actualizat": "2026-12-06",
 "feeduri": [
 {
 "id": 8404,
@@ -21669,30 +21644,6 @@
 "brand": "BabyRoll.ro",
 "url_magazin": "https://babyroll.ro/masinute-copii/2182-masina-electrica-pentru-copii-tip-nava-spatiala-25-5-ani-muzica-si-lumini-verde-12v-h901.html?utm_source=2performant",
 "pret_vechi": null,
-"verificat": "2026-11-05"
-},
-{
-"titlu": "Masinuta electrica Bumper Car pentru copii, 2 joystick-uri, rotire 360°, lumini LED, centura siguranta, Alb/Albastru",
-"pret": 729.75,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/273317027/image-73f78e25fb9443a9bd245cce4d155986.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fmasinuta-electrica-bumper-car-pentru-copii-2-joystick-uri-rotire-360-lumini-led-centura-siguranta-alb-albastru-9261681%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "IZBbot210904",
-"brand": "OEM",
-"url_magazin": "https://infinity.ro/masinuta-electrica-bumper-car-pentru-copii-2-joystick-uri-rotire-360-lumini-led-centura-siguranta-alb-albastru-9261681/p?utm_source=2performant",
-"pret_vechi": 829.49,
-"verificat": "2026-11-05"
-},
-{
-"titlu": "Masinuta electrica 2 in 1: ride-on si mop detasabil, lumini LED, spatiu depozitare jucarii, interior/exterior, Clickzu",
-"pret": 749.0,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/270187545/image-f3674bf3395b4035931d9a83886c29dd.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fmasinuta-electrica-2-in-1-ride-on-si-mop-detasabil-lumini-led-spatiu-depozitare-jucarii-interior-exterior-clickzu-1878789%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "GI5En0VtdvEV",
-"brand": "Clickzu",
-"url_magazin": "https://infinity.ro/masinuta-electrica-2-in-1-ride-on-si-mop-detasabil-lumini-led-spatiu-depozitare-jucarii-interior-exterior-clickzu-1878789/p?utm_source=2performant",
-"pret_vechi": 999.0,
 "verificat": "2026-11-05"
 },
 {
@@ -21816,52 +21767,6 @@
 "verificat": "2026-11-05"
 },
 {
-"titlu": "Masinuta electrica pentru copii 3 ani+, Mercedes Benz AMG SL65S, rosu",
-"pret": 1289.21,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/266621998/image-cbcb4a9f5fdb4ceea41a502b0b8fc3a8.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fmasinuta-electrica-pentru-copii-3-ani-mercedes-benz-amg-sl65s-rosu-1206637%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "bJxFIBQG6AzU",
-"brand": "ramiz",
-"url_magazin": "https://infinity.ro/masinuta-electrica-pentru-copii-3-ani-mercedes-benz-amg-sl65s-rosu-1206637/p?utm_source=2performant",
-"pret_vechi": 1718.94,
-"verificat": "2026-11-14"
-},
-{
-"titlu": "Masinuta electrica pentru copii 3 ani+, Turbo S, cu faruri LED si comenzi pe volan si muzica, rosu",
-"pret": 1290.74,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/266621800/image-5a5449a383c9421ba27abcf4edfe80b2.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fmasinuta-electrica-pentru-copii-3-ani-turbo-s-cu-faruri-led-si-comenzi-pe-volan-si-muzica-rosu-1206583%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "YRTuQ-LrfU76",
-"brand": "ramiz",
-"url_magazin": "https://infinity.ro/masinuta-electrica-pentru-copii-3-ani-turbo-s-cu-faruri-led-si-comenzi-pe-volan-si-muzica-rosu-1206583/p?utm_source=2performant",
-"pret_vechi": 1548.88,
-"verificat": "2026-11-05"
-},
-{
-"titlu": "Masinuta electrica pentru copii 3 ani+, BMW 6 Series GT, rosu",
-"pret": 1307.12,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/266621905/image-1d271219810648c69e124b1c177cc230.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fmasinuta-electrica-pentru-copii-3-ani-bmw-6-series-gt-rosu-1206603%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "WV5--u1hnZug",
-"brand": "ramiz",
-"url_magazin": "https://infinity.ro/masinuta-electrica-pentru-copii-3-ani-bmw-6-series-gt-rosu-1206603/p?utm_source=2performant",
-"pret_vechi": 1742.84
-},
-{
-"titlu": "Masinuta electrica pentru copii 3 ani+, Mercedes Benz C63 AMG, negru",
-"pret": 1390.97,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/266621987/image-fef9d55fcc7344f7968119cb01789480.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fmasinuta-electrica-pentru-copii-3-ani-mercedes-benz-c63-amg-negru-1206636%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "AKXgYG3dZYAW",
-"brand": "ramiz",
-"url_magazin": "https://infinity.ro/masinuta-electrica-pentru-copii-3-ani-mercedes-benz-c63-amg-negru-1206636/p?utm_source=2performant",
-"pret_vechi": 1854.63
-},
-{
 "titlu": "Masina electrica copii mini countryman, 12v",
 "pret": 1390.99,
 "imagine": "https://www.ookee.ro/300109-large_default/masina-electrica-copii-mini-countryman-12v.jpg",
@@ -21874,21 +21779,52 @@
 "verificat": "2026-11-05"
 },
 {
-"titlu": "Masinuta electrica pentru copii 3 ani+, Mercedes Benz AMG SL65S, alb",
-"pret": 1432.46,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/266621849/image-c40607616661475e8f38f6b5751d47dc.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fmasinuta-electrica-pentru-copii-3-ani-mercedes-benz-amg-sl65s-alb-1206593%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "1KNOLLI8n0Y3",
-"brand": "ramiz",
-"url_magazin": "https://infinity.ro/masinuta-electrica-pentru-copii-3-ani-mercedes-benz-amg-sl65s-alb-1206593/p?utm_source=2performant",
-"pret_vechi": 1718.94,
-"verificat": "2026-11-05"
+"titlu": "Masinuta Electrica de Politie Pentru Copii, 4x4, 12V, 2 Locuri, Rosu - AT-F8",
+"pret": 1550.0,
+"imagine": "http://babyroll.ro/4605/masinuta-electrica-de-politie-pentru-copii-4x4-12v-2-locuri-rosu-at-f8.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbabyroll.ro%2Fmasinute-copii%2F662-masinuta-electrica-de-politie-pentru-copii-4x4-12v-2-locuri-rosu-at-f8-5941994201873.html%3Futm_source%3D2performant",
+"magazin": "babyroll.ro",
+"id": "yRXgA_5TQBRK",
+"brand": "BabyRoll.ro",
+"url_magazin": "https://babyroll.ro/masinute-copii/662-masinuta-electrica-de-politie-pentru-copii-4x4-12v-2-locuri-rosu-at-f8-5941994201873.html?utm_source=2performant",
+"pret_vechi": null
+},
+{
+"titlu": "Masinuta Electrica de Politie Pentru Copii, 4x4, 12V, 2 Locuri, Alb - AT-F8",
+"pret": 1550.0,
+"imagine": "http://babyroll.ro/4541/masinuta-electrica-de-politie-pentru-copii-4x4-12v-2-locuri-alb.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbabyroll.ro%2Fmasinute-copii%2F653-masinuta-electrica-de-politie-pentru-copii-4x4-12v-2-locuri-alb-5941994201934.html%3Futm_source%3D2performant",
+"magazin": "babyroll.ro",
+"id": "1CfTh-gMnUF_",
+"brand": "BabyRoll.ro",
+"url_magazin": "https://babyroll.ro/masinute-copii/653-masinuta-electrica-de-politie-pentru-copii-4x4-12v-2-locuri-alb-5941994201934.html?utm_source=2performant",
+"pret_vechi": null
+},
+{
+"titlu": "Masina electrica copii Porche Macan turbo, 12V alabstra, ROLLPLAY 31222",
+"pret": 1631.45,
+"imagine": "https://www.ookee.ro/307329-large_default/masina-electrica-copii-porche-macan-turbo-alabstra.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ookee.ro%2Fvehicule-electrice%2F87479-masina-electrica-copii-porche-macan-turbo-alabstra-4894662312221.html",
+"magazin": "ookee.ro",
+"id": "cf899c52f",
+"brand": "Rollplay",
+"url_magazin": "https://www.ookee.ro/vehicule-electrice/87479-masina-electrica-copii-porche-macan-turbo-alabstra-4894662312221.html",
+"pret_vechi": 3262.9
+},
+{
+"titlu": "Masina electrica copii porche 918 spyder, 12v, cu telecomanda",
+"pret": 1761.97,
+"imagine": "https://www.ookee.ro/300078-large_default/masina-electrica-copii-porche-918-spyder-12v-cu-telecomanda.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ookee.ro%2Fvehicule-electrice%2F112922-masina-electrica-copii-porche-918-spyder-12v-cu-telecomanda.html",
+"magazin": "ookee.ro",
+"id": "71e03c20b",
+"brand": "Rollplay",
+"url_magazin": "https://www.ookee.ro/vehicule-electrice/112922-masina-electrica-copii-porche-918-spyder-12v-cu-telecomanda.html",
+"pret_vechi": 3262.9
 }
 ],
 "magazine": [
 "babyroll.ro",
-"infinity.ro",
 "ookee.ro"
 ]
 },
@@ -21899,7 +21835,7 @@
 "titlu": "Jucării Montessori",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-30",
+"actualizat": "2026-12-06",
 "feeduri": [
 {
 "id": 5171,
@@ -21976,18 +21912,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Jucarie senzoriala Montessori pentru sortarea culorilor, antistres, motricitate fina, Dinozaurul Colorat, +3 ani",
-"pret": 45.0,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/271720683/image-047fe7f3197a490eb705c65b64469e03.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fjucarie-senzoriala-montessori-pentru-sortarea-culorilor-antistres-motricitate-fina-dinozaurul-colorat-3-ani-9109240%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "Y9lnVXMcs295",
-"brand": "OEM",
-"url_magazin": "https://infinity.ro/jucarie-senzoriala-montessori-pentru-sortarea-culorilor-antistres-motricitate-fina-dinozaurul-colorat-3-ani-9109240/p?utm_source=2performant",
-"pret_vechi": null,
-"verificat": "2026-11-05"
-},
-{
 "titlu": "Set Ferma din Lemn pentru Copii cu Animale Tractor si Accesorii Joc Educativ Montessori de Rol Engros",
 "pret": 48.0,
 "imagine": "https://bazarulonline.ro/images/detailed/10398/IMG_1915.jpeg",
@@ -21997,18 +21921,6 @@
 "brand": "",
 "url_magazin": "https://bazarulonline.ro/set-ferma-din-lemn-pentru-copii-cu-animale-tractor-si-accesorii-joc-educativ-montessori-de-rol-engros",
 "pret_vechi": null
-},
-{
-"titlu": "Jucarie educativa Montessori – Calendar din lemn cu activitati, 3+ ani",
-"pret": 63.95,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/271853938/image-df75319134f94ff8af33c38457b18d3e.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fjucarie-educativa-montessori-calendar-din-lemn-cu-activitati-3-ani-9116275%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "PI2J7VBvG_rj",
-"brand": "Unbranded/Generic",
-"url_magazin": "https://infinity.ro/jucarie-educativa-montessori-calendar-din-lemn-cu-activitati-3-ani-9116275/p?utm_source=2performant",
-"pret_vechi": null,
-"verificat": "2026-11-05"
 },
 {
 "titlu": "Jucarie de Tras din Lemn - Crocodil Montessori - Nurio",
@@ -22032,18 +21944,6 @@
 "brand": "Nurio",
 "url_magazin": "https://www.nurio.ro/jucarie-educativa-si-interactiva-cub-montessori-cu-activitati-senzoriale-pentru-copii.html",
 "pret_vechi": 109.0,
-"verificat": "2026-11-05"
-},
-{
-"titlu": "Jucarie Educativa Montessori „Ariciul Spike”, Dezvoltare Motricitate Fina, Sortare Culori, 12 Pcs, 18 luni+, Multicolor",
-"pret": 70.0,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/271417619/image-0af1cacd2c06486eaa714ca09d543a47.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fjucarie-educativa-montessori-ariciul-spike-dezvoltare-motricitate-fina-sortare-culori-12-pcs-18-luni-multicolor-9103714%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "KoJmlsCx0cIf",
-"brand": "OEM",
-"url_magazin": "https://infinity.ro/jucarie-educativa-montessori-ariciul-spike-dezvoltare-motricitate-fina-sortare-culori-12-pcs-18-luni-multicolor-9103714/p?utm_source=2performant",
-"pret_vechi": null,
 "verificat": "2026-11-05"
 },
 {
@@ -22082,30 +21982,6 @@
 "verificat": "2026-11-05"
 },
 {
-"titlu": "Jucarie Interactiva Montessori 6 in 1 tip Busy Cube Senzorial pentru Bebelusi, Dezvoltare Motricitate Fina, Coordonare",
-"pret": 105.0,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/271417603/image-c0e8bf4a5b004dcd80cca95280e5722f.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fjucarie-interactiva-montessori-6-in-1-tip-busy-cube-senzorial-pentru-bebelusi-dezvoltare-motricitate-fina-coordonare-9103711%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "U3z0eMJnKGnF",
-"brand": "OEM",
-"url_magazin": "https://infinity.ro/jucarie-interactiva-montessori-6-in-1-tip-busy-cube-senzorial-pentru-bebelusi-dezvoltare-motricitate-fina-coordonare-9103711/p?utm_source=2performant",
-"pret_vechi": null,
-"verificat": "2026-11-05"
-},
-{
-"titlu": "Casuta de jucarie cu activitati senzoriale montessori",
-"pret": 105.25,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/268737328/image-b8bb79244e5f45e18e39e5430d8c0817.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fcasuta-de-jucarie-cu-activitati-senzoriale-montessori-1660929%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "eNhrZw630ap2",
-"brand": "Jucarii Bebe",
-"url_magazin": "https://infinity.ro/casuta-de-jucarie-cu-activitati-senzoriale-montessori-1660929/p?utm_source=2performant",
-"pret_vechi": 123.82,
-"verificat": "2026-11-05"
-},
-{
 "titlu": "Cub Montessori Deblocare - Jucarie de Indemanare",
 "pret": 109.0,
 "imagine": "https://gomagcdn.ro/domains/nurio.ro/files/product/large/dsc9819-10000-8270.jpg",
@@ -22140,40 +22016,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Circuit jucarie din lemn Marble Building Blocks, Montessori, 42 piese",
-"pret": 170.0,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/271846773/image-53f12959cbb04238964ea4dab1aedb38.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fcircuit-jucarie-din-lemn-marble-building-blocks-montessori-42-piese-9116182%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "i-AmlkhdXTYv",
-"brand": "Ileana Prodexim",
-"url_magazin": "https://infinity.ro/circuit-jucarie-din-lemn-marble-building-blocks-montessori-42-piese-9116182/p?utm_source=2performant",
-"pret_vechi": 270.0,
-"verificat": "2026-11-05"
-},
-{
-"titlu": "Jucarie educativa din lemn Montessori cu 5 laturi diferite si 9 Activitati, Model Broscuta",
-"pret": 196.57,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/275599122/image-35cbe9380c2347198ecdcae1b3b35231.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fjucarie-educativa-din-lemn-montessori-cu-5-laturi-diferite-si-9-activitati-model-broscuta-9396080%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "2vuGLOfzYqfN",
-"brand": "Welora",
-"url_magazin": "https://infinity.ro/jucarie-educativa-din-lemn-montessori-cu-5-laturi-diferite-si-9-activitati-model-broscuta-9396080/p?utm_source=2performant",
-"pret_vechi": 360.01
-},
-{
-"titlu": "Jucarie educativa din lemn, Montessori, Hexagon cu activitati, 8 in 1, copii 1-6 ani",
-"pret": 208.84,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/275780292/image-fde2d0cd6f8945298b5e1ab69dc0b9e3.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fjucarie-educativa-din-lemn-montessori-hexagon-cu-activitati-8-in-1-copii-1-6-ani-9402078%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "eEcyJZvQh715",
-"brand": "Welora",
-"url_magazin": "https://infinity.ro/jucarie-educativa-din-lemn-montessori-hexagon-cu-activitati-8-in-1-copii-1-6-ani-9402078/p?utm_source=2performant",
-"pret_vechi": 440.73
-},
-{
 "titlu": "Set Carucior de Curatenie de Lemn Copii Montessori - Nurio",
 "pret": 247.0,
 "imagine": "https://gomagcdn.ro/domains/nurio.ro/files/product/large/set-mobil-de-curatenie-din-lemn-cu-accesorii-montessori-copie-831704.jpg",
@@ -22199,7 +22041,6 @@
 "magazine": [
 "atelierulfamiliei.ro",
 "bazarulonline.ro",
-"infinity.ro",
 "nurio.ro"
 ]
 },
@@ -22210,7 +22051,7 @@
 "titlu": "Păpuși Barbie",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-30",
+"actualizat": "2026-12-06",
 "feeduri": [
 {
 "id": 8314,
@@ -22230,30 +22071,6 @@
 }
 ],
 "produse": [
-{
-"titlu": "Papusa barbie blonda cu costum de baie roz la piscina",
-"pret": 41.08,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/269763873/image-58ebe3ae0ef34bcda7123e302c3d733c.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fpapusa-barbie-blonda-cu-costum-de-baie-roz-la-piscina-1815683%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "NjXShSK7Vr_J",
-"brand": "BARBIE - I can be",
-"url_magazin": "https://infinity.ro/papusa-barbie-blonda-cu-costum-de-baie-roz-la-piscina-1815683/p?utm_source=2performant",
-"pret_vechi": 82.36,
-"verificat": "2026-11-14"
-},
-{
-"titlu": "Papusa barbie bruneta cu costum de baie in doua culori",
-"pret": 47.27,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/269755636/image-23b541584e6f4db3b101858719a8033e.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fpapusa-barbie-bruneta-cu-costum-de-baie-in-doua-culori-1811482%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "msqErxz3fhEI",
-"brand": "BARBIE - I can be",
-"url_magazin": "https://infinity.ro/papusa-barbie-bruneta-cu-costum-de-baie-in-doua-culori-1811482/p?utm_source=2performant",
-"pret_vechi": 82.36,
-"verificat": "2026-11-14"
-},
 {
 "titlu": "BARBIE PAPUSA CHELSEA BLONDA CU ROCHITA ROZ CU BULINE",
 "pret": 51.28,
@@ -22310,18 +22127,6 @@
 "pret_vechi": 101.82
 },
 {
-"titlu": "Barbie papusa cariere asistenta medicala",
-"pret": 81.54,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/1653245/image-6cffd7e631d743dd9ef0b9816faa49f6.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fbarbie-papusa-cariere-asistenta-medicala-380606%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "H2v2x0mieEax",
-"brand": "OEM",
-"url_magazin": "https://infinity.ro/barbie-papusa-cariere-asistenta-medicala-380606/p?utm_source=2performant",
-"pret_vechi": 95.93,
-"verificat": "2026-11-14"
-},
-{
 "titlu": "PAPUSA BARBIE CARIERE",
 "pret": 82.35,
 "imagine": "https://gomagcdn.ro/domains/atelierulfamiliei.ro/files/product/large/papusa-barbie-cariere-778430.jpg",
@@ -22344,79 +22149,19 @@
 "pret_vechi": 130.78
 },
 {
-"titlu": "Papusa Barbie pop star cu microfon, varsta 3+ ani",
-"pret": 88.2,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/274037458/3.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fpapusa-barbie-pop-star-cu-microfon-varsta-3-ani-9318049%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "4d2ngb61_KiL",
-"brand": "Barbie",
-"url_magazin": "https://infinity.ro/papusa-barbie-pop-star-cu-microfon-varsta-3-ani-9318049/p?utm_source=2performant",
-"pret_vechi": 131.16,
-"verificat": "2026-11-14"
-},
-{
-"titlu": "Barbie Papusa Barbie You Can Be Gimnasta Blonda",
-"pret": 91.2,
-"imagine": "https://gomagcdn.ro/domains/atelierulfamiliei.ro/files/product/large/barbie-papusa-barbie-you-can-be-gimnasta-blonda-124032.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.atelierulfamiliei.ro%2Fbarbie-papusa-barbie-you-can-be-gimnasta-blonda.html",
+"titlu": "BARBIE STYLE PAPUSA BARBIE CRACIUNITA",
+"pret": 82.82,
+"imagine": "https://gomagcdn.ro/domains/atelierulfamiliei.ro/files/product/large/barbie-style-papusa-barbie-craciunita-946282.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.atelierulfamiliei.ro%2Fbarbie-style-papusa-barbie-craciunita.html",
 "magazin": "atelierulfamiliei.ro",
-"id": "6r50vTV0Qprg",
+"id": "nFjex6aZitCb",
 "brand": "Mattel",
-"url_magazin": "https://www.atelierulfamiliei.ro/barbie-papusa-barbie-you-can-be-gimnasta-blonda.html",
-"pret_vechi": 144.85
-},
-{
-"titlu": "Papusa barbie fashionista blonda cu parul prin in coada si fusta roz",
-"pret": 96.33,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/266357657/image-3ceac4c28b3541648ddb7f557f16b80e.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fpapusa-barbie-fashionista-blonda-cu-parul-prin-in-coada-si-fusta-roz-1143755%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "nk_rNRNOhpvz",
-"brand": "BARBIE - Fashionistas",
-"url_magazin": "https://infinity.ro/papusa-barbie-fashionista-blonda-cu-parul-prin-in-coada-si-fusta-roz-1143755/p?utm_source=2performant",
-"pret_vechi": 113.33,
-"verificat": "2026-11-14"
-},
-{
-"titlu": "Papusa barbie fashionista blonda",
-"pret": 96.33,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/266357587/image-559fb08866e54decb99281dc90151e2b.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fpapusa-barbie-fashionista-blonda-1143739%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "gFjlKjZDejNE",
-"brand": "BARBIE - Fashionistas",
-"url_magazin": "https://infinity.ro/papusa-barbie-fashionista-blonda-1143739/p?utm_source=2performant",
-"pret_vechi": 113.33,
-"verificat": "2026-11-14"
-},
-{
-"titlu": "Papusa barbie fashionista bruneta cu salopeta verde",
-"pret": 96.33,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/266358390/image-71703d92d0754b90a45751d46772bac4.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fpapusa-barbie-fashionista-bruneta-cu-salopeta-verde-1143910%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "Aw7x8t77wvo9",
-"brand": "BARBIE - Fashionistas",
-"url_magazin": "https://infinity.ro/papusa-barbie-fashionista-bruneta-cu-salopeta-verde-1143910/p?utm_source=2performant",
-"pret_vechi": 113.33,
-"verificat": "2026-11-14"
-},
-{
-"titlu": "Papusa Barbie Fashionista Cu Parul Mov Si Rochita Cu Fluturasi",
-"pret": 103.5,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/270528646/image-f4dda03a9bc546f59f89f5fd89b81b25.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fpapusa-barbie-fashionista-cu-parul-mov-si-rochita-cu-fluturasi-9029842%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "T2zHj43WuMZi",
-"brand": "BARBIE - Fashionistas",
-"url_magazin": "https://infinity.ro/papusa-barbie-fashionista-cu-parul-mov-si-rochita-cu-fluturasi-9029842/p?utm_source=2performant",
-"pret_vechi": 124.92
+"url_magazin": "https://www.atelierulfamiliei.ro/barbie-style-papusa-barbie-craciunita.html",
+"pret_vechi": 131.52
 }
 ],
 "magazine": [
-"atelierulfamiliei.ro",
-"infinity.ro"
+"atelierulfamiliei.ro"
 ]
 },
 {
@@ -22426,7 +22171,7 @@
 "titlu": "Jocuri de societate",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-11-30",
+"actualizat": "2026-12-06",
 "feeduri": [
 {
 "id": 811,
@@ -22447,26 +22192,26 @@
 ],
 "produse": [
 {
-"titlu": "Joc de societate magnetic Paw Patrol: Dispoziție însorită - Pentru copii",
-"pret": 33.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/m/a/magnitna_igra_pes_patrul_slanchevo_nastroenie_detska_1794386936_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fjoc-de-societate-magnetic-paw-patrol-dispozitie-insorita-pentru-copii%2F",
+"titlu": "Joc de societate Domino cu animale – Pentru copii",
+"pret": 30.59,
+"imagine": "https://www.ozone.ro/media/catalog/product/n/a/nastolna_igra_domino_s_zhivotni_detska_1795711414_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fjoc-de-societate-domino-cu-animale-pentru-copii%2F",
 "magazin": "ozone.ro",
-"id": "kAgwMmslPyht",
+"id": "Y5XNZ14J_8HL",
 "brand": "Dodo",
-"url_magazin": "https://www.ozone.ro/product/joc-de-societate-magnetic-paw-patrol-dispozitie-insorita-pentru-copii/",
-"pret_vechi": null
+"url_magazin": "https://www.ozone.ro/product/joc-de-societate-domino-cu-animale-pentru-copii/",
+"pret_vechi": 33.99
 },
 {
-"titlu": "Joc de societate magnetic Paw Patrol: La locul de joacă - Pentru copii",
+"titlu": "Joc de societate Spin the Bottle - Petrecere",
 "pret": 33.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/m/a/magnitna_igra_pes_patrul_na_ploshtadkata_detska_1794387299_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fjoc-de-societate-magnetic-paw-patrol-la-locul-de-joaca-pentru-copii%2F",
+"imagine": "https://www.ozone.ro/media/catalog/product/n/a/nastolna_igra_spin_the_bottle_parti_1792480733_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fjoc-de-societate-spin-the-bottle-petrecere%2F",
 "magazin": "ozone.ro",
-"id": "d6fURdnk7vhJ",
-"brand": "Dodo",
-"url_magazin": "https://www.ozone.ro/product/joc-de-societate-magnetic-paw-patrol-la-locul-de-joaca-pentru-copii/",
-"pret_vechi": null
+"id": "QsiJYeo2H8PH",
+"brand": "Legami",
+"url_magazin": "https://www.ozone.ro/product/joc-de-societate-spin-the-bottle-petrecere/",
+"pret_vechi": 37.75
 },
 {
 "titlu": "Joc de societate Gamex, Pisici cu bombe Engros",
@@ -22480,50 +22225,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "NORIEL Joc de societate, Connect & Spin, Pentru copii, Albastru Engros",
-"pret": 36.66,
-"imagine": "https://bazarulonline.ro/images/detailed/11340/joc-de-societate-connect-spin-pentru-copii-albastru.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fnoriel-joc-de-societate-connect-and-spin-pentru-copii-albastru-engros",
-"magazin": "bazarulonline.ro",
-"id": "jk9ZS3DL6EqK",
-"brand": "",
-"url_magazin": "https://bazarulonline.ro/noriel-joc-de-societate-connect-and-spin-pentru-copii-albastru-engros",
-"pret_vechi": null
-},
-{
-"titlu": "Joc de societate Ligretto card game: Blue set - De familie",
-"pret": 37.1,
-"imagine": "https://www.ozone.ro/media/catalog/product/n/a/nastolna_igra_ligretto_card_game_blue_set_semeyna_1714375057_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fjoc-de-societate-ligretto-card-game-blue-set-de-familie%2F",
-"magazin": "ozone.ro",
-"id": "u7Zw3dD1wnsE",
-"brand": "Schmidt",
-"url_magazin": "https://www.ozone.ro/product/joc-de-societate-ligretto-card-game-blue-set-de-familie/",
-"pret_vechi": 54.0
-},
-{
-"titlu": "Joc de societate Ligretto card game: Green set - Familia",
-"pret": 37.1,
-"imagine": "https://www.ozone.ro/media/catalog/product/n/a/nastolna_igra_ligretto_card_game_green_set_semeyna_1730285838_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fjoc-de-societate-ligretto-card-game-green-set-familia%2F",
-"magazin": "ozone.ro",
-"id": "ETJH8XirELXj",
-"brand": "Schmidt",
-"url_magazin": "https://www.ozone.ro/product/joc-de-societate-ligretto-card-game-green-set-familia/",
-"pret_vechi": 54.0
-},
-{
-"titlu": "Joc de societate Cockroach Salad - De copii",
-"pret": 37.1,
-"imagine": "https://www.ozone.ro/media/catalog/product/n/a/nastolna_igra_cockroach_salad_detska_1622008634_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fjoc-de-societate-cockroach-salad-pentru-copii%2F",
-"magazin": "ozone.ro",
-"id": "cKzFRzgnkbBX",
-"brand": "Drei Magier Spiele",
-"url_magazin": "https://www.ozone.ro/product/joc-de-societate-cockroach-salad-pentru-copii/",
-"pret_vechi": 54.0
-},
-{
 "titlu": "Joc de societate: Fish'n'Chips",
 "pret": 39.0,
 "imagine": "https://www.libris.ro/img/pozeprod/48977/48976676-1-small-1.jpg?ver=1794816782",
@@ -22535,19 +22236,8 @@
 "pret_vechi": null
 },
 {
-"titlu": "Joc de societate Dublu sau Nimic, Pentru copii, Multicolor Engros",
-"pret": 40.49,
-"imagine": "https://bazarulonline.ro/images/detailed/11340/joc-de-societate-dublu-sau-nimic-pentru-copii-multicolor.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fjoc-de-societate-dublu-sau-nimic-pentru-copii-multicolor-engros",
-"magazin": "bazarulonline.ro",
-"id": "caav-VRlYhyg",
-"brand": "",
-"url_magazin": "https://bazarulonline.ro/joc-de-societate-dublu-sau-nimic-pentru-copii-multicolor-engros",
-"pret_vechi": null
-},
-{
 "titlu": "Joc de societate That's Not a Hat - Party",
-"pret": 42.4,
+"pret": 45.09,
 "imagine": "https://www.ozone.ro/media/catalog/product/n/a/nastolna_igra_that_s_not_a_hat_parti_1714400483_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fjoc-de-societate-that-s-not-a-hat-party%2F",
 "magazin": "ozone.ro",
@@ -22555,6 +22245,17 @@
 "brand": "Ravensburger",
 "url_magazin": "https://www.ozone.ro/product/joc-de-societate-that-s-not-a-hat-party/",
 "pret_vechi": null
+},
+{
+"titlu": "Joc de societate Who Am I? - Petrecere",
+"pret": 48.59,
+"imagine": "https://www.ozone.ro/media/catalog/product/n/a/nastolna_igra_who_am_i_parti_1792480498_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fjoc-de-societate-who-am-i-petrecere%2F",
+"magazin": "ozone.ro",
+"id": "fPBhYFLBxpaN",
+"brand": "Legami",
+"url_magazin": "https://www.ozone.ro/product/joc-de-societate-who-am-i-petrecere/",
+"pret_vechi": 53.99
 },
 {
 "titlu": "NORIEL Joc de societate, Cine este Fenomenul?, Pentru copii, Rosu Engros",
@@ -22565,6 +22266,17 @@
 "id": "oktju5SrXUua",
 "brand": "",
 "url_magazin": "https://bazarulonline.ro/noriel-joc-de-societate-cine-este-fenomenul-pentru-copii-rosu-engros",
+"pret_vechi": null
+},
+{
+"titlu": "Joc de societate Cautatorii de comori, 2-4 jucatori, in limba romana Engros",
+"pret": 52.06,
+"imagine": "https://bazarulonline.ro/images/detailed/12626/joc-de-societate-cautatorii-de-comori-2-4-jucatori-in-limba-romana.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fjoc-de-societate-cautatorii-de-comori-2-4-jucatori-in-limba-romana-engros",
+"magazin": "bazarulonline.ro",
+"id": "W0lWi8hZ-t_1",
+"brand": "",
+"url_magazin": "https://bazarulonline.ro/joc-de-societate-cautatorii-de-comori-2-4-jucatori-in-limba-romana-engros",
 "pret_vechi": null
 },
 {
@@ -22590,6 +22302,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Joc de societate Smile Games - Super Cupe Engros",
+"pret": 52.63,
+"imagine": "https://bazarulonline.ro/images/detailed/12626/joc-de-societate-smile-games-super-cupe.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fjoc-de-societate-smile-games-super-cupe-engros",
+"magazin": "bazarulonline.ro",
+"id": "IZl5RqeHL5UX",
+"brand": "",
+"url_magazin": "https://bazarulonline.ro/joc-de-societate-smile-games-super-cupe-engros",
+"pret_vechi": null
+},
+{
 "titlu": "NORIEL Joc de societate, Ghiceste cine sunt, Pentru copii, Albastru Engros",
 "pret": 53.04,
 "imagine": "https://bazarulonline.ro/images/detailed/11340/joc-de-societate-ghiceste-cine-sunt-pentru-copii-albastru.jpg",
@@ -22612,37 +22335,103 @@
 "pret_vechi": null
 },
 {
-"titlu": "Joc de societate Who Am I? - Petrecere",
-"pret": 53.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/n/a/nastolna_igra_who_am_i_parti_1792480498_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fjoc-de-societate-who-am-i-petrecere%2F",
-"magazin": "ozone.ro",
-"id": "fPBhYFLBxpaN",
-"brand": "Legami",
-"url_magazin": "https://www.ozone.ro/product/joc-de-societate-who-am-i-petrecere/",
-"pret_vechi": null
-},
-{
-"titlu": "NORIEL Joc de societate, Smile Games, Gassy Granny Engros",
-"pret": 55.69,
-"imagine": "https://bazarulonline.ro/images/detailed/11339/joc-de-societate-smile-games-gassy-granny.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fnoriel-joc-de-societate-smile-games-gassy-granny-engros",
+"titlu": "Joc de societate engros, Ursuletii Talentati, D-toys, joc cu figurine si piese de puzzle, 30x30x9 cm",
+"pret": 55.0,
+"imagine": "https://bazarulonline.ro/images/detailed/2435/75338_ursuletii_talentati_elo.jpg.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fjoc-de-societate-engros-ursuletii-talentati-d-toys-joc-cu-figurine-si-piese-de-puzzle-30x30x9-cm",
 "magazin": "bazarulonline.ro",
-"id": "pI-PYP9o9dyv",
+"id": "aGCdzOSmvMBp",
 "brand": "",
-"url_magazin": "https://bazarulonline.ro/noriel-joc-de-societate-smile-games-gassy-granny-engros",
+"url_magazin": "https://bazarulonline.ro/joc-de-societate-engros-ursuletii-talentati-d-toys-joc-cu-figurine-si-piese-de-puzzle-30x30x9-cm",
 "pret_vechi": null
 },
 {
-"titlu": "Joc de societate Schmidt - Classic Line Rummy - Familia",
-"pret": 68.95,
-"imagine": "https://www.ozone.ro/media/catalog/product/n/a/nastolna_igra_schmidt_classic_line_rummy_semeyna_1730285827_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fjoc-de-societate-schmidt-classic-line-rummy-familia%2F",
+"titlu": "Joc de societate Sea Salt & Paper - Familie",
+"pret": 55.69,
+"imagine": "https://www.ozone.ro/media/catalog/product/n/a/nastolna_igra_sea_salt_paper_semeyna_1720072518_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fjoc-de-societate-sea-salt-paper-familie%2F",
 "magazin": "ozone.ro",
-"id": "zkhqXuN8fONG",
-"brand": "Schmidt",
-"url_magazin": "https://www.ozone.ro/product/joc-de-societate-schmidt-classic-line-rummy-familia/",
-"pret_vechi": 119.15
+"id": "A0-loKbhuA_Z",
+"brand": "Bombyx",
+"url_magazin": "https://www.ozone.ro/product/joc-de-societate-sea-salt-paper-familie/",
+"pret_vechi": 67.59
+},
+{
+"titlu": "Joc de societate. Panic Lab",
+"pret": 69.99,
+"imagine": "https://www.libris.ro/img/pozeprod/48907/48906487-1-small-1.jpg?ver=1793689415",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fjoc%2Fjoc-de-societate-panic-lab%2F48906487",
+"magazin": "libris.ro",
+"id": "0Zesy7b0w78J",
+"brand": "-",
+"url_magazin": "https://www.libris.ro/joc/joc-de-societate-panic-lab/48906487",
+"pret_vechi": null
+},
+{
+"titlu": "Joc de societate Innovation (4th Edition) - Strategie",
+"pret": 74.25,
+"imagine": "https://www.ozone.ro/media/catalog/product/n/a/nastolna_igra_innovation_4th_edition_strategicheska_1792594668_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fjoc-de-societate-innovation-4th-edition-strategie%2F",
+"magazin": "ozone.ro",
+"id": "17nmtC4hkKB6",
+"brand": "Asmadi Games",
+"url_magazin": "https://www.ozone.ro/product/joc-de-societate-innovation-4th-edition-strategie/",
+"pret_vechi": null
+},
+{
+"titlu": "Joc de societate pentru doi Sail - Familial",
+"pret": 84.89,
+"imagine": "https://www.ozone.ro/media/catalog/product/n/a/nastolna_igra_sail_semeyna_1734960532_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fjoc-de-societate-pentru-doi-sail-familial%2F",
+"magazin": "ozone.ro",
+"id": "q5JacEsT0bG7",
+"brand": "",
+"url_magazin": "https://www.ozone.ro/product/joc-de-societate-pentru-doi-sail-familial/",
+"pret_vechi": 108.29
+},
+{
+"titlu": "Joc de societate Mountain Goats - Familial",
+"pret": 84.89,
+"imagine": "https://www.ozone.ro/media/catalog/product/n/a/nastolna_igra_mountain_goats_semeyna_1774373352_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fjoc-de-societate-mountain-goats-familial%2F",
+"magazin": "ozone.ro",
+"id": "MWwmkX6QUdCI",
+"brand": "Allplay",
+"url_magazin": "https://www.ozone.ro/product/joc-de-societate-mountain-goats-familial/",
+"pret_vechi": 105.65
+},
+{
+"titlu": "Joc de societate: Shit Happens. Sfarsitul lumii",
+"pret": 89.9,
+"imagine": "https://www.libris.ro/img/pozeprod/48976/48975563-1-small-1.jpg?ver=1794483559",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fjoc%2Fjoc-de-societate-shit-happens-sfarsitul-lumii%2F48975563",
+"magazin": "libris.ro",
+"id": "u-DrV5Ao1B_S",
+"brand": "-",
+"url_magazin": "https://www.libris.ro/joc/joc-de-societate-shit-happens-sfarsitul-lumii/48975563",
+"pret_vechi": null
+},
+{
+"titlu": "Joc de societate: Outfoxed! Pe urmele Vulpitei Hotomane",
+"pret": 99.99,
+"imagine": "https://www.libris.ro/img/pozeprod/49121/49120673-1-small-1.jpg?ver=1796193777",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fjoc%2Fjoc-de-societate-outfoxed-pe-urmele-vulpitei-hotomane%2F49120673",
+"magazin": "libris.ro",
+"id": "I4DoReqYn4Ww",
+"brand": "-",
+"url_magazin": "https://www.libris.ro/joc/joc-de-societate-outfoxed-pe-urmele-vulpitei-hotomane/49120673",
+"pret_vechi": null
+},
+{
+"titlu": "Joc de societate: Triominos Deluxe",
+"pret": 109.9,
+"imagine": "https://www.libris.ro/img/pozeprod/48976/48975584-1-small-1.jpg?ver=1794489345",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fjoc%2Fjoc-de-societate-triominos-deluxe%2F48975584",
+"magazin": "libris.ro",
+"id": "q7sqKOkQbZdF",
+"brand": "-",
+"url_magazin": "https://www.libris.ro/joc/joc-de-societate-triominos-deluxe/48975584",
+"pret_vechi": null
 }
 ],
 "magazine": [
@@ -22658,7 +22447,7 @@
 "titlu": "Trenulețe electrice",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-01",
+"actualizat": "2026-12-06",
 "feeduri": [
 {
 "id": 8811,
@@ -22687,42 +22476,6 @@
 "id": "QppgqJFc4jQW",
 "brand": "BEBEKING",
 "url_magazin": "https://infinity.ro/circuit-cu-trenulet-electric-ocean-train-974949/p?utm_source=2performant",
-"pret_vechi": null,
-"verificat": "2026-11-05"
-},
-{
-"titlu": "Trenulet Electric cu 4 Vagoane, Rosu, Plastic, Sine Ovala 118x58 cm",
-"pret": 125.61,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/275225862/2.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Ftrenulet-electric-cu-4-vagoane-rosu-plastic-sine-ovala-118x58-cm-9381511%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "ALDNtWIJStZy",
-"brand": "OEM",
-"url_magazin": "https://infinity.ro/trenulet-electric-cu-4-vagoane-rosu-plastic-sine-ovala-118x58-cm-9381511/p?utm_source=2performant",
-"pret_vechi": null,
-"verificat": "2026-11-05"
-},
-{
-"titlu": "Trenulet Electric Clasic cu Lumina si Sunet, 2 Vagoane, 20 de Sine",
-"pret": 184.87,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/275165868/0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Ftrenulet-electric-clasic-cu-lumina-si-sunet-2-vagoane-20-de-sine-9376449%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "WHIrbWmgzkOT",
-"brand": "OEM",
-"url_magazin": "https://infinity.ro/trenulet-electric-clasic-cu-lumina-si-sunet-2-vagoane-20-de-sine-9376449/p?utm_source=2performant",
-"pret_vechi": null,
-"verificat": "2026-11-05"
-},
-{
-"titlu": "Trenulet Electric Western cu 3 Vagoane, Locomotiva cu Sunet si Lumini, Telecomanda, 16 Sine, 3+ Ani",
-"pret": 327.09,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/275166527/1.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Ftrenulet-electric-western-cu-3-vagoane-locomotiva-cu-sunet-si-lumini-telecomanda-16-sine-3--ani-9376631%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "Q7T6UHWdCzWj",
-"brand": "OEM",
-"url_magazin": "https://infinity.ro/trenulet-electric-western-cu-3-vagoane-locomotiva-cu-sunet-si-lumini-telecomanda-16-sine-3--ani-9376631/p?utm_source=2performant",
 "pret_vechi": null,
 "verificat": "2026-11-05"
 },
@@ -22785,17 +22538,6 @@
 "url_magazin": "https://www.kinderauto.ro/trenulet-electric-cu-vagon-suplimentar-pentru-3-copii-sx1919-baterie-12v-putere-180w-roti-moi-music-player-verde.html",
 "pret_vechi": 1626.0,
 "verificat": "2026-11-05"
-},
-{
-"titlu": "Trenulet electric cu vagon extra pentru 3 copii, model SX1919, 12V, 180W, roti moi, music player, albastru",
-"pret": 1019.0,
-"imagine": "https://gomagcdn.ro/domains/kinderauto.ro/files/product/large/trenulet-electric-cu-vagon-pentru-3-copii-sx1919-12v-180w-cu-roti-moi-rosu-copie-585210.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.kinderauto.ro%2Ftrenulet-electric-cu-vagon-extra-pentru-3-copii-model-sx1919-12v-180w-roti-moi-music-player-albastru.html",
-"magazin": "kinderauto.ro",
-"id": "ZmA7tCla9-FX",
-"brand": "Hollicy",
-"url_magazin": "https://www.kinderauto.ro/trenulet-electric-cu-vagon-extra-pentru-3-copii-model-sx1919-12v-180w-roti-moi-music-player-albastru.html",
-"pret_vechi": 1627.0
 },
 {
 "titlu": "Trenulet electric cu vagon pentru 3 copii, SX1919, 12V, 180W, cu roti moi EVA, bluetooth, rosu",
