@@ -45,6 +45,11 @@
   "destinatie": "/categorii/jewelry-accessories"
  },
  {
+  "magazin": "dacobi.ro",
+  "categorie_slug": "home-garden",
+  "destinatie": "/categorii/home-garden"
+ },
+ {
   "magazin": "endro.ro",
   "categorie_slug": "beauty",
   "destinatie": "/categorii/beauty"
@@ -108,6 +113,11 @@
   "magazin": "pensulemachiaj.ro",
   "categorie_slug": "beauty",
   "destinatie": "/categorii/beauty"
+ },
+ {
+  "magazin": "pint.ro",
+  "categorie_slug": "online-mall",
+  "destinatie": "/categorii/online-mall"
  },
  {
   "magazin": "sofiline.ro",

@@ -483,6 +483,21 @@
   ]
  },
  {
+  "magazin": "helloice.com",
+  "url": "https://www.helloice.com/",
+  "categorie": "Bijuterii",
+  "categorie_slug": "bijuterii",
+  "program": "Helloice",
+  "regiuni": [
+   "AUSTRALIA",
+   "CANADA",
+   "GERMANY",
+   "UK",
+   "FRANCE",
+   "US"
+  ]
+ },
+ {
   "magazin": "hienosupplies.com",
   "url": "https://hienosupplies.com/",
   "categorie": "Diverse",
@@ -1271,6 +1286,8 @@
   "categorie_slug": "electronics-itc",
   "program": "ZAPAKA",
   "regiuni": [
+   "GERMANY",
+   "UK",
    "US"
   ]
  }
