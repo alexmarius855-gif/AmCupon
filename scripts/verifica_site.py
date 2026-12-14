@@ -72,6 +72,48 @@ def incarca(nume: str):
         return json.load(f)
 
 
+# Cod in clar intr-un articol (07.10.2026). Pe site codul se arata doar dupa clicul pe linkul platit
+# (cine il copiaza de aiurea cumpara fara comision), iar articolele lunare il scriau intreg
+# („Use Code: 30CVLIFE") chiar deasupra liniei „Cod: `******FE`" mascate — 17 articole. Se uita doar
+# dupa codurile active cu o cifra sau 6+ caractere: „FALL" e si un cuvant obisnuit.
+def articole_cu_cod_in_clar(articole: list, magazine: list) -> list[str] | None:
+    """Articolele care scriu intreg un cod activ, ca „slug (cod)". None cand nu e niciun cod activ."""
+    coduri_active = {c for m in magazine for p in (m.get("promotii") or [])
+                     for c in [str(p.get("cod_cupon") or "").strip()]
+                     if len(c) >= 4 and (re.search(r"\d", c) or len(c) >= 6)}
+    if not coduri_active:
+        return None
+
+    def alternanta(coduri: set[str]) -> str:
+        return "(?:" + "|".join(map(re.escape, sorted(coduri, key=len, reverse=True))) + ")"
+
+    # 14.12.2026: un cod facut doar din litere e adesea si un cuvant din numele campaniei („CHRISTMAS
+    # DEALS la PufRelax!", „Winter Offer is Live!") — publicarea a stat 06-14.12 pe astfel de titluri.
+    # El conteaza doar scris ca un cod: dupa cod/codul/code/coupon/voucher/promo, intre `...` sau ca
+    # treapta („CHRISTMAS -- Extra 10%"). Codurile cu cifre conteaza oriunde, ca inainte.
+    tipare = []
+    cu_cifre = {c for c in coduri_active if re.search(r"\d", c)}
+    din_litere = coduri_active - cu_cifre
+    if cu_cifre:
+        tipare.append(re.compile(r"(?<![A-Za-z0-9])" + alternanta(cu_cifre) + r"(?![A-Za-z0-9])"))
+    if din_litere:
+        cod = alternanta(din_litere)
+        tipare.append(re.compile(
+            r"(?i:\b(?:cod|codul|code|coupon|voucher|promo|promocode)\b)[\s:*_„\"'(-]{1,4}" + cod + r"(?![A-Za-z0-9])"
+            r"|`" + cod + r"`"
+            r"|(?<![A-Za-z0-9])" + cod + r"\s*[-–—]+\s*(?i:extra|save|get|\d)"))
+
+    rezultat = []
+    for a in articole:
+        text = a.get("content") or ""
+        for tipar in tipare:
+            gasit = tipar.search(text)
+            if gasit:
+                rezultat.append(f"{a['slug']} ({gasit.group(0).strip()})")
+                break
+    return rezultat
+
+
 # ─── Reguli pe DATE ───────────────────────────────────────────────────────────
 
 def verifica_date() -> dict:
@@ -242,18 +284,10 @@ def verifica_date() -> dict:
                    f"{len(false)} articole promit ce nu facem (validitate, verificare, exclusivitate) "
                    f"sau au o notita interna vizibila — ruleaza scripts/curata_articole.py", false)
 
-    # 7c. Cod in clar intr-un articol (07.10.2026). Pe site codul se arata doar dupa clicul pe linkul
-    #     platit (cine il copiaza de aiurea cumpara fara comision), iar articolele lunare il scriau intreg
-    #     („Use Code: 30CVLIFE") chiar deasupra liniei „Cod: `******FE`" mascate — 17 articole. Se uita
-    #     doar dupa codurile active cu o cifra sau 6+ caractere: „FALL" e si un cuvant obisnuit.
-    coduri_active = {c for m in magazine for p in (m.get("promotii") or [])
-                     for c in [str(p.get("cod_cupon") or "").strip()]
-                     if len(c) >= 4 and (re.search(r"\d", c) or len(c) >= 6)}
-    if coduri_active:
-        re_coduri = re.compile(r"(?<![A-Za-z0-9])(?:" + "|".join(map(re.escape, sorted(coduri_active, key=len, reverse=True)))
-                               + r")(?![A-Za-z0-9])")
-        in_clar = [f"{a['slug']} ({re_coduri.search(a.get('content') or '').group(0)})" for a in articole
-                   if re_coduri.search(a.get("content") or "")]
+    # 7c. Cod in clar intr-un articol: regula sta in `articole_cu_cod_in_clar` (sus, testata in
+    #     test_cod_in_clar.py).
+    in_clar = articole_cu_cod_in_clar(articole, magazine)
+    if in_clar is not None:
         stare["articole_cu_cod_in_clar"] = len(in_clar)
         if in_clar:
             semnaleaza("cod in clar in articol",
