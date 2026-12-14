@@ -3379,7 +3379,7 @@
     "trend": 0,
     "are_promotie": true,
     "cod_cupon": true,
-    "zile_ramase": 14,
+    "zile_ramase": 13,
     "promotii": [
       {
         "nume": "Best Seller 25% off!",
@@ -3395,7 +3395,7 @@
         "descriere": "Christmas Sale 16% off!",
         "cod_cupon": "CS16",
         "landing_page": "https://www.laavooextensions.com",
-        "zile_ramase": 14,
+        "zile_ramase": 13,
         "expira": "2026-12-28",
         "sursa": "impact_deals_api"
       },
@@ -3404,7 +3404,7 @@
         "descriere": "Christmas Sale 23% off!",
         "cod_cupon": "CS23",
         "landing_page": "https://www.laavooextensions.com",
-        "zile_ramase": 14,
+        "zile_ramase": 13,
         "expira": "2026-12-28",
         "sursa": "impact_deals_api"
       },
@@ -3413,7 +3413,7 @@
         "descriere": "Injection Tape in Hair 25% off",
         "cod_cupon": "CT25",
         "landing_page": "https://laavooextensions.com/collections/injection-tape-virgin-hair",
-        "zile_ramase": 14,
+        "zile_ramase": 13,
         "expira": "2026-12-28",
         "sursa": "impact_deals_api"
       }
@@ -7391,14 +7391,14 @@
     "trend": 0,
     "are_promotie": true,
     "cod_cupon": true,
-    "zile_ramase": 2,
+    "zile_ramase": 1,
     "promotii": [
       {
         "nume": "Nadula Winter Sale: Up to $90 OFF | Code: Winter",
         "descriere": "Celebrate the season with Nadula's Winter Sale! Enjoy up to $90 OFF your favorite human hair wigs and extensions with code Winter. Shop now and save during this limited-time offer, December 10–15, 2026 (US Time)!",
         "cod_cupon": "Winter",
         "landing_page": "https://m.nadula.com",
-        "zile_ramase": 2,
+        "zile_ramase": 1,
         "expira": "2026-12-16",
         "sursa": "impact_deals_api"
       }
@@ -9376,14 +9376,14 @@
     "trend": 0,
     "are_promotie": true,
     "cod_cupon": false,
-    "zile_ramase": 11,
+    "zile_ramase": 10,
     "promotii": [
       {
         "nume": "Invisi Drawstring 360 Glueless Lace Wig 20” From $169",
         "descriere": "Invisi Drawstring 360 Glueless Lace Wig 20” From $169",
         "cod_cupon": "",
         "landing_page": "https://www.kisslovehair.com/collections/invisi-drawstring-cap-360-lace-frontal-wigs",
-        "zile_ramase": 11,
+        "zile_ramase": 10,
         "expira": "2026-12-25",
         "sursa": "impact_deals_api"
       },
@@ -9392,7 +9392,7 @@
         "descriere": "13x6 Lace Frontal ASH Blonde Wig 28” = $179",
         "cod_cupon": "",
         "landing_page": "https://www.kisslovehair.com/collections/613-blonde-wig",
-        "zile_ramase": 11,
+        "zile_ramase": 10,
         "expira": "2026-12-25",
         "sursa": "impact_deals_api"
       }
@@ -10254,14 +10254,14 @@
     "trend": 0,
     "are_promotie": true,
     "cod_cupon": true,
-    "zile_ramase": 17,
+    "zile_ramase": 16,
     "promotii": [
       {
         "nume": "LumosFlex120",
         "descriere": "120 off for lumos flex",
         "cod_cupon": "",
         "landing_page": "https://wecreat.com/products/wecreat-lumos",
-        "zile_ramase": 17,
+        "zile_ramase": 16,
         "expira": "2026-12-31",
         "sursa": "impact_deals_api"
       },
@@ -10279,7 +10279,7 @@
         "descriere": "5% off for all wecreat products! including accessories",
         "cod_cupon": "WECREAT",
         "landing_page": "https://wecreat.com/?utm_source=impact&utm_medium=affiliate",
-        "zile_ramase": 17,
+        "zile_ramase": 16,
         "expira": "2026-12-31",
         "sursa": "impact_deals_api"
       },
@@ -12730,6 +12730,15 @@
     "zile_ramase": 23,
     "promotii": [
       {
+        "nume": "12ENCOX4FR",
+        "descriere": "12ENCOX4FR",
+        "cod_cupon": "",
+        "landing_page": "https://www.oppo.com/fr/product/oppo-enco-x4.P.P1100528",
+        "zile_ramase": 23,
+        "expira": "2027-01-07",
+        "sursa": "impact_deals_api"
+      },
+      {
         "nume": "12PAD5PROFR",
         "descriere": "12PAD5PROFR",
         "cod_cupon": "",
@@ -13643,7 +13652,7 @@
         "descriere": "�� Plunge Chill Pod Tub — Only $49 ($30 OFF)! Help your audience kickstart their cold plunge routine for less! ❄️ Portable & Easy Setup — Enjoy cold plunges anywhere. �� Recovery Support — Perfect for athletes and fitness lovers. �� Indoor & Outdoor Use — Ideal for home, backyard, or gym. �� Regular Price: $79 | Now Only $49 with code POD30! �� Start Promoting Today!",
         "cod_cupon": "",
         "landing_page": "https://plungechill.com/products/cold-plunge-tub?utm_source=impact&utm_medium=affiliate&utm_campaign=summer_sale",
-        "zile_ramase": 17,
+        "zile_ramase": 16,
         "expira": "2026-12-31",
         "sursa": "impact_deals_api"
       },
@@ -13652,7 +13661,7 @@
         "descriere": "",
         "cod_cupon": "",
         "landing_page": "https://plungechill.com/pages/summer-sale?utm_source=impact&utm_medium=affiliate&utm_campaign=summer_sale",
-        "zile_ramase": 17,
+        "zile_ramase": 16,
         "expira": "2026-12-31",
         "sursa": "impact_deals_api"
       },

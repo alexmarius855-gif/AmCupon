@@ -2,6 +2,564 @@
 "actualizat": "2026-12-14",
 "criterii": [
 {
+"slug": "masina-de-spalat-6-kg",
+"tema": "masini-de-spalat",
+"tema_nume": "Mașini de spălat",
+"titlu": "Mașini de spălat de 6 kg",
+"nota": "Capacitatea se referă la greutatea rufelor uscate pe care le poți pune o dată în cuvă.",
+"in_text": "\\b6\\s*kg\\b",
+"actualizat": "2026-12-14",
+"feeduri": [],
+"produse": [],
+"magazine": []
+},
+{
+"slug": "masina-de-spalat-7-kg",
+"tema": "masini-de-spalat",
+"tema_nume": "Mașini de spălat",
+"titlu": "Mașini de spălat de 7 kg",
+"nota": "Capacitatea se referă la greutatea rufelor uscate pe care le poți pune o dată în cuvă.",
+"in_text": "\\b7\\s*kg\\b",
+"actualizat": "2026-12-14",
+"feeduri": [
+{
+"id": 1096,
+"magazin": "evomag.ro"
+},
+{
+"id": 1539,
+"magazin": "dwyn.ro"
+},
+{
+"id": 1152,
+"magazin": "evomag.ro"
+}
+],
+"produse": [
+{
+"titlu": "Masina de spalat rufe semi-automata Nobeltek NSWM 7.3B, 7 kg spalare, 3 kg stoarecere, 300W spalare, 148W stoarcere, eva",
+"pret": 959.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4263%2F4263244%2Fnswm-73r-692813d33eff4.jpg&type=auto&width=500&sign=K5ZdSQYZniv04RBGndeO8HBn-dLjQ728W6tDOVxL5bI",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fnobeltek-masina-de-spalat-rufe-semi-automata-nobeltek-nswm-7.3b-7-kg-spalare-3-kg-stoarecere-300w-spalare-148w-stoarcere-evacuare-apa-uzata-prin-cadere-libera-alb-rosu-4263244.html",
+"magazin": "evomag.ro",
+"id": "dFb9_tnkGi2K",
+"brand": "Nobeltek",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/nobeltek-masina-de-spalat-rufe-semi-automata-nobeltek-nswm-7.3b-7-kg-spalare-3-kg-stoarecere-300w-spalare-148w-stoarcere-evacuare-apa-uzata-prin-cadere-libera-alb-rosu-4263244.html",
+"pret_vechi": null
+},
+{
+"titlu": "Allview Masina de spalat rufe Allview Sensy W710E, Slim, 7 kg, 1200 rpm, Inverter, abur, clasa A, Alb",
+"pret": 1219.0,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/484969/full/allview-masina-de-spalat-rufe-allview-sensy-w710e-slim-7-kg-1200-rpm-inverter-abur-clasa-a-alb-1532737.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fallview%2F484969-masina-de-spalat-rufe-allview-sensy-w710e-slim-7-kg-1200-rpm-inverter-abur-clasa-a-alb%2F",
+"magazin": "dwyn.ro",
+"id": "yC0lP6EAro7R",
+"brand": "Allview",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/allview/484969-masina-de-spalat-rufe-allview-sensy-w710e-slim-7-kg-1200-rpm-inverter-abur-clasa-a-alb/",
+"pret_vechi": null,
+"verificat": "2026-11-04"
+},
+{
+"titlu": "Masina de spalat rufe cu incarcare verticala Candy CSTG 272DVET/1-S, 7 kg, 1200 rpm, Gentle Touch Opening, Easy Iron, Cl",
+"pret": 1399.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4096%2F4096806%2F646dc3ee479e8.jpg&type=auto&width=500&sign=dnOxjCpi8iZag9JeYmV_V1jQhLh4BHveuQzf6wiamVo",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fcandy-masina-de-spalat-rufe-cu-incarcare-verticala-candy-cstg-272dvet-1-s-7-kg-1200-rpm-gentle-touch-opening-easy-iron-clasa-e-alb-4096806.html",
+"magazin": "evomag.ro",
+"id": "cC4nydv8MXvN",
+"brand": "Candy",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/candy-masina-de-spalat-rufe-cu-incarcare-verticala-candy-cstg-272dvet-1-s-7-kg-1200-rpm-gentle-touch-opening-easy-iron-clasa-e-alb-4096806.html",
+"pret_vechi": 1626.99
+},
+{
+"titlu": "Masina de spalat rufe Candy ProWash 100 EY 27SE7-S, 7 kg, 1200 rpm, Clasa A, 12 programe, AI Silent Motion (Alb)",
+"pret": 1449.0,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4290%2F4290579%2Fey-27se7-s-69cb7ed0938cf.jpg&type=auto&width=500&sign=e4nUWn6T9Z7x6vFohFP_Fo7szy4rzZNaU2jkgAl0Doc",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fcandy-masina-de-spalat-rufe-candy-prowash-100-ey-27se7-s-7-kg-1200-rpm-clasa-a-12-programe-ai-silent-motion-alb-4290579.html",
+"magazin": "evomag.ro",
+"id": "wjgdbBKMf1AX",
+"brand": "Candy",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/candy-masina-de-spalat-rufe-candy-prowash-100-ey-27se7-s-7-kg-1200-rpm-clasa-a-12-programe-ai-silent-motion-alb-4290579.html",
+"pret_vechi": null
+},
+{
+"titlu": "Masina de spalat rufe Candy Pro Wash 300 GD 27SB7-S, 7 kg, 1200 rpm, 16 programe, ProActive Wash, AI Silent Motion (Alb)",
+"pret": 1648.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4290%2F4290506%2Fgd-27sb7-s-69cadbbd0690b.jpg&type=auto&width=500&sign=dSOMEH63klCJLWUtzvQHkqBG1YFW-leUYA9DQmqrdwE",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fcandy-masina-de-spalat-rufe-candy-pro-wash-300-gd-27sb7-s-7-kg-1200-rpm-16-programe-proactive-wash-ai-silent-motion-alb-4290506.html",
+"magazin": "evomag.ro",
+"id": "0-dbPcWo8NZR",
+"brand": "Candy",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/candy-masina-de-spalat-rufe-candy-pro-wash-300-gd-27sb7-s-7-kg-1200-rpm-16-programe-proactive-wash-ai-silent-motion-alb-4290506.html",
+"pret_vechi": null
+},
+{
+"titlu": "CANDY Masina de spalat rufe slim Candy Smart CSS4 272DWB4/1-S, 7 kg, 1200 rpm, abur, Kilo Detector, clasa B",
+"pret": 1657.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/424933/full/candy-masina-de-spalat-rufe-slim-candy-smart-css4-272dwb4-1-s-7-kg-1200-rpm-abur-kilo-detector-clasa-b-1596424.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F424933-masina-de-spalat-rufe-slim-candy-smart-css4-272dwb4-1-s-7-kg-1200-rpm-abur-kilo-detector-clasa-b%2F",
+"magazin": "dwyn.ro",
+"id": "Z2G0nJjTT-eW",
+"brand": "CANDY",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/424933-masina-de-spalat-rufe-slim-candy-smart-css4-272dwb4-1-s-7-kg-1200-rpm-abur-kilo-detector-clasa-b/",
+"pret_vechi": null
+},
+{
+"titlu": "Masina de spalat rufe Candy CS4 1172DE/1-S, 7 kg, 1100 rpm, Easy Iron, Slim, Programe rapide de spalare, Hygiene, Clasa",
+"pret": 1736.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4099%2F4099457%2F648995d75a627.jpg&type=auto&width=500&sign=A_V7zYGb-f-38dSe5w1eZ5fc9qtdwfk-ATo0lDo_H9w",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fcandy-masina-de-spalat-rufe-candy-cs4-1172de-1-s-7-kg-1100-rpm-easy-iron-slim-programe-rapide-de-spalare-hygiene-clasa-d-alb-4099457.html",
+"magazin": "evomag.ro",
+"id": "X0wVFSXfNvo5",
+"brand": "Candy",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/candy-masina-de-spalat-rufe-candy-cs4-1172de-1-s-7-kg-1100-rpm-easy-iron-slim-programe-rapide-de-spalare-hygiene-clasa-d-alb-4099457.html",
+"pret_vechi": null
+},
+{
+"titlu": "Masina de spalat rufe frontala slim CANDY BR 47SBL8G-S, ProActive Wash, 7 kg, 1400rpm, 16 programe, Clasa A, Wi-Fi (Antr",
+"pret": 1787.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4263%2F4263199%2Fbr-47sbl8g-s-69280a2b7bb4a.jpg&type=auto&width=500&sign=ncRNenSTP5IeliGhWG6FG8iDWKS2i5uaQo8MfORZBf0",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fcandy-masina-de-spalat-rufe-frontala-slim-candy-br-47sbl8g-s-proactive-wash-7-kg-1400rpm-16-programe-clasa-a-wi-fi-antracit-4263199.html",
+"magazin": "evomag.ro",
+"id": "1NwF7QJYXsh1",
+"brand": "Candy",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/candy-masina-de-spalat-rufe-frontala-slim-candy-br-47sbl8g-s-proactive-wash-7-kg-1400rpm-16-programe-clasa-a-wi-fi-antracit-4263199.html",
+"pret_vechi": null,
+"verificat": "2026-11-04"
+},
+{
+"titlu": "MPM Masina de spalat rufe MPM 5712-PV-40, 7 kg, 1200 rpm, Clasa D, Alb",
+"pret": 1801.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/215411/full/mpm-masina-de-spalat-rufe-mpm-mpm-5712-pv-40-5903151032867-7-kg-1200-rpm-clasa-d-alb-1297591.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fmpm%2F215411-masina-de-spalat-rufe-mpm-5712-pv-40-7-kg-1200-rpm-clasa-d-alb%2F",
+"magazin": "dwyn.ro",
+"id": "DI32hGs7b8LB",
+"brand": "MPM",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/mpm/215411-masina-de-spalat-rufe-mpm-5712-pv-40-7-kg-1200-rpm-clasa-d-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "Midea Masina de spalat rufe slim Midea MF100W70/W-HR, 7 kg, 1200 rpm, clasa D, LED, alb",
+"pret": 1933.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/380003/full/midea-midea-mf100w70-w-hr-washing-machine-d-front-loading-depth-40-cm-7-kg-white-1116599.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fmidea%2F380003-masina-de-spalat-rufe-slim-midea-mf100w70-w-hr-7-kg-1200-rpm-clasa-d-led-alb%2F",
+"magazin": "dwyn.ro",
+"id": "xPSw5rUbg3ix",
+"brand": "Midea",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/midea/380003-masina-de-spalat-rufe-slim-midea-mf100w70-w-hr-7-kg-1200-rpm-clasa-d-led-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "CANDY Masina de spalat rufe Candy ProWash 300 TCAS275D3-S, incarcare verticala, 7 kg, 1200 rpm, Wi-Fi, abur, clasa C",
+"pret": 1945.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/424927/full/candy-masina-de-spalat-rufe-candy-prowash-300-tcas275d3-s-incarcare-verticala-7-kg-1200-rpm-wi-fi-abur-clasa-c-1596496.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F424927-masina-de-spalat-rufe-candy-prowash-300-tcas275d3-s-incarcare-verticala-7-kg-1200-rpm-wi-fi-abur-clasa-c%2F",
+"magazin": "dwyn.ro",
+"id": "FkNp3t91-3Xe",
+"brand": "CANDY",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/424927-masina-de-spalat-rufe-candy-prowash-300-tcas275d3-s-incarcare-verticala-7-kg-1200-rpm-wi-fi-abur-clasa-c/",
+"pret_vechi": null
+},
+{
+"titlu": "CANDY Masina de spalat rufe CANDY BR 47SBL8-S, 7 kg, 1400 rpm, Clasa A, Slim",
+"pret": 1996.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/380054/full/candy-candy-br-47sbl8-s-washing-machine-a-front-loading-depth-48-8-cm-7-kg-white-1117016.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F380054-masina-de-spalat-rufe-candy-br-47sbl8-s-7-kg-1400-rpm-clasa-a-slim%2F",
+"magazin": "dwyn.ro",
+"id": "ZKapZVS2Hnt2",
+"brand": "CANDY",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/380054-masina-de-spalat-rufe-candy-br-47sbl8-s-7-kg-1400-rpm-clasa-a-slim/",
+"pret_vechi": null
+},
+{
+"titlu": "Beko Masina de spalat rufe slim Beko B1WFM2721WEE, 7 kg, 1200 rpm, SteamCure, ProSmart Inverter, clasa A",
+"pret": 2069.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/455584/full/beko-masina-de-spalat-rufe-slim-beko-b1wfm2721wee-7-kg-1200-rpm-steamcure-prosmart-inverter-clasa-a-1596352.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fbeko%2F455584-masina-de-spalat-rufe-slim-beko-b1wfm2721wee-7-kg-1200-rpm-steamcure-prosmart-inverter-clasa-a%2F",
+"magazin": "dwyn.ro",
+"id": "IsMqCabA1p7C",
+"brand": "Beko",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/beko/455584-masina-de-spalat-rufe-slim-beko-b1wfm2721wee-7-kg-1200-rpm-steamcure-prosmart-inverter-clasa-a/",
+"pret_vechi": null
+}
+],
+"magazine": [
+"dwyn.ro",
+"evomag.ro"
+]
+},
+{
+"slug": "masina-de-spalat-8-kg",
+"tema": "masini-de-spalat",
+"tema_nume": "Mașini de spălat",
+"titlu": "Mașini de spălat de 8 kg",
+"nota": "Capacitatea se referă la greutatea rufelor uscate pe care le poți pune o dată în cuvă.",
+"in_text": "\\b8\\s*kg\\b",
+"actualizat": "2026-12-14",
+"feeduri": [
+{
+"id": 1539,
+"magazin": "dwyn.ro"
+},
+{
+"id": 1096,
+"magazin": "evomag.ro"
+},
+{
+"id": 2746,
+"magazin": "evomag.ro"
+},
+{
+"id": 1152,
+"magazin": "evomag.ro"
+}
+],
+"produse": [
+{
+"titlu": "CANDY Masina de spalat rufe Candy GD 48SE6-S, 8 kg, 1400 rpm, Clasa A, Alb",
+"pret": 1412.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/483823/full/candy-masina-de-spalat-rufe-candy-gd-48se6-s-8-kg-1400-rpm-clasa-a-alb-1525153.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F483823-masina-de-spalat-rufe-candy-gd-48se6-s-8-kg-1400-rpm-clasa-a-alb%2F",
+"magazin": "dwyn.ro",
+"id": "gKHnMCRjAZQT",
+"brand": "CANDY",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/483823-masina-de-spalat-rufe-candy-gd-48se6-s-8-kg-1400-rpm-clasa-a-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "CANDY Masina de spalat rufe slim Candy ProWash 300 GD 38SB6-S, 8 kg, 1300 rpm, Inverter, abur, clasa A",
+"pret": 1494.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/455608/full/candy-masina-de-spalat-rufe-slim-candy-prowash-300-gd-38sb6-s-8-kg-1300-rpm-inverter-abur-clasa-a-1596442.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F455608-masina-de-spalat-rufe-slim-candy-prowash-300-gd-38sb6-s-8-kg-1300-rpm-inverter-abur-clasa-a%2F",
+"magazin": "dwyn.ro",
+"id": "fBUQFr2g8plH",
+"brand": "CANDY",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/455608-masina-de-spalat-rufe-slim-candy-prowash-300-gd-38sb6-s-8-kg-1300-rpm-inverter-abur-clasa-a/",
+"pret_vechi": null
+},
+{
+"titlu": "Masina de spalat rufe frontala slim CANDY BR 48SBL6-S, ProActive Wash, 8 kg, 1400rpm, Clasa A, Wi-Fi (Alb)",
+"pret": 1529.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4227%2F4227930%2Fmasina-de-spalat-rufe-frontala-684abea59dc83.jpg&type=auto&width=500&sign=xQVz58idgdVg-th14gZV4AWPJfWJXwb_MI7YvKcBJxQ",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fcandy-masina-de-spalat-rufe-frontala-slim-candy-br-48sbl6-s-proactive-wash-8-kg-1400rpm-clasa-a-wi-fi-alb-4227930.html",
+"magazin": "evomag.ro",
+"id": "eiSNQdLQC2Ma",
+"brand": "Candy",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/candy-masina-de-spalat-rufe-frontala-slim-candy-br-48sbl6-s-proactive-wash-8-kg-1400rpm-clasa-a-wi-fi-alb-4227930.html",
+"pret_vechi": null
+},
+{
+"titlu": "Beko Masina de spalat rufe slim Beko BM3WFSU38215WPBBEE, 8 kg, 1200 rpm, EnergySpin, SteamCure, clasa A",
+"pret": 1770.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/455587/full/beko-masina-de-spalat-rufe-slim-beko-bm3wfsu38215wpbbee-8-kg-1200-rpm-energyspin-steamcure-clasa-a-1596325.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fbeko%2F455587-masina-de-spalat-rufe-slim-beko-bm3wfsu38215wpbbee-8-kg-1200-rpm-energyspin-steamcure-clasa-a%2F",
+"magazin": "dwyn.ro",
+"id": "gUlGhSoCXwa2",
+"brand": "Beko",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/beko/455587-masina-de-spalat-rufe-slim-beko-bm3wfsu38215wpbbee-8-kg-1200-rpm-energyspin-steamcure-clasa-a/",
+"pret_vechi": null
+},
+{
+"titlu": "HEINNER Masina de spalat rufe slim Heinner HWM-M814IVKA30, 8 kg, 1400 rpm, clasa A, Inverter, abur, alb",
+"pret": 1902.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/489715/full/heinner-masina-de-spalat-rufe-slim-heinner-hwm-m814ivka30-8-kg-1400-rpm-clasa-a-inverter-abur-alb-1596772.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fheinner%2F489715-masina-de-spalat-rufe-slim-heinner-hwm-m814ivka30-8-kg-1400-rpm-clasa-a-inverter-abur-alb%2F",
+"magazin": "dwyn.ro",
+"id": "xaAimNMwb4Bq",
+"brand": "HEINNER",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/heinner/489715-masina-de-spalat-rufe-slim-heinner-hwm-m814ivka30-8-kg-1400-rpm-clasa-a-inverter-abur-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "HAIER Masina de spalat rufe Haier HW80-BP14929A-S I-Pro Series 1, 8 kg, 1400 rpm, clasa A, Inverter, abur, alb",
+"pret": 1904.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/412606/full/haier-masina-de-spalat-rufe-haier-hw80-bp14929a-s-i-pro-series-1-8-kg-1400-rpm-clasa-a-inverter-abur-alb-1596667.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fhaier%2F412606-masina-de-spalat-rufe-haier-hw80-bp14929a-s-i-pro-series-1-8-kg-1400-rpm-clasa-a-inverter-abur-alb%2F",
+"magazin": "dwyn.ro",
+"id": "xIPeXlvATXif",
+"brand": "HAIER",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/haier/412606-masina-de-spalat-rufe-haier-hw80-bp14929a-s-i-pro-series-1-8-kg-1400-rpm-clasa-a-inverter-abur-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "Masina de spalat rufe frontala slim BEKO BM3WFUS48415WBEE, 8 kg, 1400rpm, 15 programe, Clasa A, SteamCure (Alb)",
+"pret": 1930.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4318%2F4318760%2Fmasina-de-spalat-rufe-beko-bm3wfus48415wbee-8-kg-1400-rpm-clasa-a-15%7E8821905.jpg&type=auto&width=500&sign=5XQb9R5XBAwO2ncsEbMKk1ljFv9S0-dl9qxA9HGtggo",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fbeko-masina-de-spalat-rufe-frontala-slim-beko-bm3wfus48415wbee-8-kg-1400rpm-15-programe-clasa-a-steamcure-alb-4318760.html",
+"magazin": "evomag.ro",
+"id": "JhPu35JXeih7",
+"brand": "Beko",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/beko-masina-de-spalat-rufe-frontala-slim-beko-bm3wfus48415wbee-8-kg-1400rpm-15-programe-clasa-a-steamcure-alb-4318760.html",
+"pret_vechi": null,
+"verificat": "2026-11-04"
+},
+{
+"titlu": "Masina de spalat rufe frontala slim LG F2WR508SBW, Steam, 8 kg, 1200rpm, Clasa A (Alb)",
+"pret": 1999.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4144%2F4144381%2Fmasina-de-spalat-rufe-frontala-65dc819aa3763.jpg&type=auto&width=500&sign=uvV7p9SIsa_veIuAC6hrHap3jlG1ta7GRXck3KN5A5M",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Flg-masina-de-spalat-rufe-frontala-slim-lg-f2wr508sbw-steam-8-kg-1200rpm-clasa-a-alb-4144381.html",
+"magazin": "evomag.ro",
+"id": "77e557019",
+"brand": "LG",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/lg-masina-de-spalat-rufe-frontala-slim-lg-f2wr508sbw-steam-8-kg-1200rpm-clasa-a-alb-4144381.html",
+"pret_vechi": null,
+"verificat": "2026-11-04"
+},
+{
+"titlu": "Masina de spalat rufe Samsung WW80T504DAXAS7, 8 kg, 1400 RPM, Clasa A, Eco Bubble, AI Control (Negru)",
+"pret": 2099.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4117%2F4117420%2Fmasina-de-spalat-rufe-samsung-6500197669122.JPG&type=auto&width=500&sign=zBlix9ybF8BORopQ2sAkXh7vc3UQtaD5zg5GY2iKZRw",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fsamsung-masina-de-spalat-rufe-samsung-ww80t504daxas7-8-kg-1400-rpm-clasa-a-eco-bubble-ai-control-negru-4117420.html",
+"magazin": "evomag.ro",
+"id": "1Yt9mGZJhjsu",
+"brand": "Samsung",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/samsung-masina-de-spalat-rufe-samsung-ww80t504daxas7-8-kg-1400-rpm-clasa-a-eco-bubble-ai-control-negru-4117420.html",
+"pret_vechi": null
+},
+{
+"titlu": "CANDY Masina de spalat rufe slim Candy ProWash 550 BP 48SBL6-S, 8 kg, 1400 rpm, Wi-Fi, Inverter, abur, clasa A",
+"pret": 2194.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/455596/full/candy-masina-de-spalat-rufe-slim-candy-prowash-550-bp-48sbl6-s-8-kg-1400-rpm-wi-fi-inverter-abur-clasa-a-1596478.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F455596-masina-de-spalat-rufe-slim-candy-prowash-550-bp-48sbl6-s-8-kg-1400-rpm-wi-fi-inverter-abur-clasa-a%2F",
+"magazin": "dwyn.ro",
+"id": "k-bxifs4-BcC",
+"brand": "CANDY",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/455596-masina-de-spalat-rufe-slim-candy-prowash-550-bp-48sbl6-s-8-kg-1400-rpm-wi-fi-inverter-abur-clasa-a/",
+"pret_vechi": null
+},
+{
+"titlu": "Masina de spalat rufe frontala BOSCH WGE03200BY, 8 kg, 1200rpm, Clasa A (Alb)",
+"pret": 2199.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4200%2F4200997%2Fwge03200by-6797692f6af04.png&type=auto&width=500&sign=rBChYoZAgudaP1OL8PZKcibzZj-wqQ0nTdFvS4xEUSI",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fbosch-masina-de-spalat-rufe-frontala-bosch-wge03200by-8-kg-1200rpm-clasa-a-alb-4200997.html",
+"magazin": "evomag.ro",
+"id": "DY8xx16ooKj5",
+"brand": "BOSCH",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/bosch-masina-de-spalat-rufe-frontala-bosch-wge03200by-8-kg-1200rpm-clasa-a-alb-4200997.html",
+"pret_vechi": 2299.99
+},
+{
+"titlu": "HAIER Masina de spalat rufe cu incarcare frontala Haier HW80-B14979TU1-S, 8kg, 1400rpm, Clasa A,14 programe, Wi-Fi hOn,",
+"pret": 2282.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/446686/full/haier-masina-de-spalat-rufe-cu-incarcare-frontala-haier-hw80-b14979tu1-s-8-kg-1400-rpm-clasa-a-14-programe-wi-fi-hon-alb-1434127.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fhaier%2F446686-masina-de-spalat-rufe-cu-incarcare-frontala-haier-hw80-b14979tu1-s-8kg-1400rpm-clasa-a-14-programe-wi-fi-hon-alb%2F",
+"magazin": "dwyn.ro",
+"id": "BFHTm-XCuQ62",
+"brand": "HAIER",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/haier/446686-masina-de-spalat-rufe-cu-incarcare-frontala-haier-hw80-b14979tu1-s-8kg-1400rpm-clasa-a-14-programe-wi-fi-hon-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "Gorenje Masina de spalat rufe Gorenje W11NHPI84AS, 8 kg, 1400 rpm, clasa A, SteamTech, Inverter, alb",
+"pret": 2354.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/379955/full/gorenje-gorenje-w11nhpi84as-washing-machine-a-front-loading-8-kg-1400-rpm-depth-54-cm-white-1116203.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fgorenje%2F379955-masina-de-spalat-rufe-gorenje-w11nhpi84as-8-kg-1400-rpm-clasa-a-steamtech-inverter-alb%2F",
+"magazin": "dwyn.ro",
+"id": "NOGjxuU4VYzE",
+"brand": "Gorenje",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/gorenje/379955-masina-de-spalat-rufe-gorenje-w11nhpi84as-8-kg-1400-rpm-clasa-a-steamtech-inverter-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "Masina de spalat rufe BOSCH WAN2426NBY, 8 Kg, 1200 RPM, EcoSilence Drive, Iron Assist, Hygiene Plus, Control electronic/",
+"pret": 2449.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4295%2F4295836%2F69fc454304228.png&type=auto&width=500&sign=ZK5p7YGxbKq36FpTja0SgLZabt82_Hqc2zXxn_hmRws",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fbosch-masina-de-spalat-rufe-bosch-wan2426nby-8-kg-1200-rpm-ecosilence-drive-iron-assist-hygiene-plus-control-electronic-touch-program-dark-colors-speed-perfect-clasa-a-60-cm-alb-gri-4295836.html",
+"magazin": "evomag.ro",
+"id": "X2sSoD8Nnry8",
+"brand": "BOSCH",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/bosch-masina-de-spalat-rufe-bosch-wan2426nby-8-kg-1200-rpm-ecosilence-drive-iron-assist-hygiene-plus-control-electronic-touch-program-dark-colors-speed-perfect-clasa-a-60-cm-alb-gri-4295836.html",
+"pret_vechi": null
+}
+],
+"magazine": [
+"dwyn.ro",
+"evomag.ro"
+]
+},
+{
+"slug": "masina-de-spalat-9-kg",
+"tema": "masini-de-spalat",
+"tema_nume": "Mașini de spălat",
+"titlu": "Mașini de spălat de 9 kg",
+"nota": "Capacitatea se referă la greutatea rufelor uscate pe care le poți pune o dată în cuvă.",
+"in_text": "\\b9\\s*kg\\b",
+"actualizat": "2026-12-14",
+"feeduri": [
+{
+"id": 1539,
+"magazin": "dwyn.ro"
+},
+{
+"id": 1096,
+"magazin": "evomag.ro"
+},
+{
+"id": 1152,
+"magazin": "evomag.ro"
+}
+],
+"produse": [
+{
+"titlu": "TESLA Masina de spalat rufe Tesla WG Masina de spalat rufe Tesla WF91461T, 9kg, Clasa A1400 RPM, Inverter, 16 programe,",
+"pret": 1377.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/418486/full/tesla-masina-de-spalat-rufe-tesla-wf91461t-9kg-clasa-a1400-rpm-inverter-16-programe-delay-start-alb-1337941.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Ftesla%2F418486-masina-de-spalat-rufe-tesla-wg-masina-de-spalat-rufe-tesla-wf91461t-9kg-clasa-a1400-rpm-inverter-16-programe-delay-start-alb%2F",
+"magazin": "dwyn.ro",
+"id": "-Ah26FI0feoz",
+"brand": "TESLA",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/tesla/418486-masina-de-spalat-rufe-tesla-wg-masina-de-spalat-rufe-tesla-wf91461t-9kg-clasa-a1400-rpm-inverter-16-programe-delay-start-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "Masina de spalat rufe Candy Smart CS 1292DWRR4/1-S, 1200 RPM, 9 kg, 16 programe de spalare, Functia Easy Iron, Clasa B (",
+"pret": 1399.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4094%2F4094036%2Fmasina-de-spalat-candy-cs-1292-6464b993af39e.JPG&type=auto&width=500&sign=aE6_dXSZdi3045Oi6v9eks5Hxthw7N0NgpjNNW6lOdc",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fcandy-masina-de-spalat-rufe-candy-smart-cs-1292dwrr4-1-s-1200-rpm-9-kg-16-programe-de-spalare-functia-easy-iron-clasa-b-antracit-4094036.html",
+"magazin": "evomag.ro",
+"id": "1f273f036",
+"brand": "Candy",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/candy-masina-de-spalat-rufe-candy-smart-cs-1292dwrr4-1-s-1200-rpm-9-kg-16-programe-de-spalare-functia-easy-iron-clasa-b-antracit-4094036.html",
+"pret_vechi": 1568.99
+},
+{
+"titlu": "Masina de spalat rufe Tesla WF91460T, 9 kg, Clasa A, 1400 RPM, Inverter, 16 programe, Delay Start (Alb)",
+"pret": 1499.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4185%2F4185053%2Fw1759317270_masina-de-spalat-rufe-tesla-wf-670cca8fa8584.jpg&type=auto&width=500&sign=sVZCedPHipKfjhv5GcSMO-irGM4Yf-RfgfN7lhVyxz4",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Ftesla-masina-de-spalat-rufe-tesla-wf91460t-9-kg-clasa-a-1400-rpm-inverter-16-programe-delay-start-alb-4185053.html",
+"magazin": "evomag.ro",
+"id": "gYDD-8Z-2ya-",
+"brand": "Tesla",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/tesla-masina-de-spalat-rufe-tesla-wf91460t-9-kg-clasa-a-1400-rpm-inverter-16-programe-delay-start-alb-4185053.html",
+"pret_vechi": null
+},
+{
+"titlu": "CANDY Masina de spalat rufe Candy ProWash 100 EY 29B8-S, 9 kg, 1200 rpm, Inverter, Fresh Vapor, clasa A",
+"pret": 1851.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/455605/full/candy-masina-de-spalat-rufe-candy-prowash-100-ey-29b8-s-9-kg-1200-rpm-inverter-fresh-vapor-clasa-a-1596433.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F455605-masina-de-spalat-rufe-candy-prowash-100-ey-29b8-s-9-kg-1200-rpm-inverter-fresh-vapor-clasa-a%2F",
+"magazin": "dwyn.ro",
+"id": "asH62W1YI-DR",
+"brand": "CANDY",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/455605-masina-de-spalat-rufe-candy-prowash-100-ey-29b8-s-9-kg-1200-rpm-inverter-fresh-vapor-clasa-a/",
+"pret_vechi": null
+},
+{
+"titlu": "CANDY Masina de spalat rufe slim Candy ProWash 550 BP 49SBL8-S, 9 kg, 1400 rpm, Wi-Fi, Inverter, abur, clasa A",
+"pret": 1981.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/455599/full/candy-masina-de-spalat-rufe-slim-candy-prowash-550-bp-49sbl8-s-9-kg-1400-rpm-wi-fi-inverter-abur-clasa-a-1596487.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F455599-masina-de-spalat-rufe-slim-candy-prowash-550-bp-49sbl8-s-9-kg-1400-rpm-wi-fi-inverter-abur-clasa-a%2F",
+"magazin": "dwyn.ro",
+"id": "0bVyWFbuVEH6",
+"brand": "CANDY",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/455599-masina-de-spalat-rufe-slim-candy-prowash-550-bp-49sbl8-s-9-kg-1400-rpm-wi-fi-inverter-abur-clasa-a/",
+"pret_vechi": null
+},
+{
+"titlu": "Masina de spalat rufe LG F4X1009NWK, 9 kg, 1400 rpm, Clasa A, Wi-Fi, Abur, Thinq, Smart Diagnosis (Alb)",
+"pret": 2149.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4308%2F4308472%2Fmasina-de-spalat-rufe-lg-f4x10-6a6c9423db4f4.jpg&type=auto&width=500&sign=wEqmfsveG3kkiJZdyRzwdeN6Rygqqn4s6HQrSgZCtVA",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Flg-masina-de-spalat-rufe-lg-f4x1009nwk-9-kg-1400-rpm-clasa-a-wi-fi-abur-thinq-smart-diagnosis-alb-4308472.html",
+"magazin": "evomag.ro",
+"id": "mHeHBWljHBxA",
+"brand": "LG",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/lg-masina-de-spalat-rufe-lg-f4x1009nwk-9-kg-1400-rpm-clasa-a-wi-fi-abur-thinq-smart-diagnosis-alb-4308472.html",
+"pret_vechi": null
+},
+{
+"titlu": "CANDY Masina de spalat rufe incorporabila Candy BC449M4D8J-S, 9 kg, 1400 rpm, clasa A, Wi-Fi, alb",
+"pret": 2194.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/439567/full/candy-masina-de-spalat-rufe-incorporabila-candy-bc449m4d8j-s-9-kg-1400-rpm-clasa-a-wi-fi-alb-1596505.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F439567-masina-de-spalat-rufe-incorporabila-candy-bc449m4d8j-s-9-kg-1400-rpm-clasa-a-wi-fi-alb%2F",
+"magazin": "dwyn.ro",
+"id": "gEhSSbniXsC8",
+"brand": "CANDY",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/439567-masina-de-spalat-rufe-incorporabila-candy-bc449m4d8j-s-9-kg-1400-rpm-clasa-a-wi-fi-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "Beko Masina de spalat rufe Beko B5WFU69415MB2ES, Clasa A, 9 kg, 1400 RPM, 15 programe, XL Door, Child Lock, Manhattan Gr",
+"pret": 2325.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/383339/full/beko-masina-de-spalat-rufe-beko-b5wfu69415mb2es-clasa-a-9-kg-1400-rpm-15-programe-xl-door-child-lock-manhattan-grey-1166027.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fbeko%2F383339-masina-de-spalat-rufe-beko-b5wfu69415mb2es-clasa-a-9-kg-1400-rpm-15-programe-xl-door-child-lock-manhattan-grey%2F",
+"magazin": "dwyn.ro",
+"id": "HIRoYLWWScnB",
+"brand": "Beko",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/beko/383339-masina-de-spalat-rufe-beko-b5wfu69415mb2es-clasa-a-9-kg-1400-rpm-15-programe-xl-door-child-lock-manhattan-grey/",
+"pret_vechi": null
+},
+{
+"titlu": "INDESIT Masina de spalat rufe Indesit BWE 91496X WSV EE, 9 kg, 1400 rpm, clasa A, Push&Go Steam, alb",
+"pret": 2461.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/400039/full/indesit-indesit-bwe-91496x-wsv-ee-washing-machine-energy-efficiency-class-a-front-loading-washing-capacity-9-kg-white-1241131.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Findesit%2F400039-masina-de-spalat-rufe-indesit-bwe-91496x-wsv-ee-9-kg-1400-rpm-clasa-a-push-go-steam-alb%2F",
+"magazin": "dwyn.ro",
+"id": "Y9JlR518X63s",
+"brand": "INDESIT",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/indesit/400039-masina-de-spalat-rufe-indesit-bwe-91496x-wsv-ee-9-kg-1400-rpm-clasa-a-push-go-steam-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "LG Masina de spalat LG F4X1009NWB, A, Incarcare frontala, Capacitate de spalare 9 kg, Adancime 55 cm, 1400 rpm, Alb",
+"pret": 2652.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/380093/full/lg-lg-f4x1009nwb-washing-machine-a-front-loading-washing-capacity-9-kg-depth-55-cm-1400-rpm-white-1117355.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Flg%2F380093-masina-de-spalat-lg-f4x1009nwb-a-incarcare-frontala-capacitate-de-spalare-9-kg-adancime-55-cm-1400-rpm-alb%2F",
+"magazin": "dwyn.ro",
+"id": "OjSJAqyElO8n",
+"brand": "LG",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/lg/380093-masina-de-spalat-lg-f4x1009nwb-a-incarcare-frontala-capacitate-de-spalare-9-kg-adancime-55-cm-1400-rpm-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "Whirlpool Masina de Spalat Rufe Frontala Whirlpool FFD 9489 BCV EE, Steam, 6th Sense, 9 kg, 1351rpm, Clasa A, 63 cm lati",
+"pret": 2933.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/380015/full/whirlpool-whirlpool-ffd-9489-bcv-ee-washing-machine-a-front-loading-washing-capacity-9-kg-1351-rpm-depth-63-cm-white-1116674.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fwhirlpool%2F380015-masina-de-spalat-rufe-frontala-whirlpool-ffd-9489-bcv-ee-steam-6th-sense-9-kg-1351rpm-clasa-a-63-cm-latime-alb%2F",
+"magazin": "dwyn.ro",
+"id": "vvz66D_1TiIZ",
+"brand": "Whirlpool",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/whirlpool/380015-masina-de-spalat-rufe-frontala-whirlpool-ffd-9489-bcv-ee-steam-6th-sense-9-kg-1351rpm-clasa-a-63-cm-latime-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "Masina de spalat rufe frontala SAMSUNG WW90DB7U94GEU4, AI Wash, AI EcoBubble, 9 kg, 1400rpm, Clasa A (Alb)",
+"pret": 3399.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4308%2F4308480%2Fmasina-de-spalat-rufe-frontala-6a6c9a8b7a085.jpg&type=auto&width=500&sign=u06dU611qpxsRKsTBPooWAKD1OmMDGmlrEN39S8OJZ4",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fsamsung-masina-de-spalat-rufe-frontala-samsung-ww90db7u94geu4-ai-wash-ai-ecobubble-9-kg-1400rpm-clasa-a-alb-4308480.html",
+"magazin": "evomag.ro",
+"id": "1yxzw07LuFsW",
+"brand": "Samsung",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/samsung-masina-de-spalat-rufe-frontala-samsung-ww90db7u94geu4-ai-wash-ai-ecobubble-9-kg-1400rpm-clasa-a-alb-4308480.html",
+"pret_vechi": null
+},
+{
+"titlu": "Masina de spalat rufe Miele WSG 883 WCS, 9 kg, 1400 rpm, Clasa A, SteamCare, Dozare automata, QuickPowerWash (Alb)",
+"pret": 9699.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4305%2F4305868%2F6a573be22410a.jpg&type=auto&width=500&sign=rXFHfdBYuZ2FphEtlvDgrATt5-8_q1UZSXxxbXJY7qM",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fmiele-masina-de-spalat-rufe-miele-wsg-883-wcs-9-kg-1400-rpm-clasa-a-steamcare-dozare-automata-quickpowerwash-alb-4305868.html",
+"magazin": "evomag.ro",
+"id": "0uo7ZvuF0siM",
+"brand": "MIELE",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/miele-masina-de-spalat-rufe-miele-wsg-883-wcs-9-kg-1400-rpm-clasa-a-steamcare-dozare-automata-quickpowerwash-alb-4305868.html",
+"pret_vechi": null
+},
+{
+"titlu": "Masina de spalat rufe frontala MIELE WWG 660 WCS, 9 kg, 1400rpm, Clasa A (Alb)",
+"pret": 10099.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4306%2F4306331%2Fwwg660-wcs-6a5a0e62e03ad.jpg&type=auto&width=500&sign=OZSdD3iPoqZBkXAsbxaddxuMQ-ICbcfXxwRuVja3u4Q",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fmiele-masina-de-spalat-rufe-frontala-miele-wwg-660-wcs-9-kg-1400rpm-clasa-a-alb-4306331.html",
+"magazin": "evomag.ro",
+"id": "2fHUgkzC9z0u",
+"brand": "MIELE",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/miele-masina-de-spalat-rufe-frontala-miele-wwg-660-wcs-9-kg-1400rpm-clasa-a-alb-4306331.html",
+"pret_vechi": null
+}
+],
+"magazine": [
+"dwyn.ro",
+"evomag.ro"
+]
+},
+{
 "slug": "masina-de-spalat-10-kg",
 "tema": "masini-de-spalat",
 "tema_nume": "Mașini de spălat",
@@ -4192,17 +4750,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A0131, 1600W, 15 bari, rezervor apa 0.8L, bauturi reci cald",
-"pret": 299.0,
-"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a0131-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-calde-alb-rosu-642387.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-piccolo-xs-kp1a0131-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-calde-alb-rosu.html",
-"magazin": "brico.ro",
-"id": "sLeDLeLlxoce",
-"brand": "Krups",
-"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-piccolo-xs-kp1a0131-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-calde-alb-rosu.html",
-"pret_vechi": null
-},
-{
 "titlu": "Espressor cu capsule Krups NESCAFE Dolce Gusto Piccolo XS KP1A35, 48 capsule incluse, 1600 W, 15 bar, Rezervor apa 0.8 L",
 "pret": 299.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4315%2F4315597%2Fespressor-cu-capsule-krups-nes-6aa908fba1e8b.jpg&type=auto&width=500&sign=6BSAUrLyzw6dPjqnIpwoZLd-5uSXePwNhN3AELRf7fI",
@@ -4351,7 +4898,8 @@
 "id": "2XgAwCZ1-DW5",
 "brand": "Krups",
 "url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-genio-s-kp243110-1500w-15-bari-presiune-rezervor-0-8-l-functie-xl-peste-30-retete-bauturi.html",
-"pret_vechi": null
+"pret_vechi": null,
+"verificat": "2026-12-14"
 }
 ],
 "magazine": [
@@ -5221,6 +5769,18 @@
 ]
 },
 {
+"slug": "laptop-sub-3000-lei",
+"tema": "laptopuri",
+"tema_nume": "Laptopuri",
+"titlu": "Laptopuri sub 3.000 lei",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-14",
+"feeduri": [],
+"produse": [],
+"magazine": []
+},
+{
 "slug": "telefon-256-gb",
 "tema": "telefoane",
 "tema_nume": "Telefoane",
@@ -5338,6 +5898,18 @@
 "magazine": [
 "dwyn.ro"
 ]
+},
+{
+"slug": "telefon-128-gb",
+"tema": "telefoane",
+"tema_nume": "Telefoane",
+"titlu": "Telefoane cu 128 GB",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-14",
+"feeduri": [],
+"produse": [],
+"magazine": []
 },
 {
 "slug": "telefon-5g",
@@ -7614,6 +8186,18 @@
 ]
 },
 {
+"slug": "tableta-sub-1000-lei",
+"tema": "tablete",
+"tema_nume": "Tablete",
+"titlu": "Tablete sub 1.000 lei",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-14",
+"feeduri": [],
+"produse": [],
+"magazine": []
+},
+{
 "slug": "aspirator-robot-cu-mop",
 "tema": "aspiratoare-robot",
 "tema_nume": "Aspiratoare robot",
@@ -9528,6 +10112,1070 @@
 "dwyn.ro",
 "evomag.ro",
 "fornello.ro"
+]
+},
+{
+"slug": "saltea-90x200",
+"tema": "saltele",
+"tema_nume": "Saltele",
+"titlu": "Saltele 90x200",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-14",
+"feeduri": [
+{
+"id": 6761,
+"magazin": "ortopedicus.com"
+},
+{
+"id": 6094,
+"magazin": "tamos.ro"
+},
+{
+"id": 9379,
+"magazin": "infinity.ro"
+},
+{
+"id": 6648,
+"magazin": "prestigehome.ro"
+}
+],
+"produse": [
+{
+"titlu": "Saltea, de spuma, 90x200, VALERI",
+"pret": 454.93,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/275208503/4b7adc94ed840028d128bd658bc94c73.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-de-spuma-90x200-valeri-9378958%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "mz3YBKKw6zr7",
+"brand": "Tempo Kondela",
+"url_magazin": "https://infinity.ro/saltea-de-spuma-90x200-valeri-9378958/p?utm_source=2performant",
+"pret_vechi": 469.0,
+"verificat": "2026-12-14"
+},
+{
+"titlu": "Saltea LUX Ortopedica 90x200 - 21 cm / 90x200",
+"pret": 533.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-LUX-Ortopedica-Tamos-90_C3_97200-grosime-21-cm.jpg?v=1793264197",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-lux-ortopedica-90x200%3Fvariant%3D55651819094359",
+"magazin": "tamos.ro",
+"id": "b_Tc9hPYk9qI",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-lux-ortopedica-90x200?variant=55651819094359",
+"pret_vechi": 720.0,
+"verificat": "2026-12-14"
+},
+{
+"titlu": "Saltea LUX Ortopedica 90x200 - 24 cm / 90x200",
+"pret": 533.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-LUX-Ortopedica-Tamos-90_C3_97200-grosime-21-cm.jpg?v=1793264197",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-lux-ortopedica-90x200%3Fvariant%3D55651819127127",
+"magazin": "tamos.ro",
+"id": "qVT6jbtTg1UN",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-lux-ortopedica-90x200?variant=55651819127127",
+"pret_vechi": 848.0,
+"verificat": "2026-12-14"
+},
+{
+"titlu": "Saltea din spuma, alb, 90x200 cm, duritate 7 zone 20 ILD",
+"pret": 561.32,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/249825221/8720845436919_a_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-din-spuma-alb-90x200-cm-duritate-7-zone-20-ild-692347%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "i1pA0Wy-MV1d",
+"brand": "VidaXL",
+"url_magazin": "https://infinity.ro/saltea-din-spuma-alb-90x200-cm-duritate-7-zone-20-ild-692347/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-14"
+},
+{
+"titlu": "Saltea, din spuma, 14 cm, 90x200, MAIR",
+"pret": 581.03,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/275211888/a11171cc3652fb269855fa6196191312.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-din-spuma-14-cm-90x200-mair-9379482%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "8Il0y7-tTnuu",
+"brand": "Tempo Kondela",
+"url_magazin": "https://infinity.ro/saltea-din-spuma-14-cm-90x200-mair-9379482/p?utm_source=2performant",
+"pret_vechi": 599.0,
+"verificat": "2026-12-14"
+},
+{
+"titlu": "Saltea, cu arcuri, 90x200, FUTON ARONA",
+"pret": 648.93,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/274932133/0288408a92c7660d5eb8b300b49a71a7.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-cu-arcuri-90x200-futon-arona-341208%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "QPVJ7SOBtY4M",
+"brand": "Tempo Kondela",
+"url_magazin": "https://infinity.ro/saltea-cu-arcuri-90x200-futon-arona-341208/p?utm_source=2performant",
+"pret_vechi": 669.0,
+"verificat": "2026-12-14"
+},
+{
+"titlu": "Saltea cu arcuri bonnell, fermitate medie, 90x200 cm",
+"pret": 708.83,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/254815757/8721012206038_a_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-cu-arcuri-bonnell-fermitate-medie-90x200-cm-715202%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "SfOtFii6LcIr",
+"brand": "VidaXL",
+"url_magazin": "https://infinity.ro/saltea-cu-arcuri-bonnell-fermitate-medie-90x200-cm-715202/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-14"
+},
+{
+"titlu": "Saltea Ortopedica din Spuma 90x200 - 15 cm / 90x200",
+"pret": 712.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/saltea-spuma-15-90x200cm.jpg?v=1793264547",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-ortopedica-din-spuma-90x200%3Fvariant%3D55651835478359",
+"magazin": "tamos.ro",
+"id": "cbG8TidoCid1",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-ortopedica-din-spuma-90x200?variant=55651835478359",
+"pret_vechi": 926.0,
+"verificat": "2026-12-14"
+},
+{
+"titlu": "Saltea din spuma, fermitate medie moale, 90x200 cm",
+"pret": 712.79,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/264193784/8721012206625_a_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-din-spuma-fermitate-medie-moale-90x200-cm-715259%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "q7XsESSD8MdE",
+"brand": "VidaXL",
+"url_magazin": "https://infinity.ro/saltea-din-spuma-fermitate-medie-moale-90x200-cm-715259/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-14"
+},
+{
+"titlu": "Saltea, de spuma, 90x200, LEJSA",
+"pret": 751.75,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/275208565/1fd868caa3cc8a9aa6b3d43fa2f8d609.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-de-spuma-90x200-lejsa-9378970%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "EKuV77Pd30eM",
+"brand": "Tempo Kondela",
+"url_magazin": "https://infinity.ro/saltea-de-spuma-90x200-lejsa-9378970/p?utm_source=2performant",
+"pret_vechi": 775.0,
+"verificat": "2026-12-14"
+},
+{
+"titlu": "Saltea, versatila, arcuri, 90x200, KOKOS MEDIUM",
+"pret": 759.8,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/274932243/370d958eb26427fb40c2bc2d28f053db.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-versatila-arcuri-90x200-kokos-medium-42599%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "o1K2dda8o1Du",
+"brand": "Tempo Kondela",
+"url_magazin": "https://infinity.ro/saltea-versatila-arcuri-90x200-kokos-medium-42599/p?utm_source=2performant",
+"pret_vechi": 1085.43,
+"verificat": "2026-12-14"
+},
+{
+"titlu": "Saltea SuperLux Ortopedica 90x200 - 25 cm / 90x200",
+"pret": 794.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperLUX-Ortopedica-Tamos-90_C3_97200-grosime-21-cm.jpg?v=1793264758",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-superlux-ortopedica-90x200%3Fvariant%3D55651835183447",
+"magazin": "tamos.ro",
+"id": "LDcw92UhC1SS",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-superlux-ortopedica-90x200?variant=55651835183447",
+"pret_vechi": 1072.0,
+"verificat": "2026-12-14"
+},
+{
+"titlu": "Saltea Super Ortopedica Ergomed, Aloe Vera, Reversibila, 20+1 cm, 90x200",
+"pret": 799.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/saltea-cu-colt-10.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-super-ortopedica-ergomed-aloe-vera-reversibila-201-cm-90x200-2%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "dzt8B1f4zx66",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-super-ortopedica-ergomed-aloe-vera-reversibila-201-cm-90x200-2/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-14"
+},
+{
+"titlu": "Saltea Ortopedica din Spuma 90x200 - 20 cm / 90x200",
+"pret": 863.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/saltea-spuma-15-90x200cm.jpg?v=1793264547",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-ortopedica-din-spuma-90x200%3Fvariant%3D55651835511127",
+"magazin": "tamos.ro",
+"id": "VxjohGC6JdJ5",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-ortopedica-din-spuma-90x200?variant=55651835511127",
+"pret_vechi": 1122.0
+},
+{
+"titlu": "Saltea SuperLux Ortopedica 90x200 - 30 cm / 90x200",
+"pret": 898.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperLUX-Ortopedica-Tamos-90_C3_97200-grosime-21-cm.jpg?v=1793264758",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-superlux-ortopedica-90x200%3Fvariant%3D55651835216215",
+"magazin": "tamos.ro",
+"id": "YDUE_cl62wqC",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-superlux-ortopedica-90x200?variant=55651835216215",
+"pret_vechi": 1213.0
+},
+{
+"titlu": "Saltea de Pat Super Ortopedica Aloe Vera Fit, 12 cm, 90x200",
+"pret": 919.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/colt-mare-dezbracat-10.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-super-ortopedica-aloe-vera-fit-12-cm-90x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "rk9VgxYBt6Wf",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-super-ortopedica-aloe-vera-fit-12-cm-90x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea de pat Ortopedica Reversibila, Bio Bambus Medical Strong, 90x200",
+"pret": 939.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Reversibila-Bio-Bambus-Medical-Strong-1-3.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-reversibila-bio-bambus-medical-strong-90x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "lVXFzg2jrk7o",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-reversibila-bio-bambus-medical-strong-90x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Family Hybrid, Bio Bambus, Memory HD, 12+8+2, 90x200, Fara Arcuri",
+"pret": 999.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Family-din-colt-dezbracat-2.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-family-hybrid-bio-bambus-memory-hd-1282-90x200-fara-arcuri%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "UZu7OPUu-bns",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-family-hybrid-bio-bambus-memory-hd-1282-90x200-fara-arcuri/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea Memory Foam 90x200 - 20 cm / 90x200",
+"pret": 1071.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperOrtopedica-Memory-Foam-Tamos-90_C3_97200-grosime-20-cm.jpg?v=1793273512",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-memory-foam-90x200%3Fvariant%3D55654940082519",
+"magazin": "tamos.ro",
+"id": "cA7YkaCiJJJT",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-memory-foam-90x200?variant=55654940082519",
+"pret_vechi": 1393.0
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Memory Fresh 15+5+1, Aloe Vera, 90x200",
+"pret": 1079.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-Pat-Ortopedica-Memory-Fresh-1551-Aloe-Vera-Ortopedicus-7.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-fresh-1551-aloe-vera-90x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "Wx071A8HUcGt",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-fresh-1551-aloe-vera-90x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Bio Cocos, Bio Bambus, 15+2+6 cm, 90x200",
+"pret": 1179.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Ortopedicus_2-075-Edit-Edit-4.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-bio-cocos-bio-bambus-1526-cm-90x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "Yya3uGMMAqs3",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-bio-cocos-bio-bambus-1526-cm-90x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Pat cu saltea inclusa AMBRO, 90x200, sertar frontal, Stejar, Alb",
+"pret": 1210.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Pat-AMBRO-de-copii-cu-sertar-frontal-Stejar-Alb_ebdb6efc-214b-4d9d-ab91-c66970926b01.jpg?v=1793316482",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fpat-cu-saltea-inclusa-ambro-90x200-sertar-frontal-stejar-alb%3Fvariant%3D55660126896471",
+"magazin": "tamos.ro",
+"id": "1Wn009DSiq2N",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/pat-cu-saltea-inclusa-ambro-90x200-sertar-frontal-stejar-alb?variant=55660126896471",
+"pret_vechi": 1573.0
+},
+{
+"titlu": "Saltea de pat Ortopedica, Memory HD 17+5+1, Lavanda Strong, 90x200",
+"pret": 1279.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Memory-HD-1751-Lavanda-Strong-160×200-4.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-hd-1751-lavanda-strong-90x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "GABcYxgXXnHG",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-hd-1751-lavanda-strong-90x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea de pat Ortopedica Memory 20+3+3, Ioni de Argint, Top Line, fara arcuri, 90x200",
+"pret": 1429.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/1-24.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-2034-ioni-de-argint-top-line-fara-arcuri-90x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "RtAGqvmoqwn5",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-2034-ioni-de-argint-top-line-fara-arcuri-90x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+}
+],
+"magazine": [
+"infinity.ro",
+"ortopedicus.com",
+"tamos.ro"
+]
+},
+{
+"slug": "saltea-140x200",
+"tema": "saltele",
+"tema_nume": "Saltele",
+"titlu": "Saltele 140x200",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-14",
+"feeduri": [
+{
+"id": 6761,
+"magazin": "ortopedicus.com"
+},
+{
+"id": 6094,
+"magazin": "tamos.ro"
+}
+],
+"produse": [
+{
+"titlu": "Saltea Super Ortopedica Ergomed, Microfibra, 18+2 cm, 140x200",
+"pret": 969.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/colt-mare-dezbracat-2-1-3.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-super-ortopedica-ergomed-microfibra-182-cm-140x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "4fnYCwf4f2r7",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-super-ortopedica-ergomed-microfibra-182-cm-140x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea Ortopedica din Spuma 140x200 - 15 cm / 140x200",
+"pret": 981.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/saltea-spuma-15-140x200cm.jpg?v=1793264569",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-ortopedica-din-spuma-140x200%3Fvariant%3D55651835904343",
+"magazin": "tamos.ro",
+"id": "3u_q0-lLlR0B",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-ortopedica-din-spuma-140x200?variant=55651835904343",
+"pret_vechi": 1276.0
+},
+{
+"titlu": "Saltea SuperLux Ortopedica 140x200 - 25 cm / 140x200",
+"pret": 989.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperLUX-Ortopedica-Tamos-140_C3_97200-grosime-25-cm.jpg?v=1793264115",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-superlux-ortopedica-140x200%3Fvariant%3D55651818570071",
+"magazin": "tamos.ro",
+"id": "mifcAdR17GX1",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-superlux-ortopedica-140x200?variant=55651818570071",
+"pret_vechi": 1336.0
+},
+{
+"titlu": "Saltea Memory Ergomed, Microfibra, 15+3+2 cm,140x200",
+"pret": 1179.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/colt-mare-dezbracat-2-5.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-memory-ergomed-microfibra-1532-cm140x200-4%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "A1hXPevF61kf",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-memory-ergomed-microfibra-1532-cm140x200-4/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea Ortopedica din Spuma 140x200 - 20 cm / 140x200",
+"pret": 1198.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/saltea-spuma-15-140x200cm.jpg?v=1793264569",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-ortopedica-din-spuma-140x200%3Fvariant%3D55651835937111",
+"magazin": "tamos.ro",
+"id": "_WDyVPZDMIUm",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-ortopedica-din-spuma-140x200?variant=55651835937111",
+"pret_vechi": 1558.0
+},
+{
+"titlu": "Saltea de Pat Super Ortopedica Aloe Vera Fit, 12 cm, 140x200",
+"pret": 1229.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/colt-mare-dezbracat-15.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-super-ortopedica-aloe-vera-fit-12-cm-140x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "pzIJaEhUImU1",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-super-ortopedica-aloe-vera-fit-12-cm-140x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea Super Ortopedica Ergomed, Aloe Vera, Reversibila, 20+1 cm, 140x200",
+"pret": 1229.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/saltea-cu-colt-4.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-super-ortopedica-ergomed-aloe-vera-reversibila-201-cm-140x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "C1uF_k80oGkt",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-super-ortopedica-ergomed-aloe-vera-reversibila-201-cm-140x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea SuperLux Ortopedica 140x200 - 30 cm / 140x200",
+"pret": 1288.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperLUX-Ortopedica-Tamos-140_C3_97200-grosime-25-cm.jpg?v=1793264115",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-superlux-ortopedica-140x200%3Fvariant%3D55651818602839",
+"magazin": "tamos.ro",
+"id": "GjMdgIidpCin",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-superlux-ortopedica-140x200?variant=55651818602839",
+"pret_vechi": 1739.0
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Memory Fresh 15+5+1, Aloe Vera, 140x200",
+"pret": 1309.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-Pat-Ortopedica-Memory-Fresh-1551-Aloe-Vera-Ortopedicus.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-fresh-1552-aloe-vera-140x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "9nK_VWI100g0",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-fresh-1552-aloe-vera-140x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Family Hybrid, Bio Bambus, Memory HD, 12+8+2, 140x200, Fara Arcuri",
+"pret": 1329.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Family-din-colt-dezbracat-6.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-family-hybrid-bio-bambus-memory-hd-1282-140x200-fara-arcuri%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "7zXcnuDu2zGO",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-family-hybrid-bio-bambus-memory-hd-1282-140x200-fara-arcuri/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea de pat Ortopedica Reversibila, Bio Bambus Medical Strong, 140x200",
+"pret": 1379.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Reversibila-Bio-Bambus-Medical-Strong-1-9.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-reversibila-bio-bambus-medical-strong-140x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "5TkJBg_KiBwz",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-reversibila-bio-bambus-medical-strong-140x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Tencel Air Hybrid 3+12+3, Doua Fete, 140x200",
+"pret": 1589.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/m6-si-m8-colt-desfacut-mic-cu-arcuri2-5.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-tencel-air-hybrid-3123-doua-fete-140x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "SZEbjvNtq-CB",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-tencel-air-hybrid-3123-doua-fete-140x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea Memory Foam 140x200 - 25 cm / 140x200",
+"pret": 1841.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperOrtopedica-Memory-Foam-Tamos-140_C3_97200-grosime-20-cm.jpg?v=1793266061",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-memory-foam-140x200%3Fvariant%3D55651921133911",
+"magazin": "tamos.ro",
+"id": "_YZN9HJ9VOnz",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-memory-foam-140x200?variant=55651921133911",
+"pret_vechi": 2394.0
+},
+{
+"titlu": "Saltea Memory Foam 140x200 - 30 cm / 140x200",
+"pret": 2287.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperOrtopedica-Memory-Foam-Tamos-140_C3_97200-grosime-20-cm.jpg?v=1793266061",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-memory-foam-140x200%3Fvariant%3D55651921166679",
+"magazin": "tamos.ro",
+"id": "r5vNGf5kXiBr",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-memory-foam-140x200?variant=55651921166679",
+"pret_vechi": 2974.0
+}
+],
+"magazine": [
+"ortopedicus.com",
+"tamos.ro"
+]
+},
+{
+"slug": "saltea-160x200",
+"tema": "saltele",
+"tema_nume": "Saltele",
+"titlu": "Saltele 160x200",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-14",
+"feeduri": [
+{
+"id": 6761,
+"magazin": "ortopedicus.com"
+},
+{
+"id": 6094,
+"magazin": "tamos.ro"
+},
+{
+"id": 9379,
+"magazin": "infinity.ro"
+},
+{
+"id": 7871,
+"magazin": "xxxlutz.ro"
+}
+],
+"produse": [
+{
+"titlu": "Saltea din spuma, alb, 160x200 cm, 7 zone, duritate 20 ILD",
+"pret": 767.24,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/254655795/8720845436964_a_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-din-spuma-alb-160x200-cm-7-zone-duritate-20-ild-682816%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "gyv5JsK-tUH6",
+"brand": "VidaXL",
+"url_magazin": "https://infinity.ro/saltea-din-spuma-alb-160x200-cm-7-zone-duritate-20-ild-682816/p?utm_source=2performant",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea, din spuma, 14 cm, 160x200, MAIR",
+"pret": 969.03,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/275211901/e1142fdf90853472941686356eb485cd.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-din-spuma-14-cm-160x200-mair-9379484%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "Slm7-xUweojn",
+"brand": "Tempo Kondela",
+"url_magazin": "https://infinity.ro/saltea-din-spuma-14-cm-160x200-mair-9379484/p?utm_source=2performant",
+"pret_vechi": 999.0
+},
+{
+"titlu": "Saltea din spuma, fermitate medie moale, 160x200 cm",
+"pret": 992.96,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/254819109/8721012206700_a_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-din-spuma-fermitate-medie-moale-160x200-cm-715234%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "iOYYZGsCbZW7",
+"brand": "VidaXL",
+"url_magazin": "https://infinity.ro/saltea-din-spuma-fermitate-medie-moale-160x200-cm-715234/p?utm_source=2performant",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea cu arcuri bonnell, fermitate medie, 160x200 cm",
+"pret": 1024.64,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/252353956/8721012204157_a_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-cu-arcuri-bonnell-fermitate-medie-160x200-cm-715651%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "KePFdJRzr33s",
+"brand": "VidaXL",
+"url_magazin": "https://infinity.ro/saltea-cu-arcuri-bonnell-fermitate-medie-160x200-cm-715651/p?utm_source=2performant",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea Ortopedica din Spuma 160x200 - 15 cm / 160x200",
+"pret": 1089.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/saltea-spuma-15-160x200cm.jpg?v=1793264580",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-ortopedica-din-spuma-160x200%3Fvariant%3D55651836035415",
+"magazin": "tamos.ro",
+"id": "TCS5b_BGsdF4",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-ortopedica-din-spuma-160x200?variant=55651836035415",
+"pret_vechi": 1416.0
+},
+{
+"titlu": "Saltea SuperLux Ortopedica 160x200 - 25 cm / 160x200",
+"pret": 1093.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperLUX-Ortopedica-Tamos-160_C3_97200-grosime-25-cm.jpg?v=1793264131",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-superlux-ortopedica-160x200%3Fvariant%3D55651818668375",
+"magazin": "tamos.ro",
+"id": "7qHbX3zg0qh-",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-superlux-ortopedica-160x200?variant=55651818668375",
+"pret_vechi": 1476.0
+},
+{
+"titlu": "Saltea, arcuri, 160x200, FUTON ARONA",
+"pret": 1104.83,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/274932213/f4fbbcd77bfaf9cfe96db2ee24e7cfe9.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-arcuri-160x200-futon-arona-42573%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "1lOuHLmJIEei",
+"brand": "Tempo Kondela",
+"url_magazin": "https://infinity.ro/saltea-arcuri-160x200-futon-arona-42573/p?utm_source=2performant",
+"pret_vechi": 1139.0
+},
+{
+"titlu": "Saltea din spuma, alb, 160x200 cm, duritate H2 H3",
+"pret": 1113.74,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/257537111/8720845436858_a_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-din-spuma-alb-160x200-cm-duritate-h2-h3-691957%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "P3B1Dn2YDND_",
+"brand": "VidaXL",
+"url_magazin": "https://infinity.ro/saltea-din-spuma-alb-160x200-cm-duritate-h2-h3-691957/p?utm_source=2performant",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea cu arcuri buzunar, fermitate medie, 160x200 cm",
+"pret": 1182.05,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/257918049/8721012204362_a_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-cu-arcuri-buzunar-fermitate-medie-160x200-cm-714918%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "mtXIRjlSdfFr",
+"brand": "VidaXL",
+"url_magazin": "https://infinity.ro/saltea-cu-arcuri-buzunar-fermitate-medie-160x200-cm-714918/p?utm_source=2performant",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea Wolke, 160 x 200 x 20 cm, arcuri, Pocket Spring Relax",
+"pret": 1190.0,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/264692809/image-a3135ee1e0774d179df0217d14f5dffa.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-wolke-160-x-200-x-20-cm-arcuri-pocket-spring-relax-803638%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "HpMzAPf8G0bQ",
+"brand": "MarketMob",
+"url_magazin": "https://infinity.ro/saltea-wolke-160-x-200-x-20-cm-arcuri-pocket-spring-relax-803638/p?utm_source=2performant",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea Ortopedica din Spuma 160x200 - 20 cm / 160x200",
+"pret": 1328.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/saltea-spuma-15-160x200cm.jpg?v=1793264580",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-ortopedica-din-spuma-160x200%3Fvariant%3D55651836068183",
+"magazin": "tamos.ro",
+"id": "60KSCjC4nzDc",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-ortopedica-din-spuma-160x200?variant=55651836068183",
+"pret_vechi": 1727.0
+},
+{
+"titlu": "Saltea SuperLux Ortopedica 160x200 - 30 cm / 160x200",
+"pret": 1392.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperLUX-Ortopedica-Tamos-160_C3_97200-grosime-25-cm.jpg?v=1793264131",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-superlux-ortopedica-160x200%3Fvariant%3D55651818701143",
+"magazin": "tamos.ro",
+"id": "XJGdyanwSV3M",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-superlux-ortopedica-160x200?variant=55651818701143",
+"pret_vechi": 1880.0
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Memory Fresh 15+5+1, Aloe Vera, 160x200",
+"pret": 1439.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-Pat-Ortopedica-Memory-Fresh-1551-Aloe-Vera-Ortopedicus-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-fresh-1552-aloe-vera-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "R0PWlmv0bwDI",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-fresh-1552-aloe-vera-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea de pat Ortopedica Reversibila, Bio Bambus Medical Strong, 160x200",
+"pret": 1529.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Reversibila-Bio-Bambus-Medical-Strong-1.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-reversibila-bio-bambus-medical-strong-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "U3arikCCNbw7",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-reversibila-bio-bambus-medical-strong-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea Memory Foam 160x200 - 20 cm / 160x200",
+"pret": 1657.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperOrtopedica-Memory-Foam-Tamos-160_C3_97200-grosime-20-cm.jpg?v=1793266078",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-memory-foam-160x200%3Fvariant%3D55651921396055",
+"magazin": "tamos.ro",
+"id": "0jlUMKPtsERO",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-memory-foam-160x200?variant=55651921396055",
+"pret_vechi": 2155.0
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Tencel Air Hybrid 3+12+3, Doua Fete, 160x200",
+"pret": 1689.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/m6-si-m8-colt-desfacut-mic-cu-arcuri2.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-tencel-air-hybrid-3123-doua-fete-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "QP5dE84M1uaH",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-tencel-air-hybrid-3123-doua-fete-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Family Hybrid, Bio Bambus, Memory HD, 12+8+2, 160x200, Fara Arcuri",
+"pret": 1689.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Family-din-colt-dezbracat.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-family-hybrid-bio-bambus-memory-hd-1282-160x200-fara-arcuri%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "a7Xw2tMmiPxa",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-family-hybrid-bio-bambus-memory-hd-1282-160x200-fara-arcuri/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea Memory Foam 160x200 - 25 cm / 160x200",
+"pret": 2051.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperOrtopedica-Memory-Foam-Tamos-160_C3_97200-grosime-20-cm.jpg?v=1793266078",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-memory-foam-160x200%3Fvariant%3D55651921428823",
+"magazin": "tamos.ro",
+"id": "wwkpFX8K_1rR",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-memory-foam-160x200?variant=55651921428823",
+"pret_vechi": 2667.0
+},
+{
+"titlu": "Saltea de pat Ortopedica Lavanda 4 Fit, Reversibila 2 in 1, 160 x 200 cm",
+"pret": 2149.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Lavanda-4-Fit-Reversibila-2-in-1.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-lavanda-4-fit-reversibila-2-in-1-160-x-200-cm%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "QBqNTav2pngf",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-lavanda-4-fit-reversibila-2-in-1-160-x-200-cm/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea de pat Ortopedica, Memory HD 17+5+1, Lavanda Strong, 160x200",
+"pret": 2149.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Memory-HD-1751-Lavanda-Strong-160×200.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-hd-17-5-1-lavanda-strong-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "RNdPo9orFXZx",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-hd-17-5-1-lavanda-strong-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea de pat Super Ortopedica, Bio Bambus, Top Line, 26 cm, fara arcuri, 160x200",
+"pret": 2149.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-2.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-super-ortopedica-bambus-xxl-supraponderal-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "6L0Rjxj3CmNU",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-super-ortopedica-bambus-xxl-supraponderal-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea de pat Ortopedica Memory Hd 15+6+3+1, Bio Bumbac Trio Hotel Range, fara arcuri, 160x200",
+"pret": 2149.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Memory-Hd-11631-Bio-Bumbac-Trio-Hotel-Line-fara-arcuri-colt-gol.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-hd-11631-bio-bumbac-trio-hotel-line-fara-arcuri-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "w2PzPv1eko0f",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-hd-11631-bio-bumbac-trio-hotel-line-fara-arcuri-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea Memory Foam 160x200 - 30 cm / 160x200",
+"pret": 2777.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperOrtopedica-Memory-Foam-Tamos-160_C3_97200-grosime-20-cm.jpg?v=1793266078",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-memory-foam-160x200%3Fvariant%3D55651921461591",
+"magazin": "tamos.ro",
+"id": "OTkZiVoHQwAQ",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-memory-foam-160x200?variant=55651921461591",
+"pret_vechi": 3611.0
+}
+],
+"magazine": [
+"infinity.ro",
+"ortopedicus.com",
+"tamos.ro"
+]
+},
+{
+"slug": "saltea-180x200",
+"tema": "saltele",
+"tema_nume": "Saltele",
+"titlu": "Saltele 180x200",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-14",
+"feeduri": [
+{
+"id": 6761,
+"magazin": "ortopedicus.com"
+},
+{
+"id": 6094,
+"magazin": "tamos.ro"
+},
+{
+"id": 7871,
+"magazin": "xxxlutz.ro"
+},
+{
+"id": 9379,
+"magazin": "infinity.ro"
+}
+],
+"produse": [
+{
+"titlu": "Saltea din spuma, alb, 180x200 cm, 7 zone, duritate 20 ILD",
+"pret": 851.39,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/259075977/8720845436971_a_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-din-spuma-alb-180x200-cm-7-zone-duritate-20-ild-701237%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "BLOcVpAzXggD",
+"brand": "VidaXL",
+"url_magazin": "https://infinity.ro/saltea-din-spuma-alb-180x200-cm-7-zone-duritate-20-ild-701237/p?utm_source=2performant",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea, din spuma, 180x200, VALERI",
+"pret": 862.33,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/275208533/2646a0ffd907023e23bb4baed2e9c84c.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-din-spuma-180x200-valeri-9378963%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "TFGe-BYJFpBJ",
+"brand": "Tempo Kondela",
+"url_magazin": "https://infinity.ro/saltea-din-spuma-180x200-valeri-9378963/p?utm_source=2performant",
+"pret_vechi": 889.0
+},
+{
+"titlu": "Saltea din spuma, fermitate medie moale, 180x200 cm",
+"pret": 1018.7,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/264087990/8721012206441_a_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-din-spuma-fermitate-medie-moale-180x200-cm-716019%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "HnFu1taKShwu",
+"brand": "VidaXL",
+"url_magazin": "https://infinity.ro/saltea-din-spuma-fermitate-medie-moale-180x200-cm-716019/p?utm_source=2performant",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea, din spuma, 14 cm, 180x200, MAIR",
+"pret": 1081.55,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/275211902/fb124b774cac54032fb0e44b5401ab17.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-din-spuma-14-cm-180x200-mair-9379485%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "NO0XsEzXlV4E",
+"brand": "Tempo Kondela",
+"url_magazin": "https://infinity.ro/saltea-din-spuma-14-cm-180x200-mair-9379485/p?utm_source=2performant",
+"pret_vechi": 1115.0
+},
+{
+"titlu": "Saltea cu arcuri bonnell, fermitate medie, 180x200 cm",
+"pret": 1098.89,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/254924404/8721012204232_a_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-cu-arcuri-bonnell-fermitate-medie-180x200-cm-715301%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "Tm49L4Ee6Xk_",
+"brand": "VidaXL",
+"url_magazin": "https://infinity.ro/saltea-cu-arcuri-bonnell-fermitate-medie-180x200-cm-715301/p?utm_source=2performant",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea Super Ortopedica Ergomed, Microfibra, 18+2 cm, 180x200",
+"pret": 1199.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/colt-mare-dezbracat-2-1-5.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-super-ortopedica-ergomed-microfibra-182-cm-180x200-4%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "8mRdJAoUfD9i",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-super-ortopedica-ergomed-microfibra-182-cm-180x200-4/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea Ortopedica din Spuma 180x200 - 15 cm / 180x200",
+"pret": 1212.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/saltea-spuma-15-180x200cm.jpg?v=1793266050",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-ortopedica-din-spuma-180x200%3Fvariant%3D55651920707927",
+"magazin": "tamos.ro",
+"id": "ZEB5eNCC-QJo",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-ortopedica-din-spuma-180x200?variant=55651920707927",
+"pret_vechi": 1576.0
+},
+{
+"titlu": "Saltea Wolke, 180 x 200 x 20 cm, arcuri, Pocket Spring Relax",
+"pret": 1249.5,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/264692737/image-f877df94db354561ba074e0ac98a905b.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-wolke-180-x-200-x-20-cm-arcuri-pocket-spring-relax-803629%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "Axu80lTFTpa0",
+"brand": "MarketMob",
+"url_magazin": "https://infinity.ro/saltea-wolke-180-x-200-x-20-cm-arcuri-pocket-spring-relax-803629/p?utm_source=2performant",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea SuperLux Ortopedica 180x200 - 25 cm / 180x200",
+"pret": 1258.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperLUX-Ortopedica-Tamos-180_C3_97200-grosime-25-cm.jpg?v=1793264791",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-superlux-ortopedica-180x200%3Fvariant%3D55651835380055",
+"magazin": "tamos.ro",
+"id": "TU8vrv63JU5Q",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-superlux-ortopedica-180x200?variant=55651835380055",
+"pret_vechi": 1699.0
+},
+{
+"titlu": "Saltea cu arcuri buzunar, fermitate medie, 180x200 cm",
+"pret": 1322.63,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/259209464/8721012204379_a_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-cu-arcuri-buzunar-fermitate-medie-180x200-cm-715669%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "Dh1cDs2of5pe",
+"brand": "VidaXL",
+"url_magazin": "https://infinity.ro/saltea-cu-arcuri-buzunar-fermitate-medie-180x200-cm-715669/p?utm_source=2performant",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea, cu arcuri, 180x200, FUTON ARONA",
+"pret": 1333.75,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/274932229/8c48742889c0393c239d65b07d016ef6.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-cu-arcuri-180x200-futon-arona-42581%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "v60YdgZRdf7U",
+"brand": "Tempo Kondela",
+"url_magazin": "https://infinity.ro/saltea-cu-arcuri-180x200-futon-arona-42581/p?utm_source=2performant",
+"pret_vechi": 1375.0
+},
+{
+"titlu": "Saltea Memory Ergomed, Microfibra, 15+3+2 cm,180x200",
+"pret": 1359.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/colt-mare-dezbracat-2-7.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-memory-ergomed-microfibra-1532-cm180x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "iDxeLfcBv85t",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-memory-ergomed-microfibra-1532-cm180x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea Ortopedica din Spuma 180x200 - 20 cm / 180x200",
+"pret": 1473.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/saltea-spuma-15-180x200cm.jpg?v=1793266050",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-ortopedica-din-spuma-180x200%3Fvariant%3D55651920740695",
+"magazin": "tamos.ro",
+"id": "dTcqA0NGG7u2",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-ortopedica-din-spuma-180x200?variant=55651920740695",
+"pret_vechi": 1915.0
+},
+{
+"titlu": "Saltea Super Ortopedica Ergomed, Aloe Vera, Reversibila, 20+1 cm, 180x200",
+"pret": 1479.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/saltea-cu-colt-6.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-super-ortopedica-ergomed-aloe-vera-reversibila-201-cm-180x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "t6rboC2Kuz3u",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-super-ortopedica-ergomed-aloe-vera-reversibila-201-cm-180x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Memory Fresh 15+5+1, Aloe Vera, 180x200",
+"pret": 1609.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-Pat-Ortopedica-Memory-Fresh-1551-Aloe-Vera-Ortopedicus-2.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-fresh-1552-aloe-vera-180x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "_fW9OL1m8IuA",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-fresh-1552-aloe-vera-180x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea SuperLux Ortopedica 180x200 - 30 cm / 180x200",
+"pret": 1609.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperLUX-Ortopedica-Tamos-180_C3_97200-grosime-25-cm.jpg?v=1793264791",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-superlux-ortopedica-180x200%3Fvariant%3D55651835412823",
+"magazin": "tamos.ro",
+"id": "0yan4-Zs-20q",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-superlux-ortopedica-180x200?variant=55651835412823",
+"pret_vechi": 2173.0
+},
+{
+"titlu": "Saltea de pat Ortopedica Reversibila, Bio Bambus Medical Strong, 180x200",
+"pret": 1739.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Reversibila-Bio-Bambus-Medical-Strong-1-12.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-reversibila-bio-bambus-medical-strong-180x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "9L-gTXT1vply",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-reversibila-bio-bambus-medical-strong-180x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Family Hybrid, Bio Bambus, Memory HD, 12+8+2, 180x200, Fara Arcuri",
+"pret": 1839.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Family-din-colt-dezbracat-5.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-family-hybrid-bio-bambus-memory-hd-1282-180x200-fara-arcuri%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "qf-wlqz3xIRr",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-family-hybrid-bio-bambus-memory-hd-1282-180x200-fara-arcuri/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea Memory Foam 180x200 - 20 cm / 180x200",
+"pret": 1961.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperOrtopedica-Memory-Foam-Tamos-180_C3_97200-grosime-20-cm.jpg?v=1793266095",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-memory-foam-180x200%3Fvariant%3D55651921723735",
+"magazin": "tamos.ro",
+"id": "Aw3K5nlOuTN2",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-memory-foam-180x200?variant=55651921723735",
+"pret_vechi": 2550.0
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Tencel Air Hybrid 3+12+3, Doua Fete, 180x200",
+"pret": 2039.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/m6-si-m8-colt-desfacut-mic-cu-arcuri2-6.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-tencel-air-hybrid-3123-doua-fete-180x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "F8zfwZcBMam6",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-tencel-air-hybrid-3123-doua-fete-180x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea de pat Ortopedica Lavanda 4 Fit, Reversibila 2 in 1, 180 x 200 cm",
+"pret": 2199.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Lavanda-4-Fit-Reversibila-2-in-1-11.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-lavanda-4-fit-reversibila-2-in-1-180-x-200-cm%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "-USqIIvdFkkO",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-lavanda-4-fit-reversibila-2-in-1-180-x-200-cm/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea Memory Foam 180x200 - 25 cm / 180x200",
+"pret": 2309.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperOrtopedica-Memory-Foam-Tamos-180_C3_97200-grosime-20-cm.jpg?v=1793266095",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-memory-foam-180x200%3Fvariant%3D55651921789271",
+"magazin": "tamos.ro",
+"id": "m79vQxguT8XD",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-memory-foam-180x200?variant=55651921789271",
+"pret_vechi": 3002.0
+},
+{
+"titlu": "Saltea Memory Foam 180x200 - 30 cm / 180x200",
+"pret": 2886.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperOrtopedica-Memory-Foam-Tamos-180_C3_97200-grosime-20-cm.jpg?v=1793266095",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-memory-foam-180x200%3Fvariant%3D55651921756503",
+"magazin": "tamos.ro",
+"id": "gopu0z0xBVsN",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-memory-foam-180x200?variant=55651921756503",
+"pret_vechi": 3752.0
+}
+],
+"magazine": [
+"infinity.ro",
+"ortopedicus.com",
+"tamos.ro"
 ]
 },
 {

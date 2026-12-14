@@ -73,6 +73,15 @@
       "esantion": 2
     },
     {
+      "slug": "cadouri-flori",
+      "nume": "Cadouri & flori",
+      "magazine": 11,
+      "cu_promotie": 2,
+      "reducere_mediana": null,
+      "reducere_max": null,
+      "esantion": 1
+    },
+    {
       "slug": "copii",
       "nume": "Copii & familie",
       "magazine": 20,
@@ -86,15 +95,6 @@
       "nume": "Auto & moto",
       "magazine": 26,
       "cu_promotie": 3,
-      "reducere_mediana": null,
-      "reducere_max": null,
-      "esantion": 1
-    },
-    {
-      "slug": "cadouri-flori",
-      "nume": "Cadouri & flori",
-      "magazine": 11,
-      "cu_promotie": 2,
       "reducere_mediana": null,
       "reducere_max": null,
       "esantion": 1

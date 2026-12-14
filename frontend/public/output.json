@@ -2790,6 +2790,41 @@
     "ultima_verificare": "2026-12-14"
   },
   {
+    "magazin": "craftup.ro",
+    "url": "https://craftup.ro/",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcraftup.ro%2F",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/10968/medium/10968.jpg",
+    "categorie": "Cadouri & Flori",
+    "categorie_slug": "cadouri-flori",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": true,
+    "cod_cupon": false,
+    "zile_ramase": 4,
+    "promotii": [
+      {
+        "nume": "Ambalaje si decoratiuni de Craciun cu reduceri de pana la 30% la pe CraftUp.ro",
+        "descriere": "Pregateste din timp cadourile si comenzile de sarbatori! Pe CraftUp.ro gasesti reduceri de pana la 30% la produse selectate din colectia de Craciun: cutii si pungi pentru cadouri, foi de ambalat, felicitari, etichete, stickere, globuri si decoratiuni. Fie ca pregatesti surprize pentru cei dragi, produse handmade sau pachete pentru clientii afacerii tale, descopera ambalaje cu modele festive si accesorii cu care sa le dai o nota personala.",
+        "cod_cupon": "",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcraftup.ro%2Fcollections%2Fcraciun",
+        "zile_ramase": 4,
+        "expira": "2026-12-18",
+        "incepe": "2026-10-01T21:00:00Z",
+        "sursa": "2performant_api"
+      }
+    ],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-14",
+    "scor_final": 40.0,
+    "program_id": 10020,
+    "unique_code": "401ba6e73"
+  },
+  {
     "magazin": "otter.ro",
     "url": "https://www.otter.ro/",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.otter.ro%2F",
@@ -3014,7 +3049,7 @@
     "trend": 0,
     "are_promotie": true,
     "cod_cupon": false,
-    "zile_ramase": 0,
+    "zile_ramase": 17,
     "promotii": [
       {
         "nume": "Campania de Crăciun Dr. Max – Cadouri alese cu grijă, pentru cei dragi!",
@@ -3034,16 +3069,6 @@
         "zile_ramase": 17,
         "expira": "2026-12-31",
         "incepe": "2026-11-30T22:00:00Z",
-        "sursa": "2performant_api"
-      },
-      {
-        "nume": "Max Days Mama și Copilul",
-        "descriere": "În perioada 8–14 decembrie 2026, te invităm să descoperi o nouă campanie Dr. Max, dedicată produselor pentru mamă și copil, cu promoții atractive la o selecție generoasă de produse și branduri cunoscute. În campanie veți regăsi branduri cu notorietate precum Pampers, Philips Avent, Pur, Organix, Tommee Tippee, Nestlé, Suavinex, Yookidoo și Gerber, cu oferte atractive atât pentru bebeluși, cât și pentru copii.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.drmax.ro%2Fmax-days-mama-si-copilul",
-        "zile_ramase": 0,
-        "expira": "2026-12-14",
-        "incepe": "2026-12-07T22:00:00Z",
         "sursa": "2performant_api"
       }
     ],
@@ -3263,41 +3288,6 @@
     "scor_final": 30.0,
     "program_id": 9812,
     "unique_code": "5abfb2edd"
-  },
-  {
-    "magazin": "craftup.ro",
-    "url": "https://craftup.ro/",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcraftup.ro%2F",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/10968/medium/10968.jpg",
-    "categorie": "Cadouri & Flori",
-    "categorie_slug": "cadouri-flori",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 4,
-    "promotii": [
-      {
-        "nume": "Ambalaje si decoratiuni de Craciun cu reduceri de pana la 30% la pe CraftUp.ro",
-        "descriere": "Pregateste din timp cadourile si comenzile de sarbatori! Pe CraftUp.ro gasesti reduceri de pana la 30% la produse selectate din colectia de Craciun: cutii si pungi pentru cadouri, foi de ambalat, felicitari, etichete, stickere, globuri si decoratiuni. Fie ca pregatesti surprize pentru cei dragi, produse handmade sau pachete pentru clientii afacerii tale, descopera ambalaje cu modele festive si accesorii cu care sa le dai o nota personala.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcraftup.ro%2Fcollections%2Fcraciun",
-        "zile_ramase": 4,
-        "expira": "2026-12-18",
-        "incepe": "2026-10-01T21:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-14",
-    "scor_final": 30.0,
-    "program_id": 10020,
-    "unique_code": "401ba6e73"
   },
   {
     "magazin": "intimax.ro",
@@ -14934,6 +14924,30 @@
     "ultima_verificare": "2026-12-14"
   },
   {
+    "magazin": "craftmystic.ro",
+    "url": "https://www.craftmystic.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.craftmystic.ro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11439/medium/11439.jpg",
+    "categorie": "Bijuterii & Ceasuri",
+    "categorie_slug": "bijuterii",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-14",
+    "scor_final": 40.0,
+    "program_id": 10374,
+    "unique_code": "eb863d0d2"
+  },
+  {
     "magazin": "studioszel.ro",
     "url": "https://www.studioszel.ro",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.studioszel.ro",
@@ -14954,30 +14968,6 @@
     "exclusiv": false,
     "platforma": "2performant",
     "ultima_verificare": "2026-12-14"
-  },
-  {
-    "magazin": "craftmystic.ro",
-    "url": "https://www.craftmystic.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.craftmystic.ro",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11439/medium/11439.jpg",
-    "categorie": "Bijuterii & Ceasuri",
-    "categorie_slug": "bijuterii",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": false,
-    "cod_cupon": false,
-    "zile_ramase": 99,
-    "promotii": [],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-14",
-    "scor_final": 30.0,
-    "program_id": 10374,
-    "unique_code": "eb863d0d2"
   },
   {
     "magazin": "nexters.com",

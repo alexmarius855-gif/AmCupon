@@ -584,6 +584,15 @@
   ],
   "sursa": "data-template"
  },
+ "craftup.ro": {
+  "titlu": "Despre codurile de reducere CraftUp",
+  "paragrafe": [
+   "CraftUp este un magazin online din categoria cadouri și flori, unde găsești o gamă variată de produse la prețuri competitive.",
+   "CraftUp are în acest moment 1 ofertă activă, cum este „Ambalaje si decoratiuni de Craciun cu reduceri de pana la 30% la pe…”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
+   "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul CraftUp, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
+  ],
+  "sursa": "data-template"
+ },
  "otter.ro": {
   "titlu": "Despre codurile de reducere Otter",
   "paragrafe": [
@@ -624,7 +633,7 @@
   "titlu": "Despre codurile de reducere Dr. Max",
   "paragrafe": [
    "Dacă te interesează farmacie, suplimente și sănătate, Dr. Max este o opțiune solidă pentru cumpărăturile tale online.",
-   "Momentan găsești 3 oferte active pentru Dr. Max, inclusiv „Campania de Crăciun Dr. Max – Cadouri alese cu grijă, pentru cei dr…”. Pe AmCupon.ro actualizăm aceste reduceri de mai multe ori pe zi.",
+   "Momentan găsești 2 oferte active pentru Dr. Max, inclusiv „Campania de Crăciun Dr. Max – Cadouri alese cu grijă, pentru cei dr…”. Pe AmCupon.ro actualizăm aceste reduceri de mai multe ori pe zi.",
    "Ca să economisești, copiază codul Dr. Max de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
   ],
   "sursa": "data-template"
@@ -680,15 +689,6 @@
    "Pe Expomob descoperi casă, mobilier și grădină, cu o ofertă care se înnoiește frecvent de-a lungul anului.",
    "Momentan găsești 1 ofertă activă pentru Expomob, inclusiv „Outlet Expomob – Reduceri de pana la -70% la mobilier pentru casa”. Pe AmCupon.ro actualizăm aceste reduceri de mai multe ori pe zi.",
    "Ca să economisești, copiază codul Expomob de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
-  ],
-  "sursa": "data-template"
- },
- "craftup.ro": {
-  "titlu": "Despre codurile de reducere CraftUp",
-  "paragrafe": [
-   "CraftUp este un magazin online din categoria cadouri și flori, unde găsești o gamă variată de produse la prețuri competitive.",
-   "CraftUp are în acest moment 1 ofertă activă, cum este „Ambalaje si decoratiuni de Craciun cu reduceri de pana la 30% la pe…”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
-   "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul CraftUp, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
   ],
   "sursa": "data-template"
  },
@@ -4877,21 +4877,21 @@
   ],
   "sursa": "data-template"
  },
- "studioszel.ro": {
-  "titlu": "Despre codurile de reducere Studioszel",
-  "paragrafe": [
-   "Pe Studioszel descoperi modă, haine și accesorii, cu o ofertă care se înnoiește frecvent de-a lungul anului.",
-   "În acest moment nu există un cod activ pentru Studioszel. Pagina se actualizează automat de trei ori pe zi: adaug-o la favorite ca să prinzi următoarea reducere de modă, haine și accesorii.",
-   "Ca să economisești, copiază codul Studioszel de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
-  ],
-  "sursa": "data-template"
- },
  "craftmystic.ro": {
   "titlu": "Despre codurile de reducere CraftMystic",
   "paragrafe": [
    "CraftMystic este un magazin online din categoria bijuterii și ceasuri, unde găsești o gamă variată de produse la prețuri competitive.",
    "Pe AmCupon.ro preluăm automat, de trei ori pe zi, promoțiile CraftMystic din rețeaua de afiliere și le publicăm aici de îndată ce apar. Salvează pagina la favorite și revino când ai nevoie de bijuterii și ceasuri.",
    "Folosirea unui cod CraftMystic este simplă: îl copiezi de pe AmCupon.ro, îl aplici în coș la câmpul „Cod promoțional”, iar reducerea se scade automat. Serviciul este 100% gratuit pentru tine."
+  ],
+  "sursa": "data-template"
+ },
+ "studioszel.ro": {
+  "titlu": "Despre codurile de reducere Studioszel",
+  "paragrafe": [
+   "Pe Studioszel descoperi modă, haine și accesorii, cu o ofertă care se înnoiește frecvent de-a lungul anului.",
+   "În acest moment nu există un cod activ pentru Studioszel. Pagina se actualizează automat de trei ori pe zi: adaug-o la favorite ca să prinzi următoarea reducere de modă, haine și accesorii.",
+   "Ca să economisești, copiază codul Studioszel de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
   ],
   "sursa": "data-template"
  },

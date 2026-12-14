@@ -680,7 +680,7 @@
    "magazine": 117
   },
   "2026-12-14": {
-   "promotii": 222,
+   "promotii": 221,
    "magazine": 124
   }
  },
@@ -3461,7 +3461,7 @@
     "prima": "2026-10-06",
     "ultima": "2026-12-14",
     "expira": "2026-12-14",
-    "activa": true
+    "activa": false
    },
    {
     "k": "maxdaysalimentatiesanatoasa|",
