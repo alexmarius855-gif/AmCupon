@@ -1,13 +1,13 @@
 {
   "generat": "2026-12-14",
   "total_magazine": 418,
-  "cu_promotie": 68,
+  "cu_promotie": 69,
   "cu_cod_real": 14,
-  "doar_oferta": 54,
-  "procent_cu_promotie": 16.3,
+  "doar_oferta": 55,
+  "procent_cu_promotie": 16.5,
   "procent_cu_cod": 3.3,
-  "reducere_mediana_generala": 30.0,
-  "magazine_cu_procent_declarat": 40,
+  "reducere_mediana_generala": 30,
+  "magazine_cu_procent_declarat": 41,
   "categorii": [
     {
       "slug": "electronice",
@@ -82,6 +82,15 @@
       "esantion": 1
     },
     {
+      "slug": "bijuterii",
+      "nume": "Bijuterii & ceasuri",
+      "magazine": 9,
+      "cu_promotie": 1,
+      "reducere_mediana": null,
+      "reducere_max": null,
+      "esantion": 1
+    },
+    {
       "slug": "copii",
       "nume": "Copii & familie",
       "magazine": 20,
@@ -112,15 +121,6 @@
       "slug": "software",
       "nume": "Software & digital",
       "magazine": 3,
-      "cu_promotie": 0,
-      "reducere_mediana": null,
-      "reducere_max": null,
-      "esantion": 0
-    },
-    {
-      "slug": "bijuterii",
-      "nume": "Bijuterii & ceasuri",
-      "magazine": 9,
       "cu_promotie": 0,
       "reducere_mediana": null,
       "reducere_max": null,

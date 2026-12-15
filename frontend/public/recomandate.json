@@ -56,20 +56,20 @@
   "oferta": "Transport gratuit la orice comanda!"
  },
  {
-  "magazin": "e-potion.ro",
-  "nume": "E Potion",
-  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14406/medium/14406.jpg",
-  "categorie": "Sănătate & Farmacie",
-  "are_cod": true,
-  "oferta": "10% reducere pe tot site-ul e-Potion.ro"
- },
- {
   "magazin": "oleya.ro",
   "nume": "Oleya",
   "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/7556/medium/7556.jpg",
   "categorie": "Beauty & Îngrijire",
   "are_cod": true,
   "oferta": "Cupon cadou la prima comanda"
+ },
+ {
+  "magazin": "e-potion.ro",
+  "nume": "E Potion",
+  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14406/medium/14406.jpg",
+  "categorie": "Sănătate & Farmacie",
+  "are_cod": true,
+  "oferta": "10% reducere pe tot site-ul e-Potion.ro"
  },
  {
   "magazin": "labelshop.ro",

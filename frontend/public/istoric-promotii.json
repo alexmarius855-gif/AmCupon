@@ -680,8 +680,8 @@
    "magazine": 117
   },
   "2026-12-14": {
-   "promotii": 221,
-   "magazine": 124
+   "promotii": 223,
+   "magazine": 125
   }
  },
  "magazine": {
@@ -2537,6 +2537,15 @@
   ],
   "craftmystic.ro": [
    {
+    "k": "craciuncraftmysticpanala40labijuteriidinargint925cristalesicadouri|",
+    "titlu": "Crăciun CraftMystic: până la -40% la bijuterii din argint 925, cristale și cadouri",
+    "cod": false,
+    "prima": "2026-12-14",
+    "ultima": "2026-12-14",
+    "expira": "2026-12-18",
+    "activa": true
+   },
+   {
     "k": "blackfridaycraftmysticpanala45labijuteriidinargint925cupietrenaturale|",
     "titlu": "Black Friday CraftMystic: până la -45% la bijuterii din argint 925 cu pietre naturale",
     "cod": false,
@@ -3409,6 +3418,15 @@
    }
   ],
   "drmax.ro": [
+   {
+    "k": "maxdaysmachiajladrmax|",
+    "titlu": "Max Days Machiaj la Dr. Max",
+    "cod": false,
+    "prima": "2026-12-14",
+    "ultima": "2026-12-14",
+    "expira": "2026-12-21",
+    "activa": true
+   },
    {
     "k": "oferteleluniidecembrieladrmax|",
     "titlu": "Ofertele Lunii Decembrie la Dr Max",
