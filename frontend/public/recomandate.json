@@ -16,20 +16,20 @@
   "oferta": "Economisește până la 25% cu Abonamentul Femi.Eko – Protecție lunară fă"
  },
  {
-  "magazin": "intimplay.ro",
-  "nume": "Intimplay",
-  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14306/medium/14306.jpg",
-  "categorie": "Marketplace",
-  "are_cod": true,
-  "oferta": "Reducere de 10% la toate produsele Intimplay.ro"
- },
- {
   "magazin": "mobilstore.ro",
   "nume": "Mobilstore",
   "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14674/medium/14674.png",
   "categorie": "Electronice & IT",
   "are_cod": true,
   "oferta": "Cadouri de Crăciun: -10% cu codul CRACIUN10"
+ },
+ {
+  "magazin": "intimplay.ro",
+  "nume": "Intimplay",
+  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14306/medium/14306.jpg",
+  "categorie": "Marketplace",
+  "are_cod": true,
+  "oferta": "Reducere de 10% la toate produsele Intimplay.ro"
  },
  {
   "magazin": "intimax.ro",
@@ -80,19 +80,19 @@
   "oferta": "Profita acum de reduceri intre 5% si 15% la echipamente si consumabile"
  },
  {
+  "magazin": "lensa.ro",
+  "nume": "Lensa",
+  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/9890/medium/9890.png",
+  "categorie": "Fashion",
+  "are_cod": false,
+  "oferta": "Magie în fiecare privire – Reduceri de până la 30% la branduri îndrăgi"
+ },
+ {
   "magazin": "curteaveche.ro",
   "nume": "Curteaveche",
   "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11045/medium/11045.png",
   "categorie": "Cărți & Educație",
   "are_cod": false,
   "oferta": "Pana la 90% reducere"
- },
- {
-  "magazin": "zelto.ro",
-  "nume": "Zelto",
-  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14523/medium/14523.jpeg",
-  "categorie": "Sănătate & Farmacie",
-  "are_cod": false,
-  "oferta": "Sezonul virozelor, prețuri mai mici!"
  }
 ]

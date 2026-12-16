@@ -1128,6 +1128,18 @@
 "verificat": "2026-12-16"
 },
 {
+"titlu": "Robot de bucatarie multifunctional ZILAN Onyx ZLN9334, 1700W, vas 3.3L, 30 functii, aplicatie mobila, afisaj LED",
+"pret": 1385.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/robot-de-bucatarie-multifunctional-zilan-onyx-zln9334-1700w-vas-3-3l-30-functii-aplicatie-mobila-afisaj-led-284619.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Frobot-de-bucatarie-multifunctional-zilan-onyx-zln9334-1700w-vas-3-3l-30-functii-aplicatie-mobila-afisaj-led.html",
+"magazin": "brico.ro",
+"id": "q-ud4IJsA6b2",
+"brand": "Zilan",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/robot-de-bucatarie-multifunctional-zilan-onyx-zln9334-1700w-vas-3-3l-30-functii-aplicatie-mobila-afisaj-led.html",
+"pret_vechi": 1731.0,
+"verificat": "2026-12-16"
+},
+{
 "titlu": "Robot de bucatarie Zilan ZLN9341 multifunctional, 1700W, 4.7L, Ecran color 7 inch, 18 Functii, WiFi, Aplicatie mobila",
 "pret": 2302.0,
 "imagine": "https://infinityro.vteximg.com.br/arquivos/ids/269708812/image-4248643b59c446758128cd94ea4df96e.jpg",
@@ -1153,6 +1165,7 @@
 }
 ],
 "magazine": [
+"brico.ro",
 "infinity.ro"
 ],
 "publicat": true
@@ -1998,6 +2011,87 @@
 "magazine": [
 "dacris.net",
 "itarena.ro"
+],
+"publicat": true
+},
+{
+"slug": "puzzle-1000-piese",
+"tema": "jucarii-copii",
+"tema_nume": "Jucării",
+"titlu": "Puzzle de 1000 de piese",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-06",
+"feeduri": [
+{
+"id": 8767,
+"magazin": "trada.ro"
+},
+{
+"id": 1528,
+"magazin": "ookee.ro"
+},
+{
+"id": 9076,
+"magazin": "hobiktoys.ro"
+},
+{
+"id": 9441,
+"magazin": "infinity.ro"
+}
+],
+"produse": [
+{
+"titlu": "Puzzle 1000 Piese D-Toys, Sighisoara, Romania",
+"pret": 49.99,
+"imagine": "https://www.trada.ro/img/puzzle-1000-piese-d-toys-sighisoara-romania-145840html_tr-293992-large.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.trada.ro%2Fpuzzle-1000-piese-d-toys-sighisoara-romania-145840.html",
+"magazin": "trada.ro",
+"id": "bgIVfn_URBml",
+"brand": "D-Toys",
+"url_magazin": "https://www.trada.ro/puzzle-1000-piese-d-toys-sighisoara-romania-145840.html",
+"pret_vechi": 58.13,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Puzzle 1000 Piese Roovi, Poarta Brandenburg, Germania",
+"pret": 49.99,
+"imagine": "https://www.trada.ro/img/puzzle-1000-piese-roovi-poarta-brandenburg-germania-145845html_tr-294031-large.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.trada.ro%2Fpuzzle-1000-piese-roovi-poarta-brandenburg-germania-145845.html",
+"magazin": "trada.ro",
+"id": "mLbR1tpBizvI",
+"brand": "Roovi",
+"url_magazin": "https://www.trada.ro/puzzle-1000-piese-roovi-poarta-brandenburg-germania-145845.html",
+"pret_vechi": 58.13,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Puzzle 1000 Piese Roovi, Big Ben si Parlamentul, Marea Britanie",
+"pret": 49.99,
+"imagine": "https://www.trada.ro/img/puzzle-1000-piese-roovi-big-ben-si-parlamentul-marea-britanie-145846html_tr-294038-large.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.trada.ro%2Fpuzzle-1000-piese-roovi-big-ben-si-parlamentul-marea-britanie-145846.html",
+"magazin": "trada.ro",
+"id": "pqWZf-Afvrxb",
+"brand": "Roovi",
+"url_magazin": "https://www.trada.ro/puzzle-1000-piese-roovi-big-ben-si-parlamentul-marea-britanie-145846.html",
+"pret_vechi": 58.13,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Puzzle 1000 Piese D-Toys, Bruegel cel Batran, Hunters in the Snow",
+"pret": 56.99,
+"imagine": "https://www.trada.ro/img/puzzle-1000-piese-d-toys-bruegel-cel-batran-hunters-in-the-snow-146051html_tr-295229-large.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.trada.ro%2Fpuzzle-1000-piese-d-toys-bruegel-cel-batran-hunters-in-the-snow-146051.html",
+"magazin": "trada.ro",
+"id": "0RfqQejrOSs3",
+"brand": "D-Toys",
+"url_magazin": "https://www.trada.ro/puzzle-1000-piese-d-toys-bruegel-cel-batran-hunters-in-the-snow-146051.html",
+"pret_vechi": 66.27,
+"verificat": "2026-12-16"
+}
+],
+"magazine": [
+"trada.ro"
 ],
 "publicat": true
 }
