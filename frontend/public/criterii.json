@@ -1,84 +1,7 @@
 {
 "_nota": "Generat de scripts/criterii_produse.py. Doar pagini aprobate, doar produse cu pretul confirmat pe site-ul magazinului.",
-"actualizat": "2026-12-14",
+"actualizat": "2026-12-16",
 "criterii": [
-{
-"slug": "monitor-27-inch",
-"tema": "monitoare",
-"tema_nume": "Monitoare",
-"titlu": "Monitoare de 27 inch",
-"nota": null,
-"in_text": null,
-"actualizat": "2026-12-05",
-"feeduri": [
-{
-"id": 8527,
-"magazin": "1cctv.ro"
-},
-{
-"id": 8964,
-"magazin": "blacktech.ro"
-},
-{
-"id": 8937,
-"magazin": "dacris.net"
-}
-],
-"produse": [
-{
-"titlu": "Monitor Consumer ViewSonic VA270-H, 27\", 1920 x 1080 pixeli, Black, 2 ani Garantie",
-"pret": 527.97,
-"imagine": "http://1cctv.ro/167923/monitor-consumer-viewsonic-va270-h-27-1920-x-1080-pixeli-black-2-ani-garantie.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43275-monitor-consumer-viewsonic-va270-h-27-1920-x-1080-pixeli-black-2-ani-garantie.html%3Futm_source%3D2performant",
-"magazin": "1cctv.ro",
-"id": "MAYAxyG7rVzm",
-"brand": "VIEWSONIC",
-"url_magazin": "https://1cctv.ro/ro/monitoare/43275-monitor-consumer-viewsonic-va270-h-27-1920-x-1080-pixeli-black-2-ani-garantie.html?utm_source=2performant",
-"pret_vechi": null,
-"verificat": "2026-12-05"
-},
-{
-"titlu": "Monitor Consumer ViewSonic VA2708-2K-HD-2, 27\", 2560 x 1440 pixeli, Black, 2 ani garantie",
-"pret": 684.48,
-"imagine": "http://1cctv.ro/167921/monitor-consumer-viewsonic-va2708-2k-hd-2-27-2560-x-1440-pixeli-black-2-ani-garantie.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43273-monitor-consumer-viewsonic-va2708-2k-hd-2-27-2560-x-1440-pixeli-black-2-ani-garantie.html%3Futm_source%3D2performant",
-"magazin": "1cctv.ro",
-"id": "hULMUhOmDY5C",
-"brand": "VIEWSONIC",
-"url_magazin": "https://1cctv.ro/ro/monitoare/43273-monitor-consumer-viewsonic-va2708-2k-hd-2-27-2560-x-1440-pixeli-black-2-ani-garantie.html?utm_source=2performant",
-"pret_vechi": null,
-"verificat": "2026-12-05"
-},
-{
-"titlu": "Monitor Gaming Philips Evnia 3000 27M2N3500PF/00, 27\", 2560 x 1440 pixeli, Black, 3 ani Garantie",
-"pret": 1025.95,
-"imagine": "http://1cctv.ro/167825/monitor-gaming-philips-evnia-3000-27m2n3500pf-00-27-2560-x-1440-pixeli-black-3-ani-garantie.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43255-monitor-gaming-philips-evnia-3000-27m2n3500pf-00-27-2560-x-1440-pixeli-black-3-ani-garantie.html%3Futm_source%3D2performant",
-"magazin": "1cctv.ro",
-"id": "6VbEGiHZT1KO",
-"brand": "PHILIPS",
-"url_magazin": "https://1cctv.ro/ro/monitoare/43255-monitor-gaming-philips-evnia-3000-27m2n3500pf-00-27-2560-x-1440-pixeli-black-3-ani-garantie.html?utm_source=2performant",
-"pret_vechi": null,
-"verificat": "2026-12-05"
-},
-{
-"titlu": "Monitor Gaming Dell Alienware AW2726DL, 27\", 2560 x 1440 pixeli, Black, 3 ani Garantie",
-"pret": 1028.44,
-"imagine": "http://1cctv.ro/168134/monitor-gaming-dell-alienware-aw2726dl-27-2560-x-1440-pixeli-black-3-ani-garantie.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43386-monitor-gaming-dell-alienware-aw2726dl-27-2560-x-1440-pixeli-black-3-ani-garantie.html%3Futm_source%3D2performant",
-"magazin": "1cctv.ro",
-"id": "EBGQoQByhrik",
-"brand": "Dell",
-"url_magazin": "https://1cctv.ro/ro/monitoare/43386-monitor-gaming-dell-alienware-aw2726dl-27-2560-x-1440-pixeli-black-3-ani-garantie.html?utm_source=2performant",
-"pret_vechi": null,
-"verificat": "2026-12-05"
-}
-],
-"magazine": [
-"1cctv.ro"
-],
-"publicat": true
-},
 {
 "slug": "saltea-90x200",
 "tema": "saltele",
@@ -434,6 +357,18 @@
 "verificat": "2026-12-14"
 },
 {
+"titlu": "Saltea Ortopedica din Spuma 140x200 - 20 cm / 140x200",
+"pret": 981.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/saltea-spuma-15-140x200cm.jpg?v=1793264569",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-ortopedica-din-spuma-140x200%3Fvariant%3D55651835937111",
+"magazin": "tamos.ro",
+"id": "_WDyVPZDMIUm",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-ortopedica-din-spuma-140x200?variant=55651835937111",
+"pret_vechi": 1558.0,
+"verificat": "2026-12-16"
+},
+{
 "titlu": "Saltea SuperLux Ortopedica 140x200 - 25 cm / 140x200",
 "pret": 989.0,
 "imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperLUX-Ortopedica-Tamos-140_C3_97200-grosime-25-cm.jpg?v=1793264115",
@@ -446,6 +381,42 @@
 "verificat": "2026-12-14"
 },
 {
+"titlu": "Saltea SuperLux Ortopedica 140x200 - 30 cm / 140x200",
+"pret": 989.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperLUX-Ortopedica-Tamos-140_C3_97200-grosime-25-cm.jpg?v=1793264115",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-superlux-ortopedica-140x200%3Fvariant%3D55651818602839",
+"magazin": "tamos.ro",
+"id": "GjMdgIidpCin",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-superlux-ortopedica-140x200?variant=55651818602839",
+"pret_vechi": 1739.0,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de Pat Super Ortopedica Aloe Vera Fit, 12 cm, 140x200",
+"pret": 1229.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/colt-mare-dezbracat-15.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-super-ortopedica-aloe-vera-fit-12-cm-140x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "pzIJaEhUImU1",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-super-ortopedica-aloe-vera-fit-12-cm-140x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea Super Ortopedica Ergomed, Aloe Vera, Reversibila, 20+1 cm, 140x200",
+"pret": 1249.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/saltea-cu-colt-4.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-super-ortopedica-ergomed-aloe-vera-reversibila-201-cm-140x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "C1uF_k80oGkt",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-super-ortopedica-ergomed-aloe-vera-reversibila-201-cm-140x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
 "titlu": "Saltea Memory Ergomed, Microfibra, 15+3+2 cm,140x200",
 "pret": 1249.0,
 "imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/colt-mare-dezbracat-2-5.jpg",
@@ -456,11 +427,1577 @@
 "url_magazin": "https://ortopedicus.com/produs/saltea-memory-ergomed-microfibra-1532-cm140x200-4/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
 "pret_vechi": null,
 "verificat": "2026-12-14"
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Family Hybrid, Bio Bambus, Memory HD, 12+8+2, 140x200, Fara Arcuri",
+"pret": 1329.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Family-din-colt-dezbracat-6.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-family-hybrid-bio-bambus-memory-hd-1282-140x200-fara-arcuri%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "7zXcnuDu2zGO",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-family-hybrid-bio-bambus-memory-hd-1282-140x200-fara-arcuri/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de pat Ortopedica Reversibila, Bio Bambus Medical Strong, 140x200",
+"pret": 1379.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Reversibila-Bio-Bambus-Medical-Strong-1-9.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-reversibila-bio-bambus-medical-strong-140x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "5TkJBg_KiBwz",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-reversibila-bio-bambus-medical-strong-140x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Memory Fresh 15+5+1, Aloe Vera, 140x200",
+"pret": 1529.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-Pat-Ortopedica-Memory-Fresh-1551-Aloe-Vera-Ortopedicus.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-fresh-1552-aloe-vera-140x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "9nK_VWI100g0",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-fresh-1552-aloe-vera-140x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Tencel Air Hybrid 3+12+3, Doua Fete, 140x200",
+"pret": 1749.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/m6-si-m8-colt-desfacut-mic-cu-arcuri2-5.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-tencel-air-hybrid-3123-doua-fete-140x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "SZEbjvNtq-CB",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-tencel-air-hybrid-3123-doua-fete-140x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
 }
 ],
 "magazine": [
 "ortopedicus.com",
 "tamos.ro"
+],
+"publicat": true
+},
+{
+"slug": "saltea-160x200",
+"tema": "saltele",
+"tema_nume": "Saltele",
+"titlu": "Saltele 160x200",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-14",
+"feeduri": [
+{
+"id": 6761,
+"magazin": "ortopedicus.com"
+},
+{
+"id": 6094,
+"magazin": "tamos.ro"
+},
+{
+"id": 9379,
+"magazin": "infinity.ro"
+},
+{
+"id": 7871,
+"magazin": "xxxlutz.ro"
+}
+],
+"produse": [
+{
+"titlu": "Saltea din spuma, alb, 160x200 cm, 7 zone, duritate 20 ILD",
+"pret": 767.24,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/254655795/8720845436964_a_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-din-spuma-alb-160x200-cm-7-zone-duritate-20-ild-682816%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "gyv5JsK-tUH6",
+"brand": "VidaXL",
+"url_magazin": "https://infinity.ro/saltea-din-spuma-alb-160x200-cm-7-zone-duritate-20-ild-682816/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea, din spuma, 14 cm, 160x200, MAIR",
+"pret": 969.03,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/275211901/e1142fdf90853472941686356eb485cd.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-din-spuma-14-cm-160x200-mair-9379484%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "Slm7-xUweojn",
+"brand": "Tempo Kondela",
+"url_magazin": "https://infinity.ro/saltea-din-spuma-14-cm-160x200-mair-9379484/p?utm_source=2performant",
+"pret_vechi": 999.0,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea din spuma, fermitate medie moale, 160x200 cm",
+"pret": 1010.78,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/254819109/8721012206700_a_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-din-spuma-fermitate-medie-moale-160x200-cm-715234%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "iOYYZGsCbZW7",
+"brand": "VidaXL",
+"url_magazin": "https://infinity.ro/saltea-din-spuma-fermitate-medie-moale-160x200-cm-715234/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea cu arcuri bonnell, fermitate medie, 160x200 cm",
+"pret": 1024.64,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/252353956/8721012204157_a_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-cu-arcuri-bonnell-fermitate-medie-160x200-cm-715651%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "KePFdJRzr33s",
+"brand": "VidaXL",
+"url_magazin": "https://infinity.ro/saltea-cu-arcuri-bonnell-fermitate-medie-160x200-cm-715651/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea, arcuri, 160x200, FUTON ARONA",
+"pret": 1104.83,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/274932213/f4fbbcd77bfaf9cfe96db2ee24e7cfe9.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-arcuri-160x200-futon-arona-42573%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "1lOuHLmJIEei",
+"brand": "Tempo Kondela",
+"url_magazin": "https://infinity.ro/saltea-arcuri-160x200-futon-arona-42573/p?utm_source=2performant",
+"pret_vechi": 1139.0,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea din spuma, alb, 160x200 cm, duritate H2 H3",
+"pret": 1113.74,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/257537111/8720845436858_a_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-din-spuma-alb-160x200-cm-duritate-h2-h3-691957%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "P3B1Dn2YDND_",
+"brand": "VidaXL",
+"url_magazin": "https://infinity.ro/saltea-din-spuma-alb-160x200-cm-duritate-h2-h3-691957/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea cu arcuri buzunar, fermitate medie, 160x200 cm",
+"pret": 1182.05,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/257918049/8721012204362_a_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-cu-arcuri-buzunar-fermitate-medie-160x200-cm-714918%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "mtXIRjlSdfFr",
+"brand": "VidaXL",
+"url_magazin": "https://infinity.ro/saltea-cu-arcuri-buzunar-fermitate-medie-160x200-cm-714918/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea Wolke, 160 x 200 x 20 cm, arcuri, Pocket Spring Relax",
+"pret": 1190.0,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/264692809/image-a3135ee1e0774d179df0217d14f5dffa.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-wolke-160-x-200-x-20-cm-arcuri-pocket-spring-relax-803638%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "HpMzAPf8G0bQ",
+"brand": "MarketMob",
+"url_magazin": "https://infinity.ro/saltea-wolke-160-x-200-x-20-cm-arcuri-pocket-spring-relax-803638/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de pat Ortopedica Reversibila, Bio Bambus Medical Strong, 160x200",
+"pret": 1529.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Reversibila-Bio-Bambus-Medical-Strong-1.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-reversibila-bio-bambus-medical-strong-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "U3arikCCNbw7",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-reversibila-bio-bambus-medical-strong-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Family Hybrid, Bio Bambus, Memory HD, 12+8+2, 160x200, Fara Arcuri",
+"pret": 1689.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Family-din-colt-dezbracat.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-family-hybrid-bio-bambus-memory-hd-1282-160x200-fara-arcuri%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "a7Xw2tMmiPxa",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-family-hybrid-bio-bambus-memory-hd-1282-160x200-fara-arcuri/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Memory Fresh 15+5+1, Aloe Vera, 160x200",
+"pret": 1739.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-Pat-Ortopedica-Memory-Fresh-1551-Aloe-Vera-Ortopedicus-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-fresh-1552-aloe-vera-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "R0PWlmv0bwDI",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-fresh-1552-aloe-vera-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de pat Ortopedica, Memory HD 17+5+1, Lavanda Strong, 160x200",
+"pret": 1889.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Memory-HD-1751-Lavanda-Strong-160×200.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-hd-17-5-1-lavanda-strong-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "RNdPo9orFXZx",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-hd-17-5-1-lavanda-strong-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Tencel Air Hybrid 3+12+3, Doua Fete, 160x200",
+"pret": 1899.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/m6-si-m8-colt-desfacut-mic-cu-arcuri2.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-tencel-air-hybrid-3123-doua-fete-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "QP5dE84M1uaH",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-tencel-air-hybrid-3123-doua-fete-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de pat Ortopedica Lavanda 4 Fit, Reversibila 2 in 1, 160 x 200 cm",
+"pret": 1929.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Lavanda-4-Fit-Reversibila-2-in-1.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-lavanda-4-fit-reversibila-2-in-1-160-x-200-cm%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "QBqNTav2pngf",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-lavanda-4-fit-reversibila-2-in-1-160-x-200-cm/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de pat Super Ortopedica, Bio Bambus, Top Line, 26 cm, fara arcuri, 160x200",
+"pret": 1929.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-2.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-super-ortopedica-bambus-xxl-supraponderal-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "6L0Rjxj3CmNU",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-super-ortopedica-bambus-xxl-supraponderal-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de pat Ortopedica Memory Hd 15+6+3+1, Bio Bumbac Trio Hotel Range, fara arcuri, 160x200",
+"pret": 2149.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Memory-Hd-11631-Bio-Bumbac-Trio-Hotel-Line-fara-arcuri-colt-gol.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-hd-11631-bio-bumbac-trio-hotel-line-fara-arcuri-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "w2PzPv1eko0f",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-hd-11631-bio-bumbac-trio-hotel-line-fara-arcuri-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+}
+],
+"magazine": [
+"infinity.ro",
+"ortopedicus.com"
+],
+"publicat": true
+},
+{
+"slug": "saltea-180x200",
+"tema": "saltele",
+"tema_nume": "Saltele",
+"titlu": "Saltele 180x200",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-14",
+"feeduri": [
+{
+"id": 6761,
+"magazin": "ortopedicus.com"
+},
+{
+"id": 6094,
+"magazin": "tamos.ro"
+},
+{
+"id": 7871,
+"magazin": "xxxlutz.ro"
+},
+{
+"id": 9379,
+"magazin": "infinity.ro"
+}
+],
+"produse": [
+{
+"titlu": "Saltea din spuma, alb, 180x200 cm, 7 zone, duritate 20 ILD",
+"pret": 849.41,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/259075977/8720845436971_a_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-din-spuma-alb-180x200-cm-7-zone-duritate-20-ild-701237%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "BLOcVpAzXggD",
+"brand": "VidaXL",
+"url_magazin": "https://infinity.ro/saltea-din-spuma-alb-180x200-cm-7-zone-duritate-20-ild-701237/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea, din spuma, 180x200, VALERI",
+"pret": 862.33,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/275208533/2646a0ffd907023e23bb4baed2e9c84c.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-din-spuma-180x200-valeri-9378963%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "TFGe-BYJFpBJ",
+"brand": "Tempo Kondela",
+"url_magazin": "https://infinity.ro/saltea-din-spuma-180x200-valeri-9378963/p?utm_source=2performant",
+"pret_vechi": 889.0,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea din spuma, fermitate medie moale, 180x200 cm",
+"pret": 1052.36,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/264087990/8721012206441_a_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-din-spuma-fermitate-medie-moale-180x200-cm-716019%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "HnFu1taKShwu",
+"brand": "VidaXL",
+"url_magazin": "https://infinity.ro/saltea-din-spuma-fermitate-medie-moale-180x200-cm-716019/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea, din spuma, 14 cm, 180x200, MAIR",
+"pret": 1081.55,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/275211902/fb124b774cac54032fb0e44b5401ab17.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-din-spuma-14-cm-180x200-mair-9379485%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "NO0XsEzXlV4E",
+"brand": "Tempo Kondela",
+"url_magazin": "https://infinity.ro/saltea-din-spuma-14-cm-180x200-mair-9379485/p?utm_source=2performant",
+"pret_vechi": 1115.0,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea cu arcuri bonnell, fermitate medie, 180x200 cm",
+"pret": 1098.89,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/254924404/8721012204232_a_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-cu-arcuri-bonnell-fermitate-medie-180x200-cm-715301%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "Tm49L4Ee6Xk_",
+"brand": "VidaXL",
+"url_magazin": "https://infinity.ro/saltea-cu-arcuri-bonnell-fermitate-medie-180x200-cm-715301/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea Super Ortopedica Ergomed, Microfibra, 18+2 cm, 180x200",
+"pret": 1199.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/colt-mare-dezbracat-2-1-5.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-super-ortopedica-ergomed-microfibra-182-cm-180x200-4%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "8mRdJAoUfD9i",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-super-ortopedica-ergomed-microfibra-182-cm-180x200-4/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea Wolke, 180 x 200 x 20 cm, arcuri, Pocket Spring Relax",
+"pret": 1249.5,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/264692737/image-f877df94db354561ba074e0ac98a905b.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-wolke-180-x-200-x-20-cm-arcuri-pocket-spring-relax-803629%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "Axu80lTFTpa0",
+"brand": "MarketMob",
+"url_magazin": "https://infinity.ro/saltea-wolke-180-x-200-x-20-cm-arcuri-pocket-spring-relax-803629/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea cu arcuri buzunar, fermitate medie, 180x200 cm",
+"pret": 1322.63,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/259209464/8721012204379_a_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-cu-arcuri-buzunar-fermitate-medie-180x200-cm-715669%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "Dh1cDs2of5pe",
+"brand": "VidaXL",
+"url_magazin": "https://infinity.ro/saltea-cu-arcuri-buzunar-fermitate-medie-180x200-cm-715669/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea, cu arcuri, 180x200, FUTON ARONA",
+"pret": 1333.75,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/274932229/8c48742889c0393c239d65b07d016ef6.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fsaltea-cu-arcuri-180x200-futon-arona-42581%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "v60YdgZRdf7U",
+"brand": "Tempo Kondela",
+"url_magazin": "https://infinity.ro/saltea-cu-arcuri-180x200-futon-arona-42581/p?utm_source=2performant",
+"pret_vechi": 1375.0,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea Memory Ergomed, Microfibra, 15+3+2 cm,180x200",
+"pret": 1499.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/colt-mare-dezbracat-2-7.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-memory-ergomed-microfibra-1532-cm180x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "iDxeLfcBv85t",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-memory-ergomed-microfibra-1532-cm180x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea Super Ortopedica Ergomed, Aloe Vera, Reversibila, 20+1 cm, 180x200",
+"pret": 1499.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/saltea-cu-colt-6.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-super-ortopedica-ergomed-aloe-vera-reversibila-201-cm-180x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "t6rboC2Kuz3u",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-super-ortopedica-ergomed-aloe-vera-reversibila-201-cm-180x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de pat Ortopedica Reversibila, Bio Bambus Medical Strong, 180x200",
+"pret": 1739.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Reversibila-Bio-Bambus-Medical-Strong-1-12.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-reversibila-bio-bambus-medical-strong-180x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "9L-gTXT1vply",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-reversibila-bio-bambus-medical-strong-180x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Family Hybrid, Bio Bambus, Memory HD, 12+8+2, 180x200, Fara Arcuri",
+"pret": 1839.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Family-din-colt-dezbracat-5.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-family-hybrid-bio-bambus-memory-hd-1282-180x200-fara-arcuri%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "qf-wlqz3xIRr",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-family-hybrid-bio-bambus-memory-hd-1282-180x200-fara-arcuri/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Memory Fresh 15+5+1, Aloe Vera, 180x200",
+"pret": 1899.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-Pat-Ortopedica-Memory-Fresh-1551-Aloe-Vera-Ortopedicus-2.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-fresh-1552-aloe-vera-180x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "_fW9OL1m8IuA",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-fresh-1552-aloe-vera-180x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Tencel Air Hybrid 3+12+3, Doua Fete, 180x200",
+"pret": 2099.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/m6-si-m8-colt-desfacut-mic-cu-arcuri2-6.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-tencel-air-hybrid-3123-doua-fete-180x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "F8zfwZcBMam6",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-tencel-air-hybrid-3123-doua-fete-180x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de pat Ortopedica Lavanda 4 Fit, Reversibila 2 in 1, 180 x 200 cm",
+"pret": 2199.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Lavanda-4-Fit-Reversibila-2-in-1-11.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-lavanda-4-fit-reversibila-2-in-1-180-x-200-cm%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "-USqIIvdFkkO",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-lavanda-4-fit-reversibila-2-in-1-180-x-200-cm/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+}
+],
+"magazine": [
+"infinity.ro",
+"ortopedicus.com"
+],
+"publicat": true
+},
+{
+"slug": "saltea-ortopedica",
+"tema": "saltele",
+"tema_nume": "Saltele",
+"titlu": "Saltele ortopedice",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-14",
+"feeduri": [
+{
+"id": 6761,
+"magazin": "ortopedicus.com"
+}
+],
+"produse": [
+{
+"titlu": "Saltea de pat Ortopedica, Memory 15+3, Aloe Vera, 90 x 190",
+"pret": 919.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/3-12.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-medicala-super-ortopedica-153-memory-hd-aloe-vera-grun-tech-90x190-ortopedicus%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "SMrZarVyLxWP",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-medicala-super-ortopedica-153-memory-hd-aloe-vera-grun-tech-90x190-ortopedicus/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de pat Ortopedica, Hybrid, 17+3, Ioni de Argint, 90 x 190",
+"pret": 999.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/173-5-7.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-ortopedica-21-cm-ioni-de-argint-hybrid-luft-hd-grun-tech-90x200-fara-arcuri-ortopedicus%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "yG0eXChARFnR",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-ortopedica-21-cm-ioni-de-argint-hybrid-luft-hd-grun-tech-90x200-fara-arcuri-ortopedicus/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de pat Super Ortopedica, doua fete, Aloe Vera, 90 x 200",
+"pret": 999.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/3-1-3.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-medicala-super-ortopedica-aloe-vera-18-cm-90x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "JwB9zF8PkRNP",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-medicala-super-ortopedica-aloe-vera-18-cm-90x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de pat Super Ortopedica, doua fete, Aloe Vera, 100 x 200",
+"pret": 1019.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/3-22.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-super-ortopedica-doua-fete-aloe-vera-100-x-200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "umSiZUB5vJKb",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-super-ortopedica-doua-fete-aloe-vera-100-x-200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de pat Super Ortopedica, doua fete, Aloe Vera, 120 x 200",
+"pret": 1059.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/3-1-6.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-medicala-super-ortopedica-reversibila-aloe-vera-18-cm-grun-tech-140x200-ortopedicus%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "Orq7VHU8WNpe",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-medicala-super-ortopedica-reversibila-aloe-vera-18-cm-grun-tech-140x200-ortopedicus/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de pat Ortopedica, Memory 15+3, Aloe Vera, 100 x 200",
+"pret": 1179.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/3-23.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-153-aloe-vera-100-x-200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "rYp_q2wJ2A3g",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-153-aloe-vera-100-x-200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de pat Ortopedica, Bio Bumbac Reversibila, 26 cm, 90 x 200",
+"pret": 1199.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/index-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-bio-ortopedica-plus-hotel-line-205-luft-hd-90x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "08MzUECd6963",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-bio-ortopedica-plus-hotel-line-205-luft-hd-90x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de pat Ortopedica, Bio Bumbac Reversibila, 26 cm, 90 x 190",
+"pret": 1299.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/index-8.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-bio-ortopedica-plus-26-cm-hotel-line-grun-tech-luft-hd-90x200-ortopedicus%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "CkfDMFQkHHRZ",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-bio-ortopedica-plus-26-cm-hotel-line-grun-tech-luft-hd-90x200-ortopedicus/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+}
+],
+"magazine": [
+"ortopedicus.com"
+],
+"publicat": true
+},
+{
+"slug": "robot-de-bucatarie",
+"tema": "roboti-de-bucatarie",
+"tema_nume": "Roboți de bucătărie",
+"titlu": "Roboți de bucătărie",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-14",
+"feeduri": [
+{
+"id": 9367,
+"magazin": "infinity.ro"
+},
+{
+"id": 1096,
+"magazin": "evomag.ro"
+},
+{
+"id": 9053,
+"magazin": "brico.ro"
+},
+{
+"id": 1539,
+"magazin": "dwyn.ro"
+}
+],
+"produse": [
+{
+"titlu": "Robot de bucatarie Adler AD 4224, 12 functii",
+"pret": 587.99,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/276908307/Image-2.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Frobot-de-bucatarie-adler-ad-4224-12-functii-1372831%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "Q6OEZEu4C9Fj",
+"brand": "ADLER",
+"url_magazin": "https://infinity.ro/robot-de-bucatarie-adler-ad-4224-12-functii-1372831/p?utm_source=2performant",
+"pret_vechi": 913.49,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Robot de bucatarie ETA Mezo 003490010, 600 W, 4 litri, reglare continua a vitezei, sistem de amestecare planetar, alb",
+"pret": 610.07,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/270444600/SKU-4221649-Image-1.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Frobot-de-bucatarie-eta-mezo-003490010-600-w-4-litri-reglare-continua-a-vitezei-sistem-de-amestecare-planetar-alb-374783%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "U03g2_rtHODq",
+"brand": "ETA",
+"url_magazin": "https://infinity.ro/robot-de-bucatarie-eta-mezo-003490010-600-w-4-litri-reglare-continua-a-vitezei-sistem-de-amestecare-planetar-alb-374783/p?utm_source=2performant",
+"pret_vechi": 1016.71,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Robot de bucatarie ETA Gratussino III Smart 3023 90000, 1200 W, 4.5 litri, roti dintate metalice, gri/alb",
+"pret": 790.0,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/270444148/SKU-5793609-Image-1.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Frobot-de-bucatarie-eta-gratussino-iii-smart-3023-90000-1200-w-4-5-litri-roti-dintate-metalice-gri-alb-1821614%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "nw-yEyj8pxOe",
+"brand": "ETA",
+"url_magazin": "https://infinity.ro/robot-de-bucatarie-eta-gratussino-iii-smart-3023-90000-1200-w-4-5-litri-roti-dintate-metalice-gri-alb-1821614/p?utm_source=2performant",
+"pret_vechi": 932.7,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Robot de bucatarie ETA Gratussino Smart 002390090, 800 W, 4.5 litri, 6 viteze, sistem de amestecare planetar",
+"pret": 996.27,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/270444914/SKU-4221653-Image-1.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Frobot-de-bucatarie-eta-gratussino-smart-002390090-800-w-4-5-litri-6-viteze-sistem-de-amestecare-planetar-374787%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "-n9c39GByBY2",
+"brand": "ETA",
+"url_magazin": "https://infinity.ro/robot-de-bucatarie-eta-gratussino-smart-002390090-800-w-4-5-litri-6-viteze-sistem-de-amestecare-planetar-374787/p?utm_source=2performant",
+"pret_vechi": 1423.43,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Robot de bucatarie Zilan ZLN9341 multifunctional, 1700W, 4.7L, Ecran color 7 inch, 18 Functii, WiFi, Aplicatie mobila",
+"pret": 2302.0,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/269708812/image-4248643b59c446758128cd94ea4df96e.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Frobot-de-bucatarie-zilan-zln9341-multifunctional-1700w-4-7l-ecran-color-7-inch-18-functii-wifi-aplicatie-mobila-1804387%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "-BmPriJgKPTp",
+"brand": "Zilan",
+"url_magazin": "https://infinity.ro/robot-de-bucatarie-zilan-zln9341-multifunctional-1700w-4-7l-ecran-color-7-inch-18-functii-wifi-aplicatie-mobila-1804387/p?utm_source=2performant",
+"pret_vechi": 2854.0,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Robot de bucatarie ETA Gratus Kalibro 0038 90010, 1500 W, 6.7 L, 8 viteze plus PULS, sistem de amestecare planetar",
+"pret": 2541.92,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/270452152/SKU-4221652-Image-1.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Frobot-de-bucatarie-eta-gratus-kalibro-0038-90010-1500-w-6-7-l-8-viteze-plus-puls-sistem-de-amestecare-planetar-374786%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "iYUwAbjRXcS9",
+"brand": "ETA",
+"url_magazin": "https://infinity.ro/robot-de-bucatarie-eta-gratus-kalibro-0038-90010-1500-w-6-7-l-8-viteze-plus-puls-sistem-de-amestecare-planetar-374786/p?utm_source=2performant",
+"pret_vechi": 3558.42,
+"verificat": "2026-12-16"
+}
+],
+"magazine": [
+"infinity.ro"
+],
+"publicat": true
+},
+{
+"slug": "mixer-planetar",
+"tema": "roboti-de-bucatarie",
+"tema_nume": "Roboți de bucătărie",
+"titlu": "Mixere planetare",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-14",
+"feeduri": [
+{
+"id": 8969,
+"magazin": "ozone.ro"
+},
+{
+"id": 9485,
+"magazin": "mezoni.ro"
+},
+{
+"id": 8937,
+"magazin": "dacris.net"
+},
+{
+"id": 6119,
+"magazin": "infinity.ro"
+}
+],
+"produse": [
+{
+"titlu": "MIXER PLANETAR HEINNER HPM-D750BK",
+"pret": 307.63,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1037408/overlay_40404cdd230c2537ea689b1f4d15e37d.jpg?v=638926307860700000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fhpm-d750bk-mixer-planetar-heinner-hpm-d750bk%2Fp%3FskuId%3D240624",
+"magazin": "dacris.net",
+"id": "EWI5uOd0zPHd",
+"brand": "Heinner",
+"url_magazin": "https://www.dacris.net/hpm-d750bk-mixer-planetar-heinner-hpm-d750bk/p?skuId=240624",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Mixer planetar Fram, 1000W, 5L, verde",
+"pret": 361.0,
+"imagine": "https://www.mezoni.ro/media/product-images/aa0b5314-fa23-5bcb-8593-7da32e79db2b/l-mixer-planetar-fram-1000w-5l-verde.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.mezoni.ro%2Fmixer-planetar-fram-1000w-5l-verde-225605",
+"magazin": "mezoni.ro",
+"id": "WB2eXwxfL0pW",
+"brand": "Fram",
+"url_magazin": "https://www.mezoni.ro/mixer-planetar-fram-1000w-5l-verde-225605",
+"pret_vechi": 386.0,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Mixer planetar Heinner, 600W, 3.5L, negru",
+"pret": 366.0,
+"imagine": "https://www.mezoni.ro/media/product-images/d68b6f3b-05d9-5b44-8319-6ee169dfb5a5/l-mixer-planetar-heinner-600w-35l-negru.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.mezoni.ro%2Fmixer-planetar-heinner-600w-35l-negru-225606",
+"magazin": "mezoni.ro",
+"id": "U4_jODjnJOGq",
+"brand": "Heinner",
+"url_magazin": "https://www.mezoni.ro/mixer-planetar-heinner-600w-35l-negru-225606",
+"pret_vechi": 392.0,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "MIXER PLANETAR HEINNER HPM-1010WHBK",
+"pret": 384.2,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1075280/overlay_851d62f0e6b94b3b6df1666cbfb13ca4.jpg.jpg?v=639185505162930000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fhpm-1010whbk-mixer-planetar-heinner-hpm-1010whbk%2Fp%3FskuId%3D250185",
+"magazin": "dacris.net",
+"id": "XIbuodaDOS_7",
+"brand": "Heinner",
+"url_magazin": "https://www.dacris.net/hpm-1010whbk-mixer-planetar-heinner-hpm-1010whbk/p?skuId=250185",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "MIXER PLANETAR HEINNER HPM-1000WHCH",
+"pret": 449.93,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/869213/MIXER-PLANETAR-HEINNER-HPM-1000WHCH-0.jpg?v=638962941132630000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fhpm-1000whch-mixer-planetar-heinner-hpm-1000whch%2Fp%3FskuId%3D230100",
+"magazin": "dacris.net",
+"id": "w23X-vOTPyum",
+"brand": "Heinner",
+"url_magazin": "https://www.dacris.net/hpm-1000whch-mixer-planetar-heinner-hpm-1000whch/p?skuId=230100",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Mixer planetar Techwood TRO-1050, 1000W, 5L, inox, 6 viteze + pulse",
+"pret": 472.48,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/268736046/image-e01e4c205734402a8efa02231daaad81.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fmixer-planetar-techwood-tro-1050-1000w-5l-inox-6-viteze-pulse-1660701%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "FDa-3CDuXSZg",
+"brand": "Techwood",
+"url_magazin": "https://infinity.ro/mixer-planetar-techwood-tro-1050-1000w-5l-inox-6-viteze-pulse-1660701/p?utm_source=2performant",
+"pret_vechi": 498.74,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Mixer planetar Heinner, 1000W, 5L, alb/argintiu",
+"pret": 536.0,
+"imagine": "https://www.mezoni.ro/media/product-images/452d8652-e3a8-5dc5-8d59-6b8cc15400b8/l-mixer-planetar-heinner-1000w-5l-albargintiu.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.mezoni.ro%2Fmixer-planetar-heinner-1000w-5l-albargintiu-225676",
+"magazin": "mezoni.ro",
+"id": "XbW0bXAzFQiX",
+"brand": "Heinner",
+"url_magazin": "https://www.mezoni.ro/mixer-planetar-heinner-1000w-5l-albargintiu-225676",
+"pret_vechi": 574.0,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Mixer planetar Techwood TCDR-135, 6.5L, 1300W, 6 trepte viteza + Impuls, Inox",
+"pret": 682.49,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/268743556/image-b340fe6586334103a40c1c0882fb4787.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fmixer-planetar-techwood-tcdr-135-6-5l-1300w-6-trepte-viteza-impuls-inox-1662068%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "XD4GzbsCRLXd",
+"brand": "Techwood",
+"url_magazin": "https://infinity.ro/mixer-planetar-techwood-tcdr-135-6-5l-1300w-6-trepte-viteza-impuls-inox-1662068/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Mixer planetar ZASS Rose Gold ZPSM 20",
+"pret": 699.9,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/267333774/zpsm-20_01-print.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fmixer-planetar-zass-rose-gold-zpsm-20-936623%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "VxEpeV9pQXjv",
+"brand": "Zass",
+"url_magazin": "https://infinity.ro/mixer-planetar-zass-rose-gold-zpsm-20-936623/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Mixer Planetar Profesional DO1023KR, Putere 1200W, Capacitate 6 Litri",
+"pret": 839.99,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/268735785/image-0ae6f0487dcb4bc6ab7fbc49aa43e8ca.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fmixer-planetar-profesional-do1023kr-putere-1200w-capacitate-6-litri-1660666%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "N_waDEhCBiV-",
+"brand": "Domo",
+"url_magazin": "https://infinity.ro/mixer-planetar-profesional-do1023kr-putere-1200w-capacitate-6-litri-1660666/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Mixer planetar Fram, 1500W, argintiu",
+"pret": 981.0,
+"imagine": "https://www.mezoni.ro/media/product-images/9a833bbe-c546-5697-a550-1045efbe1562/l-mixer-planetar-fram-1500w-argintiu.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.mezoni.ro%2Fmixer-planetar-fram-1500w-argintiu-225674",
+"magazin": "mezoni.ro",
+"id": "VChHWbwUpkX6",
+"brand": "Fram",
+"url_magazin": "https://www.mezoni.ro/mixer-planetar-fram-1500w-argintiu-225674",
+"pret_vechi": 1051.0,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "MIXER PLANETAR HEINNER HPM-1500XMC-V2",
+"pret": 1104.49,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/949877/MIXER-PLANETAR-HEINNER-HPM-1500XMC-V2-0.jpg?v=638962142049970000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fhpm-1500xmc-v2-mixer-planetar-heinner-hpm-1500xmc-v2%2Fp%3FskuId%3D9725",
+"magazin": "dacris.net",
+"id": "CLJKhxUh8eAa",
+"brand": "Heinner",
+"url_magazin": "https://www.dacris.net/hpm-1500xmc-v2-mixer-planetar-heinner-hpm-1500xmc-v2/p?skuId=9725",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Mixer planetar Heinner, 1500 W, 6 viteze, argintiu",
+"pret": 1315.0,
+"imagine": "https://www.mezoni.ro/media/product-images/e647c83e-7d7f-4cbd-a6bd-e157f3c8dab5/l-mixer-planetar-heinner-1500-w-6-viteze-argintiu.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.mezoni.ro%2Fmixer-planetar-heinner-1500-w-6-viteze-argintiu-18440",
+"magazin": "mezoni.ro",
+"id": "ePoHZyw0eeVS",
+"brand": "Heinner",
+"url_magazin": "https://www.mezoni.ro/mixer-planetar-heinner-1500-w-6-viteze-argintiu-18440",
+"pret_vechi": 1409.0,
+"verificat": "2026-12-16"
+}
+],
+"magazine": [
+"dacris.net",
+"infinity.ro",
+"mezoni.ro"
+],
+"publicat": true
+},
+{
+"slug": "plita-inductie",
+"tema": "cuptoare",
+"tema_nume": "Cuptoare și plite",
+"titlu": "Plite cu inducție",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-14",
+"feeduri": [
+{
+"id": 1539,
+"magazin": "dwyn.ro"
+},
+{
+"id": 6119,
+"magazin": "infinity.ro"
+},
+{
+"id": 1096,
+"magazin": "evomag.ro"
+},
+{
+"id": 5439,
+"magazin": "micul-meserias.ro"
+}
+],
+"produse": [
+{
+"titlu": "Plita electrica prin inductie AD 6513, 2000W",
+"pret": 230.99,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/267456208/5902934838856-R01.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fplita-electrica-prin-inductie-ad-6513-2000w-1368497%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "VwJbdc01BC9b",
+"brand": "ADLER",
+"url_magazin": "https://infinity.ro/plita-electrica-prin-inductie-ad-6513-2000w-1368497/p?utm_source=2performant",
+"pret_vechi": 272.99,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Plita cu inductie Zilan ZLN8078 Neagra, putere 2000W, geam din cristal negru",
+"pret": 242.0,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/215791693/image-04c9a49fdad8432fa4cfe6a75f2c2cd7.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fplita-cu-inductie-zilan-zln8078-neagra-putere-2000w-geam-din-cristal-negru-651703%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "YnGhi9otKsOD",
+"brand": "Zilan",
+"url_magazin": "https://infinity.ro/plita-cu-inductie-zilan-zln8078-neagra-putere-2000w-geam-din-cristal-negru-651703/p?utm_source=2performant",
+"pret_vechi": 390.0,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Plita cu inductie ECG IV 18, 1800 W, LCD, timer, 10 trepte de temperatura",
+"pret": 262.72,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/270443456/SKU-5643964-Image-1.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fplita-cu-inductie-ecg-iv-18-1800-w-lcd-timer-10-trepte-de-temperatura-1675852%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "n6zc87lVBM_w",
+"brand": "ECG",
+"url_magazin": "https://infinity.ro/plita-cu-inductie-ecg-iv-18-1800-w-lcd-timer-10-trepte-de-temperatura-1675852/p?utm_source=2performant",
+"pret_vechi": 366.04,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Plita cu inductie Domo DO30112IP, 2000W, 9 trepte",
+"pret": 293.99,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/268736709/image-45ac321af7324c3887e3448610c12150.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fplita-cu-inductie-domo-do30112ip-2000w-9-trepte-1660804%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "oCht3NXWLscT",
+"brand": "Domo",
+"url_magazin": "https://infinity.ro/plita-cu-inductie-domo-do30112ip-2000w-9-trepte-1660804/p?utm_source=2performant",
+"pret_vechi": 315.0,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Plita cu inductie HP 2001 GY, Putere 1800 W",
+"pret": 296.09,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/268736652/image-05a35a35cd034145ae61c760cbc9ab98.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fplita-cu-inductie-hp-2001-gy-putere-1800-w-1660797%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "EqjEVTULFTGh",
+"brand": "Brock Electronics",
+"url_magazin": "https://infinity.ro/plita-cu-inductie-hp-2001-gy-putere-1800-w-1660797/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Plita cu inductie profesionala, 2000W, control digital, corp inox, HENDI, 296x370x(H)46 mm",
+"pret": 479.0,
+"imagine": "https://micul-meserias.ro/image/cache/catalog/Plita-cu-inductie-profesionala",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fmicul-meserias.ro%2Fplita-cu-inductie-profesionala-2000w-control-digital-corp-inox-hendi-296x370x-h-46-mm",
+"magazin": "micul-meserias.ro",
+"id": "fc7eaeb9e",
+"brand": "Hendi",
+"url_magazin": "https://micul-meserias.ro/plita-cu-inductie-profesionala-2000w-control-digital-corp-inox-hendi-296x370x-h-46-mm",
+"pret_vechi": 550.0,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Plita cu inductie Zilan ZLN8088 Neagra, doua ochiuri, putere 3500W, geam din cristal negru",
+"pret": 518.0,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/215790783/image-fb664018d5734d18aae4c2a5046e57d3.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fplita-cu-inductie-zilan-zln8088-neagra-doua-ochiuri-putere-3500w-geam-din-cristal-negru-651516%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "dfHt76v39Elt",
+"brand": "Zilan",
+"url_magazin": "https://infinity.ro/plita-cu-inductie-zilan-zln8088-neagra-doua-ochiuri-putere-3500w-geam-din-cristal-negru-651516/p?utm_source=2performant",
+"pret_vechi": 704.0,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Plita dubla electrica cu inductie Zass ZIP 02, negru",
+"pret": 629.9,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/3027892/image-9ee5b4dea3c84088822065f7089c006e.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fplita-dubla-electrica-cu-inductie-zass-zip-02-negru-406707%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "KuSS43hRdumx",
+"brand": "Zass",
+"url_magazin": "https://infinity.ro/plita-dubla-electrica-cu-inductie-zass-zip-02-negru-406707/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Plita cu inductie cu",
+"pret": 683.09,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/261063454/8718475730781_a_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fplita-cu-inductie-cu-502700%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "9tdbq4A-b0bR",
+"brand": "VidaXL",
+"url_magazin": "https://infinity.ro/plita-cu-inductie-cu-502700/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Plita cu inductie 3500 D XL, Hendi, Negru, 220-240V/3500W, 355x400x(I)100mm",
+"pret": 944.0,
+"imagine": "https://micul-meserias.ro/image/cache/catalog/autofeed/428347770_big-1300x1300_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fmicul-meserias.ro%2Fplita-cu-inductie-3500-d-xl-hendi-negru-220240v-3500w-355x400x-i-100mm",
+"magazin": "micul-meserias.ro",
+"id": "qjQ-EM7camzO",
+"brand": "Hendi",
+"url_magazin": "https://micul-meserias.ro/plita-cu-inductie-3500-d-xl-hendi-negru-220240v-3500w-355x400x-i-100mm",
+"pret_vechi": 1100.0,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Plita inductie Hendi Black Line, 800w, 455x333x(h)62mm",
+"pret": 969.0,
+"imagine": "https://micul-meserias.ro/image/cache/catalog/Plita-inductie-Hendi-Black-Line",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fmicul-meserias.ro%2Fplita-inductie-hendi-black-line-800w-455x333x-h-62mm",
+"magazin": "micul-meserias.ro",
+"id": "86ed165fe",
+"brand": "Hendi",
+"url_magazin": "https://micul-meserias.ro/plita-inductie-hendi-black-line-800w-455x333x-h-62mm",
+"pret_vechi": 1100.0,
+"verificat": "2026-12-16"
+}
+],
+"magazine": [
+"infinity.ro",
+"micul-meserias.ro"
+],
+"publicat": true
+},
+{
+"slug": "scaun-gaming",
+"tema": "scaune-gaming",
+"tema_nume": "Scaune de gaming",
+"titlu": "Scaune de gaming",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-16",
+"feeduri": [
+{
+"id": 1328,
+"magazin": "scauneonline.ro"
+},
+{
+"id": 8740,
+"magazin": "timebox.ro"
+},
+{
+"id": 8969,
+"magazin": "ozone.ro"
+},
+{
+"id": 1539,
+"magazin": "dwyn.ro"
+}
+],
+"produse": [
+{
+"titlu": "Scaun gaming negru din mesh, ergonomic si rabatabil OFF 434",
+"pret": 379.94,
+"imagine": "https://www.scauneonline.ro/image/cache/catalog/OFF434/scaun-gaming-negru-mesh-ergonomic-rabatabil-off-434-1-1000x1000.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.scauneonline.ro%2Fscaun-gaming-negru-mesh-ergonomic-rabatabil-off-434",
+"magazin": "scauneonline.ro",
+"id": "33afd24d6",
+"brand": "",
+"url_magazin": "https://www.scauneonline.ro/scaun-gaming-negru-mesh-ergonomic-rabatabil-off-434",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun gaming OFF 304 rosu",
+"pret": 479.16,
+"imagine": "https://www.scauneonline.ro/image/cache/OFF304/scaun-gaming-OFF-304-1-1000x1000.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.scauneonline.ro%2Fscaun-gaming-off-304",
+"magazin": "scauneonline.ro",
+"id": "f4b6109ec",
+"brand": "",
+"url_magazin": "https://www.scauneonline.ro/scaun-gaming-off-304",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun de gaming negru din piele sintetică cu lumini RGB OFF 303",
+"pret": 637.67,
+"imagine": "https://www.scauneonline.ro/image/cache/catalog/OFF303/scaun-gaming-led-off-303-rosu-1-1000x1000.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.scauneonline.ro%2Fscaun-gaming-banda-rgb-off-303",
+"magazin": "scauneonline.ro",
+"id": "fada04841",
+"brand": "",
+"url_magazin": "https://www.scauneonline.ro/scaun-gaming-banda-rgb-off-303",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun de gaming OFF 296 negru",
+"pret": 678.81,
+"imagine": "https://www.scauneonline.ro/image/cache/catalog/OFF296/scaun-gaming-negru-stofa-off-296-1-1000x1000.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.scauneonline.ro%2Fscaun-gaming-off-296-negru",
+"magazin": "scauneonline.ro",
+"id": "50298acad",
+"brand": "",
+"url_magazin": "https://www.scauneonline.ro/scaun-gaming-off-296-negru",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun Gaming Clasic din Piele, Cilindru Clasa 4, Negru",
+"pret": 749.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/scaun-birou-gaming-jocuri-copii-inclinare-premium-piele.jpg?v=1775205982",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fscaun-gaming-clasic-din-piele-spatar-reglabil-cilindru-clasa-4-cadru-metalic-spuma-cu-densitate-mare-optional-cu-suport-pentru-picioare-ergonomic-si-confortabil-pentru-birou-sau-gaming-negru%3Fvariant%3D56288944554368",
+"magazin": "timebox.ro",
+"id": "cIIacEfXqsh7",
+"brand": "Timebox",
+"url_magazin": "https://timebox.ro/products/scaun-gaming-clasic-din-piele-spatar-reglabil-cilindru-clasa-4-cadru-metalic-spuma-cu-densitate-mare-optional-cu-suport-pentru-picioare-ergonomic-si-confortabil-pentru-birou-sau-gaming-negru?variant=56288944554368",
+"pret_vechi": 2199.9,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun Gaming Ergonomic, 360°, Galben",
+"pret": 749.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/scaun-gaming-birou-piele2-premium-ieftin.jpg?v=1775208403",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fscaun-gaming-ergonomic-spatar-inalt-design-sport-rotativ-360-tapiterie-pet-friendly-cadru-metalic-rezistent-suport-de-picioare-galben%3Fvariant%3D56361163030912",
+"magazin": "timebox.ro",
+"id": "PnhMhkXv-NgW",
+"brand": "Timebox",
+"url_magazin": "https://timebox.ro/products/scaun-gaming-ergonomic-spatar-inalt-design-sport-rotativ-360-tapiterie-pet-friendly-cadru-metalic-rezistent-suport-de-picioare-galben?variant=56361163030912",
+"pret_vechi": 1699.99,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun Gaming Ergonomic Reclinabil cu Plasa Respirabila, Cilindru Clasa 4, Negru",
+"pret": 989.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/Scaun-birou-ergonomic-premium-plasa-mesh-gs-577-ne.jpg?v=1777822727",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fscaun-gaming-ergonomic-reclinabil-cu-plasa-respirabila-suport-lombar-sezut-reglabil-pe-adancime-brate-3d-si-optional-suport-pentru-picioare-cilindru-clasa-4-ideal-pentru-gaming-sau-birou-negru%3Fvariant%3D56288967262592",
+"magazin": "timebox.ro",
+"id": "Gx5Ut638Dgxz",
+"brand": "Timebox",
+"url_magazin": "https://timebox.ro/products/scaun-gaming-ergonomic-reclinabil-cu-plasa-respirabila-suport-lombar-sezut-reglabil-pe-adancime-brate-3d-si-optional-suport-pentru-picioare-cilindru-clasa-4-ideal-pentru-gaming-sau-birou-negru?variant=56288967262592",
+"pret_vechi": 2049.99,
+"verificat": "2026-12-16"
+}
+],
+"magazine": [
+"scauneonline.ro",
+"timebox.ro"
+],
+"publicat": true
+},
+{
+"slug": "scaun-birou-ergonomic",
+"tema": "scaune-birou",
+"tema_nume": "Scaune de birou",
+"titlu": "Scaune de birou ergonomice",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-16",
+"feeduri": [
+{
+"id": 7871,
+"magazin": "xxxlutz.ro"
+},
+{
+"id": 8937,
+"magazin": "dacris.net"
+},
+{
+"id": 8740,
+"magazin": "timebox.ro"
+},
+{
+"id": 1328,
+"magazin": "scauneonline.ro"
+}
+],
+"produse": [
+{
+"titlu": "Scaun de birou ergonomic cu spatar mesh, sezut tapitat, inaltime reglabila, 59,5x44x83-93 cm, negru si crom",
+"pret": 249.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/scaun-de-birou-ergonomic-cu-spatar-HF-0071-1_e97c5dc8-759d-4be7-ab07-ceb16c0e93c8.png?v=1795590860",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fscaun-de-birou-ergonomic-cu-spatar-din-plasa-mesh-respirabila-sezut-tapitat-cu-burete-moale-cotiere-pentru-sustinere-baza-metalica-stabila-cu-5-roti-pivotante-maxim-100-kg-60x44x83-93-cm-negru%3Fvariant%3D60460797297024",
+"magazin": "timebox.ro",
+"id": "NVRmRtyJJW-_",
+"brand": "Timebox",
+"url_magazin": "https://timebox.ro/products/scaun-de-birou-ergonomic-cu-spatar-din-plasa-mesh-respirabila-sezut-tapitat-cu-burete-moale-cotiere-pentru-sustinere-baza-metalica-stabila-cu-5-roti-pivotante-maxim-100-kg-60x44x83-93-cm-negru?variant=60460797297024",
+"pret_vechi": 309.99,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun de birou ergonomic pentru sala de sedinte, pivotant, capitonat, inaltime reglabila si rabatabil, negru",
+"pret": 419.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/scaun-de-birou-ergonomic-pentru-sala-EZ-OBN034B01-1_a54ef4a9-ca6f-4462-8afd-69e970d8ca25.png?v=1795595372",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fsongmics-scaun-de-birou-ergonomic-pentru-sala-de-sedinte-pivotant-capitonat-inaltime-reglabila-si-rabatabil-negru%3Fvariant%3D59946881679744",
+"magazin": "timebox.ro",
+"id": "BlCMTdxN-QMI",
+"brand": "Timebox",
+"url_magazin": "https://timebox.ro/products/songmics-scaun-de-birou-ergonomic-pentru-sala-de-sedinte-pivotant-capitonat-inaltime-reglabila-si-rabatabil-negru?variant=59946881679744",
+"pret_vechi": 519.99,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun de birou ergonomic din mesh cu tetieră și brațe 3D OFF 404 negru",
+"pret": 598.95,
+"imagine": "https://www.scauneonline.ro/image/cache/catalog/OFF404/scaun-birou-ergonomic-mesh-tetiera-brate-3d-off-404-negru-1-1000x1000.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.scauneonline.ro%2Fscaun-birou-ergonomic-mesh-tetiera-brate-3d-off-404-negru",
+"magazin": "scauneonline.ro",
+"id": "hY3E-Y6Dq4I-",
+"brand": "",
+"url_magazin": "https://www.scauneonline.ro/scaun-birou-ergonomic-mesh-tetiera-brate-3d-off-404-negru",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun de birou ergonomic cu tetiera si brate rabatabile, 150 kg, 76x70x111-121 cm, negru",
+"pret": 649.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/scaun-de-birou-ergonomic-cu-tetiera-EZ-OBG51B-1.png?v=1793115007",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fscaun-de-birou-ergonomic-cu-tetiera-spatar-inalt-brate-rabatabile-maxim-150-kg-76x70x111-121-cm-negru%3Fvariant%3D60232842871168",
+"magazin": "timebox.ro",
+"id": "zyKUGm2kDu_B",
+"brand": "Timebox",
+"url_magazin": "https://timebox.ro/products/scaun-de-birou-ergonomic-cu-tetiera-spatar-inalt-brate-rabatabile-maxim-150-kg-76x70x111-121-cm-negru?variant=60232842871168",
+"pret_vechi": 769.99,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun de birou ergonomic din mesh cu tetieră și brațe rabatabile OFF 440 alb",
+"pret": 699.38,
+"imagine": "https://www.scauneonline.ro/image/cache/catalog/OFF440/scaun-birou-ergonomic-mesh-tetiera-brate-rabatabile-off-440-alb-1-1000x1000.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.scauneonline.ro%2Fscaun-birou-ergonomic-mesh-tetiera-brate-rabatabile-off-440-alb",
+"magazin": "scauneonline.ro",
+"id": "gPPtqMPW0TTT",
+"brand": "",
+"url_magazin": "https://www.scauneonline.ro/scaun-birou-ergonomic-mesh-tetiera-brate-rabatabile-off-440-alb",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun de birou ergonomic, inaltime reglabila, 60x60x(80-90) cm, roz pastel",
+"pret": 729.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/scaun-de-birou-ergonomic-inaltime-reglabila-EZ-OBG020R02-1_4103934f-e6d4-4bd5-be19-7c2f86bcd557.png?v=1794997050",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fsongmics-scaun-de-birou-ergonomic-inaltime-reglabila-60x60x80-90-cm-roz-pastel%3Fvariant%3D59946859954560",
+"magazin": "timebox.ro",
+"id": "NqVlErx_VE9t",
+"brand": "Timebox",
+"url_magazin": "https://timebox.ro/products/songmics-scaun-de-birou-ergonomic-inaltime-reglabila-60x60x80-90-cm-roz-pastel?variant=59946859954560",
+"pret_vechi": 909.99,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun de birou ergonomic, reglabil pe inaltime, functie balans, piele sintetica, 54x50x112-122 cm, negru",
+"pret": 779.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/songmics-scaun-de-birou-ergonomic-rotativ-EZ-OBG22B-1.png?v=1792740502",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fsongmics-scaun-de-birou-ergonomic-rotativ-360-reglabil-pe-inaltime-112-122-cm-tapiterie-din-piele-ecologica-negru%3Fvariant%3D60189732110720",
+"magazin": "timebox.ro",
+"id": "uQOYZeKVaWGC",
+"brand": "Timebox",
+"url_magazin": "https://timebox.ro/products/songmics-scaun-de-birou-ergonomic-rotativ-360-reglabil-pe-inaltime-112-122-cm-tapiterie-din-piele-ecologica-negru?variant=60189732110720",
+"pret_vechi": 919.99,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun de birou ergonomic negru din mesh cu brațe reglabile 3D SYYT 9518",
+"pret": 799.81,
+"imagine": "https://www.scauneonline.ro/image/cache/catalog/SYYT9518/scaun-birou-ergonomic-negru-mesh-brate-reglabile-syyt-9518-1-1000x1000.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.scauneonline.ro%2Fscaun-birou-ergonomic-negru-mesh-brate-reglabile-syyt-9518",
+"magazin": "scauneonline.ro",
+"id": "ZbqQUuPrfBQ-",
+"brand": "",
+"url_magazin": "https://www.scauneonline.ro/scaun-birou-ergonomic-negru-mesh-brate-reglabile-syyt-9518",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun de birou ergonomic negru AXIS",
+"pret": 990.0,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1114469/2519_axis_fabric-black_01.jpg.jpg?v=639292866166570000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F2519-jnf-scaun-de-birou-ergonomic-negru-axis%2Fp%3FskuId%3D255792",
+"magazin": "dacris.net",
+"id": "777ioFAU3miX",
+"brand": "Jan Nowak",
+"url_magazin": "https://www.dacris.net/2519-jnf-scaun-de-birou-ergonomic-negru-axis/p?skuId=255792",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun de birou ergonomic bej deschis AXIS",
+"pret": 990.0,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1117678/2518_axis_fabric-light-beige_01.jpg.jpg?v=639325098889030000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F2518-jnf-scaun-de-birou-ergonomic-bej-deschis-axis%2Fp%3FskuId%3D255791",
+"magazin": "dacris.net",
+"id": "zZnR1rauejwG",
+"brand": "Jan Nowak",
+"url_magazin": "https://www.dacris.net/2518-jnf-scaun-de-birou-ergonomic-bej-deschis-axis/p?skuId=255791",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun de birou ergonomic gri inchis AXIS Scaun de birou ergonomic gri închis AXIS",
+"pret": 990.0,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1104174/2517_axis_fabric-dark-grey_01.jpg.jpg?v=639275354183630000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F2517-jnf-scaun-de-birou-ergonomic-gri-inchis-axis%2Fp%3FskuId%3D255790",
+"magazin": "dacris.net",
+"id": "Z5C6cPDv-IDW",
+"brand": "Jan Nowak",
+"url_magazin": "https://www.dacris.net/2517-jnf-scaun-de-birou-ergonomic-gri-inchis-axis/p?skuId=255790",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun de birou ergonomic cu plasa negru AXIS",
+"pret": 990.0,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1117666/2515_axis_mesh-black_01_1_1.jpg.jpg?v=639325098739930000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F2515-jnf-scaun-de-birou-ergonomic-cu-plasa-negru-axis%2Fp%3FskuId%3D255789",
+"magazin": "dacris.net",
+"id": "cdEs-QKfQq23",
+"brand": "Jan Nowak",
+"url_magazin": "https://www.dacris.net/2515-jnf-scaun-de-birou-ergonomic-cu-plasa-negru-axis/p?skuId=255789",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun de birou ergonomic cu plasa gri inchis AXIS",
+"pret": 990.0,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116856/2516_axis_mesh-dark-grey_01.jpg.jpg?v=639324859917530000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F2516-jnf-scaun-de-birou-ergonomic-cu-plasa-gri-inchis-axis%2Fp%3FskuId%3D255788",
+"magazin": "dacris.net",
+"id": "ECJGwxZ-q6Vr",
+"brand": "Jan Nowak",
+"url_magazin": "https://www.dacris.net/2516-jnf-scaun-de-birou-ergonomic-cu-plasa-gri-inchis-axis/p?skuId=255788",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun ergonomic de birou cu tetieră 4D, spătar reglabil în 5 poziții și reclinare până la 135°",
+"pret": 1049.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/930-1-negru-main-v20302-1792093368539.jpg?v=1792093370",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fvertex-pro-scaun-ergonomic-tetiera-4d-spatar-reglabil-pe-inal%C8%9Bime-5-trepte-suport-lombar-multipunct-cotiere-3d-%C8%99ezut-mesh-translatabil-5-cm-recliner-135-suport-picioare-negru%3Fvariant%3D60041257910656",
+"magazin": "timebox.ro",
+"id": "OgexK-Tm7xOn",
+"brand": "Impasan",
+"url_magazin": "https://timebox.ro/products/vertex-pro-scaun-ergonomic-tetiera-4d-spatar-reglabil-pe-inal%C8%9Bime-5-trepte-suport-lombar-multipunct-cotiere-3d-%C8%99ezut-mesh-translatabil-5-cm-recliner-135-suport-picioare-negru?variant=60041257910656",
+"pret_vechi": 1219.99,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun birou ergonomic gri din mesh cu tetieră reglabilă, brațe 4D și șezut culisant SYYT 9520",
+"pret": 1099.89,
+"imagine": "https://www.scauneonline.ro/image/cache/catalog/SYYT9520/scaun-birou-ergonomic-gri-mesh-tetiera-reglabil-brațe-4D-sezut-culisant-syyt-9520-1-1000x1000.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.scauneonline.ro%2Fscaun-birou-ergonomic-gri-mesh-tetiera-reglabil-brate-4d-sezut-culisant-syyt-9520",
+"magazin": "scauneonline.ro",
+"id": "CgY_wc9q10M2",
+"brand": "",
+"url_magazin": "https://www.scauneonline.ro/scaun-birou-ergonomic-gri-mesh-tetiera-reglabil-brate-4d-sezut-culisant-syyt-9520",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun de birou ergonomic maro AXIS",
+"pret": 1120.0,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1117656/2520_axis_fabric_brown_01.jpg.jpg?v=639325097799970000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F2520-jnf-scaun-de-birou-ergonomic-maro-axis%2Fp%3FskuId%3D255793",
+"magazin": "dacris.net",
+"id": "rUJbltomRozr",
+"brand": "Jan Nowak",
+"url_magazin": "https://www.dacris.net/2520-jnf-scaun-de-birou-ergonomic-maro-axis/p?skuId=255793",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun de birou ergonomic rotativ maro: VECTOR",
+"pret": 1240.0,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1112563/2526_vector_fabric-brown_05.jpg.jpg?v=639324890384100000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F2526-jnf-scaun-de-birou-ergonomic-rotativ-maro--vector%2Fp%3FskuId%3D258049",
+"magazin": "dacris.net",
+"id": "m-lEc5gxN8X3",
+"brand": "Jan Nowak",
+"url_magazin": "https://www.dacris.net/2526-jnf-scaun-de-birou-ergonomic-rotativ-maro--vector/p?skuId=258049",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun de birou ergonomic rotativ bej deschis: VECTOR",
+"pret": 1240.0,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1104192/vector_light_beige_2528_02_1.jpg.jpg?v=639324889844600000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F2528-jnf-scaun-de-birou-ergonomic-rotativ-bej-deschis--vector%2Fp%3FskuId%3D255800",
+"magazin": "dacris.net",
+"id": "fQIc953-Ncyy",
+"brand": "Jan Nowak",
+"url_magazin": "https://www.dacris.net/2528-jnf-scaun-de-birou-ergonomic-rotativ-bej-deschis--vector/p?skuId=255800",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+}
+],
+"magazine": [
+"dacris.net",
+"scauneonline.ro",
+"timebox.ro"
+],
+"publicat": true
+},
+{
+"slug": "casti-gaming",
+"tema": "casti-gaming",
+"tema_nume": "Căști de gaming",
+"titlu": "Căști de gaming",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-16",
+"feeduri": [
+{
+"id": 1096,
+"magazin": "evomag.ro"
+},
+{
+"id": 1256,
+"magazin": "itarena.ro"
+},
+{
+"id": 8937,
+"magazin": "dacris.net"
+},
+{
+"id": 1539,
+"magazin": "dwyn.ro"
+}
+],
+"produse": [
+{
+"titlu": "Casti Gaming HP HyperX Cloud 2 Stinger Core",
+"pret": 201.53,
+"imagine": "http://www.itarena.ro/images/products/2023-10-10/original/417936_jpg.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fcasti_microfon%2Fcasti_gaming_hp_hyperx_cloud_2_stinger_core.html",
+"magazin": "itarena.ro",
+"id": "dac6b46ed",
+"brand": "HP Inc.",
+"url_magazin": "https://www.itarena.ro/casti_microfon/casti_gaming_hp_hyperx_cloud_2_stinger_core.html",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Casti Gaming cu fir Corsair HS35 V3 Alb",
+"pret": 278.28,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1073928/128fc065828cb043dcafe61fc8c1161e.png.png?v=639161309622370000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fca-9011400-ww-casti-gaming-cu-fir-corsair-hs35-v3-alb%2Fp%3FskuId%3D249566",
+"magazin": "dacris.net",
+"id": "mrUDwDYDgaiK",
+"brand": "Corsair",
+"url_magazin": "https://www.dacris.net/ca-9011400-ww-casti-gaming-cu-fir-corsair-hs35-v3-alb/p?skuId=249566",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Casti Gaming ASUS TUF Gaming H3 Gun Metal",
+"pret": 285.71,
+"imagine": "http://www.itarena.ro/images/products/2021-04-07/original/320465_jpg.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fcasti_microfon%2Fcasti_gaming_asus_tuf_gaming_h3_gun_metal.html",
+"magazin": "itarena.ro",
+"id": "w5WBDCBNCCev",
+"brand": "ASUS",
+"url_magazin": "https://www.itarena.ro/casti_microfon/casti_gaming_asus_tuf_gaming_h3_gun_metal.html",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Casti Gaming Logitech Astro A10 Lila",
+"pret": 316.98,
+"imagine": "http://www.itarena.ro/images/products/2023-11-28/original/425151_jpg.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fcasti_microfon%2Fcasti_gaming_logitech_astro_a10_lila.html",
+"magazin": "itarena.ro",
+"id": "ZyLT9UNg-L7-",
+"brand": "Logitech",
+"url_magazin": "https://www.itarena.ro/casti_microfon/casti_gaming_logitech_astro_a10_lila.html",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Casti Gaming Logitech Astro A10 Grey",
+"pret": 316.98,
+"imagine": "http://www.itarena.ro/images/products/2023-11-28/original/425127_jpg.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fcasti_microfon%2Fcasti_gaming_logitech_astro_a10_grey.html",
+"magazin": "itarena.ro",
+"id": "a1bb6481c",
+"brand": "Logitech",
+"url_magazin": "https://www.itarena.ro/casti_microfon/casti_gaming_logitech_astro_a10_grey.html",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Casti Gaming Logitech Astro A10 Black",
+"pret": 323.22,
+"imagine": "http://www.itarena.ro/images/products/2023-11-28/original/425143_jpg.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fcasti_microfon%2Fcasti_gaming_logitech_astro_a10_black.html",
+"magazin": "itarena.ro",
+"id": "2ca214a98",
+"brand": "Logitech",
+"url_magazin": "https://www.itarena.ro/casti_microfon/casti_gaming_logitech_astro_a10_black.html",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Casti Gaming Corsair VOID RGB ELITE 7.1 Negru",
+"pret": 351.23,
+"imagine": "http://www.itarena.ro/images/products/2023-10-06/original/417510_jpg.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fcasti_microfon%2Fcasti_gaming_corsair_void_rgb_elite_71_negru.html",
+"magazin": "itarena.ro",
+"id": "f79f1cf5b",
+"brand": "Corsair",
+"url_magazin": "https://www.itarena.ro/casti_microfon/casti_gaming_corsair_void_rgb_elite_71_negru.html",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+}
+],
+"magazine": [
+"dacris.net",
+"itarena.ro"
 ],
 "publicat": true
 }
