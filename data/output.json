@@ -108,6 +108,15 @@
         "sursa": "impact_deals_api"
       },
       {
+        "nume": "DH2026DEC4NEW",
+        "descriere": "New user: Save $4 on orders over $10 using coupon DH2026DEC4NEW at DHgate.",
+        "cod_cupon": "DH2026DEC4NEW",
+        "landing_page": "https://dhgate.sjv.io/c/7401119/1466364/12108?u=https%3A%2F%2Fwww.dhgate.com",
+        "zile_ramase": 15,
+        "expira": "2026-12-31",
+        "sursa": "impact_deals_api"
+      },
+      {
         "nume": "DH2026DEC3NEW",
         "descriere": "New user: Save $3 on orders over $5 using coupon DH2026DEC3NEW at DHgate.",
         "cod_cupon": "DH2026DEC3NEW",
@@ -120,15 +129,6 @@
         "nume": "DH2026DEC8NEW",
         "descriere": "New user: Save $8 on orders over $50 using coupon DH2026DEC8NEW at DHgate.",
         "cod_cupon": "DH2026DEC8NEW",
-        "landing_page": "https://dhgate.sjv.io/c/7401119/1466364/12108?u=https%3A%2F%2Fwww.dhgate.com",
-        "zile_ramase": 15,
-        "expira": "2026-12-31",
-        "sursa": "impact_deals_api"
-      },
-      {
-        "nume": "DH2026DEC4NEW",
-        "descriere": "New user: Save $4 on orders over $10 using coupon DH2026DEC4NEW at DHgate.",
-        "cod_cupon": "DH2026DEC4NEW",
         "landing_page": "https://dhgate.sjv.io/c/7401119/1466364/12108?u=https%3A%2F%2Fwww.dhgate.com",
         "zile_ramase": 15,
         "expira": "2026-12-31",
@@ -765,15 +765,24 @@
     "trend": 0,
     "are_promotie": true,
     "cod_cupon": true,
-    "zile_ramase": 0,
+    "zile_ramase": 6,
     "promotii": [
       {
-        "nume": "Nadula Winter Sale: Up to $90 OFF | Code: Winter",
-        "descriere": "Celebrate the season with Nadula's Winter Sale! Enjoy up to $90 OFF your favorite human hair wigs and extensions with code Winter. Shop now and save during this limited-time offer, December 10–15, 2026 (US Time)!",
-        "cod_cupon": "Winter",
+        "nume": "Nadula Brand Day & Christmas Sale – Up to $100 OFF!",
+        "descriere": "Celebrate Nadula Brand Day & Christmas with UP TO $100 OFF! Shop premium human hair wigs and extensions with code GOLD. Enjoy exclusive holiday savings from Dec 16–21, 2026 (US Time). Shop now!",
+        "cod_cupon": "GOLD",
         "landing_page": "https://nadula.sjv.io/c/7401119/1273329/15659?u=https%3A%2F%2Fm.nadula.com",
-        "zile_ramase": 0,
-        "expira": "2026-12-16",
+        "zile_ramase": 6,
+        "expira": "2026-12-22",
+        "sursa": "impact_deals_api"
+      },
+      {
+        "nume": "Nadula Brand Day & Christmas Deals – $59 Mystery Box, $79 BOGO & $119 Wigs!",
+        "descriere": "Celebrate Nadula Brand Day & Christmas with 3 exclusive deals! Grab a $59 Mystery Box, enjoy $79 BOGO, and shop All Wigs for just $119. Limited-time offers available Dec 16–21, 2026 (US Time)!",
+        "cod_cupon": "",
+        "landing_page": "https://nadula.sjv.io/c/7401119/1273329/15659?u=https%3A%2F%2Fm.nadula.com%2Factivity%2Fgolden-wednesday-brand.html",
+        "zile_ramase": 6,
+        "expira": "2026-12-22",
         "sursa": "impact_deals_api"
       }
     ],
@@ -1545,6 +1554,39 @@
     "platforma": "impact",
     "program_name": "kailas",
     "allows_deep_linking": true,
+    "ultima_verificare": "2026-12-16"
+  },
+  {
+    "magazin": "lebua.com",
+    "url": "http://lebua.com/",
+    "url_afiliat": "https://lebuahotelsresorts.sjv.io/c/7401119/3940262/54308",
+    "logo_url": "https://www.google.com/s2/favicons?domain=lebua.com&sz=128",
+    "categorie": "Călătorii",
+    "categorie_slug": "calatorii",
+    "rank": null,
+    "scor_afiliere": 58,
+    "scor_final": 58.0,
+    "prioritate": "standard",
+    "canal_recomandat": "Content, Social",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": true,
+    "cod_cupon": true,
+    "zile_ramase": 26,
+    "promotii": [
+      {
+        "nume": "Festive Season Special | Book Your Stay at lebua Hotels & Resorts from THB 14,834 per Night",
+        "descriere": "Celebrate the festive season with a luxurious stay at Lebua Hotels & Resorts, with room rates starting from just THB 14,834 per night. Terms and Conditions:\n-Offer valid for booking until 10/01/2027. -Subject to availability.",
+        "cod_cupon": "LBFESTIVE2026",
+        "landing_page": "https://lebuahotelsresorts.sjv.io/c/7401119/3940262/54308",
+        "zile_ramase": 26,
+        "expira": "2027-01-11",
+        "sursa": "impact_deals_api"
+      }
+    ],
+    "exclusiv": false,
+    "platforma": "impact",
+    "program_name": "Lebua Hotels & Resorts",
     "ultima_verificare": "2026-12-16"
   },
   {
@@ -2815,6 +2857,71 @@
     "ultima_verificare": "2026-12-16"
   },
   {
+    "magazin": "noriel.ro",
+    "url": "https://noriel.ro/",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fnoriel.ro%2F",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/7926/medium/7926.png",
+    "categorie": "Copii & Familie",
+    "categorie_slug": "copii",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": true,
+    "cod_cupon": false,
+    "zile_ramase": 4,
+    "promotii": [
+      {
+        "nume": "Magia Craciunului vine cu super premii | 16.11-27.12.2026",
+        "descriere": "Magia Craciunului vine cu super premii! Doua excursii la Disneyland Paris, 4 tablete iPad si 4 console Xbox pot ajunge la tine! Cumpara produse de minimum 150 lei, inscrie-te la concurs pe noriel.ro si poti avea parte de o surpriza magica! Campanie valabila in perioada 16.11-27.12.2026.",
+        "cod_cupon": "",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fnoriel.ro%2Fblog%2Fconcurs-magia-craciunului",
+        "zile_ramase": 11,
+        "expira": "2026-12-27",
+        "incepe": "2026-11-15T23:30:00Z",
+        "sursa": "2performant_api"
+      },
+      {
+        "nume": "Catalog CRACIUN 2026 | 16.11 – 27.12.2026",
+        "descriere": "Stim, stim… Mosul are o lista lunga de cadouri anul acesta! Din fericire, Catalogul de Craciun Noriel vine cu o multime de idei pentru toate dorintele, iar preturile speciale fac pregatirile si mai usoare. Descopera toate surprizele si pregateste cele mai frumoase cadouri!",
+        "cod_cupon": "",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fnoriel.ro%2Fblog%2Fconcurs-magia-craciunului",
+        "zile_ramase": 11,
+        "expira": "2026-12-27",
+        "incepe": "2026-11-15T23:30:00Z",
+        "sursa": "2performant_api"
+      },
+      {
+        "nume": "Super Oferte - Reduceri de pana la 60% | 14–27.12.2026",
+        "descriere": "Super Oferte! Bucura-te de reduceri de pana la 60% la o multime de jucarii si jocuri. Descopera ofertele pe noriel.ro si profita acum!",
+        "cod_cupon": "",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fnoriel.ro%2Fpromotii",
+        "zile_ramase": 11,
+        "expira": "2026-12-27",
+        "incepe": "2026-12-13T23:30:00Z",
+        "sursa": "2performant_api"
+      },
+      {
+        "nume": "LEGO pana la 40% reducere 14 - 20.12.2026",
+        "descriere": "Surprinde-i pe cei mici cu seturile LEGO® preferate si bucura-te de pana la 40% reducere! Descopera intreaga gama pe noriel.ro si pregateste-te pentru un Craciun plin de magie!",
+        "cod_cupon": "",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fnoriel.ro%2Flego",
+        "zile_ramase": 4,
+        "expira": "2026-12-20",
+        "incepe": "2026-12-13T23:30:00Z",
+        "sursa": "2performant_api"
+      }
+    ],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-16",
+    "scor_final": 40.0,
+    "program_id": 2615,
+    "unique_code": "bb3071a7d"
+  },
+  {
     "magazin": "craftup.ro",
     "url": "https://craftup.ro/",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcraftup.ro%2F",
@@ -2848,6 +2955,41 @@
     "scor_final": 40.0,
     "program_id": 10020,
     "unique_code": "401ba6e73"
+  },
+  {
+    "magazin": "vegis.ro",
+    "url": "https://vegis.ro/",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fvegis.ro%2F",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/10298/medium/10298.png",
+    "categorie": "Sănătate & Farmacie",
+    "categorie_slug": "sanatate",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": true,
+    "cod_cupon": false,
+    "zile_ramase": 4,
+    "promotii": [
+      {
+        "nume": "Targ de Craciun - Vegis.ro",
+        "descriere": "",
+        "cod_cupon": "",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fvegis.ro%2F",
+        "zile_ramase": 4,
+        "expira": "2026-12-20",
+        "incepe": "2026-12-08T18:00:00Z",
+        "sursa": "2performant_api"
+      }
+    ],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-16",
+    "scor_final": 40.0,
+    "program_id": 1961,
+    "unique_code": "861f9e301"
   },
   {
     "magazin": "craftmystic.ro",
@@ -2965,6 +3107,41 @@
     "unique_code": "ebb7fb28d"
   },
   {
+    "magazin": "autogedal.ro",
+    "url": "https://autogedal.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fautogedal.ro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14589/medium/14589.png",
+    "categorie": "Auto & Moto",
+    "categorie_slug": "auto-moto",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": true,
+    "cod_cupon": false,
+    "zile_ramase": 4,
+    "promotii": [
+      {
+        "nume": "Destocari AutoGedal – Reduceri de pana la 36% la accesorii auto!",
+        "descriere": "",
+        "cod_cupon": "",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.autogedal.ro%2Freduceri%2F",
+        "zile_ramase": 4,
+        "expira": "2026-12-20",
+        "incepe": "2026-12-03T22:00:00Z",
+        "sursa": "2performant_api"
+      }
+    ],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-16",
+    "scor_final": 40.0,
+    "program_id": 13269,
+    "unique_code": "8786fa158"
+  },
+  {
     "magazin": "otter.ro",
     "url": "https://www.otter.ro/",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.otter.ro%2F",
@@ -3063,71 +3240,6 @@
     "scor_final": 30.0,
     "program_id": 825,
     "unique_code": "da1148931"
-  },
-  {
-    "magazin": "noriel.ro",
-    "url": "https://noriel.ro/",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fnoriel.ro%2F",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/7926/medium/7926.png",
-    "categorie": "Copii & Familie",
-    "categorie_slug": "copii",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 4,
-    "promotii": [
-      {
-        "nume": "Magia Craciunului vine cu super premii | 16.11-27.12.2026",
-        "descriere": "Magia Craciunului vine cu super premii! Doua excursii la Disneyland Paris, 4 tablete iPad si 4 console Xbox pot ajunge la tine! Cumpara produse de minimum 150 lei, inscrie-te la concurs pe noriel.ro si poti avea parte de o surpriza magica! Campanie valabila in perioada 16.11-27.12.2026.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fnoriel.ro%2Fblog%2Fconcurs-magia-craciunului",
-        "zile_ramase": 11,
-        "expira": "2026-12-27",
-        "incepe": "2026-11-15T23:30:00Z",
-        "sursa": "2performant_api"
-      },
-      {
-        "nume": "Catalog CRACIUN 2026 | 16.11 – 27.12.2026",
-        "descriere": "Stim, stim… Mosul are o lista lunga de cadouri anul acesta! Din fericire, Catalogul de Craciun Noriel vine cu o multime de idei pentru toate dorintele, iar preturile speciale fac pregatirile si mai usoare. Descopera toate surprizele si pregateste cele mai frumoase cadouri!",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fnoriel.ro%2Fblog%2Fconcurs-magia-craciunului",
-        "zile_ramase": 11,
-        "expira": "2026-12-27",
-        "incepe": "2026-11-15T23:30:00Z",
-        "sursa": "2performant_api"
-      },
-      {
-        "nume": "Super Oferte - Reduceri de pana la 60% | 14–27.12.2026",
-        "descriere": "Super Oferte! Bucura-te de reduceri de pana la 60% la o multime de jucarii si jocuri. Descopera ofertele pe noriel.ro si profita acum!",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fnoriel.ro%2Fpromotii",
-        "zile_ramase": 11,
-        "expira": "2026-12-27",
-        "incepe": "2026-12-13T23:30:00Z",
-        "sursa": "2performant_api"
-      },
-      {
-        "nume": "LEGO pana la 40% reducere 14 - 20.12.2026",
-        "descriere": "Surprinde-i pe cei mici cu seturile LEGO® preferate si bucura-te de pana la 40% reducere! Descopera intreaga gama pe noriel.ro si pregateste-te pentru un Craciun plin de magie!",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fnoriel.ro%2Flego",
-        "zile_ramase": 4,
-        "expira": "2026-12-20",
-        "incepe": "2026-12-13T23:30:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-16",
-    "scor_final": 30.0,
-    "program_id": 2615,
-    "unique_code": "bb3071a7d"
   },
   {
     "magazin": "carturesti.ro",
@@ -3658,41 +3770,6 @@
     "scor_final": 30.0,
     "program_id": 6316,
     "unique_code": "1bf67dbe4"
-  },
-  {
-    "magazin": "vegis.ro",
-    "url": "https://vegis.ro/",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fvegis.ro%2F",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/10298/medium/10298.png",
-    "categorie": "Sănătate & Farmacie",
-    "categorie_slug": "sanatate",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 4,
-    "promotii": [
-      {
-        "nume": "Targ de Craciun - Vegis.ro",
-        "descriere": "",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fvegis.ro%2F",
-        "zile_ramase": 4,
-        "expira": "2026-12-20",
-        "incepe": "2026-12-08T18:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-16",
-    "scor_final": 30.0,
-    "program_id": 1961,
-    "unique_code": "861f9e301"
   },
   {
     "magazin": "labelshop.ro",
@@ -4565,41 +4642,6 @@
     "unique_code": "8e4c40bdd"
   },
   {
-    "magazin": "zephyrlabs.ro",
-    "url": "https://www.zephyrlabs.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.zephyrlabs.ro",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/13104/medium/13104.png",
-    "categorie": "Sănătate & Farmacie",
-    "categorie_slug": "sanatate",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 15,
-    "promotii": [
-      {
-        "nume": "Promotie produse Melegatti Pharma - Septembrie-Decembrie",
-        "descriere": "Dacă cumperi oricare 2 produse identice din această marcă, primești -33% reducere pentru acestea. La produsul Osteollagene Forte beneficiezi de oferta 1+1 gratis: pentru o cutie de Osteollagene Forte primești o cutie de Osteollagene Plasturi gratuit.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.zephyrlabs.ro%2Fpromotie-melegatti-pharma",
-        "zile_ramase": 15,
-        "expira": "2026-12-31",
-        "incepe": "2026-09-30T21:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-16",
-    "scor_final": 30.0,
-    "program_id": 11639,
-    "unique_code": "ea9693b50"
-  },
-  {
     "magazin": "geekmall.ro",
     "url": "https://www.geekmall.ro/",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.geekmall.ro%2F",
@@ -5220,12 +5262,12 @@
     "unique_code": "7e4f6d98f"
   },
   {
-    "magazin": "autogedal.ro",
-    "url": "https://autogedal.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fautogedal.ro",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14589/medium/14589.png",
-    "categorie": "Auto & Moto",
-    "categorie_slug": "auto-moto",
+    "magazin": "myterra.ro",
+    "url": "https://myterra.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fmyterra.ro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14716/medium/14716.png",
+    "categorie": "Sănătate & Farmacie",
+    "categorie_slug": "sanatate",
     "rank": 999,
     "scor_afiliere": 0,
     "prioritate": "neclasat",
@@ -5234,16 +5276,16 @@
     "trend": 0,
     "are_promotie": true,
     "cod_cupon": false,
-    "zile_ramase": 4,
+    "zile_ramase": 5,
     "promotii": [
       {
-        "nume": "Destocari AutoGedal – Reduceri de pana la 36% la accesorii auto!",
-        "descriere": "",
+        "nume": "Family Pack de Crăciun: −25% la oricare 3 produse doTERRA",
+        "descriere": "Family Pack – Luna cadourilor pe myterra.ro: alege oricare 3 produse doTERRA (uleiuri esențiale pure, amestecuri, suplimente, produse de îngrijire) și primești −25% la tot pachetul. Reducerea se aplică automat în coș, fără cod. Valabil până pe 21 decembrie 2026, ca pachetele să fie gata de Crăciun. Livrare gratuită prin FAN Courier, la adresă sau la locker FANbox, plată cu cardul sau la livrare.",
         "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.autogedal.ro%2Freduceri%2F",
-        "zile_ramase": 4,
-        "expira": "2026-12-20",
-        "incepe": "2026-12-03T22:00:00Z",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fmyterra.ro%2Ffamily-pack",
+        "zile_ramase": 5,
+        "expira": "2026-12-21",
+        "incepe": "2026-12-16T19:00:00Z",
         "sursa": "2performant_api"
       }
     ],
@@ -5251,8 +5293,8 @@
     "platforma": "2performant",
     "ultima_verificare": "2026-12-16",
     "scor_final": 30.0,
-    "program_id": 13269,
-    "unique_code": "8786fa158"
+    "program_id": 13396,
+    "unique_code": "9d8d2d579"
   },
   {
     "magazin": "surfshark.com",
@@ -9259,29 +9301,6 @@
     "exclusiv": false,
     "platforma": "impact",
     "program_name": "ITC Hotels",
-    "ultima_verificare": "2026-12-16"
-  },
-  {
-    "magazin": "lebua.com",
-    "url": "http://lebua.com/",
-    "url_afiliat": "https://lebuahotelsresorts.sjv.io/c/7401119/3940262/54308",
-    "logo_url": "https://www.google.com/s2/favicons?domain=lebua.com&sz=128",
-    "categorie": "Călătorii",
-    "categorie_slug": "calatorii",
-    "rank": null,
-    "scor_afiliere": 58,
-    "scor_final": 58,
-    "prioritate": "standard",
-    "canal_recomandat": "Content, Social",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": false,
-    "cod_cupon": false,
-    "zile_ramase": 99,
-    "promotii": [],
-    "exclusiv": false,
-    "platforma": "impact",
-    "program_name": "Lebua Hotels & Resorts",
     "ultima_verificare": "2026-12-16"
   },
   {
@@ -17557,6 +17576,30 @@
     "unique_code": "d5050c390"
   },
   {
+    "magazin": "autoeqt.ro",
+    "url": "https://www.autoeqt.ro/",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.autoeqt.ro%2F",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14663/medium/14663.png",
+    "categorie": "Auto & Moto",
+    "categorie_slug": "auto-moto",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-16",
+    "scor_final": 0.0,
+    "program_id": 12960,
+    "unique_code": "54d3fd9a5"
+  },
+  {
     "magazin": "aleo.ro",
     "url": "https://aleo.ro/",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Faleo.ro%2F",
@@ -18707,30 +18750,6 @@
     "scor_final": 0.0,
     "program_id": 11685,
     "unique_code": "3e956ab6a"
-  },
-  {
-    "magazin": "casaidea.ro",
-    "url": "https://www.casaidea.ro/",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.casaidea.ro%2F",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/5446/medium/5446.png",
-    "categorie": "Casă & Grădină",
-    "categorie_slug": "casa-gradina",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": false,
-    "cod_cupon": false,
-    "zile_ramase": 99,
-    "promotii": [],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-16",
-    "scor_final": 0.0,
-    "program_id": 5142,
-    "unique_code": "9a7ef9b40"
   },
   {
     "magazin": "hygiero.ro",
@@ -20291,6 +20310,30 @@
     "scor_final": 0.0,
     "program_id": 12122,
     "unique_code": "906dbc60d"
+  },
+  {
+    "magazin": "bigiottos.com",
+    "url": "https://bigiottos.com/",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbigiottos.com%2F",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14024/medium/14024.png",
+    "categorie": "Fashion",
+    "categorie_slug": "fashion",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-16",
+    "scor_final": 0.0,
+    "program_id": 12712,
+    "unique_code": "c72ce515c"
   },
   {
     "magazin": "carsupreme.ro",
@@ -23581,30 +23624,6 @@
     "unique_code": "05c71464d"
   },
   {
-    "magazin": "myterra.ro",
-    "url": "https://myterra.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fmyterra.ro",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14716/medium/14716.png",
-    "categorie": "Sănătate & Farmacie",
-    "categorie_slug": "sanatate",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": false,
-    "cod_cupon": false,
-    "zile_ramase": 99,
-    "promotii": [],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-16",
-    "scor_final": 0.0,
-    "program_id": 13396,
-    "unique_code": "9d8d2d579"
-  },
-  {
     "magazin": "topas.ro",
     "url": "https://www.topas.ro",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.topas.ro",
@@ -23723,5 +23742,29 @@
     "scor_final": 0.0,
     "program_id": 13431,
     "unique_code": "606b4b93e"
+  },
+  {
+    "magazin": "greekmarket.ro",
+    "url": "https://greekmarket.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgreekmarket.ro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14758/medium/14758.png",
+    "categorie": "Mâncare & Băuturi",
+    "categorie_slug": "mancare-bauturi",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-16",
+    "scor_final": 0.0,
+    "program_id": 13437,
+    "unique_code": "9e1700642"
   }
 ]

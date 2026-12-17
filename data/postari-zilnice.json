@@ -212,12 +212,12 @@
     "nume": "Nadula",
     "categorie": "Marketplace",
     "categorie_slug": "marketplace",
-    "cod": "Winter",
+    "cod": "GOLD",
     "procent": "",
-    "zile_ramase": 0,
+    "zile_ramase": 6,
     "link": "https://amcupon.ro/cod-reducere/nadula.com",
-    "story": "🛍️ Reducere Nadula azi!\nCod: Winter 👇\namcupon.ro/cod-reducere/nadula.com",
-    "perete": "🛍️ Reducere activa la Nadula\n\n✅ Nadula Winter Sale: Up to $90 OFF | Code: Winter\nℹ️ Celebrate the season with Nadula's Winter Sale! Enjoy up to $90 OFF your favorite human hair wigs...\n🎟️ Cod verificat: Winter\n\n👉 Iei codul + mergi la magazin aici:\nhttps://amcupon.ro/cod-reducere/nadula.com",
+    "story": "🛍️ Reducere Nadula azi!\nCod: GOLD 👇\namcupon.ro/cod-reducere/nadula.com",
+    "perete": "🛍️ Reducere activa la Nadula\n\n✅ Nadula Brand Day & Christmas Sale – Up to $100 OFF!\nℹ️ Celebrate Nadula Brand Day & Christmas with UP TO $100 OFF! Shop premium human hair wigs and exte...\n🎟️ Cod verificat: GOLD\n⏳ Expiră în 6 zile — prinde-l până nu zboară\n\n👉 Iei codul + mergi la magazin aici:\nhttps://amcupon.ro/cod-reducere/nadula.com",
     "hashtags": "#reduceri #marketplace #oferte #romania #nadula"
   },
   {
@@ -440,6 +440,19 @@
     "story": "🏃 -10% la Kailasgear!\nFara cod necesar 👇\namcupon.ro/cod-reducere/kailasgear.com",
     "perete": "🏃 -10% la Kailasgear — activ acum\n\n✅ KGAFF10\nℹ️ 10% OFF for Specified categories\n\n👉 Vezi oferta + mergi la magazin aici:\nhttps://amcupon.ro/cod-reducere/kailasgear.com",
     "hashtags": "#reduceri #sport #fitness #outdoor #romania #kailasgear"
+  },
+  {
+    "magazin": "lebua.com",
+    "nume": "Lebua",
+    "categorie": "Călătorii",
+    "categorie_slug": "calatorii",
+    "cod": "LBFESTIVE2026",
+    "procent": "",
+    "zile_ramase": 26,
+    "link": "https://amcupon.ro/cod-reducere/lebua.com",
+    "story": "✈️ Reducere Lebua azi!\nCod: LBFESTIVE2026 👇\namcupon.ro/cod-reducere/lebua.com",
+    "perete": "✈️ Reducere activa la Lebua\n\n✅ Festive Season Special | Book Your Stay at lebua Hotels & Resorts from THB 14,834 per N...\nℹ️ Celebrate the festive season with a luxurious stay at Lebua Hotels & Resorts, with room rates sta...\n🎟️ Cod verificat: LBFESTIVE2026\n\n👉 Iei codul + mergi la magazin aici:\nhttps://amcupon.ro/cod-reducere/lebua.com",
+    "hashtags": "#reduceri #calatorii #vacanta #travel #romania #lebua"
   },
   {
     "magazin": "swiss-belhotel.com",
@@ -884,6 +897,19 @@
     "hashtags": "#reduceri #cosmetice #beauty #skincare #romania #hairify"
   },
   {
+    "magazin": "noriel.ro",
+    "nume": "Noriel",
+    "categorie": "Copii & Familie",
+    "categorie_slug": "copii",
+    "cod": "",
+    "procent": "",
+    "zile_ramase": 11,
+    "link": "https://amcupon.ro/cod-reducere/noriel.ro",
+    "story": "🧸 Reducere Noriel azi!\nFara cod necesar 👇\namcupon.ro/cod-reducere/noriel.ro",
+    "perete": "🧸 Reducere activa la Noriel\n\n✅ Magia Craciunului vine cu super premii | 16.11-27.12.2026\nℹ️ Magia Craciunului vine cu super premii! Doua excursii la Disneyland Paris, 4 tablete iPad si 4 co...\n\n👉 Vezi oferta + mergi la magazin aici:\nhttps://amcupon.ro/cod-reducere/noriel.ro",
+    "hashtags": "#reduceri #copii #jucarii #bebelusi #romania #noriel"
+  },
+  {
     "magazin": "craftup.ro",
     "nume": "Craftup",
     "categorie": "Cadouri & Flori",
@@ -895,6 +921,19 @@
     "story": "🎁 -30% la Craftup!\nFara cod necesar 👇\namcupon.ro/cod-reducere/craftup.ro",
     "perete": "🎁 -30% la Craftup — activ acum\n\n✅ Ambalaje si decoratiuni de Craciun cu reduceri de pana la 30% la pe CraftUp.ro\nℹ️ Pregateste din timp cadourile si comenzile de sarbatori! Pe CraftUp.ro gasesti reduceri de pana l...\n⏳ Expiră în 2 zile — prinde-l până nu zboară\n\n👉 Vezi oferta + mergi la magazin aici:\nhttps://amcupon.ro/cod-reducere/craftup.ro",
     "hashtags": "#reduceri #cadouri #flori #romania #craftup"
+  },
+  {
+    "magazin": "vegis.ro",
+    "nume": "Vegis",
+    "categorie": "Sănătate & Farmacie",
+    "categorie_slug": "sanatate",
+    "cod": "",
+    "procent": "",
+    "zile_ramase": 4,
+    "link": "https://amcupon.ro/cod-reducere/vegis.ro",
+    "story": "💊 Reducere Vegis azi!\nFara cod necesar 👇\namcupon.ro/cod-reducere/vegis.ro",
+    "perete": "💊 Reducere activa la Vegis\n\n✅ Targ de Craciun - Vegis.ro\n⏳ Expiră în 4 zile — prinde-l până nu zboară\n\n👉 Vezi oferta + mergi la magazin aici:\nhttps://amcupon.ro/cod-reducere/vegis.ro",
+    "hashtags": "#reduceri #sanatate #farmacie #suplimente #romania #vegis"
   },
   {
     "magazin": "craftmystic.ro",
@@ -936,6 +975,19 @@
     "hashtags": "#reduceri #moda #fashion #haine #romania #centini"
   },
   {
+    "magazin": "autogedal.ro",
+    "nume": "Autogedal",
+    "categorie": "Auto & Moto",
+    "categorie_slug": "auto-moto",
+    "cod": "",
+    "procent": "-36%",
+    "zile_ramase": 4,
+    "link": "https://amcupon.ro/cod-reducere/autogedal.ro",
+    "story": "🚗 -36% la Autogedal!\nFara cod necesar 👇\namcupon.ro/cod-reducere/autogedal.ro",
+    "perete": "🚗 -36% la Autogedal — activ acum\n\n✅ Destocari AutoGedal – Reduceri de pana la 36% la accesorii auto!\n⏳ Expiră în 4 zile — prinde-l până nu zboară\n\n👉 Vezi oferta + mergi la magazin aici:\nhttps://amcupon.ro/cod-reducere/autogedal.ro",
+    "hashtags": "#reduceri #auto #moto #piese #masina #romania #autogedal"
+  },
+  {
     "magazin": "otter.ro",
     "nume": "Otter",
     "categorie": "Fashion",
@@ -960,19 +1012,6 @@
     "story": "📚 Reducere Librarie azi!\nFara cod necesar 👇\namcupon.ro/cod-reducere/librarie.net",
     "perete": "📚 Reducere activa la Librarie\n\n✅ Bursa Cărților Ieftine: Ediția sub 15 lei (peste 5000 de titluri active)\n✅ Verificat azi de echipa AmCupon\n\n👉 Vezi oferta + mergi la magazin aici:\nhttps://amcupon.ro/cod-reducere/librarie.net",
     "hashtags": "#reduceri #carti #educatie #romania #librarie"
-  },
-  {
-    "magazin": "noriel.ro",
-    "nume": "Noriel",
-    "categorie": "Copii & Familie",
-    "categorie_slug": "copii",
-    "cod": "",
-    "procent": "",
-    "zile_ramase": 11,
-    "link": "https://amcupon.ro/cod-reducere/noriel.ro",
-    "story": "🧸 Reducere Noriel azi!\nFara cod necesar 👇\namcupon.ro/cod-reducere/noriel.ro",
-    "perete": "🧸 Reducere activa la Noriel\n\n✅ Magia Craciunului vine cu super premii | 16.11-27.12.2026\nℹ️ Magia Craciunului vine cu super premii! Doua excursii la Disneyland Paris, 4 tablete iPad si 4 co...\n\n👉 Vezi oferta + mergi la magazin aici:\nhttps://amcupon.ro/cod-reducere/noriel.ro",
-    "hashtags": "#reduceri #copii #jucarii #bebelusi #romania #noriel"
   },
   {
     "magazin": "carturesti.ro",
@@ -1155,19 +1194,6 @@
     "story": "🏡 Reducere Somnart azi!\nFara cod necesar 👇\namcupon.ro/cod-reducere/somnart.ro",
     "perete": "🏡 Reducere activa la Somnart\n\n✅ Cadouri de sărbători Somnart – Dăruiește confort celor dragi!\nℹ️ Cadouri de sărbători Somnart – Cumpără produse participante și bucură-te de cadouri! În perioada ...\n\n👉 Vezi oferta + mergi la magazin aici:\nhttps://amcupon.ro/cod-reducere/somnart.ro",
     "hashtags": "#reduceri #casa #gradina #mobilier #romania #somnart"
-  },
-  {
-    "magazin": "vegis.ro",
-    "nume": "Vegis",
-    "categorie": "Sănătate & Farmacie",
-    "categorie_slug": "sanatate",
-    "cod": "",
-    "procent": "",
-    "zile_ramase": 4,
-    "link": "https://amcupon.ro/cod-reducere/vegis.ro",
-    "story": "💊 Reducere Vegis azi!\nFara cod necesar 👇\namcupon.ro/cod-reducere/vegis.ro",
-    "perete": "💊 Reducere activa la Vegis\n\n✅ Targ de Craciun - Vegis.ro\n⏳ Expiră în 4 zile — prinde-l până nu zboară\n\n👉 Vezi oferta + mergi la magazin aici:\nhttps://amcupon.ro/cod-reducere/vegis.ro",
-    "hashtags": "#reduceri #sanatate #farmacie #suplimente #romania #vegis"
   },
   {
     "magazin": "labelshop.ro",
@@ -1430,19 +1456,6 @@
     "hashtags": "#reduceri #copii #jucarii #bebelusi #romania #kinderplay"
   },
   {
-    "magazin": "zephyrlabs.ro",
-    "nume": "Zephyrlabs",
-    "categorie": "Sănătate & Farmacie",
-    "categorie_slug": "sanatate",
-    "cod": "",
-    "procent": "-33%",
-    "zile_ramase": 15,
-    "link": "https://amcupon.ro/cod-reducere/zephyrlabs.ro",
-    "story": "💊 -33% la Zephyrlabs!\nFara cod necesar 👇\namcupon.ro/cod-reducere/zephyrlabs.ro",
-    "perete": "💊 -33% la Zephyrlabs — activ acum\n\n✅ Promotie produse Melegatti Pharma - Septembrie-Decembrie\nℹ️ Dacă cumperi oricare 2 produse identice din această marcă, primești -33% reducere pentru acestea....\n\n👉 Vezi oferta + mergi la magazin aici:\nhttps://amcupon.ro/cod-reducere/zephyrlabs.ro",
-    "hashtags": "#reduceri #sanatate #farmacie #suplimente #romania #zephyrlabs"
-  },
-  {
     "magazin": "geekmall.ro",
     "nume": "Geekmall",
     "categorie": "Electronice & IT",
@@ -1651,17 +1664,17 @@
     "hashtags": "#reduceri #cadouri #flori #romania #giftera"
   },
   {
-    "magazin": "autogedal.ro",
-    "nume": "Autogedal",
-    "categorie": "Auto & Moto",
-    "categorie_slug": "auto-moto",
+    "magazin": "myterra.ro",
+    "nume": "Myterra",
+    "categorie": "Sănătate & Farmacie",
+    "categorie_slug": "sanatate",
     "cod": "",
-    "procent": "-36%",
-    "zile_ramase": 4,
-    "link": "https://amcupon.ro/cod-reducere/autogedal.ro",
-    "story": "🚗 -36% la Autogedal!\nFara cod necesar 👇\namcupon.ro/cod-reducere/autogedal.ro",
-    "perete": "🚗 -36% la Autogedal — activ acum\n\n✅ Destocari AutoGedal – Reduceri de pana la 36% la accesorii auto!\n⏳ Expiră în 4 zile — prinde-l până nu zboară\n\n👉 Vezi oferta + mergi la magazin aici:\nhttps://amcupon.ro/cod-reducere/autogedal.ro",
-    "hashtags": "#reduceri #auto #moto #piese #masina #romania #autogedal"
+    "procent": "-25%",
+    "zile_ramase": 5,
+    "link": "https://amcupon.ro/cod-reducere/myterra.ro",
+    "story": "💊 -25% la Myterra!\nFara cod necesar 👇\namcupon.ro/cod-reducere/myterra.ro",
+    "perete": "💊 -25% la Myterra — activ acum\n\n✅ Family Pack de Crăciun: −25% la oricare 3 produse doTERRA\nℹ️ Family Pack – Luna cadourilor pe myterra.ro: alege oricare 3 produse doTERRA (uleiuri esențiale p...\n⏳ Expiră în 5 zile — prinde-l până nu zboară\n\n👉 Vezi oferta + mergi la magazin aici:\nhttps://amcupon.ro/cod-reducere/myterra.ro",
+    "hashtags": "#reduceri #sanatate #farmacie #suplimente #romania #myterra"
   },
   {
     "magazin": "herbagetica.ro",
@@ -1688,6 +1701,19 @@
     "story": "🏡 Reducere Nobilacasa azi!\nFara cod necesar 👇\namcupon.ro/cod-reducere/nobilacasa.ro",
     "perete": "🏡 Reducere activa la Nobilacasa\n\n✅ REDUCERI COMBO\nℹ️ REDUCERI COMBO-Cumpără în combo, economisește și bucură-te de cele mai iubite produse, la preț re...\n\n👉 Vezi oferta + mergi la magazin aici:\nhttps://amcupon.ro/cod-reducere/nobilacasa.ro",
     "hashtags": "#reduceri #casa #gradina #mobilier #romania #nobilacasa"
+  },
+  {
+    "magazin": "zephyrlabs.ro",
+    "nume": "Zephyrlabs",
+    "categorie": "Online Mall",
+    "categorie_slug": "online-mall",
+    "cod": "",
+    "procent": "-33%",
+    "zile_ramase": 15,
+    "link": "https://amcupon.ro/cod-reducere/zephyrlabs.ro",
+    "story": "🔥 -33% la Zephyrlabs!\nFara cod necesar 👇\namcupon.ro/cod-reducere/zephyrlabs.ro",
+    "perete": "🔥 -33% la Zephyrlabs — activ acum\n\n✅ Promotie produse Melegatti Pharma - Septembrie-Decembrie\nℹ️ Dacă cumperi oricare 2 produse identice din această marcă, primești -33% reducere pentru acestea....\n\n👉 Vezi oferta + mergi la magazin aici:\nhttps://amcupon.ro/cod-reducere/zephyrlabs.ro",
+    "hashtags": "#reduceri #coduri #cupoane #oferte #romania #zephyrlabs"
   },
   {
     "magazin": "fara-daunatori.ro",

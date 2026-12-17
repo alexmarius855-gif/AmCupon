@@ -3,6 +3,519 @@
 "actualizat": "2026-12-16",
 "criterii": [
 {
+"slug": "friteuza-aer-cald-5-6-litri",
+"tema": "friteuze",
+"tema_nume": "Friteuze cu aer cald",
+"titlu": "Friteuze cu aer cald de 5-6 litri",
+"nota": "Pentru 3-4 persoane, alege în jur de 4-6 litri.",
+"in_text": "\\b4-6 litri\\b",
+"actualizat": "2026-12-16",
+"feeduri": [
+{
+"id": 6119,
+"magazin": "infinity.ro"
+},
+{
+"id": 1096,
+"magazin": "evomag.ro"
+},
+{
+"id": 9053,
+"magazin": "brico.ro"
+},
+{
+"id": 1539,
+"magazin": "dwyn.ro"
+}
+],
+"produse": [
+{
+"titlu": "Friteuza cu aer cald 138748 Michelino, 5 litri, 1450 W, 80 °C - 200 °C, 12 programe presetate, negru",
+"pret": 179.9,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/268887396/image-cea9d876f306478f96ee02952d11d803.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Ffriteuza-cu-aer-cald-138748-michelino-5-litri-1450-w-80-c-200-c-12-programe-presetate-negru-1684814%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "_dWI0u9WRMCj",
+"brand": "MICHELINO",
+"url_magazin": "https://infinity.ro/friteuza-cu-aer-cald-138748-michelino-5-litri-1450-w-80-c-200-c-12-programe-presetate-negru-1684814/p?utm_source=2performant",
+"pret_vechi": 294.77,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Friteuza cu aer cald ETA SkyFry 5168 90000, 5 litri, 1500 W, 12 programe, control tactil, negru",
+"pret": 350.0,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/270444350/SKU-5793610-Image-1.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Ffriteuza-cu-aer-cald-eta-skyfry-5168-90000-5-litri-1500-w-12-programe-control-tactil-negru-1821615%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "luk0UEyZRbiM",
+"brand": "ETA",
+"url_magazin": "https://infinity.ro/friteuza-cu-aer-cald-eta-skyfry-5168-90000-5-litri-1500-w-12-programe-control-tactil-negru-1821615/p?utm_source=2performant",
+"pret_vechi": 649.9,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Friteuza cu aer cald 5 L Camry CR 6311, 9 programe, 2500 W",
+"pret": 351.99,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/270527708/image-aebcaec90303484faaf36661ccdd5b7e.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Ffriteuza-cu-aer-cald-5-l-camry-cr-6311-9-programe-2500-w-9029748%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "YfkCfLrYpcP_",
+"brand": "CAMRY",
+"url_magazin": "https://infinity.ro/friteuza-cu-aer-cald-5-l-camry-cr-6311-9-programe-2500-w-9029748/p?utm_source=2performant",
+"pret_vechi": 637.98,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Friteuza cu aer cald 5 L ZASS ZAF 14, cos din sticla, control digital, 9 programe, culoare Negru",
+"pret": 399.9,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/271792458/image-a488985f4829455a9c65000ee6a09ccd.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Ffriteuza-cu-aer-cald-5-l-zass-zaf-14-cos-din-sticla-control-digital-9-programe-culoare-negru-9113418%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "v2As_hG0e-1v",
+"brand": "Zass",
+"url_magazin": "https://infinity.ro/friteuza-cu-aer-cald-5-l-zass-zaf-14-cos-din-sticla-control-digital-9-programe-culoare-negru-9113418/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Friteuza cu aer cald Zass ZAF 18, 5,7 L, 2200 W, cos din sticla, control digital, 9 programe, Negru",
+"pret": 599.9,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/271792608/image-f02aa0f167c94843b4b86d8ab1227d7e.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Ffriteuza-cu-aer-cald-zass-zaf-18-5-7-l-2200-w-cos-din-sticla-control-digital-9-programe-negru-9113439%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "OcKs6k5vK-cZ",
+"brand": "Zass",
+"url_magazin": "https://infinity.ro/friteuza-cu-aer-cald-zass-zaf-18-5-7-l-2200-w-cos-din-sticla-control-digital-9-programe-negru-9113439/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+}
+],
+"magazine": [
+"infinity.ro"
+],
+"publicat": true
+},
+{
+"slug": "friteuza-aer-cald-8-litri",
+"tema": "friteuze",
+"tema_nume": "Friteuze cu aer cald",
+"titlu": "Friteuze cu aer cald de 8 litri sau mai mari",
+"nota": "Pentru 5 persoane sau două feluri deodată, caută 8-10 litri, de obicei în două coșuri.",
+"in_text": "\\b8-10 litri\\b",
+"actualizat": "2026-12-16",
+"feeduri": [
+{
+"id": 6407,
+"magazin": "cosori.ro"
+},
+{
+"id": 5496,
+"magazin": "gave.ro"
+},
+{
+"id": 1096,
+"magazin": "evomag.ro"
+},
+{
+"id": 1539,
+"magazin": "dwyn.ro"
+}
+],
+"produse": [
+{
+"titlu": "Friteuză cu aer cald Cosori Dual Basket, 8,5 litri",
+"pret": 849.0,
+"imagine": "https://cosoriro.cdn.shoprenter.hu/custom/cosoriro/image/cache/w550h550wt1/product/Dual_Basket/IMG_3439.jpeg?lastmod=1737533924.1749546547",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcosori.ro%2Ffriteuza-cu-aer-cald-cosori-dual-basket-85-litri",
+"magazin": "cosori.ro",
+"id": "fe5d260e0",
+"brand": "Cosori",
+"url_magazin": "https://cosori.ro/friteuza-cu-aer-cald-cosori-dual-basket-85-litri",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Friteuză cu Aer Cald Cosori Dual Blaze TwinFry, 10 litri (alb)",
+"pret": 1199.0,
+"imagine": "https://cosoriro.cdn.shoprenter.hu/custom/cosoriro/image/cache/w550h550wt1/product/Twinfry/White/1A.jpg?lastmod=1747737518.1749546547",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcosori.ro%2Ffriteuza-cu-aer-cald-cosori-dual-blaze-twinfry-10-litri-alb",
+"magazin": "cosori.ro",
+"id": "pLBKOPF-uuQk",
+"brand": "Cosori",
+"url_magazin": "https://cosori.ro/friteuza-cu-aer-cald-cosori-dual-blaze-twinfry-10-litri-alb",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Friteuză cu aer cald COSORI Turbo Tower de 10,8 litri",
+"pret": 1199.0,
+"imagine": "https://cosoriro.cdn.shoprenter.hu/custom/cosoriro/image/cache/w550h550wt1/product/Turbo_Tower/1_ct.jpg?lastmod=1745409352.1749546547",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcosori.ro%2Ffriteuza-cu-aer-cald-cosori-turbo-tower-de-108-litri",
+"magazin": "cosori.ro",
+"id": "5643253af",
+"brand": "Cosori",
+"url_magazin": "https://cosori.ro/friteuza-cu-aer-cald-cosori-turbo-tower-de-108-litri",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Friteuză cu Aer Cald Cosori Dual Blaze TwinFry, 10 litri",
+"pret": 1199.0,
+"imagine": "https://cosoriro.cdn.shoprenter.hu/custom/cosoriro/image/cache/w550h550wt1/product/Twinfry/10_TwinFry_Golden_EU_LP0_1.jpg?lastmod=1720524218.1749546547",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcosori.ro%2Ffriteuza-cu-aer-cald-cosori-dual-blaze-twinfry-10-litri",
+"magazin": "cosori.ro",
+"id": "37a5795b6",
+"brand": "Cosori",
+"url_magazin": "https://cosori.ro/friteuza-cu-aer-cald-cosori-dual-blaze-twinfry-10-litri",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+}
+],
+"magazine": [
+"cosori.ro"
+],
+"publicat": true
+},
+{
+"slug": "friteuza-sub-300-lei",
+"tema": "friteuze",
+"tema_nume": "Friteuze cu aer cald",
+"titlu": "Friteuze cu aer cald sub 300 lei",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-16",
+"feeduri": [
+{
+"id": 1539,
+"magazin": "dwyn.ro"
+},
+{
+"id": 8937,
+"magazin": "dacris.net"
+},
+{
+"id": 9056,
+"magazin": "sculefix.ro"
+},
+{
+"id": 5171,
+"magazin": "bazarulonline.ro"
+}
+],
+"produse": [
+{
+"titlu": "FRITEUZA AER CALD HEINNER HAF-B5BK1500",
+"pret": 208.02,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/920544/FRITEUZA-AER-CALD-HEINNER-HAF-B5BK1500-0.jpg?v=638962954937300000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fhaf-b5bk1500-friteuza-aer-cald-heinner-haf-b5bk1500%2Fp%3FskuId%3D230584",
+"magazin": "dacris.net",
+"id": "9cySphNksgta",
+"brand": "Heinner",
+"url_magazin": "https://www.dacris.net/haf-b5bk1500-friteuza-aer-cald-heinner-haf-b5bk1500/p?skuId=230584",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "FRITEUZA AER CALD HEINNER HAF-B6WH1700",
+"pret": 221.58,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/693254/FRITEUZA-AER-CALD-HEINNER-HAF-B6WH1700-0.jpg?v=638962877856900000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fhaf-b6wh1700-friteuza-aer-cald-heinner-haf-b6wh1700%2Fp%3FskuId%3D227580",
+"magazin": "dacris.net",
+"id": "6hCS8K9X_4Zi",
+"brand": "Heinner",
+"url_magazin": "https://www.dacris.net/haf-b6wh1700-friteuza-aer-cald-heinner-haf-b6wh1700/p?skuId=227580",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "FRITEUZA AER CALD HEINNER HAF-B6GREY1700",
+"pret": 221.58,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/797279/FRITEUZA-AER-CALD-HEINNER-HAF-B6GREY1700-0.jpg?v=638962875941670000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fhaf-b6grey1700-friteuza-aer-cald-heinner-haf-b6grey1700%2Fp%3FskuId%3D227498",
+"magazin": "dacris.net",
+"id": "LY3YIxgRUUPZ",
+"brand": "Heinner",
+"url_magazin": "https://www.dacris.net/haf-b6grey1700-friteuza-aer-cald-heinner-haf-b6grey1700/p?skuId=227498",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "FRITEUZA AER CALD HAF-H8BK1700",
+"pret": 235.13,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1012834/FRITEUZA-AER-CALD-HAF-H8BK1700-0.jpg?v=638963029877970000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fhaf-h8bk1700-friteuza-aer-cald-haf-h8bk1700%2Fp%3FskuId%3D234273",
+"magazin": "dacris.net",
+"id": "1p2TlaHkyYk2",
+"brand": "Heinner",
+"url_magazin": "https://www.dacris.net/haf-h8bk1700-friteuza-aer-cald-haf-h8bk1700/p?skuId=234273",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "FRITEUZA AER CALD HEINNER HAF-B4BK1500",
+"pret": 240.55,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/712705/FRITEUZA-AER-CALD-HEINNER-HAF-B4BK1500-0.jpg?v=638962875673170000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fhaf-b4bk1500-friteuza-aer-cald-heinner-haf-b4bk1500%2Fp%3FskuId%3D227485",
+"magazin": "dacris.net",
+"id": "YQznwm9qNI_8",
+"brand": "Heinner",
+"url_magazin": "https://www.dacris.net/haf-b4bk1500-friteuza-aer-cald-heinner-haf-b4bk1500/p?skuId=227485",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "FRITEUZA AER CALD HEINNER HAFG-B5BK2600",
+"pret": 242.58,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/676006/FRITEUZA-AER-CALD-HEINNER-HAFG-B5BK2600-0.jpg?v=638962909372570000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fhafg-b5bk2600-friteuza-aer-cald-heinner-hafg-b5bk2600%2Fp%3FskuId%3D228848",
+"magazin": "dacris.net",
+"id": "mQVBx9_phSAZ",
+"brand": "Heinner",
+"url_magazin": "https://www.dacris.net/hafg-b5bk2600-friteuza-aer-cald-heinner-hafg-b5bk2600/p?skuId=228848",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "FRITEUZA AER CALD HEINNER HAFO-M11BK1700",
+"pret": 256.13,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/797283/FRITEUZA-AER-CALD-HEINNER-HAFO-M11BK1700-0.jpg?v=638962908345300000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fhafo-m11bk1700-friteuza-aer-cald-heinner-hafo-m11bk1700%2Fp%3FskuId%3D228793",
+"magazin": "dacris.net",
+"id": "5FyD9hdzvrqa",
+"brand": "Heinner",
+"url_magazin": "https://www.dacris.net/hafo-m11bk1700-friteuza-aer-cald-heinner-hafo-m11bk1700/p?skuId=228793",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "FRITEUZA AER CALD HEINNER HAF-H7DLST1800",
+"pret": 262.23,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/990874/FRITEUZA-AER-CALD-HEINNER-HAF-H7DLST1800-0.jpg?v=638962967775730000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fhaf-h7dlst1800-friteuza-aer-cald-heinner-haf-h7dlst1800%2Fp%3FskuId%3D231137",
+"magazin": "dacris.net",
+"id": "JBmDuFVNgQgt",
+"brand": "Heinner",
+"url_magazin": "https://www.dacris.net/haf-h7dlst1800-friteuza-aer-cald-heinner-haf-h7dlst1800/p?skuId=231137",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+}
+],
+"magazine": [
+"dacris.net"
+],
+"publicat": true
+},
+{
+"slug": "televizor-43-inch",
+"tema": "televizoare",
+"tema_nume": "Televizoare",
+"titlu": "Televizoare de 43 inch",
+"nota": null,
+"in_text": "\\b43\\s*(inch|\\\")",
+"actualizat": "2026-12-16",
+"feeduri": [
+{
+"id": 235,
+"magazin": "evomag.ro"
+},
+{
+"id": 8937,
+"magazin": "dacris.net"
+},
+{
+"id": 8969,
+"magazin": "ozone.ro"
+},
+{
+"id": 1539,
+"magazin": "dwyn.ro"
+}
+],
+"produse": [
+{
+"titlu": "Televizor QLED TCL 43S5L 43 inch (108 cm) Full HD Android TV QLED TV FHD 43''(108 cm) TCL 43S5L",
+"pret": 1603.7,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1085757/overlay_4dee749ad582b495a631c9f64155414a.png.png?v=639199323984730000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F43s5l-qled-tv-fhd-43---108-cm--tcl-43s5l%2Fp%3FskuId%3D251761",
+"magazin": "dacris.net",
+"id": "boIz2toJNXJy",
+"brand": "TCL",
+"url_magazin": "https://www.dacris.net/43s5l-qled-tv-fhd-43---108-cm--tcl-43s5l/p?skuId=251761",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Televizor LED LG 43NU800B3LC 43 inch (109 cm) 4K UHD Smart TV LED TV 4K 43''(109cm) LG 43NU800B3LC",
+"pret": 1760.4,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1114849/overlay_9480b2f3ea6f3c6a86ef42c275eca22a.png.png?v=639295263655030000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F43nu800b3lc-aeuq-led-tv-4k-43---109cm--lg-43nu800b3lc%2Fp%3FskuId%3D258575",
+"magazin": "dacris.net",
+"id": "KCukl1PITiWv",
+"brand": "LG",
+"url_magazin": "https://www.dacris.net/43nu800b3lc-aeuq-led-tv-4k-43---109cm--lg-43nu800b3lc/p?skuId=258575",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Televizor LED Horizon 43HL7590U/D 43 inch 4K UHD Google TV LED TV 43` HORIZON 4K-GTV 43HL7590U/D",
+"pret": 2097.4,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/633781/LED-TV-43-HORIZON-4K-GTV-43HL7590U-D-0.jpg?v=638962896859500000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F43hl7590u-d-led-tv-43--horizon-4k-gtv-43hl7590u-d%2Fp%3FskuId%3D228420",
+"magazin": "dacris.net",
+"id": "VAZFDGb6lV6N",
+"brand": "Horizon",
+"url_magazin": "https://www.dacris.net/43hl7590u-d-led-tv-43--horizon-4k-gtv-43hl7590u-d/p?skuId=228420",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Televizor QLED Horizon 43HQ8560U/D 43 inch 4K UHD TiVo QLED TV 43` HORIZON 4K-SMART 43HQ8560U/D",
+"pret": 2164.75,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/608156/QLED-TV-43-HORIZON-4K-SMART-43HQ8560U-D-0.jpg?v=638962895556230000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F43hq8560u-d-qled-tv-43--horizon-4k-smart-43hq8560u-d%2Fp%3FskuId%3D228397",
+"magazin": "dacris.net",
+"id": "sctBSbxqpyhm",
+"brand": "Horizon",
+"url_magazin": "https://www.dacris.net/43hq8560u-d-qled-tv-43--horizon-4k-smart-43hq8560u-d/p?skuId=228397",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Televizor QLED Horizon 43HQ8590U/D 43 inch 4K UHD Google TV QLED TV 43` HORIZON 4K-GTV 43HQ8590U/D",
+"pret": 2299.45,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/654486/QLED-TV-43-HORIZON-4K-GTV-43HQ8590U-D-0.jpg?v=638962895392270000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F43hq8590u-d-qled-tv-43--horizon-4k-gtv-43hq8590u-d%2Fp%3FskuId%3D228395",
+"magazin": "dacris.net",
+"id": "jRpMlBRg8YRX",
+"brand": "Horizon",
+"url_magazin": "https://www.dacris.net/43hq8590u-d-qled-tv-43--horizon-4k-gtv-43hq8590u-d/p?skuId=228395",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Televizor QLED TCL 43QLED780L 43 inch (108 cm) 4K Google TV QLED TV 4K 43''(108 cm) TCL 43QLED780L",
+"pret": 2546.01,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1091792/overlay_f4d690da46f8293c485c8ef28c779659.png.png?v=639246843369300000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F43qled780l-qled-tv-4k-43---108-cm--tcl-43qled780l%2Fp%3FskuId%3D252852",
+"magazin": "dacris.net",
+"id": "sLgWWFRV7fgl",
+"brand": "TCL",
+"url_magazin": "https://www.dacris.net/43qled780l-qled-tv-4k-43---108-cm--tcl-43qled780l/p?skuId=252852",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+}
+],
+"magazine": [
+"dacris.net"
+],
+"publicat": true
+},
+{
+"slug": "televizor-50-inch",
+"tema": "televizoare",
+"tema_nume": "Televizoare",
+"titlu": "Televizoare de 50 inch",
+"nota": null,
+"in_text": "\\b50\\s*(inch|\\\")",
+"actualizat": "2026-12-16",
+"feeduri": [
+{
+"id": 235,
+"magazin": "evomag.ro"
+},
+{
+"id": 8937,
+"magazin": "dacris.net"
+},
+{
+"id": 8969,
+"magazin": "ozone.ro"
+},
+{
+"id": 1539,
+"magazin": "dwyn.ro"
+}
+],
+"produse": [
+{
+"titlu": "Televizor QLED TCL 50S5L 50 inch (126 cm) Full HD Android TV QLED TV FHD 50` (127cm) TCL 50S5L",
+"pret": 1748.67,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1085767/overlay_7a327903e2c683aa1aa303fd2d6e13c7.png.png?v=639199324262530000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F50s5l-qled-tv-fhd-50---127cm--tcl-50s5l%2Fp%3FskuId%3D251762",
+"magazin": "dacris.net",
+"id": "bDgO3Y13HHlg",
+"brand": "TCL",
+"url_magazin": "https://www.dacris.net/50s5l-qled-tv-fhd-50---127cm--tcl-50s5l/p?skuId=251762",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Televizor LED LG 50NU800B3LC 50 inch (127 cm) 4K UHD Smart TV LED TV 4K 50''(127cm) LG 50NU800B3LC",
+"pret": 1963.68,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1114856/overlay_c87427e92504a83894f36dc40f089771.png.png?v=639295263936000000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F50nu800b3lc-aeuq-led-tv-4k-50---127cm--lg-50nu800b3lc%2Fp%3FskuId%3D258577",
+"magazin": "dacris.net",
+"id": "Wg9kqahjBB8I",
+"brand": "LG",
+"url_magazin": "https://www.dacris.net/50nu800b3lc-aeuq-led-tv-4k-50---127cm--lg-50nu800b3lc/p?skuId=258577",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Televizor LED LG 50NU850B3LA 50 inch (125 cm) 4K UHD Smart TV LED TV 4K 50''(127cm) LG 50NU850B3LA",
+"pret": 1963.68,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1113702/overlay_1ee8c5f97cec9bbb06abf0e34f33ed98.png.png?v=639282267811470000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F50nu850b3la-aeu-led-tv-4k-50---127cm--lg-50nu850b3la%2Fp%3FskuId%3D258280",
+"magazin": "dacris.net",
+"id": "R9ofhbJqWNTp",
+"brand": "LG",
+"url_magazin": "https://www.dacris.net/50nu850b3la-aeu-led-tv-4k-50---127cm--lg-50nu850b3la/p?skuId=258280",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Televizor LED Horizon 50HL7590U/D 50 inch 4K UHD Google TV LED TV 50` HORIZON 4K-GTV 50HL7590U/D",
+"pret": 2434.16,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/633946/LED-TV-50-HORIZON-4K-GTV-50HL7590U-D-0.jpg?v=638962896556900000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F50hl7590u-d-led-tv-50--horizon-4k-gtv-50hl7590u-d%2Fp%3FskuId%3D228414",
+"magazin": "dacris.net",
+"id": "c6AdEnihRfgb",
+"brand": "Horizon",
+"url_magazin": "https://www.dacris.net/50hl7590u-d-led-tv-50--horizon-4k-gtv-50hl7590u-d/p?skuId=228414",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Televizor QLED Horizon 50HQ8590U/D 50 inch 4K UHD Google TV QLED TV 50` HORIZON 4K-GTV 50HQ8590U/D",
+"pret": 2636.2,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/654603/QLED-TV-50-HORIZON-4K-GTV-50HQ8590U-D-0.jpg?v=638962897492730000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F50hq8590u-d-qled-tv-50--horizon-4k-gtv-50hq8590u-d%2Fp%3FskuId%3D228434",
+"magazin": "dacris.net",
+"id": "VA3TjNrrp7q1",
+"brand": "Horizon",
+"url_magazin": "https://www.dacris.net/50hq8590u-d-qled-tv-50--horizon-4k-gtv-50hq8590u-d/p?skuId=228434",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Televizor QLED TCL 50QLED780L 50 inch (126 cm) 4K Google TV QLED TV 4K 50''(126 cm) TCL 50QLED780L",
+"pret": 2908.44,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1091799/overlay_315b151c6322ac54cdfee567c8634f1c.png.png?v=639246843644700000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F50qled780l-qled-tv-4k-50---126-cm--tcl-50qled780l%2Fp%3FskuId%3D252853",
+"magazin": "dacris.net",
+"id": "sm7Xin0l6QaZ",
+"brand": "TCL",
+"url_magazin": "https://www.dacris.net/50qled780l-qled-tv-4k-50---126-cm--tcl-50qled780l/p?skuId=252853",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+}
+],
+"magazine": [
+"dacris.net"
+],
+"publicat": true
+},
+{
 "slug": "saltea-90x200",
 "tema": "saltele",
 "tema_nume": "Saltele",

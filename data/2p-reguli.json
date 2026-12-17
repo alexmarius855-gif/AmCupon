@@ -206,6 +206,11 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
+"autoeqt.ro": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
 "autogedal.ro": {
 "cupoane": "yes",
 "google_ads": "maybe",
@@ -282,6 +287,11 @@
 "cashback": "yes"
 },
 "beststoreonline.ro": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
+"bigiottos.com": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"
@@ -397,11 +407,6 @@
 "cashback": "yes"
 },
 "casadecologistics.ro": {
-"cupoane": "yes",
-"google_ads": "yes",
-"cashback": "yes"
-},
-"casaidea.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"
@@ -967,6 +972,11 @@
 "cashback": "yes"
 },
 "grandeoptique.ro": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
+"greekmarket.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"
@@ -2437,11 +2447,6 @@
 "cashback": "yes"
 },
 "zelto.ro": {
-"cupoane": "yes",
-"google_ads": "yes",
-"cashback": "yes"
-},
-"zephyrlabs.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"
