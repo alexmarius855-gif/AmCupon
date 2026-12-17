@@ -1,11 +1,11 @@
 {
   "generat": "2026-12-17",
-  "total_magazine": 420,
-  "cu_promotie": 71,
-  "cu_cod_real": 14,
+  "total_magazine": 422,
+  "cu_promotie": 72,
+  "cu_cod_real": 15,
   "doar_oferta": 57,
-  "procent_cu_promotie": 16.9,
-  "procent_cu_cod": 3.3,
+  "procent_cu_promotie": 17.1,
+  "procent_cu_cod": 3.6,
   "reducere_mediana_generala": 30,
   "magazine_cu_procent_declarat": 43,
   "categorii": [
@@ -28,15 +28,6 @@
       "esantion": 5
     },
     {
-      "slug": "marketplace",
-      "nume": "Marketplace",
-      "magazine": 41,
-      "cu_promotie": 6,
-      "reducere_mediana": 33,
-      "reducere_max": 70,
-      "esantion": 3
-    },
-    {
       "slug": "fashion",
       "nume": "Fashion",
       "magazine": 45,
@@ -48,11 +39,11 @@
     {
       "slug": "sanatate",
       "nume": "Sănătate & farmacie",
-      "magazine": 37,
-      "cu_promotie": 10,
-      "reducere_mediana": 25,
+      "magazine": 40,
+      "cu_promotie": 12,
+      "reducere_mediana": 29.0,
       "reducere_max": 70,
-      "esantion": 5
+      "esantion": 6
     },
     {
       "slug": "casa-gradina",
@@ -71,6 +62,15 @@
       "reducere_mediana": 15,
       "reducere_max": 70,
       "esantion": 5
+    },
+    {
+      "slug": "marketplace",
+      "nume": "Marketplace",
+      "magazine": 40,
+      "cu_promotie": 5,
+      "reducere_mediana": null,
+      "reducere_max": null,
+      "esantion": 2
     },
     {
       "slug": "copii",
@@ -156,7 +156,7 @@
   ],
   "criteriu": "domeniu .ro",
   "international": {
-    "total": 492,
+    "total": 491,
     "cu_promotie": 62,
     "cu_cod": 41
   },
@@ -222,19 +222,19 @@
           "promotii": 27
         },
         {
-          "slug": "fashion",
-          "nume": "Fashion",
-          "promotii": 24
-        },
-        {
           "slug": "beauty",
           "nume": "Beauty & îngrijire",
           "promotii": 23
         },
         {
+          "slug": "fashion",
+          "nume": "Fashion",
+          "promotii": 23
+        },
+        {
           "slug": "sanatate",
           "nume": "Sănătate & farmacie",
-          "promotii": 17
+          "promotii": 18
         },
         {
           "slug": "marketplace",

@@ -1,6 +1,6 @@
 {
 "_nota": "Generat de scripts/criterii_produse.py. Doar pagini aprobate, doar produse cu pretul confirmat pe site-ul magazinului.",
-"actualizat": "2026-12-16",
+"actualizat": "2026-12-17",
 "criterii": [
 {
 "slug": "friteuza-aer-cald-5-6-litri",
@@ -78,6 +78,18 @@
 "verificat": "2026-12-16"
 },
 {
+"titlu": "Friteuza cu aer cald Russell Hobbs 27421-56 SatisFry Panoramic, 5L, 1500W, 10 programe, fereastra panoramica, touch, Cre",
+"pret": 408.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/friteuza-cu-aer-cald-russell-hobbs-27421-56-satisfry-panoramic-5l-1500w-10-programe-fereastra-panoramica-touch-crem-541138.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Ffriteuza-cu-aer-cald-russell-hobbs-27421-56-satisfry-panoramic-5l-1500w-10-programe-fereastra-panoramica-touch-crem.html",
+"magazin": "brico.ro",
+"id": "9oCI_H1eT7hZ",
+"brand": "Russell Hobbs",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/friteuza-cu-aer-cald-russell-hobbs-27421-56-satisfry-panoramic-5l-1500w-10-programe-fereastra-panoramica-touch-crem.html",
+"pret_vechi": 510.0,
+"verificat": "2026-12-17"
+},
+{
 "titlu": "Friteuza cu aer cald Zass ZAF 18, 5,7 L, 2200 W, cos din sticla, control digital, 9 programe, Negru",
 "pret": 599.9,
 "imagine": "https://infinityro.vteximg.com.br/arquivos/ids/271792608/image-f02aa0f167c94843b4b86d8ab1227d7e.jpg",
@@ -91,6 +103,7 @@
 }
 ],
 "magazine": [
+"brico.ro",
 "infinity.ro"
 ],
 "publicat": true
@@ -508,6 +521,603 @@
 "url_magazin": "https://www.dacris.net/50qled780l-qled-tv-4k-50---126-cm--tcl-50qled780l/p?skuId=252853",
 "pret_vechi": null,
 "verificat": "2026-12-16"
+}
+],
+"magazine": [
+"dacris.net"
+],
+"publicat": true
+},
+{
+"slug": "televizor-55-inch",
+"tema": "televizoare",
+"tema_nume": "Televizoare",
+"titlu": "Televizoare de 55 inch",
+"nota": null,
+"in_text": "\\b55\\s*(inch|\\\")",
+"actualizat": "2026-12-17",
+"feeduri": [
+{
+"id": 235,
+"magazin": "evomag.ro"
+},
+{
+"id": 8937,
+"magazin": "dacris.net"
+},
+{
+"id": 1539,
+"magazin": "dwyn.ro"
+},
+{
+"id": 1600,
+"magazin": "evomag.ro"
+}
+],
+"produse": [
+{
+"titlu": "Televizor LED LG 55NU850B3LA 55 inch (138 cm) 4K UHD Smart TV LED TV 4K 55''(139cm) LG 55NU850B3LA",
+"pret": 2424.45,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1113707/overlay_0cf36305ee6f4fd3ff5532b6d150bb1e.png.png?v=639282267920400000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F55nu850b3la-aeu-led-tv-4k-55---139cm--lg-55nu850b3la%2Fp%3FskuId%3D258281",
+"magazin": "dacris.net",
+"id": "S0FI6oLtBqWE",
+"brand": "LG",
+"url_magazin": "https://www.dacris.net/55nu850b3la-aeu-led-tv-4k-55---139cm--lg-55nu850b3la/p?skuId=258281",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor LED LG 55NU85CB6LA 55 inch (138 cm) 4K UHD Smart TV LED TV 4K 55''(138cm) LG 55NU85CB6LA",
+"pret": 2573.52,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1094391/overlay_7111aea70e77a4d7c29b1a08686c61e4.jpeg.jpg?v=639265851505930000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F55nu85cb6la-aeu-led-tv-4k-55---138cm--lg-55nu85cb6la%2Fp%3FskuId%3D253570",
+"magazin": "dacris.net",
+"id": "4lb6uqTkOZrD",
+"brand": "LG",
+"url_magazin": "https://www.dacris.net/55nu85cb6la-aeu-led-tv-4k-55---138cm--lg-55nu85cb6la/p?skuId=253570",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor LED Horizon Diamant 55HL5530U/C 55 inch (139 cm) 4K UHD VIDAA LED TV 55` DIAMANT 4K-SMART 55HL5530U/C",
+"pret": 2706.42,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/654661/LED-TV-55-DIAMANT-4K-SMART-55HL5530U-C-0.jpg?v=638962897064000000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F55hl5530u-c-led-tv-55--diamant-4k-smart-55hl5530u-c%2Fp%3FskuId%3D228425",
+"magazin": "dacris.net",
+"id": "bfYclTl0vqLn",
+"brand": "Horizon",
+"url_magazin": "https://www.dacris.net/55hl5530u-c-led-tv-55--diamant-4k-smart-55hl5530u-c/p?skuId=228425",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor Mini LED Samsung 55M70H 55 inch (138 cm) 4K UHD Smart TV MiniLED TV 55` SAMSUNG UE55M70HAUXXH",
+"pret": 2709.04,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1113671/overlay_1f651c642d9e2f4e37e0823751ba5215.png.png?v=639281422703870000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fue55m70hauxxh-miniled-tv-55--samsung-ue55m70hauxxh%2Fp%3FskuId%3D258276",
+"magazin": "dacris.net",
+"id": "i2uTGFQBPwp0",
+"brand": "Samsung",
+"url_magazin": "https://www.dacris.net/ue55m70hauxxh-miniled-tv-55--samsung-ue55m70hauxxh/p?skuId=258276",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor LED Horizon 55HL7590U/D 55 inch 4K UHD Google TV LED TV 55` HORIZON 4K-GTV 55HL7590U/D",
+"pret": 2841.27,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/654663/LED-TV-55-HORIZON-4K-GTV-55HL7590U-D-0.jpg?v=638962897140730000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F55hl7590u-d-led-tv-55--horizon-4k-gtv-55hl7590u-d%2Fp%3FskuId%3D228426",
+"magazin": "dacris.net",
+"id": "sMjUyEBx7dZ0",
+"brand": "Horizon",
+"url_magazin": "https://www.dacris.net/55hl7590u-d-led-tv-55--horizon-4k-gtv-55hl7590u-d/p?skuId=228426",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor QLED Horizon 55HQ8590U/D 55 inch 4K UHD Google TV QLED TV 55` HORIZON 4K-GTV 55HQ8590U/D",
+"pret": 3242.35,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/654664/QLED-TV-55-HORIZON-4K-GTV-55HQ8590U-D-0.jpg?v=638962898625830000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F55hq8590u-d-qled-tv-55--horizon-4k-gtv-55hq8590u-d%2Fp%3FskuId%3D228456",
+"magazin": "dacris.net",
+"id": "N-Cof6hazdAt",
+"brand": "Horizon",
+"url_magazin": "https://www.dacris.net/55hq8590u-d-qled-tv-55--horizon-4k-gtv-55hq8590u-d/p?skuId=228456",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor QLED+ Horizon 55HQ9730U/B 55 inch 4K UHD HOS 3.0 JBL QLED TV 55` HORIZON 4K-SMART 55HQ9730U/B",
+"pret": 3515.5,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/654673/QLED-TV-55-HORIZON-4K-SMART-55HQ9730U-B-0.jpg?v=638962897332570000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F55hq9730u-b-qled-tv-55--horizon-4k-smart-55hq9730u-b%2Fp%3FskuId%3D228431",
+"magazin": "dacris.net",
+"id": "HAJoiMF5ucy4",
+"brand": "Horizon",
+"url_magazin": "https://www.dacris.net/55hq9730u-b-qled-tv-55--horizon-4k-smart-55hq9730u-b/p?skuId=228431",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor QD-MiniLED TCL 55MQLED75L 55 inch (138 cm) 4K UHD 144Hz Google TV Onkyo QD-MiniLED TV 55''(138 cm) TCL MQLED75",
+"pret": 3630.92,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1075049/overlay_757e9b4e608dda868bf02f39c350a647.png.png?v=639182043073770000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F55mqled75l-qd-miniled-tv-55---138-cm--tcl-mqled75l%2Fp%3FskuId%3D250156",
+"magazin": "dacris.net",
+"id": "eMRubSdd4JKv",
+"brand": "TCL",
+"url_magazin": "https://www.dacris.net/55mqled75l-qd-miniled-tv-55---138-cm--tcl-mqled75l/p?skuId=250156",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+}
+],
+"magazine": [
+"dacris.net"
+],
+"publicat": true
+},
+{
+"slug": "televizor-65-inch",
+"tema": "televizoare",
+"tema_nume": "Televizoare",
+"titlu": "Televizoare de 65 inch",
+"nota": null,
+"in_text": "\\b65\\s*(inch|\\\")",
+"actualizat": "2026-12-17",
+"feeduri": [
+{
+"id": 235,
+"magazin": "evomag.ro"
+},
+{
+"id": 8937,
+"magazin": "dacris.net"
+},
+{
+"id": 1600,
+"magazin": "evomag.ro"
+}
+],
+"produse": [
+{
+"titlu": "Televizor LED LG 65NU850B3LA 65 inch (163 cm) 4K UHD Smart TV LED TV 65` LG 65NU850B3LA.AEU",
+"pret": 3318.88,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1113714/overlay_3da5715eb89803b24254f22d874cbdad.png.png?v=639282268135000000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F65nu850b3la-aeu-led-tv-65--lg-65nu850b3la-aeu%2Fp%3FskuId%3D258282",
+"magazin": "dacris.net",
+"id": "Nm6K1BZMRMYV",
+"brand": "LG",
+"url_magazin": "https://www.dacris.net/65nu850b3la-aeu-led-tv-65--lg-65nu850b3la-aeu/p?skuId=258282",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor LED LG 65NU85CB6LA 65 inch (164 cm) 4K UHD Smart TV LED TV 4K 65''(164cm) LG 65NU85CB6LA",
+"pret": 3657.68,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1094399/overlay_d66126d8288b5e2b01209513cc00ab9b.jpeg.jpg?v=639265851733170000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F65nu85cb6la-aeu-led-tv-4k-65---164cm--lg-65nu85cb6la%2Fp%3FskuId%3D253571",
+"magazin": "dacris.net",
+"id": "wqUfJSzi_aCO",
+"brand": "LG",
+"url_magazin": "https://www.dacris.net/65nu85cb6la-aeu-led-tv-4k-65---164cm--lg-65nu85cb6la/p?skuId=253571",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor LED Horizon 65HL7590U/D 65 inch 4K UHD Google TV LED TV 65` HORIZON 4K-GTV 65HL7590U/D",
+"pret": 3785.18,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/654788/LED-TV-65-HORIZON-4K-GTV-65HL7590U-D-0.jpg?v=638962897676200000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F65hl7590u-d-led-tv-65--horizon-4k-gtv-65hl7590u-d%2Fp%3FskuId%3D228436",
+"magazin": "dacris.net",
+"id": "nRVfV-3b4Z5i",
+"brand": "Horizon",
+"url_magazin": "https://www.dacris.net/65hl7590u-d-led-tv-65--horizon-4k-gtv-65hl7590u-d/p?skuId=228436",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor QLED Horizon 65HQ8560U/D 65 inch 4K UHD TiVo QLED TV 65` HORIZON 4K-SMART 65HQ8560U/D",
+"pret": 3920.02,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/654792/QLED-TV-65-HORIZON-4K-SMART-65HQ8560U-D-0.jpg?v=638962898189400000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F65hq8560u-d-qled-tv-65--horizon-4k-smart-65hq8560u-d%2Fp%3FskuId%3D228444",
+"magazin": "dacris.net",
+"id": "gdWyKLGY1LXz",
+"brand": "Horizon",
+"url_magazin": "https://www.dacris.net/65hq8560u-d-qled-tv-65--horizon-4k-smart-65hq8560u-d/p?skuId=228444",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor QLED Horizon 65HQ8590U/D 65 inch 4K UHD Google TV QLED TV 65` HORIZON 4K-GTV 65HQ8590U/D",
+"pret": 4391.99,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/654796/QLED-TV-65-HORIZON-4K-GTV-65HQ8590U-D-0.jpg?v=638962898083400000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F65hq8590u-d-qled-tv-65--horizon-4k-gtv-65hq8590u-d%2Fp%3FskuId%3D228442",
+"magazin": "dacris.net",
+"id": "5hAO3JjKGPX9",
+"brand": "Horizon",
+"url_magazin": "https://www.dacris.net/65hq8590u-d-qled-tv-65--horizon-4k-gtv-65hq8590u-d/p?skuId=228442",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor QD-MiniLED TCL 65T8D 65 inch (164 cm) 4K UHD 144Hz Google TV Onkyo QD-MiniLED TV 4K 65''(164 cm) TCL 65T8D",
+"pret": 4717.49,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1091836/overlay_d1e361fe900188b233220005b05b7e04.png.png?v=639246844015470000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F65t8d-qd-miniled-tv-4k-65---164-cm--tcl-65t8d%2Fp%3FskuId%3D252862",
+"magazin": "dacris.net",
+"id": "iDhQSqFDBCfq",
+"brand": "TCL",
+"url_magazin": "https://www.dacris.net/65t8d-qd-miniled-tv-4k-65---164-cm--tcl-65t8d/p?skuId=252862",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor QD-MiniLED TCL 65MQLED75L 65 inch (164 cm) 4K Google TV QD-MiniLED TV 65''(164cm) TCL 65MQLED75L",
+"pret": 5007.25,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1091834/overlay_5113e1e03d91f818720cd967e330a2ed.png.png?v=639246844004370000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F65mqled75l-qd-miniled-tv-65---164cm--tcl-65mqled75l%2Fp%3FskuId%3D252858",
+"magazin": "dacris.net",
+"id": "lNIeWy4P1EF3",
+"brand": "TCL",
+"url_magazin": "https://www.dacris.net/65mqled75l-qd-miniled-tv-65---164cm--tcl-65mqled75l/p?skuId=252858",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor LED Sony BRAVIA 2 II 65S25VM2 65 inch (164 cm) 4K UHD Google TV LED TV 65`(165cm) SONY K65S25VM2PB.CEI",
+"pret": 6774.64,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116000/c1d0f1089de0cf516e01e23cebfda8ae.jpeg.jpg?v=639312551109970000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fk65s25vm2pb-cei-led-tv-65--165cm--sony-k65s25vm2pb-cei%2Fp%3FskuId%3D259005",
+"magazin": "dacris.net",
+"id": "TGtYAi_hwuMa",
+"brand": "Sony",
+"url_magazin": "https://www.dacris.net/k65s25vm2pb-cei-led-tv-65--165cm--sony-k65s25vm2pb-cei/p?skuId=259005",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+}
+],
+"magazine": [
+"dacris.net"
+],
+"publicat": true
+},
+{
+"slug": "televizor-75-inch",
+"tema": "televizoare",
+"tema_nume": "Televizoare",
+"titlu": "Televizoare de 75 inch",
+"nota": null,
+"in_text": "\\b75\\s*(inch|\\\")",
+"actualizat": "2026-12-17",
+"feeduri": [
+{
+"id": 235,
+"magazin": "evomag.ro"
+},
+{
+"id": 8937,
+"magazin": "dacris.net"
+},
+{
+"id": 1539,
+"magazin": "dwyn.ro"
+},
+{
+"id": 8969,
+"magazin": "ozone.ro"
+}
+],
+"produse": [
+{
+"titlu": "Televizor Mini LED Samsung 75M74H 75 inch (189 cm) 4K UHD Smart TV MiniLED TV 75` SAMSUNG UE75M74HAUXXH",
+"pret": 4877.36,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1113865/overlay_a080a6ab89d1834bfe221252fbe9f373.png.png?v=639284879488700000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fue75m74hauxxh-miniled-tv-75--samsung-ue75m74hauxxh%2Fp%3FskuId%3D258359",
+"magazin": "dacris.net",
+"id": "HDuB-JuZK_sr",
+"brand": "Samsung",
+"url_magazin": "https://www.dacris.net/ue75m74hauxxh-miniled-tv-75--samsung-ue75m74hauxxh/p?skuId=258359",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor Mini LED Samsung 75M70H 75 inch (189 cm) 4K UHD Smart TV MiniLED TV 75` SAMSUNG UE75M70HAUXXH",
+"pret": 4877.36,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1113862/overlay_d466583f1e649bbdc7c89d6697b07026.png.png?v=639284879474700000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fue75m70hauxxh-miniled-tv-75--samsung-ue75m70hauxxh%2Fp%3FskuId%3D258358",
+"magazin": "dacris.net",
+"id": "BBBPauYFiOk0",
+"brand": "Samsung",
+"url_magazin": "https://www.dacris.net/ue75m70hauxxh-miniled-tv-75--samsung-ue75m70hauxxh/p?skuId=258358",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor QD-MiniLED TCL 75T8D 75 inch (189 cm) 4K UHD 144Hz Google TV Onkyo QD-MiniLED TV 4K 75''(189 cm) TCL 75T8D",
+"pret": 5445.44,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1075057/overlay_b84c1f081bb94f621a483b72c616e45c.png.png?v=639182043649470000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F75t8d-qd-miniled-tv-4k-75---189-cm--tcl-75t8d%2Fp%3FskuId%3D250157",
+"magazin": "dacris.net",
+"id": "Z_E1Fj7CbfFO",
+"brand": "TCL",
+"url_magazin": "https://www.dacris.net/75t8d-qd-miniled-tv-4k-75---189-cm--tcl-75t8d/p?skuId=250157",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor QD-MiniLED TCL 75C61K 75 inch (189 cm) 4K UHD 144Hz Google TV Onkyo QD-MiniLED TV 4K 75''(189 cm) TCL 75C61K",
+"pret": 5514.32,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1094203/overlay_51700d38af12efd8516239122470d895.png.png?v=639264123929530000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F75c61k-qd-miniled-tv-4k-75---189-cm--tcl-75c61k%2Fp%3FskuId%3D253532",
+"magazin": "dacris.net",
+"id": "kzr-ihDGMtW6",
+"brand": "TCL",
+"url_magazin": "https://www.dacris.net/75c61k-qd-miniled-tv-4k-75---189-cm--tcl-75c61k/p?skuId=253532",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor QLED TCL 75QLED780L 75 inch (189 cm) 4K Google TV QLED TV 4K 75''(189 cm) TCL 75QLED780L",
+"pret": 5586.76,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1091870/overlay_1574eb4f6bc43884688b1cd0b73b4094.png.png?v=639246844275230000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F75qled780l-qled-tv-4k-75---189-cm--tcl-75qled780l%2Fp%3FskuId%3D252866",
+"magazin": "dacris.net",
+"id": "PjX-VYAmcZza",
+"brand": "TCL",
+"url_magazin": "https://www.dacris.net/75qled780l-qled-tv-4k-75---189-cm--tcl-75qled780l/p?skuId=252866",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor QD-MiniLED TCL 75MQLED75L 75 inch (189 cm) 4K Google TV Onkyo QD-MiniLED TV 75''(189cm) TCL 75MQLED75L",
+"pret": 6528.45,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1091871/overlay_55889918fc98e050271782682e90b6ce.png.png?v=639246844276630000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F75mqled75l-qd-miniled-tv-75---189cm--tcl-75mqled75l%2Fp%3FskuId%3D252863",
+"magazin": "dacris.net",
+"id": "Qbu3ppi74X96",
+"brand": "TCL",
+"url_magazin": "https://www.dacris.net/75mqled75l-qd-miniled-tv-75---189cm--tcl-75mqled75l/p?skuId=252863",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor LED Sony BRAVIA 2 II 75S25M2 75 inch (189 cm) 4K UHD Google TV LED TV 75`(189cm) SONY K75S25M2PB.CEI",
+"pret": 8400.88,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116001/fa3779e1d323145b1e429687dc25daab.png.png?v=639312551123070000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fk75s25m2pb-cei-led-tv-75--189cm--sony-k75s25m2pb-cei%2Fp%3FskuId%3D259006",
+"magazin": "dacris.net",
+"id": "OTXdl_FRFdoy",
+"brand": "Sony",
+"url_magazin": "https://www.dacris.net/k75s25m2pb-cei-led-tv-75--189cm--sony-k75s25m2pb-cei/p?skuId=259006",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor SQD-MiniLED TCL 75MSQLED80L 75 inch (189 cm) 4K Google TV Onkyo SQD-MiniLED TV 75''(189cm)TCL 75MSQLED80",
+"pret": 8701.59,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1091888/overlay_da74053e76c7aee2c272936c458acd05.png.png?v=639246844315230000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F75msqled80l-sqd-miniled-tv-75---189cm-tcl-75msqled80%2Fp%3FskuId%3D252864",
+"magazin": "dacris.net",
+"id": "wn9uGH-fskUj",
+"brand": "TCL",
+"url_magazin": "https://www.dacris.net/75msqled80l-sqd-miniled-tv-75---189cm-tcl-75msqled80/p?skuId=252864",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+}
+],
+"magazine": [
+"dacris.net"
+],
+"publicat": true
+},
+{
+"slug": "televizor-oled",
+"tema": "televizoare",
+"tema_nume": "Televizoare",
+"titlu": "Televizoare OLED",
+"nota": null,
+"in_text": "\\bOLED\\b",
+"actualizat": "2026-12-17",
+"feeduri": [
+{
+"id": 1539,
+"magazin": "dwyn.ro"
+},
+{
+"id": 1096,
+"magazin": "evomag.ro"
+},
+{
+"id": 8937,
+"magazin": "dacris.net"
+},
+{
+"id": 2746,
+"magazin": "evomag.ro"
+}
+],
+"produse": [
+{
+"titlu": "Televizor OLED Horizon Aurora 55HZ9930U/B 55 inch 4K UHD HOS 3.0 JBL OLED TV 55` HORIZON 4K-SMART 55HZ9930U/B",
+"pret": 6751.76,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/577353/OLED-TV-55-HORIZON-4K-SMART-55HZ9930U-B-0.jpg?v=638962897252130000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F55hz9930u-b-oled-tv-55--horizon-4k-smart-55hz9930u-b%2Fp%3FskuId%3D228430",
+"magazin": "dacris.net",
+"id": "w-qtcnM4fXyI",
+"brand": "Horizon",
+"url_magazin": "https://www.dacris.net/55hz9930u-b-oled-tv-55--horizon-4k-smart-55hz9930u-b/p?skuId=228430",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor OLED Sony BRAVIA 6 55A65 55 inch (139 cm) 4K UHD 120Hz Google TV OLED TV 55` (139cm) SONY K55A65PB.CEI",
+"pret": 8970.07,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1094420/overlay_694e83b5b31974049b770eac730a0dc1.png.png?v=639265857651330000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fk55a65pb-cei-oled-tv-55---139cm--sony-k55a65pb-cei%2Fp%3FskuId%3D253577",
+"magazin": "dacris.net",
+"id": "gP3ialrWYCGS",
+"brand": "Sony",
+"url_magazin": "https://www.dacris.net/k55a65pb-cei-oled-tv-55---139cm--sony-k55a65pb-cei/p?skuId=253577",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor OLED Sony BRAVIA 6 65A65 65 inch (164 cm) 4K UHD 120Hz Google TV OLED TV 65` (164cm) SONY K65A65PB.CEI",
+"pret": 10162.64,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1093246/overlay_a16b828af440753455ac2d642fb9af5b.png.png?v=639254626043970000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fk65a65pb-cei-oled-tv-65---164cm--sony-k65a65pb-cei%2Fp%3FskuId%3D253144",
+"magazin": "dacris.net",
+"id": "pZA6eNSyfHCN",
+"brand": "Sony",
+"url_magazin": "https://www.dacris.net/k65a65pb-cei-oled-tv-65---164cm--sony-k65a65pb-cei/p?skuId=253144",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor OLED Sony BRAVIA 6 77A65 77 inch (195 cm) 4K UHD 120Hz Google TV OLED TV 77`(195cm) SONY K77A65PB.CEI",
+"pret": 15583.44,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1094427/overlay_e8fc1eafe1147107512a0efc087692b4.png.png?v=639265857662200000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fk77a65pb-cei-oled-tv-77--195cm--sony-k77a65pb-cei%2Fp%3FskuId%3D253579",
+"magazin": "dacris.net",
+"id": "H3W4ynpDhT09",
+"brand": "Sony",
+"url_magazin": "https://www.dacris.net/k77a65pb-cei-oled-tv-77--195cm--sony-k77a65pb-cei/p?skuId=253579",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor OLED Sony BRAVIA 6 83A65 83 inch (210 cm) 4K UHD 120Hz Google TV OLED TV 83`(209) SONY K83A65PB.CEI",
+"pret": 19649.04,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1094430/overlay_1685a24f5f0fc187eb52bd5342d66fc0.png.png?v=639265857665770000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fk83a65pb-cei-oled-tv-83--209--sony-k83a65pb-cei%2Fp%3FskuId%3D253580",
+"magazin": "dacris.net",
+"id": "4YiSpvGfICsE",
+"brand": "Sony",
+"url_magazin": "https://www.dacris.net/k83a65pb-cei-oled-tv-83--209--sony-k83a65pb-cei/p?skuId=253580",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+}
+],
+"magazine": [
+"dacris.net"
+],
+"publicat": true
+},
+{
+"slug": "laptop-16-gb-ram",
+"tema": "laptopuri",
+"tema_nume": "Laptopuri",
+"titlu": "Laptopuri cu 16 GB RAM",
+"nota": null,
+"in_text": "\\b16 GB\\b",
+"actualizat": "2026-12-17",
+"feeduri": [
+{
+"id": 8937,
+"magazin": "dacris.net"
+},
+{
+"id": 8969,
+"magazin": "ozone.ro"
+}
+],
+"produse": [
+{
+"titlu": "Laptop Acer Aspire Go 16, Core 5 120U, 16GB RAM, 512GB SSD, 120Hz, Free DOS AG16 16 WUXGA CORE5 120U 16 512 UMA DOS",
+"pret": 3771.87,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1113640/overlay_d25defdc8e33e8955ab9e1fd00e94025.png.png?v=639280550009230000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fnx-w30ex-007-ag16-16-wuxga-core5-120u-16-512-uma-dos%2Fp%3FskuId%3D258258",
+"magazin": "dacris.net",
+"id": "9YXJE3E1_Frk",
+"brand": "Acer",
+"url_magazin": "https://www.dacris.net/nx-w30ex-007-ag16-16-wuxga-core5-120u-16-512-uma-dos/p?skuId=258258",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Laptop Lenovo Yoga 7 2-in-1 14` OLED, Core Ultra 5 226V, 16GB RAM, 512GB SSD, Free DOS YG7 2-in-1 14T U5 226V 16 512 UMA",
+"pret": 5837.38,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1083679/f395dd3141c6b828d0db1383ad711d2f.png.png?v=639186366732130000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F83jq00elrm-yg7-2-in-1-14t-u5-226v-16-512-uma-dos%2Fp%3FskuId%3D251362",
+"magazin": "dacris.net",
+"id": "BkyPQxL5qhdc",
+"brand": "Lenovo",
+"url_magazin": "https://www.dacris.net/83jq00elrm-yg7-2-in-1-14t-u5-226v-16-512-uma-dos/p?skuId=251362",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Laptop Lenovo IdeaPad Slim 5 14` OLED, Core Ultra 7 356H, 16GB RAM, 1TB SSD, Free DOS IP S5 14 2.8K U7 356H 16GB 1TB UMA",
+"pret": 7177.48,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1092833/a1c9e6556dd2ba8e4897ea574a49a4d8.png.png?v=639252028480530000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F83s50090rm-ip-s5-14-2-8k-u7-356h-16gb-1tb-uma-dos%2Fp%3FskuId%3D253079",
+"magazin": "dacris.net",
+"id": "1nN5XxlxeGIk",
+"brand": "Lenovo",
+"url_magazin": "https://www.dacris.net/83s50090rm-ip-s5-14-2-8k-u7-356h-16gb-1tb-uma-dos/p?skuId=253079",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Laptop Lenovo Yoga Slim 7 14` OLED, Core Ultra 7 266V, 16GB RAM, 1TB SSD, Windows 11 Pro YG S7 14 2.8K U7 266V 16GB 1TB",
+"pret": 7322.35,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1088458/9e8d97ce1a07e0597e09eee80704a7e6.png.png?v=639213148610170000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F83r0005vrm-yg-s7-14-2-8k-u7-266v-16gb-1tb-uma-w11p%2Fp%3FskuId%3D252080",
+"magazin": "dacris.net",
+"id": "8BWyB91IvAGU",
+"brand": "Lenovo",
+"url_magazin": "https://www.dacris.net/83r0005vrm-yg-s7-14-2-8k-u7-266v-16gb-1tb-uma-w11p/p?skuId=252080",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Laptop ASUS Zenbook 14 OLED, Core Ultra 7 355, 16GB RAM, 512GB SSD, tactil, Windows 11 Pro AS 14 U7-355 16 512 FHD W11P",
+"pret": 8988.44,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116285/409f54b3c836cd656788352bc8c210f4.png.png?v=639321185703500000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F90nb1944-m00kr0-as-14-u7-355-16-512-fhd-w11p-no-charger%2Fp%3FskuId%3D259101",
+"magazin": "dacris.net",
+"id": "O8DLB7Xz2ZSW",
+"brand": "ASUS",
+"url_magazin": "https://www.dacris.net/90nb1944-m00kr0-as-14-u7-355-16-512-fhd-w11p-no-charger/p?skuId=259101",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Laptop Dell Pro 3 16`, Core Ultra 5 336H, 16GB RAM, 1TB SSD, Windows 11 Pro DL P316260 WUXGA U5-336H 16 1 W11P",
+"pret": 9736.07,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116236/2da7cd7de6a4ba3a11a294b27fb6ab83.png.png?v=639319460710370000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fdlp31626u5161w11p-s-dl-p316260-wuxga-u5-336h-16-1-w11p%2Fp%3FskuId%3D259081",
+"magazin": "dacris.net",
+"id": "s5f2QwZrSGxx",
+"brand": "Dell",
+"url_magazin": "https://www.dacris.net/dlp31626u5161w11p-s-dl-p316260-wuxga-u5-336h-16-1-w11p/p?skuId=259081",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Laptop gaming Lenovo LOQ 15.3`, Ryzen 7 250, 16GB RAM, 1TB SSD, RTX 5060, Free DOS LOQ 15.3 WUXGA R7 250 16GB 1TB 5060 D",
+"pret": 9966.35,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1092757/b75bcab94d9d89e36a14ea643aaa27e5.png.png?v=639250300758830000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F83tn00gkrm-loq-15-3-wuxga-r7-250-16gb-1tb-5060-dos%2Fp%3FskuId%3D253033",
+"magazin": "dacris.net",
+"id": "F6OrJRAtAvRO",
+"brand": "Lenovo",
+"url_magazin": "https://www.dacris.net/83tn00gkrm-loq-15-3-wuxga-r7-250-16gb-1tb-5060-dos/p?skuId=253033",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Laptop ASUS Zenbook 14 OLED, Core Ultra 7 355, 16GB RAM, 512GB SSD, Rose Pink, UX3480AA-U2383X, Windows 11 Pro AS 14 U7-",
+"pret": 10306.79,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116284/409f54b3c836cd656788352bc8c210f4.png.png?v=639320343850200000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fux3480aa-u2383x-as-14-u7-355-16-512-fhd-w11p%2Fp%3FskuId%3D259099",
+"magazin": "dacris.net",
+"id": "LtySHW2HIKnQ",
+"brand": "ASUS",
+"url_magazin": "https://www.dacris.net/ux3480aa-u2383x-as-14-u7-355-16-512-fhd-w11p/p?skuId=259099",
+"pret_vechi": null,
+"verificat": "2026-12-17"
 }
 ],
 "magazine": [
@@ -2524,87 +3134,6 @@
 "magazine": [
 "dacris.net",
 "itarena.ro"
-],
-"publicat": true
-},
-{
-"slug": "puzzle-1000-piese",
-"tema": "jucarii-copii",
-"tema_nume": "Jucării",
-"titlu": "Puzzle de 1000 de piese",
-"nota": null,
-"in_text": null,
-"actualizat": "2026-12-06",
-"feeduri": [
-{
-"id": 8767,
-"magazin": "trada.ro"
-},
-{
-"id": 1528,
-"magazin": "ookee.ro"
-},
-{
-"id": 9076,
-"magazin": "hobiktoys.ro"
-},
-{
-"id": 9441,
-"magazin": "infinity.ro"
-}
-],
-"produse": [
-{
-"titlu": "Puzzle 1000 Piese D-Toys, Sighisoara, Romania",
-"pret": 49.99,
-"imagine": "https://www.trada.ro/img/puzzle-1000-piese-d-toys-sighisoara-romania-145840html_tr-293992-large.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.trada.ro%2Fpuzzle-1000-piese-d-toys-sighisoara-romania-145840.html",
-"magazin": "trada.ro",
-"id": "bgIVfn_URBml",
-"brand": "D-Toys",
-"url_magazin": "https://www.trada.ro/puzzle-1000-piese-d-toys-sighisoara-romania-145840.html",
-"pret_vechi": 58.13,
-"verificat": "2026-12-16"
-},
-{
-"titlu": "Puzzle 1000 Piese Roovi, Poarta Brandenburg, Germania",
-"pret": 49.99,
-"imagine": "https://www.trada.ro/img/puzzle-1000-piese-roovi-poarta-brandenburg-germania-145845html_tr-294031-large.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.trada.ro%2Fpuzzle-1000-piese-roovi-poarta-brandenburg-germania-145845.html",
-"magazin": "trada.ro",
-"id": "mLbR1tpBizvI",
-"brand": "Roovi",
-"url_magazin": "https://www.trada.ro/puzzle-1000-piese-roovi-poarta-brandenburg-germania-145845.html",
-"pret_vechi": 58.13,
-"verificat": "2026-12-16"
-},
-{
-"titlu": "Puzzle 1000 Piese Roovi, Big Ben si Parlamentul, Marea Britanie",
-"pret": 49.99,
-"imagine": "https://www.trada.ro/img/puzzle-1000-piese-roovi-big-ben-si-parlamentul-marea-britanie-145846html_tr-294038-large.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.trada.ro%2Fpuzzle-1000-piese-roovi-big-ben-si-parlamentul-marea-britanie-145846.html",
-"magazin": "trada.ro",
-"id": "pqWZf-Afvrxb",
-"brand": "Roovi",
-"url_magazin": "https://www.trada.ro/puzzle-1000-piese-roovi-big-ben-si-parlamentul-marea-britanie-145846.html",
-"pret_vechi": 58.13,
-"verificat": "2026-12-16"
-},
-{
-"titlu": "Puzzle 1000 Piese D-Toys, Bruegel cel Batran, Hunters in the Snow",
-"pret": 56.99,
-"imagine": "https://www.trada.ro/img/puzzle-1000-piese-d-toys-bruegel-cel-batran-hunters-in-the-snow-146051html_tr-295229-large.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.trada.ro%2Fpuzzle-1000-piese-d-toys-bruegel-cel-batran-hunters-in-the-snow-146051.html",
-"magazin": "trada.ro",
-"id": "0RfqQejrOSs3",
-"brand": "D-Toys",
-"url_magazin": "https://www.trada.ro/puzzle-1000-piese-d-toys-bruegel-cel-batran-hunters-in-the-snow-146051.html",
-"pret_vechi": 66.27,
-"verificat": "2026-12-16"
-}
-],
-"magazine": [
-"trada.ro"
 ],
 "publicat": true
 }
