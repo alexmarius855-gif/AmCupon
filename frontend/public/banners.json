@@ -1,7 +1,59 @@
 {
-  "updated": "2026-12-16T01:56:09Z",
+  "updated": "2026-12-17T12:15:09Z",
   "count": 200,
   "banners": [
+    {
+      "id": 277900,
+      "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/277859/original/277859.png",
+      "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=c4df2a89e&aff_code=541547473&campaign_unique=8ded2f65b",
+      "landing_raw": "https://www.pfarma.ro/raftul-cu-reduceri",
+      "width": 1000,
+      "height": 584,
+      "merchant": "pfarma.ro ",
+      "merchant_slug": "pfarma-ro",
+      "name": "Oferta saptamanii",
+      "category": "Oferta saptamanii",
+      "b_type": "image"
+    },
+    {
+      "id": 277899,
+      "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/277858/original/277858.png",
+      "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=113603f72&aff_code=541547473&campaign_unique=9a6f02fef",
+      "landing_raw": "https://www.libris.ro/lp/cupon",
+      "width": 1200,
+      "height": 628,
+      "merchant": "libris.ro ",
+      "merchant_slug": "libris-ro",
+      "name": "Cupon ACTIV! -20% la orice* Doar azi!",
+      "category": "Cupon ACTIV! -20% la orice* Doar azi!",
+      "b_type": "image"
+    },
+    {
+      "id": 277898,
+      "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/277857/original/277857.png",
+      "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=54599ea42&aff_code=541547473&campaign_unique=9a6f02fef",
+      "landing_raw": "https://www.libris.ro/lp/cupon",
+      "width": 1080,
+      "height": 1920,
+      "merchant": "libris.ro ",
+      "merchant_slug": "libris-ro",
+      "name": "Cupon ACTIV! -20% la orice* Doar azi!",
+      "category": "Cupon ACTIV! -20% la orice* Doar azi!",
+      "b_type": "image"
+    },
+    {
+      "id": 277897,
+      "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/277856/original/277856.png",
+      "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=8d1e3c99e&aff_code=541547473&campaign_unique=9a6f02fef",
+      "landing_raw": "https://www.libris.ro/lp/cupon",
+      "width": 1080,
+      "height": 1080,
+      "merchant": "libris.ro ",
+      "merchant_slug": "libris-ro",
+      "name": "Cupon ACTIV! -20% la orice* Doar azi!",
+      "category": "Cupon ACTIV! -20% la orice* Doar azi!",
+      "b_type": "image"
+    },
     {
       "id": 277896,
       "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/277855/original/277855.jpg",
@@ -2548,58 +2600,6 @@
       "merchant_slug": "drmax-ro",
       "name": "Max Days Imunitate",
       "category": "Max Days Imunitate",
-      "b_type": "image"
-    },
-    {
-      "id": 276930,
-      "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/276889/original/276889.jpg",
-      "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=2d4943b09&aff_code=541547473&campaign_unique=6390e3cfb",
-      "landing_raw": "https://www.drmax.ro/kit-de-imunitate-decembrie-2026",
-      "width": 300,
-      "height": 200,
-      "merchant": "drmax.ro/",
-      "merchant_slug": "drmax-ro",
-      "name": "Max Days Imunitate",
-      "category": "Max Days Imunitate",
-      "b_type": "image"
-    },
-    {
-      "id": 276929,
-      "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/276888/original/276888.jpg",
-      "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=caf1b16d2&aff_code=541547473&campaign_unique=6390e3cfb",
-      "landing_raw": "https://www.drmax.ro/kit-de-imunitate-decembrie-2026",
-      "width": 160,
-      "height": 600,
-      "merchant": "drmax.ro/",
-      "merchant_slug": "drmax-ro",
-      "name": "Max Days Imunitate",
-      "category": "Max Days Imunitate",
-      "b_type": "image"
-    },
-    {
-      "id": 276928,
-      "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/276887/original/276887.jpg",
-      "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=bec17abf9&aff_code=541547473&campaign_unique=6390e3cfb",
-      "landing_raw": "https://www.drmax.ro/kit-de-imunitate-decembrie-2026",
-      "width": 120,
-      "height": 60,
-      "merchant": "drmax.ro/",
-      "merchant_slug": "drmax-ro",
-      "name": "Max Days Imunitate",
-      "category": "Max Days Imunitate",
-      "b_type": "image"
-    },
-    {
-      "id": 276927,
-      "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/276886/original/276886.jpeg",
-      "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=8ef97490c&aff_code=541547473&campaign_unique=3fd6221b1",
-      "landing_raw": "https://www.infinitelove.ro",
-      "width": 300,
-      "height": 300,
-      "merchant": "infinitelove.ro",
-      "merchant_slug": "infinitelove-ro",
-      "name": "beauty",
-      "category": "beauty",
       "b_type": "image"
     }
   ]

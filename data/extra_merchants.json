@@ -4882,14 +4882,14 @@
     "trend": 0,
     "are_promotie": true,
     "cod_cupon": true,
-    "zile_ramase": 318,
+    "zile_ramase": 317,
     "promotii": [
       {
         "nume": "Quber Savings",
         "descriere": "Quber Savings",
         "cod_cupon": "QUBER10",
         "landing_page": "https://orbitmobile.com",
-        "zile_ramase": 318,
+        "zile_ramase": 317,
         "expira": "2027-10-31",
         "sursa": "impact_deals_api"
       }
@@ -6702,14 +6702,14 @@
     "trend": 0,
     "are_promotie": true,
     "cod_cupon": false,
-    "zile_ramase": 30,
+    "zile_ramase": 29,
     "promotii": [
       {
         "nume": "8% Sitewide：AFFNEW8",
         "descriere": "Code:AFFNEW8 For new customers only, one use per person",
         "cod_cupon": "",
         "landing_page": "https://www.autofull.com",
-        "zile_ramase": 30,
+        "zile_ramase": 29,
         "expira": "2027-01-16",
         "sursa": "impact_deals_api"
       },
@@ -8620,7 +8620,7 @@
         "descriere": "yilite hair 53% off all products",
         "cod_cupon": "",
         "landing_page": "https://www.yilitehair.com",
-        "zile_ramase": 1206,
+        "zile_ramase": 1205,
         "expira": "2030-04-06",
         "sursa": "impact_deals_api"
       },
@@ -9434,14 +9434,14 @@
     "trend": 0,
     "are_promotie": true,
     "cod_cupon": false,
-    "zile_ramase": 7,
+    "zile_ramase": 6,
     "promotii": [
       {
         "nume": "Redodo Christmas Mega Sale 2026 – Extra 10% OFF",
         "descriere": "Get an extra 10% OFF your Redodo Christmas Mega Sale order with code CHRISTMAS10! Valid from December 10 to December 24, 2026.",
         "cod_cupon": "",
         "landing_page": "https://www.redodopower.de/pages/redodo-batterie-kaufen",
-        "zile_ramase": 7,
+        "zile_ramase": 6,
         "expira": "2026-12-24",
         "sursa": "impact_deals_api"
       }
@@ -16594,14 +16594,14 @@
     "trend": 0,
     "are_promotie": true,
     "cod_cupon": true,
-    "zile_ramase": 14,
+    "zile_ramase": 13,
     "promotii": [
       {
         "nume": "Affiliate offer - free Moss Eyeliner with +£30 spend",
         "descriere": "Customers can get a free Moss Eyeliner & Sharpener with their £30+ spend on one order. Oncer per customer.",
         "cod_cupon": "rolling-moss",
         "landing_page": "https://etalbeautycollective.co.uk",
-        "zile_ramase": 14,
+        "zile_ramase": 13,
         "expira": "2026-12-31",
         "sursa": "impact_deals_api"
       }
