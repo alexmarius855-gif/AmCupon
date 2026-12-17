@@ -688,8 +688,8 @@
    "magazine": 127
   },
   "2026-12-17": {
-   "promotii": 228,
-   "magazine": 129
+   "promotii": 229,
+   "magazine": 130
   }
  },
  "magazine": {
@@ -9489,6 +9489,15 @@
    }
   ],
   "oceanhotels.com": [
+   {
+    "k": "happyholidays|xmas26",
+    "titlu": "HAPPY HOLIDAYS",
+    "cod": true,
+    "prima": "2026-12-17",
+    "ultima": "2026-12-17",
+    "expira": "2027-01-06",
+    "activa": true
+   },
    {
     "k": "blackdays|bdays26",
     "titlu": "Black Days",
