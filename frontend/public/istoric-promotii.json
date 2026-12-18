@@ -692,8 +692,8 @@
    "magazine": 130
   },
   "2026-12-18": {
-   "promotii": 228,
-   "magazine": 130
+   "promotii": 229,
+   "magazine": 131
   }
  },
  "magazine": {
@@ -882,6 +882,15 @@
    }
   ],
   "answear.ro": [
+   {
+    "k": "wintersale|",
+    "titlu": "WINTER SALE",
+    "cod": false,
+    "prima": "2026-12-18",
+    "ultima": "2026-12-18",
+    "expira": "2027-01-13",
+    "activa": true
+   },
    {
     "k": "magicblackfriday|",
     "titlu": "Magic Black Friday",

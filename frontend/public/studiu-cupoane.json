@@ -1,13 +1,13 @@
 {
   "generat": "2026-12-18",
   "total_magazine": 422,
-  "cu_promotie": 72,
+  "cu_promotie": 73,
   "cu_cod_real": 15,
-  "doar_oferta": 57,
-  "procent_cu_promotie": 17.1,
+  "doar_oferta": 58,
+  "procent_cu_promotie": 17.3,
   "procent_cu_cod": 3.6,
-  "reducere_mediana_generala": 30.0,
-  "magazine_cu_procent_declarat": 42,
+  "reducere_mediana_generala": 30,
+  "magazine_cu_procent_declarat": 43,
   "categorii": [
     {
       "slug": "carti-educatie",
@@ -22,10 +22,10 @@
       "slug": "fashion",
       "nume": "Fashion",
       "magazine": 45,
-      "cu_promotie": 8,
-      "reducere_mediana": 30.0,
+      "cu_promotie": 9,
+      "reducere_mediana": 30,
       "reducere_max": 50,
-      "esantion": 6
+      "esantion": 7
     },
     {
       "slug": "sanatate",
