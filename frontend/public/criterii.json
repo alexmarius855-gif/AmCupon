@@ -1,6 +1,6 @@
 {
 "_nota": "Generat de scripts/criterii_produse.py. Doar pagini aprobate, doar produse cu pretul confirmat pe site-ul magazinului.",
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-18",
 "criterii": [
 {
 "slug": "friteuza-aer-cald-5-6-litri",
@@ -1904,10 +1904,131 @@
 "url_magazin": "https://1cctv.ro/ro/monitoare/41638-monitor-samsung-32-ls32fm700uuxdu-diagonal-inch-32-diagonal-cm-81-aspect-ratio-169-panel-va-resolution-3840x2160.html?utm_source=2performant",
 "pret_vechi": null,
 "verificat": "2026-12-17"
+},
+{
+"titlu": "Monitor gaming curbat Dell Alienware AW3226DM 32 inch VA QHD 240Hz 32` GAMING MONITOR AW3226DM 2560x1440",
+"pret": 1711.33,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1089471/45c250f35c660dc9e16c9e4cbc859600.png.png?v=639223517803000000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Faw3226dm-32--gaming-monitor-aw3226dm-2560x1440%2Fp%3FskuId%3D252307",
+"magazin": "dacris.net",
+"id": "8J6DdesUIBC5",
+"brand": "Dell",
+"url_magazin": "https://www.dacris.net/aw3226dm-32--gaming-monitor-aw3226dm-2560x1440/p?skuId=252307",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor Samsung 32\" LS32H800UAUXEN, Diagonal (inch): 32, Diagonal (cm): 81, Aspect ratio: 16:9, Panel: VA, Resolution: 3",
+"pret": 1995.0,
+"imagine": "http://1cctv.ro/168129/monitor-samsung-32-ls32h800uauxen-diagonal-inch-32-diagonal-cm-81-aspect-ratio-169-panel-va-resolution-3840x2160.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43161-monitor-samsung-32-ls32h800uauxen-diagonal-inch-32-diagonal-cm-81-aspect-ratio-169-panel-va-resolution-3840x2160.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "uTnJepop97Cx",
+"brand": "SAMSUNG",
+"url_magazin": "https://1cctv.ro/ro/monitoare/43161-monitor-samsung-32-ls32h800uauxen-diagonal-inch-32-diagonal-cm-81-aspect-ratio-169-panel-va-resolution-3840x2160.html?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor Dell P3225DE 32 inch IPS QHD 100Hz USB-C RJ45 DL MONITOR 32` P3225DE LED QHD 2560x1440",
+"pret": 2112.41,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1013441/DL-MONITOR-32-P3225DE-LED-QHD-2560x1440-0.jpg?v=638963032795500000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fp3225de-dl-monitor-32--p3225de-led-qhd-2560x1440%2Fp%3FskuId%3D234403",
+"magazin": "dacris.net",
+"id": "5Kmxcc4_ShcK",
+"brand": "Dell",
+"url_magazin": "https://www.dacris.net/p3225de-dl-monitor-32--p3225de-led-qhd-2560x1440/p?skuId=234403",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor Dell P3225QE 32 inch IPS 4K UHD 100Hz USB-C RJ45 DL MONITOR 32'' P3225QE LED 3840x2160",
+"pret": 3058.84,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1008934/DL-MONITOR-32-P3225QE-LED-3840x2160-0.jpg?v=638963017192930000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fp3225qe-dl-monitor-32---p3225qe-led-3840x2160%2Fp%3FskuId%3D233833",
+"magazin": "dacris.net",
+"id": "uMgZl-TbhE8s",
+"brand": "Dell",
+"url_magazin": "https://www.dacris.net/p3225qe-dl-monitor-32---p3225qe-led-3840x2160/p?skuId=233833",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor Samsung 32\" LS32HG730SUXEN, Diagonal (inch): 32, Diagonal (cm): 81, Aspect ratio: 16:9, Panel: OLED, Resolution:",
+"pret": 3857.0,
+"imagine": "http://1cctv.ro/167792/monitor-samsung-32-ls32hg730suxen-diagonal-inch-32-diagonal-cm-81-aspect-ratio-169-panel-oled-resolution-3840x21.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43237-monitor-samsung-32-ls32hg730suxen-diagonal-inch-32-diagonal-cm-81-aspect-ratio-169-panel-oled-resolution-3840x21.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "b_Z5M0BVuf-V",
+"brand": "SAMSUNG",
+"url_magazin": "https://1cctv.ro/ro/monitoare/43237-monitor-samsung-32-ls32hg730suxen-diagonal-inch-32-diagonal-cm-81-aspect-ratio-169-panel-oled-resolution-3840x21.html?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor Samsung 32\" LS32HG800SUXEN, Diagonal (inch): 32, Diagonal (cm): 80, Aspect ratio: 16:9, Panel: OLED, Resolution:",
+"pret": 4921.0,
+"imagine": "http://1cctv.ro/167853/monitor-samsung-32-ls32hg800suxen-diagonal-inch-32-diagonal-cm-80-aspect-ratio-169-panel-oled-resolution-3840x21.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F42850-monitor-samsung-32-ls32hg800suxen-diagonal-inch-32-diagonal-cm-80-aspect-ratio-169-panel-oled-resolution-3840x21.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "ZchVX9xY_IBZ",
+"brand": "SAMSUNG",
+"url_magazin": "https://1cctv.ro/ro/monitoare/42850-monitor-samsung-32-ls32hg800suxen-diagonal-inch-32-diagonal-cm-80-aspect-ratio-169-panel-oled-resolution-3840x21.html?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor touch Samsung QM32C-T 32 inch Full HD Monitor touch SAMSUNG QM32C-T",
+"pret": 5683.71,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1104889/80edfece2007ae5193f7ae65e2224260.png.png?v=639275361940300000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Flh32qmctbgcxen-monitor-touch-samsung-qm32c-t%2Fp%3FskuId%3D255844",
+"magazin": "dacris.net",
+"id": "RUBPy21VrhxA",
+"brand": "Samsung",
+"url_magazin": "https://www.dacris.net/lh32qmctbgcxen-monitor-touch-samsung-qm32c-t/p?skuId=255844",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor Samsung 32\" LS32HG802ESXEN, Diagonal (inch): 32, Diagonal (cm): 81, Aspect ratio: 16:9, Panel: IPS, Resolution:",
+"pret": 6517.0,
+"imagine": "http://1cctv.ro/167865/monitor-samsung-32-ls32hg802esxen-diagonal-inch-32-diagonal-cm-81-aspect-ratio-169-panel-ips-resolution-6144x345.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43251-monitor-samsung-32-ls32hg802esxen-diagonal-inch-32-diagonal-cm-81-aspect-ratio-169-panel-ips-resolution-6144x345.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "1iEmMrChzWdK",
+"brand": "SAMSUNG",
+"url_magazin": "https://1cctv.ro/ro/monitoare/43251-monitor-samsung-32-ls32hg802esxen-diagonal-inch-32-diagonal-cm-81-aspect-ratio-169-panel-ips-resolution-6144x345.html?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor Commercial DELL UltraSharp 32\" 4K QD-OLED U3226Q, 31.5\", 3840 x 2160 pixeli, Black, 3 ani Garantie",
+"pret": 14473.38,
+"imagine": "http://1cctv.ro/168013/monitor-commercial-dell-ultrasharp-32-4k-qd-oled-u3226q-315-3840-x-2160-pixeli-black-3-ani-garantie.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43317-monitor-commercial-dell-ultrasharp-32-4k-qd-oled-u3226q-315-3840-x-2160-pixeli-black-3-ani-garantie.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "RrFwkRbsKfYM",
+"brand": "Dell",
+"url_magazin": "https://1cctv.ro/ro/monitoare/43317-monitor-commercial-dell-ultrasharp-32-4k-qd-oled-u3226q-315-3840-x-2160-pixeli-black-3-ani-garantie.html?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor Dell UltraSharp U3226Q 32 inch QD-OLED 4K UHD 120Hz Thunderbolt 4 DL MON 4K 32'' U3226Q LED 3840x2160",
+"pret": 14737.41,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1071762/efb73f6864a3457b50471bcf1debaca0.png.png?v=639150090609200000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fu3226q-dl-mon-4k-32---u3226q-led-3840x2160%2Fp%3FskuId%3D248831",
+"magazin": "dacris.net",
+"id": "hcMZI0wntLhK",
+"brand": "Dell",
+"url_magazin": "https://www.dacris.net/u3226q-dl-mon-4k-32---u3226q-led-3840x2160/p?skuId=248831",
+"pret_vechi": null,
+"verificat": "2026-12-18"
 }
 ],
 "magazine": [
 "1cctv.ro",
+"dacris.net",
 "interlink.ro"
 ],
 "publicat": true

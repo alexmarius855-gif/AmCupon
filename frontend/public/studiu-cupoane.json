@@ -1,28 +1,19 @@
 {
-  "generat": "2026-12-17",
-  "total_magazine": 420,
+  "generat": "2026-12-18",
+  "total_magazine": 422,
   "cu_promotie": 72,
   "cu_cod_real": 15,
   "doar_oferta": 57,
   "procent_cu_promotie": 17.1,
   "procent_cu_cod": 3.6,
-  "reducere_mediana_generala": 30,
-  "magazine_cu_procent_declarat": 43,
+  "reducere_mediana_generala": 30.0,
+  "magazine_cu_procent_declarat": 42,
   "categorii": [
-    {
-      "slug": "electronice",
-      "nume": "Electronice & IT",
-      "magazine": 33,
-      "cu_promotie": 7,
-      "reducere_mediana": 50,
-      "reducere_max": 50,
-      "esantion": 3
-    },
     {
       "slug": "carti-educatie",
       "nume": "Cărți & educație",
       "magazine": 21,
-      "cu_promotie": 7,
+      "cu_promotie": 8,
       "reducere_mediana": 50,
       "reducere_max": 90,
       "esantion": 5
@@ -48,7 +39,7 @@
     {
       "slug": "casa-gradina",
       "nume": "Casă & grădină",
-      "magazine": 89,
+      "magazine": 90,
       "cu_promotie": 14,
       "reducere_mediana": 20.0,
       "reducere_max": 70,
@@ -62,6 +53,15 @@
       "reducere_mediana": 15,
       "reducere_max": 70,
       "esantion": 5
+    },
+    {
+      "slug": "electronice",
+      "nume": "Electronice & IT",
+      "magazine": 33,
+      "cu_promotie": 6,
+      "reducere_mediana": null,
+      "reducere_max": null,
+      "esantion": 2
     },
     {
       "slug": "marketplace",
@@ -82,24 +82,6 @@
       "esantion": 2
     },
     {
-      "slug": "cadouri-flori",
-      "nume": "Cadouri & flori",
-      "magazine": 11,
-      "cu_promotie": 2,
-      "reducere_mediana": null,
-      "reducere_max": null,
-      "esantion": 1
-    },
-    {
-      "slug": "bijuterii",
-      "nume": "Bijuterii & ceasuri",
-      "magazine": 9,
-      "cu_promotie": 1,
-      "reducere_mediana": null,
-      "reducere_max": null,
-      "esantion": 1
-    },
-    {
       "slug": "auto-moto",
       "nume": "Auto & moto",
       "magazine": 26,
@@ -109,10 +91,28 @@
       "esantion": 1
     },
     {
+      "slug": "cadouri-flori",
+      "nume": "Cadouri & flori",
+      "magazine": 11,
+      "cu_promotie": 2,
+      "reducere_mediana": null,
+      "reducere_max": null,
+      "esantion": 1
+    },
+    {
       "slug": "animale",
       "nume": "Pet shop",
       "magazine": 15,
       "cu_promotie": 2,
+      "reducere_mediana": null,
+      "reducere_max": null,
+      "esantion": 1
+    },
+    {
+      "slug": "bijuterii",
+      "nume": "Bijuterii & ceasuri",
+      "magazine": 10,
+      "cu_promotie": 1,
       "reducere_mediana": null,
       "reducere_max": null,
       "esantion": 1

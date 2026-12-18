@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-18",
 "magazine": {
 "10qaroma.ro": {
 "cupoane": "yes",
@@ -566,6 +566,11 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
+"demax.ro": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
 "depox.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
@@ -738,7 +743,7 @@
 },
 "emotiv.ro": {
 "cupoane": "yes",
-"google_ads": "yes",
+"google_ads": "no",
 "cashback": "yes"
 },
 "endro.ro": {
@@ -1666,6 +1671,11 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
+"novvu.ro": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
 "nurio.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
@@ -1868,7 +1878,7 @@
 },
 "pint.ro": {
 "cupoane": "no",
-"google_ads": "yes",
+"google_ads": "no",
 "cashback": "no"
 },
 "plantica.ro": {
