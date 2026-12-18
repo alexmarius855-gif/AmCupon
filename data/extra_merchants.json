@@ -9103,14 +9103,14 @@
     "trend": 0,
     "are_promotie": true,
     "cod_cupon": false,
-    "zile_ramase": 286,
+    "zile_ramase": 285,
     "promotii": [
       {
         "nume": "New Autumn and winter collection",
         "descriere": "New Autumn and winter collection",
         "cod_cupon": "",
         "landing_page": "https://fitory.com/collections/new-arrivals",
-        "zile_ramase": 286,
+        "zile_ramase": 285,
         "expira": "2027-09-30",
         "sursa": "impact_deals_api"
       }
@@ -12728,14 +12728,14 @@
     "trend": 0,
     "are_promotie": true,
     "cod_cupon": false,
-    "zile_ramase": 20,
+    "zile_ramase": 19,
     "promotii": [
       {
         "nume": "12ENCOX4FR",
         "descriere": "12ENCOX4FR",
         "cod_cupon": "",
         "landing_page": "https://www.oppo.com/fr/product/oppo-enco-x4.P.P1100528",
-        "zile_ramase": 20,
+        "zile_ramase": 19,
         "expira": "2027-01-07",
         "sursa": "impact_deals_api"
       },
@@ -12744,7 +12744,7 @@
         "descriere": "12PAD5PROFR",
         "cod_cupon": "",
         "landing_page": "https://www.oppo.com/fr/product/oppo-pad-5-pro.P.P1100529",
-        "zile_ramase": 20,
+        "zile_ramase": 19,
         "expira": "2027-01-07",
         "sursa": "impact_deals_api"
       },
@@ -12753,7 +12753,7 @@
         "descriere": "FR202612",
         "cod_cupon": "",
         "landing_page": "https://www.oppo.com/fr/store/",
-        "zile_ramase": 23,
+        "zile_ramase": 22,
         "expira": "2027-01-10",
         "sursa": "impact_deals_api"
       }
@@ -14545,14 +14545,14 @@
     "trend": 0,
     "are_promotie": true,
     "cod_cupon": true,
-    "zile_ramase": 19,
+    "zile_ramase": 18,
     "promotii": [
       {
         "nume": "HAPPY HOLIDAYS",
         "descriere": "Gather with those who matter most across our resorts in Riviera Maya, Costa Mujeres, Punta Cana, and Jamaica, and enjoy up to an additional 30% off our best available rate, plus late check-out and roundtrip transfers included.",
         "cod_cupon": "XMAS26",
         "landing_page": "https://www.oceanhotels.com",
-        "zile_ramase": 19,
+        "zile_ramase": 18,
         "expira": "2027-01-06",
         "sursa": "impact_deals_api"
       }

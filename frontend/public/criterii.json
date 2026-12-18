@@ -1017,6 +1017,88 @@
 "publicat": true
 },
 {
+"slug": "espressor-automat",
+"tema": "cafetiere",
+"tema_nume": "Espressoare",
+"titlu": "Espressoare automate",
+"nota": null,
+"in_text": "\\bautomat\\w*\\b",
+"actualizat": "2026-12-17",
+"feeduri": [
+{
+"id": 9053,
+"magazin": "brico.ro"
+},
+{
+"id": 7871,
+"magazin": "xxxlutz.ro"
+},
+{
+"id": 1256,
+"magazin": "itarena.ro"
+},
+{
+"id": 1539,
+"magazin": "dwyn.ro"
+}
+],
+"produse": [
+{
+"titlu": "Espressor automat cafea turceasca ZILAN ZLN9002, 700W, capacitate 800 ml, indicatori LED, autocuratare, negru/inox",
+"pret": 687.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-automat-cafea-turceasca-zilan-zln9002-700w-capacitate-800-ml-indicatori-led-autocuratare-negru-inox-084852.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-automat-cafea-turceasca-zilan-zln9002-700w-capacitate-800-ml-indicatori-led-autocuratare-negru-inox.html",
+"magazin": "brico.ro",
+"id": "f0Mo2Lr8JZ2D",
+"brand": "Zilan",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-cafea-turceasca-zilan-zln9002-700w-capacitate-800-ml-indicatori-led-autocuratare-negru-inox.html",
+"pret_vechi": 858.0,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Espressor automat Krups Picto Arabica EA811010, 1450W, 15 bari, 1.7L, rasnita 3 nivele, Negru",
+"pret": 1499.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-automat-krups-picto-arabica-ea811010-1450w-15-bari-1-7l-rasnita-3-nivele-negru-475190.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-automat-krups-picto-arabica-ea811010-1450w-15-bari-1-7l-rasnita-3-nivele-negru.html",
+"magazin": "brico.ro",
+"id": "c1GgFw14FmDY",
+"brand": "Krups",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-krups-picto-arabica-ea811010-1450w-15-bari-1-7l-rasnita-3-nivele-negru.html",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Espressor automat Philips Series 1200 series EP1223/00 boabe Alb",
+"pret": 1569.61,
+"imagine": "http://www.itarena.ro/images/products/2025-05-21/original/490452_ep122300.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fexpressor_cafea%2Fespressor_automat_philips_series_1200_series_ep122300_boabe_alb.html",
+"magazin": "itarena.ro",
+"id": "1CMeH8CNZCD2",
+"brand": "Philips",
+"url_magazin": "https://www.itarena.ro/expressor_cafea/espressor_automat_philips_series_1200_series_ep122300_boabe_alb.html",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Espressor automat Philips Series 2000 EP2334/10 automat boabe Negru",
+"pret": 2255.44,
+"imagine": "http://www.itarena.ro/images/products/2025-05-21/original/490448_ep233410.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fexpressor_cafea%2Fespressor_automat_philips_series_2000_ep233410_automat_boabe_negru.html",
+"magazin": "itarena.ro",
+"id": "HMlUFLc_FvpD",
+"brand": "Philips",
+"url_magazin": "https://www.itarena.ro/expressor_cafea/espressor_automat_philips_series_2000_ep233410_automat_boabe_negru.html",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+}
+],
+"magazine": [
+"brico.ro",
+"itarena.ro"
+],
+"publicat": true
+},
+{
 "slug": "laptop-16-gb-ram",
 "tema": "laptopuri",
 "tema_nume": "Laptopuri",
@@ -2024,6 +2106,185 @@
 "url_magazin": "https://www.dacris.net/u3226q-dl-mon-4k-32---u3226q-led-3840x2160/p?skuId=248831",
 "pret_vechi": null,
 "verificat": "2026-12-18"
+}
+],
+"magazine": [
+"1cctv.ro",
+"dacris.net",
+"interlink.ro"
+],
+"publicat": true
+},
+{
+"slug": "monitor-gaming",
+"tema": "monitoare",
+"tema_nume": "Monitoare",
+"titlu": "Monitoare de gaming",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-17",
+"feeduri": [
+{
+"id": 8969,
+"magazin": "ozone.ro"
+},
+{
+"id": 8937,
+"magazin": "dacris.net"
+},
+{
+"id": 8527,
+"magazin": "1cctv.ro"
+},
+{
+"id": 9391,
+"magazin": "interlink.ro"
+}
+],
+"produse": [
+{
+"titlu": "Monitor LED Gaming Curbat 27 inch OptimX MT27Y, Full HD 1920x1020, VGA, HDMI, Slim, NoFrame, LED",
+"pret": 478.0,
+"imagine": "https://www.interlink.ro/image/catalog/Alex/Produse/MONITOARE/imagini-editare-full-hd-monitoare/mt27y-27.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.interlink.ro%2Fmonitor-led-gaming-curbat-27-inch-optimx-mt27y-full-hd-1920x1020-p75255",
+"magazin": "interlink.ro",
+"id": "tle8AR119jT4",
+"brand": "OptimX",
+"url_magazin": "https://www.interlink.ro/monitor-led-gaming-curbat-27-inch-optimx-mt27y-full-hd-1920x1020-p75255",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor Gaming GIGABYTE GS24F14, 23.8\", 1920 x 1080 pixeli, Black, 2 ani Garantie",
+"pret": 491.16,
+"imagine": "http://1cctv.ro/168458/monitor-gaming-gigabyte-gs24f14-238-1920-x-1080-pixeli-black-2-ani-garantie.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43547-monitor-gaming-gigabyte-gs24f14-238-1920-x-1080-pixeli-black-2-ani-garantie.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "ucBVVIqPDUZV",
+"brand": "GIGABYTE",
+"url_magazin": "https://1cctv.ro/ro/monitoare/43547-monitor-gaming-gigabyte-gs24f14-238-1920-x-1080-pixeli-black-2-ani-garantie.html?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor Gaming BenQ GW2491P, 23.8\", 1920 x 1080 pixeli, Black, 3 ani Garantie",
+"pret": 499.57,
+"imagine": "http://1cctv.ro/168533/monitor-gaming-benq-gw2491p-238-1920-x-1080-pixeli-black-3-ani-garantie.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43593-monitor-gaming-benq-gw2491p-238-1920-x-1080-pixeli-black-3-ani-garantie.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "-C1JBvg9SEzV",
+"brand": "BENQ",
+"url_magazin": "https://1cctv.ro/ro/monitoare/43593-monitor-gaming-benq-gw2491p-238-1920-x-1080-pixeli-black-3-ani-garantie.html?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor gaming Gigabyte GS24F14 23.8 inch Full HD GIGABYTE GS24F14 computer monitor",
+"pret": 499.89,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1115997/1f293ea78124aa6f0ef2f099f6e04940.png.png?v=639312550317900000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fgs24f14-gigabyte-gs24f14-computer-monitor%2Fp%3FskuId%3D259003",
+"magazin": "dacris.net",
+"id": "8B_XTjezzlGR",
+"brand": "Gigabyte",
+"url_magazin": "https://www.dacris.net/gs24f14-gigabyte-gs24f14-computer-monitor/p?skuId=259003",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor gaming Gigabyte GS25F14 24.5 inch Full HD GIGABYTE Gaming Monitor 24,5` GS25F14",
+"pret": 549.95,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1062976/3dbb0cdf5e400b8456b7ee65443a47c1.png.png?v=639138846695100000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fgs25f14-gigabyte-gaming-monitor-24-5--gs25f14%2Fp%3FskuId%3D246478",
+"magazin": "dacris.net",
+"id": "lnPaLBeVyAG4",
+"brand": "Gigabyte",
+"url_magazin": "https://www.dacris.net/gs25f14-gigabyte-gaming-monitor-24-5--gs25f14/p?skuId=246478",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor Gaming MSI MAG 256F E20, 24.5\", 1920 x 1080 pixeli, Black, 2 ani Garantie",
+"pret": 620.09,
+"imagine": "http://1cctv.ro/168119/monitor-gaming-msi-mag-256f-e20-245-1920-x-1080-pixeli-black-2-ani-garantie.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43366-monitor-gaming-msi-mag-256f-e20-245-1920-x-1080-pixeli-black-2-ani-garantie.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "GKyDos1Yn2RT",
+"brand": "MSI",
+"url_magazin": "https://1cctv.ro/ro/monitoare/43366-monitor-gaming-msi-mag-256f-e20-245-1920-x-1080-pixeli-black-2-ani-garantie.html?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor Gaming Philips Evnia 3000 24M2N3201PL/00, 23.8\", 1920 x 1080 pixeli, White, 3 ani Garantie",
+"pret": 673.65,
+"imagine": "http://1cctv.ro/168581/monitor-gaming-philips-evnia-3000-24m2n3201pl-00-238-1920-x-1080-pixeli-white-3-ani-garantie.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43651-monitor-gaming-philips-evnia-3000-24m2n3201pl-00-238-1920-x-1080-pixeli-white-3-ani-garantie.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "OObHUVbCeccv",
+"brand": "PHILIPS",
+"url_magazin": "https://1cctv.ro/ro/monitoare/43651-monitor-gaming-philips-evnia-3000-24m2n3201pl-00-238-1920-x-1080-pixeli-white-3-ani-garantie.html?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor LED Gaming Curbat 32 inch OptimX MT32J, Full HD 1920x1020 VGA, HDMI, Slim, RGB Light",
+"pret": 679.0,
+"imagine": "https://www.interlink.ro/image/catalog/Alex/Produse/MONITOARE/imagini-editare-full-hd-monitoare/mt32j-32.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.interlink.ro%2Fmonitor-led-gaming-curbat-32-inch-optimx-mt32j-full-hd-1920x1020-p75256",
+"magazin": "interlink.ro",
+"id": "e0eEQzP0sAmN",
+"brand": "OptimX",
+"url_magazin": "https://www.interlink.ro/monitor-led-gaming-curbat-32-inch-optimx-mt32j-full-hd-1920x1020-p75256",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Monitor Gaming LG 27G523B-B.AEU, 27\", 1920 x 1080 pixeli, Black, 2 ani Garantie",
+"pret": 700.25,
+"imagine": "http://1cctv.ro/168242/monitor-gaming-lg-27g523b-baeu-27-1920-x-1080-pixeli-black-2-ani-garantie.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43430-monitor-gaming-lg-27g523b-baeu-27-1920-x-1080-pixeli-black-2-ani-garantie.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "Pc4TpEi-QJ2F",
+"brand": "LG",
+"url_magazin": "https://1cctv.ro/ro/monitoare/43430-monitor-gaming-lg-27g523b-baeu-27-1920-x-1080-pixeli-black-2-ani-garantie.html?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor Gaming AOC 25G4ZR, 24.5\", 1920 x 1080 pixeli, Black-Red, 3 ani Garantie",
+"pret": 713.03,
+"imagine": "http://1cctv.ro/168330/monitor-gaming-aoc-25g4zr-245-1920-x-1080-pixeli-black-red-3-ani-garantie.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43476-monitor-gaming-aoc-25g4zr-245-1920-x-1080-pixeli-black-red-3-ani-garantie.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "tdtaq59SBlh2",
+"brand": "AOC",
+"url_magazin": "https://1cctv.ro/ro/monitoare/43476-monitor-gaming-aoc-25g4zr-245-1920-x-1080-pixeli-black-red-3-ani-garantie.html?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor Gaming LG 25G523B-B.AEU, 24.4\", 1920 x 1080 pixeli, Black, 2 ani Garantie",
+"pret": 718.2,
+"imagine": "http://1cctv.ro/168229/monitor-gaming-lg-25g523b-baeu-244-1920-x-1080-pixeli-black-2-ani-garantie.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43420-monitor-gaming-lg-25g523b-baeu-244-1920-x-1080-pixeli-black-2-ani-garantie.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "_avvaG3CaewN",
+"brand": "LG",
+"url_magazin": "https://1cctv.ro/ro/monitoare/43420-monitor-gaming-lg-25g523b-baeu-244-1920-x-1080-pixeli-black-2-ani-garantie.html?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor gaming Dell Alienware AW2726DL 27 inch IPS QHD 280Hz DL AW MONITOR 27` AW2726DL 2560x1440",
+"pret": 1047.21,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1101785/9a5f1ad47919be349b38557c1f219f4b.png.png?v=639272765932200000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Faw2726dl-dl-aw-monitor-27--aw2726dl-2560x1440%2Fp%3FskuId%3D255235",
+"magazin": "dacris.net",
+"id": "qYF-FdnnIvyR",
+"brand": "Dell",
+"url_magazin": "https://www.dacris.net/aw2726dl-dl-aw-monitor-27--aw2726dl-2560x1440/p?skuId=255235",
+"pret_vechi": null,
+"verificat": "2026-12-17"
 }
 ],
 "magazine": [

@@ -8,20 +8,20 @@
   "oferta": "Cadouri de Craciun Giftera.ro – seturi cu lantisor si mesaj pentru cei"
  },
  {
-  "magazin": "femieko.ro",
-  "nume": "Femieko",
-  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/10996/medium/10996.png",
-  "categorie": "Sănătate & Farmacie",
-  "are_cod": true,
-  "oferta": "Economisește până la 25% cu Abonamentul Femi.Eko – Protecție lunară fă"
- },
- {
   "magazin": "mobilstore.ro",
   "nume": "Mobilstore",
   "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14674/medium/14674.png",
   "categorie": "Electronice & IT",
   "are_cod": true,
   "oferta": "Cadouri de Crăciun: -10% cu codul CRACIUN10"
+ },
+ {
+  "magazin": "femieko.ro",
+  "nume": "Femieko",
+  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/10996/medium/10996.png",
+  "categorie": "Sănătate & Farmacie",
+  "are_cod": true,
+  "oferta": "Economisește până la 25% cu Abonamentul Femi.Eko – Protecție lunară fă"
  },
  {
   "magazin": "intimplay.ro",
@@ -72,6 +72,14 @@
   "oferta": "10% reducere pe tot site-ul e-Potion.ro"
  },
  {
+  "magazin": "zelto.ro",
+  "nume": "Zelto",
+  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14523/medium/14523.jpeg",
+  "categorie": "Sănătate & Farmacie",
+  "are_cod": false,
+  "oferta": "Sezonul virozelor, prețuri mai mici!"
+ },
+ {
   "magazin": "labelshop.ro",
   "nume": "Labelshop",
   "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/9364/medium/9364.png",
@@ -86,13 +94,5 @@
   "categorie": "Fashion",
   "are_cod": false,
   "oferta": "Magie în fiecare privire – Reduceri de până la 30% la branduri îndrăgi"
- },
- {
-  "magazin": "curteaveche.ro",
-  "nume": "Curteaveche",
-  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11045/medium/11045.png",
-  "categorie": "Cărți & Educație",
-  "are_cod": false,
-  "oferta": "Pana la 90% reducere"
  }
 ]
