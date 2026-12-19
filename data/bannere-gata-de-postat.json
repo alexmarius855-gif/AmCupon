@@ -1,5 +1,18 @@
 [
   {
+    "id": 277947,
+    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/277906/original/277906.jpg",
+    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=aaca06c64&aff_code=541547473&campaign_unique=a5e9e1225",
+    "landing_raw": "https://answear.ro/s/xmas-sale?utm_medium=affiliate&utm_source=2parale&utm_campaign=winter_sale_122026",
+    "width": 627,
+    "height": 627,
+    "merchant": "answear.ro ",
+    "merchant_slug": "answear-ro",
+    "name": "WINTER SALE",
+    "category": "WINTER SALE",
+    "b_type": "image"
+  },
+  {
     "id": 277940,
     "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/277899/original/277899.png",
     "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=93a82b86f&aff_code=541547473&campaign_unique=9a6f02fef",
@@ -101,32 +114,6 @@
     "merchant_slug": "edituracasa-ro",
     "name": "Bannere colecții",
     "category": "Bannere colecții",
-    "b_type": "image"
-  },
-  {
-    "id": 276962,
-    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/276921/original/276921.jpg",
-    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=8657cd0b6&aff_code=541547473&campaign_unique=d19151f4f",
-    "landing_raw": "https://www.rowenta.ro/",
-    "width": 1080,
-    "height": 1080,
-    "merchant": "rowenta.ro/",
-    "merchant_slug": "rowenta-ro",
-    "name": "https://www.rowenta.ro/rowenta_christmas",
-    "category": "https://www.rowenta.ro/rowenta_christmas",
-    "b_type": "image"
-  },
-  {
-    "id": 276957,
-    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/276916/original/276916.jpg",
-    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=1d83e38e0&aff_code=541547473&campaign_unique=07b5f0fed",
-    "landing_raw": "https://carturesti.ro/p/advent-calendar",
-    "width": 1200,
-    "height": 1200,
-    "merchant": "carturesti.ro ",
-    "merchant_slug": "carturesti-ro",
-    "name": "Calendar Advent 2026",
-    "category": "Calendar Advent 2026",
     "b_type": "image"
   }
 ]
