@@ -4807,7 +4807,8 @@
 "id": "8qJnLNYg1mwf",
 "brand": "BEKO",
 "url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-beko-caffeexperto-ceg7302b-2l-1350w-19-bar-negru-argintiu.html",
-"pret_vechi": 2267.0
+"pret_vechi": 2267.0,
+"verificat": "2026-12-19"
 },
 {
 "titlu": "Philips Espressor automat Philips LatteGo EP1221/20 Seria 1200, 1500 W, Rezervor 1.8 l, 15 bar, Rasnita ceramica, Ecran",
@@ -4851,7 +4852,8 @@
 "id": "qDWiMhuD8NLe",
 "brand": "Krups",
 "url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-krups-sensation-ea910b10-1450w-15-bari-5-retete-ecran-tactil-rezervor-cafea-260g-duza-de-abur-sistem-thermoblock-compact-n.html",
-"pret_vechi": null
+"pret_vechi": null,
+"verificat": "2026-12-19"
 },
 {
 "titlu": "Espressor automat Philips EP1223/00, 1200, tip espressor automat, purete w 1500, calitate superioara pentru baia ta",
@@ -4862,7 +4864,8 @@
 "id": "A113cdHgCp8a",
 "brand": "Philips",
 "url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-philips-ep1223-00-1200-tip-espressor-automat-purete-w-1500-calitate-superioara-pentru-baia-ta.html",
-"pret_vechi": 2654.0
+"pret_vechi": 2654.0,
+"verificat": "2026-12-19"
 },
 {
 "titlu": "Philips Espressor automat Philips EP3326/90 seria 3300, 1500 W, 15 bar, sistem clasic de spumare, 5 tipuri de bauturi, e",
@@ -4896,7 +4899,8 @@
 "id": "VISUx_Tn5xiZ",
 "brand": "Zilan",
 "url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-zilan-baristouch-extra-zln9000-rasnita-integrata-15-bari-rezervor-apa-1-8l-7-bauturi-1725w.html",
-"pret_vechi": 3060.0
+"pret_vechi": 3060.0,
+"verificat": "2026-12-19"
 },
 {
 "titlu": "Delonghi Espressor automat DeLonghi ECAM290.85.SBX, 1450 W, 15 bar, 1.8 l, Argintiu / Negru",
@@ -8206,14 +8210,15 @@
 },
 {
 "titlu": "DL MONITOR 31.5 S3225QS 4K UHD 3840x216 DL MONITOR 31.5` S3225QS 4K UHD 3840x216",
-"pret": 2021.95,
+"pret": 2002.5,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/1008532/DL-MONITOR-31-5-S3225QS-4K-UHD-3840x216-0.jpg?v=638963014605900000",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fs3225qs-dl-monitor-31-5--s3225qs-4k-uhd-3840x216%2Fp%3FskuId%3D233742",
 "magazin": "dacris.net",
 "id": "bYGcvszPvR89",
 "brand": "Dell",
 "url_magazin": "https://www.dacris.net/s3225qs-dl-monitor-31-5--s3225qs-4k-uhd-3840x216/p?skuId=233742",
-"pret_vechi": null
+"pret_vechi": null,
+"verificat": "2026-12-19"
 },
 {
 "titlu": "Monitor Dell - Pro 27 Plus P2725QE, 27.0'', 4K, IPS, USB Hub",
@@ -22975,6 +22980,724 @@
 ]
 },
 {
+"slug": "papusa-barbie",
+"tema": "jucarii-copii",
+"tema_nume": "Jucării",
+"titlu": "Păpuși Barbie",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-19",
+"feeduri": [
+{
+"id": 8314,
+"magazin": "atelierulfamiliei.ro"
+},
+{
+"id": 1153,
+"magazin": "evomag.ro"
+},
+{
+"id": 1096,
+"magazin": "evomag.ro"
+},
+{
+"id": 1528,
+"magazin": "ookee.ro"
+}
+],
+"produse": [
+{
+"titlu": "Papusa Barbie Satena Cu Costum De Baie Albastru",
+"pret": 38.9,
+"imagine": "https://www.ookee.ro/324843-large_default/papusa-barbie-satena-cu-costum-de-baie-albastru.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ookee.ro%2Fbarbie-i-can-be%2F118604-papusa-barbie-satena-cu-costum-de-baie-albastru-6427037033247.html",
+"magazin": "ookee.ro",
+"id": "5a81146bd",
+"brand": "Mattel",
+"url_magazin": "https://www.ookee.ro/barbie-i-can-be/118604-papusa-barbie-satena-cu-costum-de-baie-albastru-6427037033247.html",
+"pret_vechi": null
+},
+{
+"titlu": "Papusa Barbie Satena Cu Costum De Baie Portocaliu",
+"pret": 38.9,
+"imagine": "https://www.ookee.ro/324849-large_default/papusa-barbie-satena-cu-costum-de-baie-portocaliu.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ookee.ro%2Fbarbie-i-can-be%2F118605-papusa-barbie-satena-cu-costum-de-baie-portocaliu-6427037033223.html",
+"magazin": "ookee.ro",
+"id": "575bc9211",
+"brand": "Mattel",
+"url_magazin": "https://www.ookee.ro/barbie-i-can-be/118605-papusa-barbie-satena-cu-costum-de-baie-portocaliu-6427037033223.html",
+"pret_vechi": null
+},
+{
+"titlu": "Papusa Barbie Satena Cu Rochita Mov",
+"pret": 45.9,
+"imagine": "https://www.ookee.ro/324606-large_default/papusa-barbie-satena-cu-rochita-mov.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ookee.ro%2Fbarbie-fashionistas%2F118564-papusa-barbie-satena-cu-rochita-mov-6427037033162.html",
+"magazin": "ookee.ro",
+"id": "ebe2448ac",
+"brand": "Mattel",
+"url_magazin": "https://www.ookee.ro/barbie-fashionistas/118564-papusa-barbie-satena-cu-rochita-mov-6427037033162.html",
+"pret_vechi": null
+},
+{
+"titlu": "Papusa Barbie Blonda Cu Rochita Albastra",
+"pret": 45.9,
+"imagine": "https://www.ookee.ro/324612-large_default/papusa-barbie-blonda-cu-rochita-albastra.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ookee.ro%2Fbarbie-fashionistas%2F118565-papusa-barbie-blonda-cu-rochita-albastra-6427037033186.html",
+"magazin": "ookee.ro",
+"id": "cdfca74aa",
+"brand": "Mattel",
+"url_magazin": "https://www.ookee.ro/barbie-fashionistas/118565-papusa-barbie-blonda-cu-rochita-albastra-6427037033186.html",
+"pret_vechi": null
+},
+{
+"titlu": "Papusa Barbie Family&Friends Club Chelsea Lula JJB35",
+"pret": 47.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4323%2F4323957%2F1.jpg&type=auto&width=500&sign=7W-JyagS1mp36CWZ5ETR1otPzwA_Fi4kBQXQJPGMrco",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fbebe-copii-jucarii-jucarii-jocuri-papusi%2Fbarbie-papusa-barbie-family-friends-club-chelsea-lula-jjb35-4323957.html",
+"magazin": "evomag.ro",
+"id": "DwuaIZsC37a_",
+"brand": "Barbie",
+"url_magazin": "https://www.evomag.ro/bebe-copii-jucarii-jucarii-jocuri-papusi/barbie-papusa-barbie-family-friends-club-chelsea-lula-jjb35-4323957.html",
+"pret_vechi": null
+},
+{
+"titlu": "Papusa Barbie Family&Friends Club Chelsea Strawberry Dress JJB33",
+"pret": 47.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4323%2F4323958%2F1.jpg&type=auto&width=500&sign=-6hJSTNjrAJl5Qxhu8jm-1l438Dw7zRnepw0-W9_cN4",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fbebe-copii-jucarii-jucarii-jocuri-papusi%2Fbarbie-papusa-barbie-family-friends-club-chelsea-strawberry-dress-jjb33-4323958.html",
+"magazin": "evomag.ro",
+"id": "woCq2ofLl_z2",
+"brand": "Barbie",
+"url_magazin": "https://www.evomag.ro/bebe-copii-jucarii-jucarii-jocuri-papusi/barbie-papusa-barbie-family-friends-club-chelsea-strawberry-dress-jjb33-4323958.html",
+"pret_vechi": null
+},
+{
+"titlu": "Papusa Barbie Balerina Blonda Cu Costum Roz",
+"pret": 48.9,
+"imagine": "https://www.ookee.ro/195862-large_default/papusa-barbie-balerina-blonda-cu-costum-roz.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ookee.ro%2Fpapusi-barbie%2F86050-papusa-barbie-balerina-blonda-cu-costum-roz-6427037011856.html",
+"magazin": "ookee.ro",
+"id": "jVmymkRNxCQT",
+"brand": "Mattel",
+"url_magazin": "https://www.ookee.ro/papusi-barbie/86050-papusa-barbie-balerina-blonda-cu-costum-roz-6427037011856.html",
+"pret_vechi": null
+},
+{
+"titlu": "Papusa Barbie Profesoara",
+"pret": 50.07,
+"imagine": "https://www.ookee.ro/324821-large_default/papusa-barbie-profesoara.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ookee.ro%2Fbarbie-i-can-be%2F118600-papusa-barbie-profesoara-6427037029271.html",
+"magazin": "ookee.ro",
+"id": "c63cb55c3",
+"brand": "Mattel",
+"url_magazin": "https://www.ookee.ro/barbie-i-can-be/118600-papusa-barbie-profesoara-6427037029271.html",
+"pret_vechi": 58.9
+},
+{
+"titlu": "BARBIE PAPUSA CHELSEA BLONDA CU ROCHITA ROZ CU BULINE",
+"pret": 51.28,
+"imagine": "https://gomagcdn.ro/domains/atelierulfamiliei.ro/files/product/large/barbie-papusa-chelsea-blonda-cu-rochita-roz-cu-buline-033499.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.atelierulfamiliei.ro%2Fbarbie-papusa-chelsea-blonda-cu-rochita-roz-cu-buline.html",
+"magazin": "atelierulfamiliei.ro",
+"id": "u-zQsn56HmBp",
+"brand": "Mattel",
+"url_magazin": "https://www.atelierulfamiliei.ro/barbie-papusa-chelsea-blonda-cu-rochita-roz-cu-buline.html",
+"pret_vechi": 81.38
+},
+{
+"titlu": "BARBIE PAPUSA CHELSEA BLONDA CU ROCHITA ROZ CU CAPSUNI",
+"pret": 51.28,
+"imagine": "https://gomagcdn.ro/domains/atelierulfamiliei.ro/files/product/large/barbie-papusa-chelsea-blonda-cu-rochita-roz-cu-capsuni-040611.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.atelierulfamiliei.ro%2Fbarbie-papusa-chelsea-blonda-cu-rochita-roz-cu-capsuni.html",
+"magazin": "atelierulfamiliei.ro",
+"id": "nPMipVJSzNQO",
+"brand": "Mattel",
+"url_magazin": "https://www.atelierulfamiliei.ro/barbie-papusa-chelsea-blonda-cu-rochita-roz-cu-capsuni.html",
+"pret_vechi": 81.38
+},
+{
+"titlu": "Papusa Barbie Blonda cu rochie multicolora",
+"pret": 52.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4306%2F4306935%2F1.jpg&type=auto&width=500&sign=4hsoPQ_iePUUby-qUSkmQTdCnnOSrllmiXVvWmvxl1I",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fbebe-copii-jucarii-jucarii-jocuri-papusi%2Fbarbie-papusa-barbie-blonda-cu-rochie-multicolora-4306935.html",
+"magazin": "evomag.ro",
+"id": "Amucu8sxpADB",
+"brand": "Barbie",
+"url_magazin": "https://www.evomag.ro/bebe-copii-jucarii-jucarii-jocuri-papusi/barbie-papusa-barbie-blonda-cu-rochie-multicolora-4306935.html",
+"pret_vechi": null
+},
+{
+"titlu": "Papusa Barbie Bruneta cu rochie multicolora",
+"pret": 52.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4306%2F4306936%2F1.jpg&type=auto&width=500&sign=YqHHytbTY9lHxo9NyjfYxWXYoGex41s__encCzreAAk",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fbebe-copii-jucarii-jucarii-jocuri-papusi%2Fbarbie-papusa-barbie-bruneta-cu-rochie-multicolora-4306936.html",
+"magazin": "evomag.ro",
+"id": "N0aXyAWBPi_f",
+"brand": "Barbie",
+"url_magazin": "https://www.evomag.ro/bebe-copii-jucarii-jucarii-jocuri-papusi/barbie-papusa-barbie-bruneta-cu-rochie-multicolora-4306936.html",
+"pret_vechi": null
+},
+{
+"titlu": "Papusa Barbie Tenismena",
+"pret": 58.9,
+"imagine": "https://www.ookee.ro/324827-large_default/papusa-barbie-tenismena.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ookee.ro%2Fbarbie-i-can-be%2F118601-papusa-barbie-tenismena-6427037029288.html",
+"magazin": "ookee.ro",
+"id": "e62f230c3",
+"brand": "Mattel",
+"url_magazin": "https://www.ookee.ro/barbie-i-can-be/118601-papusa-barbie-tenismena-6427037029288.html",
+"pret_vechi": null
+},
+{
+"titlu": "PAPUSA BARBIE BLONDA CU ROCHIE MULTICOLORA",
+"pret": 59.81,
+"imagine": "https://gomagcdn.ro/domains/atelierulfamiliei.ro/files/product/large/papusa-barbie-blonda-cu-rochie-multicolora-946507.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.atelierulfamiliei.ro%2Fpapusa-barbie-blonda-cu-rochie-multicolora.html",
+"magazin": "atelierulfamiliei.ro",
+"id": "CjG12VgPvNFx",
+"brand": "Mattel",
+"url_magazin": "https://www.atelierulfamiliei.ro/papusa-barbie-blonda-cu-rochie-multicolora.html",
+"pret_vechi": 94.94
+},
+{
+"titlu": "PAPUSA BARBIE BRUNETA CU ROCHIE MULTICOLORA",
+"pret": 59.81,
+"imagine": "https://gomagcdn.ro/domains/atelierulfamiliei.ro/files/product/large/papusa-barbie-bruneta-cu-rochie-multicolora-514692.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.atelierulfamiliei.ro%2Fpapusa-barbie-bruneta-cu-rochie-multicolora.html",
+"magazin": "atelierulfamiliei.ro",
+"id": "9JKq5L3f0ZC7",
+"brand": "Mattel",
+"url_magazin": "https://www.atelierulfamiliei.ro/papusa-barbie-bruneta-cu-rochie-multicolora.html",
+"pret_vechi": 94.94
+},
+{
+"titlu": "Papusa Barbie You can be Doctor",
+"pret": 66.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4323%2F4323490%2F6afc0ef685022.jpg&type=auto&width=500&sign=3haO0lEgNf27osC0K-PPe6yO_RpreZPuMys3lP8mrMY",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fbebe-copii-jucarii-jucarii-jocuri-papusi%2Fbarbie-papusa-barbie-you-can-be-doctor-4323490.html",
+"magazin": "evomag.ro",
+"id": "th6TECq5hHI7",
+"brand": "Barbie",
+"url_magazin": "https://www.evomag.ro/bebe-copii-jucarii-jucarii-jocuri-papusi/barbie-papusa-barbie-you-can-be-doctor-4323490.html",
+"pret_vechi": null
+},
+{
+"titlu": "Barbie Papusa Barbie Om De Stiinta",
+"pret": 71.9,
+"imagine": "https://www.ookee.ro/324856-large_default/barbie-papusa-barbie-om-de-stiinta.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ookee.ro%2Fbarbie-i-can-be%2F118606-barbie-papusa-barbie-om-de-stiinta-194735015160.html",
+"magazin": "ookee.ro",
+"id": "aefbdf156",
+"brand": "Mattel",
+"url_magazin": "https://www.ookee.ro/barbie-i-can-be/118606-barbie-papusa-barbie-om-de-stiinta-194735015160.html",
+"pret_vechi": null
+},
+{
+"titlu": "Papusa Barbie You can Be Anything - Gimnasta blonda",
+"pret": 71.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4306%2F4306894%2F1.jpg&type=auto&width=500&sign=TvFNY_2trgcNi9cW92KvqkzJfoP95qusW6Cf5lNkNqI",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fbebe-copii-jucarii-jucarii-jocuri-papusi%2Fbarbie-papusa-barbie-you-can-be-anything-gimnasta-blonda-4306894.html",
+"magazin": "evomag.ro",
+"id": "PX36Tm54_6Px",
+"brand": "Barbie",
+"url_magazin": "https://www.evomag.ro/bebe-copii-jucarii-jucarii-jocuri-papusi/barbie-papusa-barbie-you-can-be-anything-gimnasta-blonda-4306894.html",
+"pret_vechi": null
+},
+{
+"titlu": "BARBIE PAPUSA BARBIE JUCATOARE DE GOLF",
+"pret": 82.35,
+"imagine": "https://gomagcdn.ro/domains/atelierulfamiliei.ro/files/product/large/barbie-papusa-barbie-jucatoare-de-golf-634682.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.atelierulfamiliei.ro%2Fbarbie-papusa-barbie-jucatoare-de-golf.html",
+"magazin": "atelierulfamiliei.ro",
+"id": "1mWVRQFPIEnq",
+"brand": "Mattel",
+"url_magazin": "https://www.atelierulfamiliei.ro/barbie-papusa-barbie-jucatoare-de-golf.html",
+"pret_vechi": 130.78
+},
+{
+"titlu": "PAPUSA BARBIE CARIERE",
+"pret": 82.35,
+"imagine": "https://gomagcdn.ro/domains/atelierulfamiliei.ro/files/product/large/papusa-barbie-cariere-778430.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.atelierulfamiliei.ro%2Fpapusa-barbie-cariere.html",
+"magazin": "atelierulfamiliei.ro",
+"id": "-eHFjZb3pfhy",
+"brand": "Mattel",
+"url_magazin": "https://www.atelierulfamiliei.ro/papusa-barbie-cariere.html",
+"pret_vechi": 130.78
+},
+{
+"titlu": "Barbie Papusa Barbie You Can Be Gimnasta Blonda",
+"pret": 91.2,
+"imagine": "https://gomagcdn.ro/domains/atelierulfamiliei.ro/files/product/large/barbie-papusa-barbie-you-can-be-gimnasta-blonda-124032.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.atelierulfamiliei.ro%2Fbarbie-papusa-barbie-you-can-be-gimnasta-blonda.html",
+"magazin": "atelierulfamiliei.ro",
+"id": "6r50vTV0Qprg",
+"brand": "Mattel",
+"url_magazin": "https://www.atelierulfamiliei.ro/barbie-papusa-barbie-you-can-be-gimnasta-blonda.html",
+"pret_vechi": 144.85
+},
+{
+"titlu": "Papusa Barbie Fashionistas baiat in camasa si pantaloni portocalii",
+"pret": 93.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4323%2F4323960%2F1.jpg&type=auto&width=500&sign=sewJ43PkmaXJtQa7MwnVvRjddY4syI-n3by46JPQmDk",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fbebe-copii-jucarii-jucarii-jocuri-papusi%2Fbarbie-papusa-barbie-fashionistas-baiat-in-camasa-si-pantaloni-portocalii-4323960.html",
+"magazin": "evomag.ro",
+"id": "CI3iqB4Vte0-",
+"brand": "Barbie",
+"url_magazin": "https://www.evomag.ro/bebe-copii-jucarii-jucarii-jocuri-papusi/barbie-papusa-barbie-fashionistas-baiat-in-camasa-si-pantaloni-portocalii-4323960.html",
+"pret_vechi": null
+},
+{
+"titlu": "Papusa Barbie Fashionista Style Ken JJN67",
+"pret": 93.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4323%2F4323956%2F1.jpg&type=auto&width=500&sign=K6pnCaNT4mKZc-8FOSPnGtr1ydfjg0XqSGNWmXQbYEk",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fbebe-copii-jucarii-jucarii-jocuri-papusi%2Fbarbie-papusa-barbie-fashionista-style-ken-jjn67-4323956.html",
+"magazin": "evomag.ro",
+"id": "jsk4D4U7EF_f",
+"brand": "Barbie",
+"url_magazin": "https://www.evomag.ro/bebe-copii-jucarii-jucarii-jocuri-papusi/barbie-papusa-barbie-fashionista-style-ken-jjn67-4323956.html",
+"pret_vechi": null
+},
+{
+"titlu": "Papusa Barbie Fashionista Satena Cu Rochie Roz",
+"pret": 107.74,
+"imagine": "https://gomagcdn.ro/domains/atelierulfamiliei.ro/files/product/large/papusa-barbie-fashionista-satena-cu-rochie-roz-440814.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.atelierulfamiliei.ro%2Fpapusa-barbie-fashionista-satena-cu-rochie-roz.html",
+"magazin": "atelierulfamiliei.ro",
+"id": "_nH7Ljf5kWmR",
+"brand": "Mattel",
+"url_magazin": "https://www.atelierulfamiliei.ro/papusa-barbie-fashionista-satena-cu-rochie-roz.html",
+"pret_vechi": 171.15
+}
+],
+"magazine": [
+"atelierulfamiliei.ro",
+"evomag.ro",
+"ookee.ro"
+]
+},
+{
+"slug": "joc-de-societate",
+"tema": "jucarii-copii",
+"tema_nume": "Jucării",
+"titlu": "Jocuri de societate",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-19",
+"feeduri": [
+{
+"id": 811,
+"magazin": "libris.ro"
+},
+{
+"id": 8969,
+"magazin": "ozone.ro"
+},
+{
+"id": 6414,
+"magazin": "liki24.ro"
+},
+{
+"id": 5171,
+"magazin": "bazarulonline.ro"
+}
+],
+"produse": [
+{
+"titlu": "Joc de societate: Fish'n'Chips",
+"pret": 35.1,
+"imagine": "https://www.libris.ro/img/pozeprod/48977/48976676-1-small-1.jpg?ver=1794816782",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fjoc%2Fjoc-de-societate-fish-n-chips%2F48976676",
+"magazin": "libris.ro",
+"id": "6w8XOCDuKU0e",
+"brand": "-",
+"url_magazin": "https://www.libris.ro/joc/joc-de-societate-fish-n-chips/48976676",
+"pret_vechi": 39.0
+},
+{
+"titlu": "Joc de societate Dublu sau Nimic, Pentru copii, Multicolor Engros",
+"pret": 40.49,
+"imagine": "https://bazarulonline.ro/images/detailed/11340/joc-de-societate-dublu-sau-nimic-pentru-copii-multicolor.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fjoc-de-societate-dublu-sau-nimic-pentru-copii-multicolor-engros",
+"magazin": "bazarulonline.ro",
+"id": "caav-VRlYhyg",
+"brand": "",
+"url_magazin": "https://bazarulonline.ro/joc-de-societate-dublu-sau-nimic-pentru-copii-multicolor-engros",
+"pret_vechi": null
+},
+{
+"titlu": "Joc de societate: Remi. Travel",
+"pret": 41.67,
+"imagine": "https://www.libris.ro/img/pozeprod/38420/38419297-1-small-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fjoc%2Fjoc-de-societate-remi-travel%2F38419297",
+"magazin": "libris.ro",
+"id": "C5O1NEy_VIWk",
+"brand": "-",
+"url_magazin": "https://www.libris.ro/joc/joc-de-societate-remi-travel/38419297",
+"pret_vechi": 52.09
+},
+{
+"titlu": "Joc de societate Backgammon cu tabla magnetica, 8 ani+, OEM",
+"pret": 44.06,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/913310-134405220228389358.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fjoc-de-societate-backgammon-cu-tabla-magnetica-8-ani-oem%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "vQ9WuZirE9kD",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/joc-de-societate-backgammon-cu-tabla-magnetica-8-ani-oem/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "NORIEL Joc de societate, Cine este Fenomenul?, Pentru copii, Rosu Engros",
+"pret": 50.76,
+"imagine": "https://bazarulonline.ro/images/detailed/11340/joc-de-societate-cine-este-fenomenul-pentru-copii-rosu.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fnoriel-joc-de-societate-cine-este-fenomenul-pentru-copii-rosu-engros",
+"magazin": "bazarulonline.ro",
+"id": "oktju5SrXUua",
+"brand": "",
+"url_magazin": "https://bazarulonline.ro/noriel-joc-de-societate-cine-este-fenomenul-pentru-copii-rosu-engros",
+"pret_vechi": null
+},
+{
+"titlu": "Joc de societate Smile Games - Capu' Sus Junior, Obiecte din casa Engros",
+"pret": 52.47,
+"imagine": "https://bazarulonline.ro/images/detailed/11800/joc-de-societate-smile-games-capu-sus-junior-obiecte-din-casa.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fjoc-de-societate-smile-games-capu-sus-junior-obiecte-din-casa-engros-ro",
+"magazin": "bazarulonline.ro",
+"id": "y2g6mBi225Gp",
+"brand": "",
+"url_magazin": "https://bazarulonline.ro/joc-de-societate-smile-games-capu-sus-junior-obiecte-din-casa-engros-ro",
+"pret_vechi": null
+},
+{
+"titlu": "Joc de societate Smile Games - Super Cupe Engros",
+"pret": 52.63,
+"imagine": "https://bazarulonline.ro/images/detailed/12626/joc-de-societate-smile-games-super-cupe.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fjoc-de-societate-smile-games-super-cupe-engros",
+"magazin": "bazarulonline.ro",
+"id": "IZl5RqeHL5UX",
+"brand": "",
+"url_magazin": "https://bazarulonline.ro/joc-de-societate-smile-games-super-cupe-engros",
+"pret_vechi": null
+},
+{
+"titlu": "Joc de societate Harry Potter - Trivia vrajitorilor, limba romana Engros",
+"pret": 53.24,
+"imagine": "https://bazarulonline.ro/images/detailed/11800/joc-de-societate-harry-potter-trivia-vrajitorilor-limba-romana.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fjoc-de-societate-harry-potter-trivia-vrajitorilor-limba-romana-engros-ro",
+"magazin": "bazarulonline.ro",
+"id": "ZWwgtwifoy1d",
+"brand": "",
+"url_magazin": "https://bazarulonline.ro/joc-de-societate-harry-potter-trivia-vrajitorilor-limba-romana-engros-ro",
+"pret_vechi": null
+},
+{
+"titlu": "Joc de societate pentru adulti Activity Club Edition Travel, 18 ani+, Piatnik",
+"pret": 54.06,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/899441-134417203430745932.jpeg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fjoc-de-societate-pentru-adulti-activity-club-edition-travel-18-ani-piatnik%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "703to0RIwDMO",
+"brand": "Piatnik",
+"url_magazin": "https://liki24.ro/p/joc-de-societate-pentru-adulti-activity-club-edition-travel-18-ani-piatnik/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "Joc de societate engros, Ursuletii Talentati, D-toys, joc cu figurine si piese de puzzle, 30x30x9 cm",
+"pret": 55.0,
+"imagine": "https://bazarulonline.ro/images/detailed/2435/75338_ursuletii_talentati_elo.jpg.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fjoc-de-societate-engros-ursuletii-talentati-d-toys-joc-cu-figurine-si-piese-de-puzzle-30x30x9-cm",
+"magazin": "bazarulonline.ro",
+"id": "aGCdzOSmvMBp",
+"brand": "",
+"url_magazin": "https://bazarulonline.ro/joc-de-societate-engros-ursuletii-talentati-d-toys-joc-cu-figurine-si-piese-de-puzzle-30x30x9-cm",
+"pret_vechi": null
+},
+{
+"titlu": "NORIEL Joc de societate, Smile Games, Gassy Granny Engros",
+"pret": 55.69,
+"imagine": "https://bazarulonline.ro/images/detailed/11339/joc-de-societate-smile-games-gassy-granny.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fnoriel-joc-de-societate-smile-games-gassy-granny-engros",
+"magazin": "bazarulonline.ro",
+"id": "pI-PYP9o9dyv",
+"brand": "",
+"url_magazin": "https://bazarulonline.ro/noriel-joc-de-societate-smile-games-gassy-granny-engros",
+"pret_vechi": null
+},
+{
+"titlu": "Joc de societate: Feiges Huhn!",
+"pret": 56.01,
+"imagine": "https://www.libris.ro/img/pozeprod/38426/38425373-1-small-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fjoc%2Fjoc-de-societate-feiges-huhn%2F38425373",
+"magazin": "libris.ro",
+"id": "0PBpq0TPhJZr",
+"brand": "-",
+"url_magazin": "https://www.libris.ro/joc/joc-de-societate-feiges-huhn/38425373",
+"pret_vechi": null
+},
+{
+"titlu": "NORIEL Joc de societate, Smile Games, Jocul cuvintelor Original 2 in 1 II Engros",
+"pret": 57.95,
+"imagine": "https://bazarulonline.ro/images/detailed/11340/joc-de-societate-smile-games-jocul-cuvintelor-original-2-in-1-ii.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fnoriel-joc-de-societate-smile-games-jocul-cuvintelor-original-2-in-1-ii-engros",
+"magazin": "bazarulonline.ro",
+"id": "GsXMqe7WJurE",
+"brand": "",
+"url_magazin": "https://bazarulonline.ro/noriel-joc-de-societate-smile-games-jocul-cuvintelor-original-2-in-1-ii-engros",
+"pret_vechi": null
+},
+{
+"titlu": "Joc de societate. Panic Lab",
+"pret": 59.49,
+"imagine": "https://www.libris.ro/img/pozeprod/48907/48906487-1-small-1.jpg?ver=1793689415",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fjoc%2Fjoc-de-societate-panic-lab%2F48906487",
+"magazin": "libris.ro",
+"id": "0Zesy7b0w78J",
+"brand": "-",
+"url_magazin": "https://www.libris.ro/joc/joc-de-societate-panic-lab/48906487",
+"pret_vechi": 69.99
+},
+{
+"titlu": "Joc de societate Camioane Noroioase, 3-6 ani, Orchard",
+"pret": 60.03,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/129366-133578326323495013.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fjoc-de-societate-camioane-noroioase-3-6-ani-orchard%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "89c51866f",
+"brand": "Orchard Toys",
+"url_magazin": "https://liki24.ro/p/joc-de-societate-camioane-noroioase-3-6-ani-orchard/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "SEX Play Joc erotic de societate pentru cupluri",
+"pret": 66.27,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/745986-134228296103962954.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fsex-play-joc-erotic-de-societate-pentru-cupluri%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "I2nH6cpfl6sd",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/sex-play-joc-erotic-de-societate-pentru-cupluri/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "Joc de societate - Tarziu in noapte, Varianta Extrema, Alias",
+"pret": 74.46,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/429293-133870233486238385.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fjoc-de-societate-tarziu-in-noapte-varianta-extrema-alias%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "487c27049",
+"brand": "Alias",
+"url_magazin": "https://liki24.ro/p/joc-de-societate-tarziu-in-noapte-varianta-extrema-alias/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "Joc de societate: Shit Happens. Sfarsitul lumii",
+"pret": 76.42,
+"imagine": "https://www.libris.ro/img/pozeprod/48976/48975563-1-small-1.jpg?ver=1794483559",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fjoc%2Fjoc-de-societate-shit-happens-sfarsitul-lumii%2F48975563",
+"magazin": "libris.ro",
+"id": "u-DrV5Ao1B_S",
+"brand": "-",
+"url_magazin": "https://www.libris.ro/joc/joc-de-societate-shit-happens-sfarsitul-lumii/48975563",
+"pret_vechi": 89.9
+},
+{
+"titlu": "Joc de societate Nu-l trezi pe Dl McGregor, 4+ ani, Peter Rabbit, Orchard",
+"pret": 77.52,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/337022-133655258563941185.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fjoc-de-societate-nu-l-trezi-pe-dl-mcgregor-4-ani-peter-rabbit-orchard%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "02acba0e0",
+"brand": "Orchart",
+"url_magazin": "https://liki24.ro/p/joc-de-societate-nu-l-trezi-pe-dl-mcgregor-4-ani-peter-rabbit-orchard/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "Joc de societate Alias Junior, + 5 ani, Tactic",
+"pret": 81.09,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/395092-133717481231457893.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fjoc-de-societate-alias-junior-5-ani-tactic%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "i9EDHuiDQNkw",
+"brand": "Tactica",
+"url_magazin": "https://liki24.ro/p/joc-de-societate-alias-junior-5-ani-tactic/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "Joc de societate Rival Kings - Familial",
+"pret": 81.15,
+"imagine": "https://www.ozone.ro/media/catalog/product/n/a/nastolna_igra_rival_kings_semeyna_1744623866_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fjoc-de-societate-rival-kings-familial%2F",
+"magazin": "ozone.ro",
+"id": "3Un9hYXNaLWF",
+"brand": "HUCH! & friends",
+"url_magazin": "https://www.ozone.ro/product/joc-de-societate-rival-kings-familial/",
+"pret_vechi": null
+},
+{
+"titlu": "Joc de societate Distractia Unicornilor, 4-8, Orchard",
+"pret": 83.03,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/129368-133578326503387305.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fjoc-de-societate-distractia-unicornilor-4-8-orchard%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "2d4b60e94",
+"brand": "Orchard Toys",
+"url_magazin": "https://liki24.ro/p/joc-de-societate-distractia-unicornilor-4-8-orchard/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "Joc de societate: Outfoxed! Pe urmele Vulpitei Hotomane",
+"pret": 84.99,
+"imagine": "https://www.libris.ro/img/pozeprod/49121/49120673-1-small-1.jpg?ver=1796193777",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fjoc%2Fjoc-de-societate-outfoxed-pe-urmele-vulpitei-hotomane%2F49120673",
+"magazin": "libris.ro",
+"id": "I4DoReqYn4Ww",
+"brand": "-",
+"url_magazin": "https://www.libris.ro/joc/joc-de-societate-outfoxed-pe-urmele-vulpitei-hotomane/49120673",
+"pret_vechi": 99.99
+},
+{
+"titlu": "Joc de societate: Roomy Memo",
+"pret": 85.0,
+"imagine": "https://www.libris.ro/img/pozeprod/43634/43633576-1-small-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fjoc%2Fjoc-de-societate-roomy-memo%2F43633576",
+"magazin": "libris.ro",
+"id": "Nx1HU9Q0WZdM",
+"brand": "-",
+"url_magazin": "https://www.libris.ro/joc/joc-de-societate-roomy-memo/43633576",
+"pret_vechi": null
+}
+],
+"magazine": [
+"bazarulonline.ro",
+"libris.ro",
+"liki24.ro",
+"ozone.ro"
+]
+},
+{
+"slug": "trenulet-electric",
+"tema": "jucarii-copii",
+"tema_nume": "Jucării",
+"titlu": "Trenulețe electrice",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-19",
+"feeduri": [
+{
+"id": 8811,
+"magazin": "glowmania.ro"
+},
+{
+"id": 8683,
+"magazin": "kinderauto.ro"
+},
+{
+"id": 4649,
+"magazin": "kinderauto.ro"
+},
+{
+"id": 7599,
+"magazin": "kinderplay.ro"
+}
+],
+"produse": [
+{
+"titlu": "Trenulet electric pentru 2 copii 3-6 ani, CHUGGINGTON, 90W 12V, roti moi, rosu",
+"pret": 750.0,
+"imagine": "https://gomagcdn.ro/domains2/kinderplay.ro/files/product/original/trenulet-electric-pentru-2-copii-3-6-ani-chuggington-90w-12v-roti-moi-rosu-807441.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.kinderplay.ro%2Ftrenulet-electric-pentru-2-copii-3-6-ani-chuggington-90w-12v-roti-moi-rosu.html",
+"magazin": "kinderplay.ro",
+"id": "1urx5qe6Bupz",
+"brand": "",
+"url_magazin": "https://www.kinderplay.ro/trenulet-electric-pentru-2-copii-3-6-ani-chuggington-90w-12v-roti-moi-rosu.html",
+"pret_vechi": 1321.0
+},
+{
+"titlu": "Trenulet electric pentru 2 copii SX1919 90W 12V cu ROTI MOI Rosu",
+"pret": 810.0,
+"imagine": "https://gomagcdn.ro/domains/kinderauto.ro/files/product/original/trenulet-electrica-pentru-copii-sx1919-90w-12v-standard-rosu-632-4423.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.kinderauto.ro%2Ftrenulet-electrica-pentru-copii-sx1919-90w-12v-standard-rosu.html",
+"magazin": "kinderauto.ro",
+"id": "E4CWV4bR4vkj",
+"brand": "",
+"url_magazin": "https://www.kinderauto.ro/trenulet-electrica-pentru-copii-sx1919-90w-12v-standard-rosu.html",
+"pret_vechi": null
+},
+{
+"titlu": "Trenulet electric pentru 2 copii SX1919 90W 12V cu ROTI MOI Albastru",
+"pret": 810.0,
+"imagine": "https://gomagcdn.ro/domains/kinderauto.ro/files/product/original/trenulet-electrica-pentru-copii-sx1919-90w-12v-standard-albastru-633-2251.jpeg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.kinderauto.ro%2Ftrenulet-electrica-pentru-copii-sx1919-90w-12v-standard-albastru.html",
+"magazin": "kinderauto.ro",
+"id": "1-c5pskA4y15",
+"brand": "",
+"url_magazin": "https://www.kinderauto.ro/trenulet-electrica-pentru-copii-sx1919-90w-12v-standard-albastru.html",
+"pret_vechi": null
+},
+{
+"titlu": "Trenulet electric SX1919 verde pentru 2 copii, baterie 12V detasabila, putere 90W, roti moi, music player",
+"pret": 810.0,
+"imagine": "https://gomagcdn.ro/domains/kinderauto.ro/files/product/original/trenulet-electric-sx1919-verde-pentru-2-copii-baterie-12v-detasabila-putere-90w-roti-moi-music-player-871764.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.kinderauto.ro%2Ftrenulet-electric-sx1919-verde-pentru-2-copii-baterie-12v-detasabila-putere-90w-roti-moi-music-player.html",
+"magazin": "kinderauto.ro",
+"id": "khZAtMbu6Wz4",
+"brand": "",
+"url_magazin": "https://www.kinderauto.ro/trenulet-electric-sx1919-verde-pentru-2-copii-baterie-12v-detasabila-putere-90w-roti-moi-music-player.html",
+"pret_vechi": null
+},
+{
+"titlu": "Trenulet electric cu vagon pentru 3 copii, SX1919, 12V, 180W, cu roti moi EVA, bluetooth, rosu",
+"pret": 1019.0,
+"imagine": "https://gomagcdn.ro/domains/kinderauto.ro/files/product/original/trenulet-electrica-pentru-copii-sx1919-90w-12v-standard-rosu-copie-882-5980.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.kinderauto.ro%2Ftrenulet-electrica-cu-vagon-sx1919-12v-180w-standard-rosu.html",
+"magazin": "kinderauto.ro",
+"id": "1YecPaI0LQ_U",
+"brand": "",
+"url_magazin": "https://www.kinderauto.ro/trenulet-electrica-cu-vagon-sx1919-12v-180w-standard-rosu.html",
+"pret_vechi": null
+},
+{
+"titlu": "Trenulet electric cu vagon suplimentar pentru 3 copii SX1919, baterie 12V, putere 180W, roti moi, music player, verde",
+"pret": 1019.0,
+"imagine": "https://gomagcdn.ro/domains/kinderauto.ro/files/product/original/trenulet-electric-cu-vagon-pentru-3-copii-sx1919-12v-180w-cu-roti-moi-albastru-copie-682939.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.kinderauto.ro%2Ftrenulet-electric-cu-vagon-suplimentar-pentru-3-copii-sx1919-baterie-12v-putere-180w-roti-moi-music-player-verde.html",
+"magazin": "kinderauto.ro",
+"id": "DddZCKqC6LSp",
+"brand": "",
+"url_magazin": "https://www.kinderauto.ro/trenulet-electric-cu-vagon-suplimentar-pentru-3-copii-sx1919-baterie-12v-putere-180w-roti-moi-music-player-verde.html",
+"pret_vechi": null
+},
+{
+"titlu": "Trenulet electric cu 2 vagone suplimentare pentru 4 copii SX1919, baterie 12V 14Ah, putere 180W, roti moi, music player,",
+"pret": 1150.0,
+"imagine": "https://gomagcdn.ro/domains/kinderauto.ro/files/product/original/trenulet-electric-cu-2-vagone-suplimentare-pentru-4-copii-sx1919-baterie-12v-14ah-putere-180w-roti-moi-music-player-albastru-441214.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.kinderauto.ro%2Fhttps-www-kinderauto-ro-masinute-electrice-trenulet-electric-cu-2-vagone-suplimentare-pentru-4-copii-sx1919-baterie-12v-putere-180w-roti-moi-music-player-verde-html.html",
+"magazin": "kinderauto.ro",
+"id": "rW1aouJN7ep-",
+"brand": "",
+"url_magazin": "https://www.kinderauto.ro/https-www-kinderauto-ro-masinute-electrice-trenulet-electric-cu-2-vagone-suplimentare-pentru-4-copii-sx1919-baterie-12v-putere-180w-roti-moi-music-player-verde-html.html",
+"pret_vechi": null
+},
+{
+"titlu": "Trenulet electric CHUGGINGTON cu 2 vagoane extra, pentru 4 copii, 180W, 12V 7Ah roti moi, rosu",
+"pret": 1150.0,
+"imagine": "https://gomagcdn.ro/domains2/kinderplay.ro/files/product/original/trenulet-electric-chuggington-cu-2-vagoane-extra-pentru-4-copii-180w-12v-7ah-roti-moi-rosu-703007.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.kinderplay.ro%2Ftrenulet-electric-chuggington-cu-2-vagoane-extra-pentru-4-copii-180w-12v-7ah-roti-moi-rosu.html",
+"magazin": "kinderplay.ro",
+"id": "9zaEdJ70l0ZC",
+"brand": "",
+"url_magazin": "https://www.kinderplay.ro/trenulet-electric-chuggington-cu-2-vagoane-extra-pentru-4-copii-180w-12v-7ah-roti-moi-rosu.html",
+"pret_vechi": 1626.0
+}
+],
+"magazine": [
+"kinderauto.ro",
+"kinderplay.ro"
+]
+},
+{
 "slug": "bucatarie-copii",
 "tema": "jucarii-copii",
 "tema_nume": "Jucării",
@@ -24490,6 +25213,825 @@
 "magazine": [
 "noriel.ro",
 "timebox.ro",
+"vidaxl.ro"
+]
+},
+{
+"slug": "radiator-electric-ulei",
+"tema": "incalzire",
+"tema_nume": "Încălzire",
+"titlu": "Radiatoare electrice cu ulei",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-19",
+"feeduri": [
+{
+"id": 9053,
+"magazin": "brico.ro"
+},
+{
+"id": 1009,
+"magazin": "cartuseria.ro"
+},
+{
+"id": 1096,
+"magazin": "evomag.ro"
+},
+{
+"id": 6119,
+"magazin": "infinity.ro"
+}
+],
+"produse": [
+{
+"titlu": "Radiator cu ulei Powermat PM-GOL-3000D, 2500W, 11 elementi, termostat reglabil, PM1399",
+"pret": 292.04,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/270428983/image-a54000345f384a20888652f85abcf917.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fradiator-cu-ulei-powermat-pm-gol-3000d-2500w-11-elementi-termostat-reglabil-pm1399-9013788%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "1wE6a1rNK-Ro",
+"brand": "Powermat",
+"url_magazin": "https://infinity.ro/radiator-cu-ulei-powermat-pm-gol-3000d-2500w-11-elementi-termostat-reglabil-pm1399-9013788/p?utm_source=2performant",
+"pret_vechi": null
+},
+{
+"titlu": "Radiator ulei 11 elementi 2500W Teesa TSA8049, Termostat reglabil (Alb)",
+"pret": 307.98,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4027%2F4027627%2Fradiator-ulei-11-elementi-2500-6352903988a23.JPG&type=auto&width=500&sign=_JWTwyOkrikBKq1Xeum58eFHmVwtmkUqPLJsy3rFOlI",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Fteesa-radiator-ulei-11-elementi-2500w-teesa-tsa8049-termostat-reglabil-alb-4027627.html",
+"magazin": "evomag.ro",
+"id": "42d30a40e",
+"brand": "Teesa",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/teesa-radiator-ulei-11-elementi-2500w-teesa-tsa8049-termostat-reglabil-alb-4027627.html",
+"pret_vechi": 320.99
+},
+{
+"titlu": "Radiator electric cu ulei 7 elementi, 1500W, tremostat, 3 trepte putere, protectie supraincalzire",
+"pret": 352.0,
+"imagine": "https://www.cartuseria.ro/53177-large_default/radiator-electric-cu-ulei-7-elementi-1500w-tremostat-3-trepte-putere-protectie-supraincalzire.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.cartuseria.ro%2F18311-radiator-electric-cu-ulei-7-elementi-1500w-tremostat-3-trepte-putere-protectie-supraincalzire.html%3Futm_source%3D2performant",
+"magazin": "cartuseria.ro",
+"id": "99417391f",
+"brand": "Home",
+"url_magazin": "https://www.cartuseria.ro/18311-radiator-electric-cu-ulei-7-elementi-1500w-tremostat-3-trepte-putere-protectie-supraincalzire.html?utm_source=2performant",
+"pret_vechi": null
+},
+{
+"titlu": "Radiator electric pe ulei 2000 W, 9 elementi, 3 trepte incalzire, termostat mecanic, 12x60x44 cm",
+"pret": 396.0,
+"imagine": "https://www.cartuseria.ro/53176-large_default/radiator-electric-pe-ulei-2000-w-9-elementi-3-trepte-incalzire-termostat-mecanic-12x60x44-cm.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.cartuseria.ro%2F18310-radiator-electric-pe-ulei-2000-w-9-elementi-3-trepte-incalzire-termostat-mecanic-12x60x44-cm.html%3Futm_source%3D2performant",
+"magazin": "cartuseria.ro",
+"id": "67bff84e9",
+"brand": "Home",
+"url_magazin": "https://www.cartuseria.ro/18310-radiator-electric-pe-ulei-2000-w-9-elementi-3-trepte-incalzire-termostat-mecanic-12x60x44-cm.html?utm_source=2performant",
+"pret_vechi": null
+}
+],
+"magazine": [
+"cartuseria.ro",
+"evomag.ro",
+"infinity.ro"
+]
+},
+{
+"slug": "aeroterma",
+"tema": "incalzire",
+"tema_nume": "Încălzire",
+"titlu": "Aeroterme",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-19",
+"feeduri": [
+{
+"id": 6119,
+"magazin": "infinity.ro"
+},
+{
+"id": 1096,
+"magazin": "evomag.ro"
+},
+{
+"id": 5439,
+"magazin": "micul-meserias.ro"
+},
+{
+"id": 4268,
+"magazin": "robazar.ro"
+}
+],
+"produse": [
+{
+"titlu": "Aeroterma electrică de birou, albă",
+"pret": 59.0,
+"imagine": "https://bazarulonline.ro/images/detailed/12688/High-Efficiency_Heater_Product_Showcase.jpg.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Frobazar.ro%2Faeroterma-electric-de-birou-alb",
+"magazin": "robazar.ro",
+"id": "NBRm2yRjJ4E1",
+"brand": "",
+"url_magazin": "https://robazar.ro/aeroterma-electric-de-birou-alb",
+"pret_vechi": null
+},
+{
+"titlu": "Aerotermă Ceramică de Priză Handy Heater 400W cu Afișaj Digital",
+"pret": 59.0,
+"imagine": "https://bazarulonline.ro/images/detailed/10273/res_782c2b82c3a3835dbc8d388a9d36b16b.avif",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Frobazar.ro%2Fmini-aeroterma-neagra",
+"magazin": "robazar.ro",
+"id": "tNpuCwCqWftC",
+"brand": "",
+"url_magazin": "https://robazar.ro/mini-aeroterma-neagra",
+"pret_vechi": null
+},
+{
+"titlu": "Aeroterma Heinner HFH-L2000WH, 2000 W, 2 trepte de putere, termostat reglabil (Alb)",
+"pret": 60.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F3779%2F3779089%2F1578041723Aeroterma+Heinner+HFH-L2000WH%2C+2000+W%2C+2+trepte+de+putere%2C+termostat+reglabil+%28Alb%29%27%3B.JPG&type=auto&width=500&sign=-oSpX4VB1wKcvEXxGCxwJ_A4Kcnba6ieCsDk15h73ss",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Fheinner-aeroterma-heinner-hfh-l2000wh-2000-w-2-trepte-de-putere-termostat-reglabil-alb-3779089.html",
+"magazin": "evomag.ro",
+"id": "7LT5wDk8J3yc",
+"brand": "Heinner",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/heinner-aeroterma-heinner-hfh-l2000wh-2000-w-2-trepte-de-putere-termostat-reglabil-alb-3779089.html",
+"pret_vechi": null
+},
+{
+"titlu": "Aeroterma Heinner HFH-L2000GD, 2000 W, 2 trepte de putere, termostat reglabil (Alb)",
+"pret": 63.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F3779%2F3779077%2F1578039625Aeroterma+Heinner+HFH-L2000GD%2C+2000+W%2C+2+trepte+de+putere%2C+termostat+reglabil+%28Alb%29hj.JPG&type=auto&width=500&sign=y0m0gsJyn3zNcic0euDstWhOjX5SBDWlLjiLgar6Irw",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Fheinner-aeroterma-heinner-hfh-l2000gd-2000-w-2-trepte-de-putere-termostat-reglabil-alb-3779077.html",
+"magazin": "evomag.ro",
+"id": "5h69rRLXFsVo",
+"brand": "Heinner",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/heinner-aeroterma-heinner-hfh-l2000gd-2000-w-2-trepte-de-putere-termostat-reglabil-alb-3779077.html",
+"pret_vechi": null
+},
+{
+"titlu": "Mini aeroterma Adler AD 7717, 2000W, 2 setari putere, Protectie supraincalzire (Alb)",
+"pret": 63.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4283%2F4283840%2Fmini-aeroterma-adler-ad-7717-699c4c2ca698e.jpg&type=auto&width=500&sign=qGlGKHL2N8qRvmKksQyMwZ5T7vf0RMMYN4CIuGlKZUI",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Fadler-mini-aeroterma-adler-ad-7717-2000w-2-setari-putere-protectie-supraincalzire-alb-4283840.html",
+"magazin": "evomag.ro",
+"id": "Q3pWEraSRVxS",
+"brand": "Adler",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/adler-mini-aeroterma-adler-ad-7717-2000w-2-setari-putere-protectie-supraincalzire-alb-4283840.html",
+"pret_vechi": null
+},
+{
+"titlu": "Aeroterma Heinner HFH-L2000SL, 2000 W, 2 trepte de putere, termostat reglabil (Alb)",
+"pret": 63.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F3779%2F3779092%2F1578042187Aeroterma+Heinner+HFH-L2000SL%2C+2000+W%2C+2+trepte+de+putere%2C+termostat+reglabil+%28Alb%29%27%3B.JPG&type=auto&width=500&sign=dsYR2nAxgXW2sqW5v5ARUcve0j54K7EnYgIocTBg-vU",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Fheinner-aeroterma-heinner-hfh-l2000sl-2000-w-2-trepte-de-putere-termostat-reglabil-alb-3779092.html",
+"magazin": "evomag.ro",
+"id": "eaz8845h6sLZ",
+"brand": "Heinner",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/heinner-aeroterma-heinner-hfh-l2000sl-2000-w-2-trepte-de-putere-termostat-reglabil-alb-3779092.html",
+"pret_vechi": null
+},
+{
+"titlu": "Aeroterma Esperanza WAIKIKI EHH004, 2000W, 2 trepte (Alb)",
+"pret": 64.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F1425%2F1425568%2F14858668711.jpg&type=auto&width=500&sign=JQf_dPgYqlBL_p6L8dmscUWC1OM4uxk4jSeclk5ETs0",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Fesperanza-aeroterma-esperanza-waikiki-ehh004-2000w-2-trepte-alb-1425568.html",
+"magazin": "evomag.ro",
+"id": "gCkiNbxzCtqx",
+"brand": "ESPERANZA",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/esperanza-aeroterma-esperanza-waikiki-ehh004-2000w-2-trepte-alb-1425568.html",
+"pret_vechi": null
+},
+{
+"titlu": "Aeroterma Esperanza SAHARA EHH003, 2000W (Alb)",
+"pret": 64.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F1425%2F1425567%2F14858589441.jpg&type=auto&width=500&sign=VMEnGLxSNY-sfLGltjDw5rA10J63DVmLxXbgPVuXz-w",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Fesperanza-aeroterma-esperanza-sahara-ehh003-2000w-alba-1425567.html",
+"magazin": "evomag.ro",
+"id": "Z5VN454YmWmx",
+"brand": "ESPERANZA",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/esperanza-aeroterma-esperanza-sahara-ehh003-2000w-alba-1425567.html",
+"pret_vechi": null
+},
+{
+"titlu": "Aeroterma Electrica Quartz Heater, Putere 800W, 2 Trepte de Incalzire, Radiator portabil",
+"pret": 65.0,
+"imagine": "https://bazarulonline.ro/images/detailed/12688/KETAO_Quartz_Heater_with_Radiant_Heat_Rays_v64h-m3.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Frobazar.ro%2Faeroterma-electrica-quartz-heater-engros-putere-800w-2-trepte-de-incalzire-radiator-portabil-r-1190-clone",
+"magazin": "robazar.ro",
+"id": "UJa53kA5dIl_",
+"brand": "",
+"url_magazin": "https://robazar.ro/aeroterma-electrica-quartz-heater-engros-putere-800w-2-trepte-de-incalzire-radiator-portabil-r-1190-clone",
+"pret_vechi": null
+},
+{
+"titlu": "Aeroterma alba cu 2 trepte de putere 1000W/2000W si indicator luminos / ZLN 6151",
+"pret": 65.57,
+"imagine": "https://bazarulonline.ro/images/detailed/10180/12519.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Frobazar.ro%2Faeroterma-alba-cu-2-trepte-de-putere-1000w-2000w-si-indicator-luminos-zln-6151",
+"magazin": "robazar.ro",
+"id": "f55a933f1",
+"brand": "",
+"url_magazin": "https://robazar.ro/aeroterma-alba-cu-2-trepte-de-putere-1000w-2000w-si-indicator-luminos-zln-6151",
+"pret_vechi": null
+},
+{
+"titlu": "Aeroterma Albatros AC-22A1, Putere maxima 2000 W, 2 Trepte de viteza, Protectie Supraincalzire (Alb)",
+"pret": 65.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F3684%2F3684146%2F1554989443Aeroterma+ceramiaca+Albatros+AC-22A1%2C+2000W%2C+2+trepte+de+putere%2C+termostat+reglabil+%28Alb%29+1.jpg&type=auto&width=500&sign=AytHe86P_PjrFBedgFC4QqVfSUcZsHKgJjLH1UPXVWU",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Falbatros-aeroterma-albatros-ac-22a1-putere-maxima-2000-w-2-trepte-de-viteza-protectie-supraincalzire-alb-3684146.html",
+"magazin": "evomag.ro",
+"id": "5MwJuuPKlFKO",
+"brand": "Albatros",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/albatros-aeroterma-albatros-ac-22a1-putere-maxima-2000-w-2-trepte-de-viteza-protectie-supraincalzire-alb-3684146.html",
+"pret_vechi": null
+},
+{
+"titlu": "Aeroterma Ravanson FH-2000RW, 2000 W, 2 trepte putere (Alb)",
+"pret": 69.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4311%2F4311043%2Ffan-heater-ravanson-fh-2000rw-6a82e4766474c.jpg&type=auto&width=500&sign=DKwz42edjjU_xvLWfX4QnNTVMdo00Llz9y_A1Ny9jhs",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Fravanson-aeroterma-ravanson-fh-2000rw-2000-w-2-trepte-putere-alb-4311043.html",
+"magazin": "evomag.ro",
+"id": "3FzcKWHPaLGk",
+"brand": "Ravanson",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/ravanson-aeroterma-ravanson-fh-2000rw-2000-w-2-trepte-putere-alb-4311043.html",
+"pret_vechi": null
+},
+{
+"titlu": "Aeroterma Floria ZLN-6171, Alb Putere 2000W, 2 nivele de incalzire+rece, Protectie supraincalzire, Termostat reglabil",
+"pret": 75.0,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/264539224/image-5be4352e89214d15aff2ae69305841ec.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Faeroterma-floria-zln-6171-alb-putere-2000w-2-nivele-de-incalzire-rece-protectie-supraincalzire-termostat-reglabil-783009%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "VPq-Rh5SIgiH",
+"brand": "Floria",
+"url_magazin": "https://infinity.ro/aeroterma-floria-zln-6171-alb-putere-2000w-2-nivele-de-incalzire-rece-protectie-supraincalzire-termostat-reglabil-783009/p?utm_source=2performant",
+"pret_vechi": 107.0
+},
+{
+"titlu": "Aeroterma electrica ECG TV 3030 Heat R, 2000 W, 2 viteze, 3 moduri de functionare, termostat, negru",
+"pret": 78.84,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/1606271/image-98fe8d2eaa474f6ab7d341249922ee57.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Faeroterma-electrica-ecg-tv-3030-heat-r-2000-w-2-viteze-3-moduri-de-functionare-termostat-negru-374715%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "VEzGV3w98_1O",
+"brand": "ECG",
+"url_magazin": "https://infinity.ro/aeroterma-electrica-ecg-tv-3030-heat-r-2000-w-2-viteze-3-moduri-de-functionare-termostat-negru-374715/p?utm_source=2performant",
+"pret_vechi": 121.92
+},
+{
+"titlu": "Aeroterma Electrica Fan Heater Engros, Putere 2000W, 2 Trepte de Incalzire, Radiator portabil R.1180",
+"pret": 79.99,
+"imagine": "https://bazarulonline.ro/images/detailed/10691/WhatsApp_Image_2026-10-05_at_15.23.449.jpeg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Frobazar.ro%2Faeroterma-electrica-fan-heater-engros-putere-2000w-2-trepte-de-incalzire-radiator-portabil-r-1180-clone",
+"magazin": "robazar.ro",
+"id": "e4jfVP0vYc2b",
+"brand": "",
+"url_magazin": "https://robazar.ro/aeroterma-electrica-fan-heater-engros-putere-2000w-2-trepte-de-incalzire-radiator-portabil-r-1180-clone",
+"pret_vechi": null
+},
+{
+"titlu": "AEROTERMA DE PRIZA MICA",
+"pret": 87.5,
+"imagine": "https://bazarulonline.ro/images/detailed/12256/1989cc76e23a4c8b.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Frobazar.ro%2Faeroterma-de-priza-mica",
+"magazin": "robazar.ro",
+"id": "w9H36gdOTJW1",
+"brand": "",
+"url_magazin": "https://robazar.ro/aeroterma-de-priza-mica",
+"pret_vechi": null
+},
+{
+"titlu": "Aeroterma de podea Zilan ZLN5534 Alba, putere 2000W, indicator luminos, termostat reglabil",
+"pret": 88.0,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/215885769/image-22f40cb120754264983527c0d64d53d3.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Faeroterma-de-podea-zilan-zln5534-alba-putere-2000w-indicator-luminos-termostat-reglabil-658514%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "TxTYPvwZcPyN",
+"brand": "OEM",
+"url_magazin": "https://infinity.ro/aeroterma-de-podea-zilan-zln5534-alba-putere-2000w-indicator-luminos-termostat-reglabil-658514/p?utm_source=2performant",
+"pret_vechi": 118.0
+},
+{
+"titlu": "Aeroterma pentru incalzire de 100W, Maltec 101540",
+"pret": 95.73,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/264735102/image-c7c3673d79be494ebfa55a784e366442.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Faeroterma-pentru-incalzire-de-100w-maltec-101540-808297%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "EONqj_8O2jH0",
+"brand": "Geko",
+"url_magazin": "https://infinity.ro/aeroterma-pentru-incalzire-de-100w-maltec-101540-808297/p?utm_source=2performant",
+"pret_vechi": null
+},
+{
+"titlu": "Mini Aeroterma Electrica pentru Camera sau Birou, Afisaj LED cu Control Temperatura, Element de Incalzire",
+"pret": 99.0,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/269007328/SKU-5534969-Image-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fmini-aeroterma-electrica-pentru-camera-sau-birou-afisaj-led-cu-control-temperatura-element-de-incalzire-1586158%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "VBS4RGmcq8wh",
+"brand": "OEM",
+"url_magazin": "https://infinity.ro/mini-aeroterma-electrica-pentru-camera-sau-birou-afisaj-led-cu-control-temperatura-element-de-incalzire-1586158/p?utm_source=2performant",
+"pret_vechi": null
+},
+{
+"titlu": "Aeroterma 400 W, programabil 12 ore, display Led, negru",
+"pret": 99.0,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/268998060/SKU-5095456-Image-1.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Faeroterma-400-w-programabil-12-ore-display-led-negru-1197905%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "gOw9aAU4t52T",
+"brand": "OEM",
+"url_magazin": "https://infinity.ro/aeroterma-400-w-programabil-12-ore-display-led-negru-1197905/p?utm_source=2performant",
+"pret_vechi": 150.0
+},
+{
+"titlu": "Aeroterma ceramica Zilan ZLN2281 Negru, ecran LCD, foarte puternica si comapacta",
+"pret": 106.0,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/215790740/image-1efbf5dc971b465f9320f7d1f0c3dccf.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Faeroterma-ceramica-zilan-zln2281-negru-ecran-lcd-foarte-puternica-si-comapacta-651500%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "N38lVobd7pSt",
+"brand": "OEM",
+"url_magazin": "https://infinity.ro/aeroterma-ceramica-zilan-zln2281-negru-ecran-lcd-foarte-puternica-si-comapacta-651500/p?utm_source=2performant",
+"pret_vechi": 188.0
+},
+{
+"titlu": "Radiator cu aeroterma si umidificator 1600 W, 4 rezistente / ZLN 1114",
+"pret": 116.51,
+"imagine": "https://bazarulonline.ro/images/detailed/2410/189299481-scaled.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Frobazar.ro%2Fradiator-cu-aeroterma-si-umidificator-1600-w-4-rezistente-zln-1114",
+"magazin": "robazar.ro",
+"id": "2897baf7e",
+"brand": "",
+"url_magazin": "https://robazar.ro/radiator-cu-aeroterma-si-umidificator-1600-w-4-rezistente-zln-1114",
+"pret_vechi": null
+},
+{
+"titlu": "Aeroterma Aer Cald, Electrica, 2 Trepte de Incalzire, 220V-240V",
+"pret": 120.0,
+"imagine": "https://bazarulonline.ro/images/detailed/2419/2_ec953113-ba6e-4148-8c94-18372571b279_370x370_crop_center.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Frobazar.ro%2Faeroterma-aer-cald-electrica-2-trepte-de-incalzire-220v-240v-ro",
+"magazin": "robazar.ro",
+"id": "IjjTZlYsfMvm",
+"brand": "",
+"url_magazin": "https://robazar.ro/aeroterma-aer-cald-electrica-2-trepte-de-incalzire-220v-240v-ro",
+"pret_vechi": null
+},
+{
+"titlu": "Aeroterma electrica ECG KT 10, 1500 W, 2 trepte de incalzire + aer rece, oscilatie 90 de grade",
+"pret": 124.69,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/1606279/image-6dddbc9b7e294c4d9c1cd123b211cc7a.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Faeroterma-electrica-ecg-kt-10-1500-w-2-trepte-de-incalzire---aer-rece-oscilatie-90-de-grade-374714%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "MvjWVn2RXVAP",
+"brand": "ECG",
+"url_magazin": "https://infinity.ro/aeroterma-electrica-ecg-kt-10-1500-w-2-trepte-de-incalzire---aer-rece-oscilatie-90-de-grade-374714/p?utm_source=2performant",
+"pret_vechi": 203.35
+}
+],
+"magazine": [
+"evomag.ro",
+"infinity.ro",
+"robazar.ro"
+]
+},
+{
+"slug": "convector-electric",
+"tema": "incalzire",
+"tema_nume": "Încălzire",
+"titlu": "Convectoare electrice",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-19",
+"feeduri": [
+{
+"id": 9053,
+"magazin": "brico.ro"
+},
+{
+"id": 1096,
+"magazin": "evomag.ro"
+},
+{
+"id": 8925,
+"magazin": "europroduse.ro"
+},
+{
+"id": 4152,
+"magazin": "fornello.ro"
+}
+],
+"produse": [
+{
+"titlu": "Convector electric Albatros CT-20TURBO, 3 trepte, 2000 W (Alb)",
+"pret": 127.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F3765%2F3765496%2F1570014798Convector+electric+Albatros+CT-20TURBO%2C+3+trepte%2C+2000+W+%28Alb%29.jpg&type=auto&width=500&sign=SRGaJkzcHqJ6BwnJ3-l_zbcydzo4a2_q78jxttqvB6Q",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Falbatros-convector-electric-albatros-ct-20turbo-3-trepte-2000-w-alb-3765496.html",
+"magazin": "evomag.ro",
+"id": "5841dbe8a",
+"brand": "Albatros",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/albatros-convector-electric-albatros-ct-20turbo-3-trepte-2000-w-alb-3765496.html",
+"pret_vechi": null
+},
+{
+"titlu": "Convector electric Platinet PEH01, 2000 W, 3 trepte putere, Cablu 1.4m (Alb)",
+"pret": 140.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4261%2F4261038%2FPEH01.jpg&type=auto&width=500&sign=jEoS9dx8EdJX1DmtyWS-swVF1QuR3MwuvDysZqg7MB8",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Fplatinet-convector-electric-platinet-peh01-2000-w-3-trepte-putere-cablu-1.4m-alb-4261038.html",
+"magazin": "evomag.ro",
+"id": "wXZ3FjOnsEWG",
+"brand": "Platinet",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/platinet-convector-electric-platinet-peh01-2000-w-3-trepte-putere-cablu-1.4m-alb-4261038.html",
+"pret_vechi": null
+},
+{
+"titlu": "Convector electric Eldom CF2000, 2000 W (5583)",
+"pret": 151.5,
+"imagine": "https://cdn.contentspeed.ro/fornello.websales.ro/cs-content/cs-photos/products/original/convector-electric-eldom-cf2000-2000-w-5583_6650_2_17448979132309.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.fornello.ro%2Flichidari-de-stoc%2Fconvector-electric-eldom-cf2000-2000-w-5583-5583.html",
+"magazin": "fornello.ro",
+"id": "wp1uyC88eSqr",
+"brand": "Eldom",
+"url_magazin": "https://www.fornello.ro/lichidari-de-stoc/convector-electric-eldom-cf2000-2000-w-5583-5583.html",
+"pret_vechi": null
+},
+{
+"titlu": "Convector electric Albatros CT-23TURBO, 3 trepte, 2000 W (Alb/Negru)",
+"pret": 156.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F3684%2F3684208%2F1555147756CONVECTOR+ELECTRIC+ALBATROS+CT-23TURBO.JPG&type=auto&width=500&sign=HlPg3hd0NCMjH0XEF5D6KkPMLIKogzanpFaYz97_10Q",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Falbatros-convector-electric-albatros-ct-23turbo-3-trepte-2000-w-alb-negru-3684208.html",
+"magazin": "evomag.ro",
+"id": "a0d7d1de7",
+"brand": "Albatros",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/albatros-convector-electric-albatros-ct-23turbo-3-trepte-2000-w-alb-negru-3684208.html",
+"pret_vechi": null
+},
+{
+"titlu": "Convector electric de podea ZILAN ZLN6843, putere 2000W, termostat reglabil, 3 trepte de incalzire, Eco, negru",
+"pret": 175.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/convector-electric-de-podea-zilan-zln6843-putere-2000w-termostat-reglabil-3-trepte-de-incalzire-eco-negru-046303.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Finstalatii-sanitare-termice-climatizare%2Fconvector-electric-de-podea-zilan-zln6843-putere-2000w-termostat-reglabil-3-trepte-de-incalzire-eco-negru.html",
+"magazin": "brico.ro",
+"id": "G41_dHSeCeSW",
+"brand": "Zilan",
+"url_magazin": "https://www.brico.ro/instalatii-sanitare-termice-climatizare/convector-electric-de-podea-zilan-zln6843-putere-2000w-termostat-reglabil-3-trepte-de-incalzire-eco-negru.html",
+"pret_vechi": 218.0
+},
+{
+"titlu": "Convector electric Solaris, putere 1000 W, control mecanic, Termostat de siguranta, termostat reglabil, IP 24, ERP 2018,",
+"pret": 189.89,
+"imagine": "https://cdn.contentspeed.ro/fornello.websales.ro/cs-content/cs-photos/products/original/convector-electric-solaris-putere-1000-w-control_1252_14_17654731696461.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.fornello.ro%2Faparate-incalzire-aer%2Fconvectoare-electrice%2Fconvector-electric-solaris-putere-1000-w-control-mecanic-termostat-de-siguranta-termostat-reglabil-ip-24-erp-2018-pana-la-12-mp-solariskip4550m10.html",
+"magazin": "fornello.ro",
+"id": "b05d0d007",
+"brand": "SOLARIS",
+"url_magazin": "https://www.fornello.ro/aparate-incalzire-aer/convectoare-electrice/convector-electric-solaris-putere-1000-w-control-mecanic-termostat-de-siguranta-termostat-reglabil-ip-24-erp-2018-pana-la-12-mp-solariskip4550m10.html",
+"pret_vechi": null
+},
+{
+"titlu": "Convector electric Solaris, putere 2000 W, control mecanic, Termostat de siguranta, termostat reglabil, IP 24, ERP 2018,",
+"pret": 205.14,
+"imagine": "https://cdn.contentspeed.ro/fornello.websales.ro/cs-content/cs-photos/products/original/convector-electric-solaris-putere-2000-w-control_1251_13_17654731989806.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.fornello.ro%2Faparate-incalzire-aer%2Fconvectoare-electrice%2Fconvector-electric-solaris-putere-2000-w-control-mecanic-termostat-de-siguranta-termostat-reglabil-ip-24-erp-2018-pana-la-24-mp-kip4570m20.html",
+"magazin": "fornello.ro",
+"id": "2c400c5ca",
+"brand": "SOLARIS",
+"url_magazin": "https://www.fornello.ro/aparate-incalzire-aer/convectoare-electrice/convector-electric-solaris-putere-2000-w-control-mecanic-termostat-de-siguranta-termostat-reglabil-ip-24-erp-2018-pana-la-24-mp-kip4570m20.html",
+"pret_vechi": null
+},
+{
+"titlu": "Convector electric Turbo ZILAN ZLN6850, aeroterma, putere 2000W, 3 trepte de incalzire, termostat, 56 dB, alb",
+"pret": 209.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/convector-electric-turbo-zilan-zln6850-aeroterma-putere-2000w-3-trepte-de-incalzire-termostat-56-db-alb-943752.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Finstalatii-sanitare-termice-climatizare%2Fconvector-electric-turbo-zilan-zln6850-aeroterma-putere-2000w-3-trepte-de-incalzire-termostat-56-db-alb.html",
+"magazin": "brico.ro",
+"id": "-W8lWoFpqchJ",
+"brand": "Zilan",
+"url_magazin": "https://www.brico.ro/instalatii-sanitare-termice-climatizare/convector-electric-turbo-zilan-zln6850-aeroterma-putere-2000w-3-trepte-de-incalzire-termostat-56-db-alb.html",
+"pret_vechi": 261.0
+},
+{
+"titlu": "Convector electric de pardoseala Tesy CN 202 ZF - 2000 W",
+"pret": 215.2,
+"imagine": "https://cdn.contentspeed.ro/fornello.websales.ro/cs-content/cs-photos/products/original/convector-electric-de-pardoseala-tesy-cn-202-zf-_823_1_1540402156.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.fornello.ro%2Faparate-incalzire-aer%2Fconvectoare-electrice%2Fconvector-electric-de-pardoseala-tesy-cn-202-zf-2000-w-d54rxnbbm.html",
+"magazin": "fornello.ro",
+"id": "syqxOM3lOBVF",
+"brand": "Tesy",
+"url_magazin": "https://www.fornello.ro/aparate-incalzire-aer/convectoare-electrice/convector-electric-de-pardoseala-tesy-cn-202-zf-2000-w-d54rxnbbm.html",
+"pret_vechi": null
+},
+{
+"titlu": "Convector electric Blaupunkt HCO301, 2000W, Alb/Negru",
+"pret": 216.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4324%2F4324488%2Fhco301-6b058e5c226b0.JPG&type=auto&width=500&sign=RBrlhr5VFQ4Wm_299Foc5nI4QNSsYgZxkleBDZ2KR7A",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Fblaupunkt-convector-electric-blaupunkt-hco301-2000w-alb-negru-4324488.html",
+"magazin": "evomag.ro",
+"id": "vgcOLa-XnvQt",
+"brand": "Blaupunkt",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/blaupunkt-convector-electric-blaupunkt-hco301-2000w-alb-negru-4324488.html",
+"pret_vechi": null
+},
+{
+"titlu": "Convector electric ZILAN ZLN2055, 2 trepte de putere 1250W-2000W, termostat reglabil, protectie la supraincalzire",
+"pret": 233.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/convector-electric-zilan-zln2055-2-trepte-de-putere-1250w-2000w-termostat-reglabil-protectie-la-supraincalzire-239566.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Finstalatii-sanitare-termice-climatizare%2Fconvector-electric-zilan-zln2055-2-trepte-de-putere-1250w-2000w-termostat-reglabil-protectie-la-supraincalzire.html",
+"magazin": "brico.ro",
+"id": "Y_fboricFHId",
+"brand": "Zilan",
+"url_magazin": "https://www.brico.ro/instalatii-sanitare-termice-climatizare/convector-electric-zilan-zln2055-2-trepte-de-putere-1250w-2000w-termostat-reglabil-protectie-la-supraincalzire.html",
+"pret_vechi": 291.0
+},
+{
+"titlu": "Convector electric de perete sau pardoseala Solaris KIP 1000 W, control electronic, Termostat de siguranta, termostat re",
+"pret": 258.52,
+"imagine": "https://cdn.contentspeed.ro/fornello.websales.ro/cs-content/cs-photos/products/original/convector-electric-de-perete-sau-pardoseala-solari_1250_15_17654732320817.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.fornello.ro%2Faparate-incalzire-aer%2Fconvectoare-electrice%2Fconvector-electric-de-perete-sau-pardoseala-solaris-kip-1000-w-control-electronic-termostat-de-siguranta-termostat-reglabil-ip-24-erp-2018-pana-la-12-mp-solariskip4550e10.html",
+"magazin": "fornello.ro",
+"id": "f30a8ff65",
+"brand": "SOLARIS",
+"url_magazin": "https://www.fornello.ro/aparate-incalzire-aer/convectoare-electrice/convector-electric-de-perete-sau-pardoseala-solaris-kip-1000-w-control-electronic-termostat-de-siguranta-termostat-reglabil-ip-24-erp-2018-pana-la-12-mp-solariskip4550e10.html",
+"pret_vechi": null
+},
+{
+"titlu": "Convector electric de perete sau pardoseala Solaris KIP 2000 W, control electronic, Termostat de siguranta, termostat re",
+"pret": 273.78,
+"imagine": "https://cdn.contentspeed.ro/fornello.websales.ro/cs-content/cs-photos/products/original/convector-electric-de-perete-sau-pardoseala-solari_1249_14_17654732695571.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.fornello.ro%2Faparate-incalzire-aer%2Fconvectoare-electrice%2Fconvector-electric-de-perete-sau-pardoseala-solaris-kip-2000-w-control-electronic-termostat-de-siguranta-termostat-reglabil-ip-24-erp-2018-pentru-24-mp-solariskip4570.html",
+"magazin": "fornello.ro",
+"id": "365d31e37",
+"brand": "SOLARIS",
+"url_magazin": "https://www.fornello.ro/aparate-incalzire-aer/convectoare-electrice/convector-electric-de-perete-sau-pardoseala-solaris-kip-2000-w-control-electronic-termostat-de-siguranta-termostat-reglabil-ip-24-erp-2018-pentru-24-mp-solariskip4570.html",
+"pret_vechi": null
+},
+{
+"titlu": "Convector electric de podea TESY CN 03 100 MIS F, 1000W, Termostat reglabil, alb",
+"pret": 280.64,
+"imagine": "https://cdn.contentspeed.ro/fornello.websales.ro/cs-content/cs-photos/products/original/convector-electric-de-podea-tesy-cn-03-150-mis-f-_6131_1_17321312503912.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.fornello.ro%2Faparate-incalzire-aer%2Fconvectoare-electrice%2Fconvector-electric-de-podea-tesy-cn-03-100-mis-f-1000w-termostat-reglabil-alb-cn03100misf.html",
+"magazin": "fornello.ro",
+"id": "5939350de",
+"brand": "Tesy",
+"url_magazin": "https://www.fornello.ro/aparate-incalzire-aer/convectoare-electrice/convector-electric-de-podea-tesy-cn-03-100-mis-f-1000w-termostat-reglabil-alb-cn03100misf.html",
+"pret_vechi": null
+},
+{
+"titlu": "Convector electric Blaupunkt, 2000W, HCO501, Alb/Negru",
+"pret": 280.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4324%2F4324461%2Fblaupunkt-hco501-6b0571171c978.JPG&type=auto&width=500&sign=dAm2jGPnj2r7PGoHlbb4phUBNwZbCqwvgptx2w3DSII",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Fblaupunkt-convector-electric-blaupunkt-2000w-hco501-alb-negru-4324461.html",
+"magazin": "evomag.ro",
+"id": "aKBS4FPPEFiT",
+"brand": "Blaupunkt",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/blaupunkt-convector-electric-blaupunkt-2000w-hco501-alb-negru-4324461.html",
+"pret_vechi": null
+},
+{
+"titlu": "Convector electric de podea TESY CN 03 150 MIS F, 1500W, Termostat reglabil, alb",
+"pret": 304.23,
+"imagine": "https://cdn.contentspeed.ro/fornello.websales.ro/cs-content/cs-photos/products/original/convector-electric-de-podea-tesy-cn-03-250-mis-f-_6130_1_1732130999328.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.fornello.ro%2Faparate-incalzire-aer%2Fconvectoare-electrice%2Fconvector-electric-de-podea-tesy-cn-03-150-mis-f-1500w-termostat-reglabil-alb-cn03150misf.html",
+"magazin": "fornello.ro",
+"id": "e872aa60a",
+"brand": "Tesy",
+"url_magazin": "https://www.fornello.ro/aparate-incalzire-aer/convectoare-electrice/convector-electric-de-podea-tesy-cn-03-150-mis-f-1500w-termostat-reglabil-alb-cn03150misf.html",
+"pret_vechi": null
+},
+{
+"titlu": "Convector electric 1000w/2000w, negru",
+"pret": 364.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/convector-electric-1000w-2000w-negru-663821.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Finstalatii-sanitare-termice-climatizare%2Fconvector-electric-1000w-2000w-negru.html",
+"magazin": "brico.ro",
+"id": "F1yPKMyOYJT8",
+"brand": "Detoolz",
+"url_magazin": "https://www.brico.ro/instalatii-sanitare-termice-climatizare/convector-electric-1000w-2000w-negru.html",
+"pret_vechi": 455.0
+},
+{
+"titlu": "Convector electric Rowenta CO3035F1, 2200 W (Negru)",
+"pret": 454.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4122%2F4122872%2Fconvector-electric-rowenta-co3-6526c4b0dab40.JPG&type=auto&width=500&sign=cIyUJgNCRrCIMxb3BIQOss6u0Kj2pVgNSRZXk-_p2ms",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Frowenta-convector-electric-rowenta-co3035f1-2200-w-negru-4122872.html",
+"magazin": "evomag.ro",
+"id": "G0MGHlO7nsds",
+"brand": "Rowenta",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/rowenta-convector-electric-rowenta-co3035f1-2200-w-negru-4122872.html",
+"pret_vechi": null
+},
+{
+"titlu": "Convector electric 2000 W cu panou frontal din sticla securizata, 2 trepte de incalzire, termostat reglabil, afisaj LED",
+"pret": 501.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/convector-electric-2000-w-cu-panou-frontal-din-sticla-securizata-2-trepte-de-incalzire-termostat-reglabil-afisaj-led-si-temporizator-24-ore-montaj-343087.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Finstalatii-sanitare-termice-climatizare%2Fconvector-electric-2000-w-cu-panou-frontal-din-sticla-securizata-2-trepte-de-incalzire-termostat-reglabil-afisaj-led-si-temporizator-24-ore-montaj.html",
+"magazin": "brico.ro",
+"id": "IpRNdS35gW2o",
+"brand": "Brius",
+"url_magazin": "https://www.brico.ro/instalatii-sanitare-termice-climatizare/convector-electric-2000-w-cu-panou-frontal-din-sticla-securizata-2-trepte-de-incalzire-termostat-reglabil-afisaj-led-si-temporizator-24-ore-montaj.html",
+"pret_vechi": 626.0
+},
+{
+"titlu": "Convector electric de perete AENO AGH0012S, 500W, 12 m², LED, Wi-Fi, Senzori de inclinare si cadere, IP24 (Negru)",
+"pret": 1092.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4291%2F4291125%2F69cf520394c50.png&type=auto&width=500&sign=wRWAT4YhgrhJ9mSYsU9upRtxScLuNPpdQMC7QPjUZTg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Faeno-convector-electric-de-perete-aeno-agh0012s-500w-12-m-led-wi-fi-senzori-de-inclinare-si-cadere-ip24-negru-4291125.html",
+"magazin": "evomag.ro",
+"id": "qIkN9pBb0RK1",
+"brand": "AENO",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/aeno-convector-electric-de-perete-aeno-agh0012s-500w-12-m-led-wi-fi-senzori-de-inclinare-si-cadere-ip24-negru-4291125.html",
+"pret_vechi": null
+},
+{
+"titlu": "Convector electric de perete AENO AGH0011S, 500W, 12 m², LED, Wi-Fi, Senzori de inclinare si cadere, IP24 (Alb)",
+"pret": 1092.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4291%2F4291126%2F69cf51f053ba1.png&type=auto&width=500&sign=EMoSqKFt2WhcoZRwQ1-gkiAwukCfyqXt0F59JTyQdS4",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Faeno-convector-electric-de-perete-aeno-agh0011s-500w-12-m-led-wi-fi-senzori-de-inclinare-si-cadere-ip24-alb-4291126.html",
+"magazin": "evomag.ro",
+"id": "ZUFcgzhfF-uj",
+"brand": "AENO",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/aeno-convector-electric-de-perete-aeno-agh0011s-500w-12-m-led-wi-fi-senzori-de-inclinare-si-cadere-ip24-alb-4291126.html",
+"pret_vechi": null
+}
+],
+"magazine": [
+"brico.ro",
+"evomag.ro",
+"fornello.ro"
+]
+},
+{
+"slug": "panou-radiant",
+"tema": "incalzire",
+"tema_nume": "Încălzire",
+"titlu": "Panouri radiante",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-19",
+"feeduri": [
+{
+"id": 6225,
+"magazin": "materialeelectrice.ro"
+},
+{
+"id": 9434,
+"magazin": "vidaxl.ro"
+},
+{
+"id": 7997,
+"magazin": "gossi.ro"
+},
+{
+"id": 5439,
+"magazin": "micul-meserias.ro"
+}
+],
+"produse": [
+{
+"titlu": "Panou Radiant cu Montaj pe Perete Vortice Thermologika 600/1200/1800 W",
+"pret": 619.0,
+"imagine": "https://micul-meserias.ro/image/cache/catalog/VENTILATIE/panouri-radiante--ws-b02f/panou-radiant-cu-montaj-pe-perete-vortice-thermologika-1300x1300_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fmicul-meserias.ro%2Fpanou-radiant-cu-montaj-pe-perete-vortice-thermologika-600-1200-1800-w",
+"magazin": "micul-meserias.ro",
+"id": "7097820fe",
+"brand": "UNIVERSAL",
+"url_magazin": "https://micul-meserias.ro/panou-radiant-cu-montaj-pe-perete-vortice-thermologika-600-1200-1800-w",
+"pret_vechi": 750.0
+},
+{
+"titlu": "vidaXL Panou radiant, alb, 465 x 900 mm",
+"pret": 735.99,
+"imagine": "https://vdxl.im/8718475859130_m_en_hd_1.jpg?t=1727787813",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.vidaxl.ro%2Fe%2FvidaXLPanouradiant%2Calb%2C465x900mm%2F8718475859130.html%3Futm_source%3D2performant%26utm_medium%3Daffiliate",
+"magazin": "vidaxl.ro",
+"id": "ZvoyMzyjMLO6",
+"brand": "vidaXL",
+"url_magazin": "https://www.vidaxl.ro/e/vidaXLPanouradiant,alb,465x900mm/8718475859130.html?utm_source=2performant&utm_medium=affiliate",
+"pret_vechi": null
+},
+{
+"titlu": "Gossi panou radiant, alb, 542 x 900 mm",
+"pret": 738.0,
+"imagine": "https://gossi.ro/images/detailed/4904/Gossi-panou-radiant--alb--542-x-900-mm.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgossi.ro%2Fgossi-panou-radiant-alb-542-x-900-mm%2F",
+"magazin": "gossi.ro",
+"id": "PjyXqCF3s0I4",
+"brand": "Gossi",
+"url_magazin": "https://gossi.ro/gossi-panou-radiant-alb-542-x-900-mm/",
+"pret_vechi": null
+},
+{
+"titlu": "vidaXL Panou radiant, alb, 542 x 900 mm",
+"pret": 742.99,
+"imagine": "https://vdxl.im/8718475859147_m_en_hd_1.jpg?t=1727787825",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.vidaxl.ro%2Fe%2FvidaXLPanouradiant%2Calb%2C542x900mm%2F8718475859147.html%3Futm_source%3D2performant%26utm_medium%3Daffiliate",
+"magazin": "vidaxl.ro",
+"id": "83XU-Hm1Z8hM",
+"brand": "vidaXL",
+"url_magazin": "https://www.vidaxl.ro/e/vidaXLPanouradiant,alb,542x900mm/8718475859147.html?utm_source=2performant&utm_medium=affiliate",
+"pret_vechi": null
+},
+{
+"titlu": "Panou radiant pentru tavan MAGNUM Sol Tip 250: 59 x 59 x 4 cm 300 W",
+"pret": 828.66,
+"imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/36326.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-pentru-tavan-magnum-sol-tip-250-59-x-59-x-4-cm-240-w%3Fshare%3D55742",
+"magazin": "materialeelectrice.ro",
+"id": "5aa2811db",
+"brand": "Magnum",
+"url_magazin": "https://www.materialeelectrice.ro/panou-radiant-pentru-tavan-magnum-sol-tip-250-59-x-59-x-4-cm-240-w?share=55742",
+"pret_vechi": null
+},
+{
+"titlu": "Panou Radiant infrarosu Industrial 3200W Zobo ZB-IE32 (100 mc)",
+"pret": 862.0,
+"imagine": "https://micul-meserias.ro/image/cache/catalog/utilaje-uz-casnic/tunuri-de-caldura/Zobo/Panouri/Panou_radiant-infrarosu-4590003032-1300x1300_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fmicul-meserias.ro%2Fpanou-radiant-infrarosu-industrial-3200w-zobo-zb-ie32-100-mc",
+"magazin": "micul-meserias.ro",
+"id": "23a088564",
+"brand": "Zobo",
+"url_magazin": "https://micul-meserias.ro/panou-radiant-infrarosu-industrial-3200w-zobo-zb-ie32-100-mc",
+"pret_vechi": 1050.0
+},
+{
+"titlu": "Panou radiant Sunpower 350W, IP44, TÜV, max 105°C",
+"pret": 864.34,
+"imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/1427355.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-sunpower-350w-ip44-tuev-max-1050c-270857%3Fshare%3D55742",
+"magazin": "materialeelectrice.ro",
+"id": "ea6f5519d",
+"brand": "Schrack",
+"url_magazin": "https://www.materialeelectrice.ro/panou-radiant-sunpower-350w-ip44-tuev-max-1050c-270857?share=55742",
+"pret_vechi": null
+},
+{
+"titlu": "Panou radiant de perete din marmura 250W 60x40 cm",
+"pret": 952.35,
+"imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/45671.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-de-perete-din-marmura-magnum-marbel-650w%3Fshare%3D55742",
+"magazin": "materialeelectrice.ro",
+"id": "d2b1622bb",
+"brand": "Cavi",
+"url_magazin": "https://www.materialeelectrice.ro/panou-radiant-de-perete-din-marmura-magnum-marbel-650w?share=55742",
+"pret_vechi": null
+},
+{
+"titlu": "Panou radiant MAGNUM Glassheat Bathroompanel 400W 48x84x14cm alb, termostat inclus",
+"pret": 1184.58,
+"imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/36318.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-magnum-glassheat-bathroompanel-400w-48x84x14cm-alb-termostat-inclus%3Fshare%3D55742",
+"magazin": "materialeelectrice.ro",
+"id": "9aa405ede",
+"brand": "Magnum",
+"url_magazin": "https://www.materialeelectrice.ro/panou-radiant-magnum-glassheat-bathroompanel-400w-48x84x14cm-alb-termostat-inclus?share=55742",
+"pret_vechi": null
+},
+{
+"titlu": "Panou radiant Sunpower 550W, IP44, TÜV, max 105°C",
+"pret": 1208.11,
+"imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/1427356.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-sunpower-550w-ip44-tuev-max-1050c-270858%3Fshare%3D55742",
+"magazin": "materialeelectrice.ro",
+"id": "48b090f3f",
+"brand": "Schrack",
+"url_magazin": "https://www.materialeelectrice.ro/panou-radiant-sunpower-550w-ip44-tuev-max-1050c-270858?share=55742",
+"pret_vechi": null
+},
+{
+"titlu": "Panou radiant pentru tavan MAGNUM Sol Tip 500: 119 x 59 x 4 cm 500 W",
+"pret": 1243.0,
+"imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/36327.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-pentru-tavan-magnum-sol-tip-500-119-x-59-x-4-cm-500-w%3Fshare%3D55742",
+"magazin": "materialeelectrice.ro",
+"id": "c0f6dc3a4",
+"brand": "Magnum",
+"url_magazin": "https://www.materialeelectrice.ro/panou-radiant-pentru-tavan-magnum-sol-tip-500-119-x-59-x-4-cm-500-w?share=55742",
+"pret_vechi": null
+},
+{
+"titlu": "Panou radiant MAGNUM Infrarosu 1000W",
+"pret": 1301.37,
+"imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/36320.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-magnum-infrarosu-1000w%3Fshare%3D55742",
+"magazin": "materialeelectrice.ro",
+"id": "f80a9880b",
+"brand": "Magnum",
+"url_magazin": "https://www.materialeelectrice.ro/panou-radiant-magnum-infrarosu-1000w?share=55742",
+"pret_vechi": null
+},
+{
+"titlu": "Panou radiant Sunpower 750W, IP44, TÜV, max 105°C",
+"pret": 1372.51,
+"imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/1427357.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-sunpower-750w-ip44-tuev-max-1050c-270859%3Fshare%3D55742",
+"magazin": "materialeelectrice.ro",
+"id": "c8d930dbc",
+"brand": "Schrack",
+"url_magazin": "https://www.materialeelectrice.ro/panou-radiant-sunpower-750w-ip44-tuev-max-1050c-270859?share=55742",
+"pret_vechi": null
+}
+],
+"magazine": [
+"gossi.ro",
+"materialeelectrice.ro",
+"micul-meserias.ro",
 "vidaxl.ro"
 ]
 },

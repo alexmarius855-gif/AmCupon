@@ -696,8 +696,8 @@
    "magazine": 131
   },
   "2026-12-19": {
-   "promotii": 227,
-   "magazine": 129
+   "promotii": 228,
+   "magazine": 130
   }
  },
  "magazine": {
@@ -2090,6 +2090,15 @@
    }
   ],
   "bsgmag.ro": [
+   {
+    "k": "winterdeals|18pro",
+    "titlu": "WINTER DEALS",
+    "cod": true,
+    "prima": "2026-12-19",
+    "ultima": "2026-12-19",
+    "expira": "2027-01-15",
+    "activa": true
+   },
    {
     "k": "blackfriday|",
     "titlu": "BLACK FRIDAY",
