@@ -1,13 +1,13 @@
 {
-  "generat": "2026-12-18",
+  "generat": "2026-12-19",
   "total_magazine": 422,
-  "cu_promotie": 73,
+  "cu_promotie": 71,
   "cu_cod_real": 15,
-  "doar_oferta": 58,
-  "procent_cu_promotie": 17.3,
+  "doar_oferta": 56,
+  "procent_cu_promotie": 16.8,
   "procent_cu_cod": 3.6,
   "reducere_mediana_generala": 30,
-  "magazine_cu_procent_declarat": 43,
+  "magazine_cu_procent_declarat": 41,
   "categorii": [
     {
       "slug": "carti-educatie",
@@ -91,15 +91,6 @@
       "esantion": 1
     },
     {
-      "slug": "cadouri-flori",
-      "nume": "Cadouri & flori",
-      "magazine": 11,
-      "cu_promotie": 2,
-      "reducere_mediana": null,
-      "reducere_max": null,
-      "esantion": 1
-    },
-    {
       "slug": "animale",
       "nume": "Pet shop",
       "magazine": 15,
@@ -109,13 +100,13 @@
       "esantion": 1
     },
     {
-      "slug": "bijuterii",
-      "nume": "Bijuterii & ceasuri",
-      "magazine": 10,
+      "slug": "cadouri-flori",
+      "nume": "Cadouri & flori",
+      "magazine": 11,
       "cu_promotie": 1,
       "reducere_mediana": null,
       "reducere_max": null,
-      "esantion": 1
+      "esantion": 0
     },
     {
       "slug": "software",
@@ -130,6 +121,15 @@
       "slug": "mancare-bauturi",
       "nume": "Mâncare & băuturi",
       "magazine": 9,
+      "cu_promotie": 0,
+      "reducere_mediana": null,
+      "reducere_max": null,
+      "esantion": 0
+    },
+    {
+      "slug": "bijuterii",
+      "nume": "Bijuterii & ceasuri",
+      "magazine": 10,
       "cu_promotie": 0,
       "reducere_mediana": null,
       "reducere_max": null,

@@ -1,6 +1,6 @@
 {
 "_nota": "Generat de scripts/criterii_produse.py. Doar pagini aprobate, doar produse cu pretul confirmat pe site-ul magazinului.",
-"actualizat": "2026-12-18",
+"actualizat": "2026-12-19",
 "criterii": [
 {
 "slug": "friteuza-aer-cald-5-6-litri",
@@ -2339,6 +2339,123 @@
 "1cctv.ro",
 "dacris.net",
 "interlink.ro"
+],
+"publicat": true
+},
+{
+"slug": "monitor-4k",
+"tema": "monitoare",
+"tema_nume": "Monitoare",
+"titlu": "Monitoare 4K",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-17",
+"feeduri": [
+{
+"id": 1256,
+"magazin": "itarena.ro"
+},
+{
+"id": 8969,
+"magazin": "ozone.ro"
+},
+{
+"id": 8937,
+"magazin": "dacris.net"
+},
+{
+"id": 1539,
+"magazin": "dwyn.ro"
+}
+],
+"produse": [
+{
+"titlu": "Monitor LED Samsung ViewFinity S7 S70H LS27H700EAUXEN 27\" 4K Ultra HD 60Hz 5ms Black",
+"pret": 972.69,
+"imagine": "http://www.itarena.ro/images/products/2026-10-02/original/530839_jpg.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fmonitoare%2Fmonitor_led_samsung_viewfinity_s7_s70h_ls27h700eauxen_27_4k_ultra_hd_60hz_5ms_black.html",
+"magazin": "itarena.ro",
+"id": "gluxOysF2n0y",
+"brand": "Samsung",
+"url_magazin": "https://www.itarena.ro/monitoare/monitor_led_samsung_viewfinity_s7_s70h_ls27h700eauxen_27_4k_ultra_hd_60hz_5ms_black.html",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor LED Samsung ViewFinity LS27D700EAUXEN 27\" 4K Ultra HD 60Hz 5ms Black",
+"pret": 1152.68,
+"imagine": "http://www.itarena.ro/images/products/2024-12-17/original/477613_jpg.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fmonitoare%2Fmonitor_led_samsung_viewfinity_ls27d700eauxen_27_4k_ultra_hd_60hz_5ms_black.html",
+"magazin": "itarena.ro",
+"id": "73nMFr4myzwa",
+"brand": "Samsung",
+"url_magazin": "https://www.itarena.ro/monitoare/monitor_led_samsung_viewfinity_ls27d700eauxen_27_4k_ultra_hd_60hz_5ms_black.html",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor LED Samsung ViewFinity S7 S70H LS32H700EAUXEN 32\" 4K Ultra HD 60Hz 5ms Black",
+"pret": 1229.82,
+"imagine": "http://www.itarena.ro/images/products/2026-10-02/original/530858_jpg.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fmonitoare%2Fmonitor_led_samsung_viewfinity_s7_s70h_ls32h700eauxen_32_4k_ultra_hd_60hz_5ms_black.html",
+"magazin": "itarena.ro",
+"id": "cYEk6NE11DBq",
+"brand": "Samsung",
+"url_magazin": "https://www.itarena.ro/monitoare/monitor_led_samsung_viewfinity_s7_s70h_ls32h700eauxen_32_4k_ultra_hd_60hz_5ms_black.html",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor LED AOC U27B3A 27\" 4K Ultra HD 60Hz HDMI DP Black",
+"pret": 1306.63,
+"imagine": "http://www.itarena.ro/images/products/2024-11-05/original/474614_jpg.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fmonitoare%2Fmonitor_led_aoc_u27b3a_27_4k_ultra_hd_60hz_hdmi_dp_black.html",
+"magazin": "itarena.ro",
+"id": "_T3V6Hs1pC1k",
+"brand": "AOC",
+"url_magazin": "https://www.itarena.ro/monitoare/monitor_led_aoc_u27b3a_27_4k_ultra_hd_60hz_hdmi_dp_black.html",
+"pret_vechi": null,
+"verificat": "2026-12-19"
+},
+{
+"titlu": "Monitor LED Gigabyte G27U 27\" 4K Ultra HD 160Hz 1ms Black",
+"pret": 1434.38,
+"imagine": "http://www.itarena.ro/images/products/2026-05-18/original/517770_jpg.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fmonitoare%2Fmonitor_led_gigabyte_g27u_27_4k_ultra_hd_160hz_1ms_black.html",
+"magazin": "itarena.ro",
+"id": "rHpH21i0rUHj",
+"brand": "Gigabyte",
+"url_magazin": "https://www.itarena.ro/monitoare/monitor_led_gigabyte_g27u_27_4k_ultra_hd_160hz_1ms_black.html",
+"pret_vechi": null,
+"verificat": "2026-12-19"
+},
+{
+"titlu": "Monitor LED MSI MAG 272URDF E16 27\" Dual Mode 4K UHD/FHD 160/320Hz 0.5ms Black",
+"pret": 1533.3,
+"imagine": "http://www.itarena.ro/images/products/2026-09-29/original/529975_jpg.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fmonitoare%2Fmonitor_led_msi_mag_272urdf_e16_27_dual_mode_4k_uhdfhd_160320hz_05ms_black.html",
+"magazin": "itarena.ro",
+"id": "qu5_DNebat3U",
+"brand": "MSI",
+"url_magazin": "https://www.itarena.ro/monitoare/monitor_led_msi_mag_272urdf_e16_27_dual_mode_4k_uhdfhd_160320hz_05ms_black.html",
+"pret_vechi": null,
+"verificat": "2026-12-19"
+},
+{
+"titlu": "Monitor SAMSUNG Smart LS32FM700UUXDU 32\" 4K Ultra HD 60Hz 4ms Negru",
+"pret": 1608.01,
+"imagine": "http://www.itarena.ro/images/products/2026-05-12/original/517437_jpg.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fmonitoare%2Fmonitor_samsung_smart_ls32fm700uuxdu_32_4k_ultra_hd_60hz_4ms_negru.html",
+"magazin": "itarena.ro",
+"id": "5sKru7dUm3Zv",
+"brand": "Samsung",
+"url_magazin": "https://www.itarena.ro/monitoare/monitor_samsung_smart_ls32fm700uuxdu_32_4k_ultra_hd_60hz_4ms_negru.html",
+"pret_vechi": null,
+"verificat": "2026-12-19"
+}
+],
+"magazine": [
+"itarena.ro"
 ],
 "publicat": true
 },
