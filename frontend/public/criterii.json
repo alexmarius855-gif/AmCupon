@@ -1,6 +1,6 @@
 {
 "_nota": "Generat de scripts/criterii_produse.py. Doar pagini aprobate, doar produse cu pretul confirmat pe site-ul magazinului.",
-"actualizat": "2026-12-19",
+"actualizat": "2026-12-20",
 "criterii": [
 {
 "slug": "friteuza-aer-cald-5-6-litri",
@@ -2524,6 +2524,18 @@
 "url_magazin": "https://www.dacris.net/s3225qs-dl-monitor-31-5--s3225qs-4k-uhd-3840x216/p?skuId=233742",
 "pret_vechi": null,
 "verificat": "2026-12-19"
+},
+{
+"titlu": "DL MONITOR 27 P2725QE LED 4K 3840x2160 DL MONITOR 27` P2725QE LED 4K 3840x2160",
+"pret": 2531.5,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1026786/overlay_bb2c5db225f6b9cac9787eff8782ef45.jpg?v=638871027119430000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fp2725qe-dl-monitor-27--p2725qe-led-4k-3840x2160%2Fp%3FskuId%3D238575",
+"magazin": "dacris.net",
+"id": "JBJWy_5Iba7X",
+"brand": "Dell",
+"url_magazin": "https://www.dacris.net/p2725qe-dl-monitor-27--p2725qe-led-4k-3840x2160/p?skuId=238575",
+"pret_vechi": null,
+"verificat": "2026-12-20"
 }
 ],
 "magazine": [

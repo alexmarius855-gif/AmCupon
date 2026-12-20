@@ -1,6 +1,6 @@
 {
-  "generat": "2026-12-19",
-  "total_magazine": 422,
+  "generat": "2026-12-20",
+  "total_magazine": 421,
   "cu_promotie": 72,
   "cu_cod_real": 16,
   "doar_oferta": 56,
@@ -57,7 +57,7 @@
     {
       "slug": "electronice",
       "nume": "Electronice & IT",
-      "magazine": 33,
+      "magazine": 32,
       "cu_promotie": 7,
       "reducere_mediana": null,
       "reducere_max": null,
