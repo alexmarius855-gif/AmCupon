@@ -1,6 +1,6 @@
 {
   "generat": "2026-12-20",
-  "total_magazine": 421,
+  "total_magazine": 420,
   "cu_promotie": 72,
   "cu_cod_real": 16,
   "doar_oferta": 56,
@@ -39,7 +39,7 @@
     {
       "slug": "casa-gradina",
       "nume": "Casă & grădină",
-      "magazine": 90,
+      "magazine": 89,
       "cu_promotie": 14,
       "reducere_mediana": 20.0,
       "reducere_max": 70,
