@@ -1,13 +1,13 @@
 {
   "generat": "2026-12-21",
   "total_magazine": 420,
-  "cu_promotie": 69,
-  "cu_cod_real": 16,
-  "doar_oferta": 53,
-  "procent_cu_promotie": 16.4,
-  "procent_cu_cod": 3.8,
-  "reducere_mediana_generala": 25,
-  "magazine_cu_procent_declarat": 39,
+  "cu_promotie": 67,
+  "cu_cod_real": 15,
+  "doar_oferta": 52,
+  "procent_cu_promotie": 16.0,
+  "procent_cu_cod": 3.6,
+  "reducere_mediana_generala": 30,
+  "magazine_cu_procent_declarat": 37,
   "categorii": [
     {
       "slug": "marketplace",
@@ -40,10 +40,10 @@
       "slug": "sanatate",
       "nume": "Sănătate & farmacie",
       "magazine": 40,
-      "cu_promotie": 12,
-      "reducere_mediana": 25.0,
+      "cu_promotie": 11,
+      "reducere_mediana": 25,
       "reducere_max": 70,
-      "esantion": 6
+      "esantion": 5
     },
     {
       "slug": "casa-gradina",
@@ -67,10 +67,10 @@
       "slug": "electronice",
       "nume": "Electronice & IT",
       "magazine": 32,
-      "cu_promotie": 7,
+      "cu_promotie": 6,
       "reducere_mediana": null,
       "reducere_max": null,
-      "esantion": 2
+      "esantion": 1
     },
     {
       "slug": "cadouri-flori",
@@ -157,7 +157,7 @@
   "criteriu": "domeniu .ro",
   "international": {
     "total": 491,
-    "cu_promotie": 63,
+    "cu_promotie": 62,
     "cu_cod": 42
   },
   "retele": [

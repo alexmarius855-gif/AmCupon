@@ -337,7 +337,7 @@
 "titlu": "Televizoare de 43 inch",
 "nota": null,
 "in_text": "\\b43\\s*(inch|\\\")",
-"actualizat": "2026-12-16",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 235,
@@ -370,16 +370,16 @@
 "verificat": "2026-12-16"
 },
 {
-"titlu": "Televizor LED LG 43NU800B3LC 43 inch (109 cm) 4K UHD Smart TV LED TV 4K 43''(109cm) LG 43NU800B3LC",
-"pret": 1760.4,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1114849/overlay_9480b2f3ea6f3c6a86ef42c275eca22a.png.png?v=639295263655030000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F43nu800b3lc-aeuq-led-tv-4k-43---109cm--lg-43nu800b3lc%2Fp%3FskuId%3D258575",
+"titlu": "Televizor LED Horizon Diamant 43HL4331F/C 43 inch (109 cm) Full HD VIDAA LED TV 43` DIAMANT FHD-SMART 43HL4331F/C",
+"pret": 1632.81,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/633776/LED-TV-43-DIAMANT-FHD-SMART-43HL4331F-C-0.jpg?v=638962895740270000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F43hl4331f-c-led-tv-43--diamant-fhd-smart-43hl4331f-c%2Fp%3FskuId%3D228399",
 "magazin": "dacris.net",
-"id": "KCukl1PITiWv",
-"brand": "LG",
-"url_magazin": "https://www.dacris.net/43nu800b3lc-aeuq-led-tv-4k-43---109cm--lg-43nu800b3lc/p?skuId=258575",
+"id": "CwaDsuaHmYRU",
+"brand": "Horizon",
+"url_magazin": "https://www.dacris.net/43hl4331f-c-led-tv-43--diamant-fhd-smart-43hl4331f-c/p?skuId=228399",
 "pret_vechi": null,
-"verificat": "2026-12-16"
+"verificat": "2026-12-21"
 },
 {
 "titlu": "Televizor LED Horizon 43HL7590U/D 43 inch 4K UHD Google TV LED TV 43` HORIZON 4K-GTV 43HL7590U/D",
@@ -442,7 +442,7 @@
 "titlu": "Televizoare de 50 inch",
 "nota": null,
 "in_text": "\\b50\\s*(inch|\\\")",
-"actualizat": "2026-12-16",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 235,
@@ -1222,6 +1222,42 @@
 "verificat": "2026-12-21"
 },
 {
+"titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A3110, 1600W, 15 bari, capacitate rezervor 0.8 L, functie E",
+"pret": 309.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3110-1600w-15-bari-capacitate-rezervor-0-8-l-functie-eco-alb-rosu-433635.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-piccolo-xs-kp1a3110-1600w-15-bari-capacitate-rezervor-0-8-l-functie-eco-alb-rosu.html",
+"magazin": "brico.ro",
+"id": "yhPm_aM5p5FB",
+"brand": "Krups",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-piccolo-xs-kp1a3110-1600w-15-bari-capacitate-rezervor-0-8-l-functie-eco-alb-rosu.html",
+"pret_vechi": null,
+"verificat": "2026-12-21"
+},
+{
+"titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A3AF0, 1600W, 15 bari, rezervor apa 0.8L, bauturi reci cald",
+"pret": 309.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3af0-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-calde-gri-456709.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-piccolo-xs-kp1a3af0-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-calde-gri.html",
+"magazin": "brico.ro",
+"id": "QZcC9zt3KhYr",
+"brand": "Krups",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-piccolo-xs-kp1a3af0-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-calde-gri.html",
+"pret_vechi": null,
+"verificat": "2026-12-21"
+},
+{
+"titlu": "Espressor de cafea HAEGER SUPER ESPRESSO, Presiune 20 bar (pompa ULKA Italia), Cafea macinata si capsule, 1.6L, Extracti",
+"pret": 369.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-de-cafea-haeger-super-espresso-presiune-20-bar-pompa-ulka-cafea-macinata-si-capsule-1-6l-extractie-intensa-cu-aroma-bogata-incalzire-cesti-a-042449.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-de-cafea-haeger-super-espresso-presiune-20-bar-pompa-ulka-rezervor-apa-1-6l-extractie-intensa-cu-aroma-bogata-suport-inox-pentru-incalzire-cesti.html",
+"magazin": "brico.ro",
+"id": "j7aO4OzpZCoA",
+"brand": "HAEGER",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-de-cafea-haeger-super-espresso-presiune-20-bar-pompa-ulka-rezervor-apa-1-6l-extractie-intensa-cu-aroma-bogata-suport-inox-pentru-incalzire-cesti.html",
+"pret_vechi": 462.0,
+"verificat": "2026-12-21"
+},
+{
 "titlu": "Espressor KRUPS cu capsule NESCAFÉ® Dolce Gusto® Piccolo XS KP1A3110, 1600 W, functie Eco, alb & rosu",
 "pret": 370.79,
 "imagine": "https://infinityro.vteximg.com.br/arquivos/ids/276920124/Image-5.jpg",
@@ -1244,6 +1280,18 @@
 "url_magazin": "https://infinity.ro/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3af0-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-9317178/p?utm_source=2performant",
 "pret_vechi": null,
 "verificat": "2026-12-17"
+},
+{
+"titlu": "Espressor cu capsule KRUPS NESCAFÉ Dolce Gusto Genio S KP243110, 1500W, 15 bari presiune, rezervor 0.8 L, functie XL, pe",
+"pret": 399.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-genio-s-kp243110-1500w-15-bari-presiune-rezervor-0-8-l-functie-xl-peste-30-retete-bauturi-765401.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-genio-s-kp243110-1500w-15-bari-presiune-rezervor-0-8-l-functie-xl-peste-30-retete-bauturi.html",
+"magazin": "brico.ro",
+"id": "2XgAwCZ1-DW5",
+"brand": "Krups",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-genio-s-kp243110-1500w-15-bari-presiune-rezervor-0-8-l-functie-xl-peste-30-retete-bauturi.html",
+"pret_vechi": null,
+"verificat": "2026-12-21"
 }
 ],
 "magazine": [
@@ -3688,7 +3736,7 @@
 "titlu": "Scaune de gaming",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-16",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 1328,
@@ -3806,7 +3854,7 @@
 "titlu": "Scaune de birou ergonomice",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-16",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 7871,
@@ -4047,124 +4095,6 @@
 "dacris.net",
 "scauneonline.ro",
 "timebox.ro"
-],
-"publicat": true
-},
-{
-"slug": "casti-gaming",
-"tema": "casti-gaming",
-"tema_nume": "Căști de gaming",
-"titlu": "Căști de gaming",
-"nota": null,
-"in_text": null,
-"actualizat": "2026-12-16",
-"feeduri": [
-{
-"id": 1096,
-"magazin": "evomag.ro"
-},
-{
-"id": 1256,
-"magazin": "itarena.ro"
-},
-{
-"id": 8937,
-"magazin": "dacris.net"
-},
-{
-"id": 1539,
-"magazin": "dwyn.ro"
-}
-],
-"produse": [
-{
-"titlu": "Casti Gaming HP HyperX Cloud 2 Stinger Core",
-"pret": 201.53,
-"imagine": "http://www.itarena.ro/images/products/2023-10-10/original/417936_jpg.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fcasti_microfon%2Fcasti_gaming_hp_hyperx_cloud_2_stinger_core.html",
-"magazin": "itarena.ro",
-"id": "dac6b46ed",
-"brand": "HP Inc.",
-"url_magazin": "https://www.itarena.ro/casti_microfon/casti_gaming_hp_hyperx_cloud_2_stinger_core.html",
-"pret_vechi": null,
-"verificat": "2026-12-16"
-},
-{
-"titlu": "Casti Gaming cu fir Corsair HS35 V3 Alb",
-"pret": 278.28,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1073928/128fc065828cb043dcafe61fc8c1161e.png.png?v=639161309622370000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fca-9011400-ww-casti-gaming-cu-fir-corsair-hs35-v3-alb%2Fp%3FskuId%3D249566",
-"magazin": "dacris.net",
-"id": "mrUDwDYDgaiK",
-"brand": "Corsair",
-"url_magazin": "https://www.dacris.net/ca-9011400-ww-casti-gaming-cu-fir-corsair-hs35-v3-alb/p?skuId=249566",
-"pret_vechi": null,
-"verificat": "2026-12-16"
-},
-{
-"titlu": "Casti Gaming ASUS TUF Gaming H3 Gun Metal",
-"pret": 285.71,
-"imagine": "http://www.itarena.ro/images/products/2021-04-07/original/320465_jpg.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fcasti_microfon%2Fcasti_gaming_asus_tuf_gaming_h3_gun_metal.html",
-"magazin": "itarena.ro",
-"id": "w5WBDCBNCCev",
-"brand": "ASUS",
-"url_magazin": "https://www.itarena.ro/casti_microfon/casti_gaming_asus_tuf_gaming_h3_gun_metal.html",
-"pret_vechi": null,
-"verificat": "2026-12-16"
-},
-{
-"titlu": "Casti Gaming Logitech Astro A10 Lila",
-"pret": 316.98,
-"imagine": "http://www.itarena.ro/images/products/2023-11-28/original/425151_jpg.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fcasti_microfon%2Fcasti_gaming_logitech_astro_a10_lila.html",
-"magazin": "itarena.ro",
-"id": "ZyLT9UNg-L7-",
-"brand": "Logitech",
-"url_magazin": "https://www.itarena.ro/casti_microfon/casti_gaming_logitech_astro_a10_lila.html",
-"pret_vechi": null,
-"verificat": "2026-12-16"
-},
-{
-"titlu": "Casti Gaming Logitech Astro A10 Grey",
-"pret": 316.98,
-"imagine": "http://www.itarena.ro/images/products/2023-11-28/original/425127_jpg.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fcasti_microfon%2Fcasti_gaming_logitech_astro_a10_grey.html",
-"magazin": "itarena.ro",
-"id": "a1bb6481c",
-"brand": "Logitech",
-"url_magazin": "https://www.itarena.ro/casti_microfon/casti_gaming_logitech_astro_a10_grey.html",
-"pret_vechi": null,
-"verificat": "2026-12-16"
-},
-{
-"titlu": "Casti Gaming Logitech Astro A10 Black",
-"pret": 323.22,
-"imagine": "http://www.itarena.ro/images/products/2023-11-28/original/425143_jpg.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fcasti_microfon%2Fcasti_gaming_logitech_astro_a10_black.html",
-"magazin": "itarena.ro",
-"id": "2ca214a98",
-"brand": "Logitech",
-"url_magazin": "https://www.itarena.ro/casti_microfon/casti_gaming_logitech_astro_a10_black.html",
-"pret_vechi": null,
-"verificat": "2026-12-16"
-},
-{
-"titlu": "Casti Gaming Corsair VOID RGB ELITE 7.1 Negru",
-"pret": 351.23,
-"imagine": "http://www.itarena.ro/images/products/2023-10-06/original/417510_jpg.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fcasti_microfon%2Fcasti_gaming_corsair_void_rgb_elite_71_negru.html",
-"magazin": "itarena.ro",
-"id": "f79f1cf5b",
-"brand": "Corsair",
-"url_magazin": "https://www.itarena.ro/casti_microfon/casti_gaming_corsair_void_rgb_elite_71_negru.html",
-"pret_vechi": null,
-"verificat": "2026-12-16"
-}
-],
-"magazine": [
-"dacris.net",
-"itarena.ro"
 ],
 "publicat": true
 }

@@ -704,8 +704,8 @@
    "magazine": 130
   },
   "2026-12-21": {
-   "promotii": 223,
-   "magazine": 127
+   "promotii": 219,
+   "magazine": 124
   }
  },
  "magazine": {
@@ -3494,7 +3494,7 @@
     "prima": "2026-12-14",
     "ultima": "2026-12-21",
     "expira": "2026-12-21",
-    "activa": true
+    "activa": false
    },
    {
     "k": "oferteleluniidecembrieladrmax|",
@@ -4056,7 +4056,7 @@
     "prima": "2026-11-23",
     "ultima": "2026-12-21",
     "expira": "2026-12-22",
-    "activa": true
+    "activa": false
    }
   ],
   "emag.ro": [
@@ -8569,7 +8569,7 @@
     "prima": "2026-12-05",
     "ultima": "2026-12-21",
     "expira": "2026-12-21",
-    "activa": true
+    "activa": false
    },
    {
     "k": "blackweekendmobilstore20laaccesorii2729nov|",
@@ -8759,13 +8759,22 @@
   ],
   "myterra.ro": [
    {
+    "k": "familypackeditiadeiarna25laoricare3produsedoterra|",
+    "titlu": "Family Pack – Ediția de Iarnă: −25% la oricare 3 produse doTERRA",
+    "cod": false,
+    "prima": "2026-12-21",
+    "ultima": "2026-12-21",
+    "expira": "2027-01-15",
+    "activa": true
+   },
+   {
     "k": "familypackdecraciun25laoricare3produsedoterra|",
     "titlu": "Family Pack de Crăciun: −25% la oricare 3 produse doTERRA",
     "cod": false,
     "prima": "2026-12-17",
     "ultima": "2026-12-21",
     "expira": "2026-12-21",
-    "activa": true
+    "activa": false
    }
   ],
   "nadula.com": [
@@ -12737,7 +12746,7 @@
     "prima": "2026-09-30",
     "ultima": "2026-12-21",
     "expira": "2026-12-21",
-    "activa": true
+    "activa": false
    },
    {
     "k": "promotiireumatism|",
