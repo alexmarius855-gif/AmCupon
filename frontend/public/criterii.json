@@ -1,6 +1,6 @@
 {
 "_nota": "Generat de scripts/criterii_produse.py. Doar pagini aprobate, doar produse cu pretul confirmat pe site-ul magazinului.",
-"actualizat": "2026-12-20",
+"actualizat": "2026-12-21",
 "criterii": [
 {
 "slug": "friteuza-aer-cald-5-6-litri",
@@ -1150,6 +1150,18 @@
 "url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-krups-espresseria-ea816170-1450w-15-bari-3-trepte-de-temperatura-rezervor-boabe-260g-rezervor-apa-detasabil-1-7l-duza-capp.html",
 "pret_vechi": null,
 "verificat": "2026-12-20"
+},
+{
+"titlu": "Espressor automat Krups Intuition Experience+ EA877A10, presiune 15 bari, peste 20 de retete, Milk Advanced Technology",
+"pret": 2899.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-automat-krups-intuition-experience-ea877a10-presiune-15-bari-peste-20-de-retete-milk-advanced-technology-101989.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-automat-krups-intuition-experience-ea877a10-presiune-15-bari-peste-20-de-retete-milk-advanced-technology.html",
+"magazin": "brico.ro",
+"id": "3jrhwZnbgKJA",
+"brand": "Krups",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-krups-intuition-experience-ea877a10-presiune-15-bari-peste-20-de-retete-milk-advanced-technology.html",
+"pret_vechi": null,
+"verificat": "2026-12-21"
 }
 ],
 "magazine": [

@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-12-20",
+"actualizat": "2026-12-21",
 "criterii": [
 {
 "slug": "masina-de-spalat-6-kg",
@@ -589,7 +589,7 @@
 "titlu": "Mașini de spălat de 10 kg",
 "nota": "Capacitatea se referă la greutatea rufelor uscate pe care le poți pune o dată în cuvă.",
 "in_text": "\\b10\\s*kg\\b",
-"actualizat": "2026-12-16",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 1096,
@@ -618,17 +618,6 @@
 "id": "Tx5g_tTfbd1E",
 "brand": "Albatros",
 "url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/albatros/463669-masina-de-spalat-rufe-semiautomata-albatros-wms10-4-spalare-10-kg-stoarcere-6-5-kg-500w-200w-alb-verde/",
-"pret_vechi": null
-},
-{
-"titlu": "Albatros Masina de spalat Albatros AWMI14107, 10 kg, 1400rpm, Clasa A",
-"pret": 1392.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/382877/full/albatros-awmi14107-1166447.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Falbatros%2F382877-masina-de-spalat-albatros-awmi14107-10-kg-1400rpm-clasa-a%2F",
-"magazin": "dwyn.ro",
-"id": "zydU76fwGynh",
-"brand": "Albatros",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/albatros/382877-masina-de-spalat-albatros-awmi14107-10-kg-1400rpm-clasa-a/",
 "pret_vechi": null
 },
 {
@@ -739,17 +728,6 @@
 "id": "1VTSsKUjdVHW",
 "brand": "BOSCH",
 "url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/bosch/288879-masina-de-spalat-rufe-bosch-seria-8-wgb256041-10-kg-1600-rpm-clasa-a-home-connect-ironassist-miniload-ecosilence-drive-alb/",
-"pret_vechi": null
-},
-{
-"titlu": "BOSCH Masina de spalat rufe Bosch Seria 8 WGB254A3BY, 10 kg, 1400 rpm, i-DOS, Iron Assist, AquaStop, clasa A",
-"pret": 7149.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/455629/full/bosch-masina-de-spalat-rufe-bosch-seria-8-wgb254a3by-10-kg-1400-rpm-i-dos-iron-assist-aquastop-clasa-a-1596388.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fbosch%2F455629-masina-de-spalat-rufe-bosch-seria-8-wgb254a3by-10-kg-1400-rpm-i-dos-iron-assist-aquastop-clasa-a%2F",
-"magazin": "dwyn.ro",
-"id": "CsIhirZgEAVz",
-"brand": "BOSCH",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/bosch/455629-masina-de-spalat-rufe-bosch-seria-8-wgb254a3by-10-kg-1400-rpm-i-dos-iron-assist-aquastop-clasa-a/",
 "pret_vechi": null
 }
 ],
@@ -4956,7 +4934,8 @@
 "id": "3jrhwZnbgKJA",
 "brand": "Krups",
 "url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-krups-intuition-experience-ea877a10-presiune-15-bari-peste-20-de-retete-milk-advanced-technology.html",
-"pret_vechi": null
+"pret_vechi": null,
+"verificat": "2026-12-21"
 }
 ],
 "magazine": [
@@ -5067,7 +5046,8 @@
 "id": "8JV6aWRzsQmG",
 "brand": "Krups",
 "url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-piccolo-xs-kp1a3b10-1600w-15-bari-functie-eco-0-8l-negru-gri.html",
-"pret_vechi": null
+"pret_vechi": null,
+"verificat": "2026-12-21"
 },
 {
 "titlu": "Espressor cu capsule DeLonghi Small XS EDG210.A, 1400 W, 15 Bari, 0.8 L (Negru)",
@@ -15167,7 +15147,7 @@
 "titlu": "Smartwatch-uri cu GPS",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-14",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 8326,
@@ -15257,19 +15237,41 @@
 "verificat": "2026-12-16"
 },
 {
-"titlu": "REALME Smartwatch realme Watch S5, AMOLED 1.43 inch, GPS, apeluri Bluetooth, Rock Grey",
-"pret": 570.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/495001/full/realme-realme-watch-s5-rock-grey-1581349.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fsmartwatch-gear%2Frealme%2F495001-smartwatch-realme-watch-s5-amoled-1-43-inch-gps-apeluri-bluetooth-rock-grey%2F",
+"titlu": "Hama Smartwatch Hama 8900, 1.43 inch, AMOLED, GPS, Asistent vocal, Negru",
+"pret": 554.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/368036/full/hama-smartwatch-hama-8900-1-43-inch-amoled-gps-asistent-vocal-negru-1049435.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fsmartwatch-gear%2Fhama%2F368036-smartwatch-hama-8900-1-43-inch-amoled-gps-asistent-vocal-negru%2F",
 "magazin": "dwyn.ro",
-"id": "5SGjezSfEq4o",
+"id": "MCE3XyckkLVl",
+"brand": "Hama",
+"url_magazin": "https://www.dwyn.ro/smartwatch-gear/hama/368036-smartwatch-hama-8900-1-43-inch-amoled-gps-asistent-vocal-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "REALME Smartwatch realme Watch S5, AMOLED 1.43 inch, GPS, apeluri Bluetooth, Sand White",
+"pret": 556.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/495004/full/realme-realme-watch-s5-sand-white-1581352.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fsmartwatch-gear%2Frealme%2F495004-smartwatch-realme-watch-s5-amoled-1-43-inch-gps-apeluri-bluetooth-sand-white%2F",
+"magazin": "dwyn.ro",
+"id": "Sdfui6frOm_X",
 "brand": "REALME",
-"url_magazin": "https://www.dwyn.ro/smartwatch-gear/realme/495001-smartwatch-realme-watch-s5-amoled-1-43-inch-gps-apeluri-bluetooth-rock-grey/",
+"url_magazin": "https://www.dwyn.ro/smartwatch-gear/realme/495004-smartwatch-realme-watch-s5-amoled-1-43-inch-gps-apeluri-bluetooth-sand-white/",
+"pret_vechi": null
+},
+{
+"titlu": "MOBVOI Smartwatch Mobvoi TicWatch Pro 4G/LTE, 45mm, ecran dual AMOLED + LCD, GPS, NFC, Negru Elegant Black",
+"pret": 713.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/490726/full/mobvoi-mobvoi-ticwatch-pro-lte-45mm-elegant-black-1559518.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fsmartwatch-gear%2Fmobvoi%2F490726-smartwatch-mobvoi-ticwatch-pro-4g-lte-45mm-ecran-dual-amoled-plus-lcd-gps-nfc-negru-elegant-black%2F",
+"magazin": "dwyn.ro",
+"id": "nVGQEgBMytL3",
+"brand": "MOBVOI",
+"url_magazin": "https://www.dwyn.ro/smartwatch-gear/mobvoi/490726-smartwatch-mobvoi-ticwatch-pro-4g-lte-45mm-ecran-dual-amoled-plus-lcd-gps-nfc-negru-elegant-black/",
 "pret_vechi": null
 },
 {
 "titlu": "Smartwatch HONOR Watch 4 Pro, Ecran AMOLED 1.5inch, GPS, NFC, iOS/Android, 5ATM (Negru)",
-"pret": 862.99,
+"pret": 879.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4326%2F4326666%2Fsmartwatch-honor-watch-4-pro-6b19637ebb19d.jpg&type=auto&width=500&sign=t7og9FdgptTmLzQHS6VvJTRZsGhqaDaCbepO49_BVyk",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-smartwatch%2Fhonor-smartwatch-honor-watch-4-pro-ecran-amoled-1.5-gps-nfc-ios-android-5atm-negru-4326666.html",
 "magazin": "evomag.ro",
@@ -15290,19 +15292,8 @@
 "pret_vechi": null
 },
 {
-"titlu": "MOBVOI Smartwatch Mobvoi TicWatch Pro 4G/LTE, 45mm, ecran dual AMOLED + LCD, GPS, NFC, Negru Elegant Black",
-"pret": 988.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/490726/full/mobvoi-mobvoi-ticwatch-pro-lte-45mm-elegant-black-1559518.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fsmartwatch-gear%2Fmobvoi%2F490726-smartwatch-mobvoi-ticwatch-pro-4g-lte-45mm-ecran-dual-amoled-plus-lcd-gps-nfc-negru-elegant-black%2F",
-"magazin": "dwyn.ro",
-"id": "nVGQEgBMytL3",
-"brand": "MOBVOI",
-"url_magazin": "https://www.dwyn.ro/smartwatch-gear/mobvoi/490726-smartwatch-mobvoi-ticwatch-pro-4g-lte-45mm-ecran-dual-amoled-plus-lcd-gps-nfc-negru-elegant-black/",
-"pret_vechi": null
-},
-{
 "titlu": "Smartwatch HONOR Watch 6, Ecran AMOLED 1.46inch, Bluetooth, GPS, Android/iOS, 5 ATM/IP69 (Negru)",
-"pret": 1037.99,
+"pret": 1049.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4326%2F4326668%2Fsmartwatch-honor-watch-6-ecra-6b196674845b2.jpg&type=auto&width=500&sign=-lFwOt4uozM19-6HmBRNKy0HGSAtBIk_K_FHo6tqd_E",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-smartwatch%2Fhonor-smartwatch-honor-watch-6-ecran-amoled-1.46-bluetooth-gps-android-ios-5-atm-ip69-negru-4326668.html",
 "magazin": "evomag.ro",
@@ -15323,17 +15314,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Smartwatch Garmin Forerunner 170 Music, AMOLED 1.2inch, Bluetooth®, ANT+®, Wi-Fi®, Android/iOS, GPS, 5 ATM (Verde)",
-"pret": 1745.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4323%2F4323626%2Fgarmin-forerunner-170-music-3-6afd7ac455a8f.jpg&type=auto&width=500&sign=0Wf_O697eV-wsSKaZUlTxI8rWsxjNvf9sl6nIyi2HaA",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-smartwatch%2Fgarmin-smartwatch-garmin-forerunner-170-music-amoled-1.2-bluetooth-ant-wi-fi-android-ios-gps-5-atm-verde-4323626.html",
-"magazin": "evomag.ro",
-"id": "A3fTJhfUCdnO",
-"brand": "Garmin",
-"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-smartwatch/garmin-smartwatch-garmin-forerunner-170-music-amoled-1.2-bluetooth-ant-wi-fi-android-ios-gps-5-atm-verde-4323626.html",
-"pret_vechi": null
-},
-{
 "titlu": "Apple Ceas smartwatch Apple Watch SE 3, GPS + Cellular, 40mm, aluminiu Midnight, Sport Band Navy Blue M/L, Albastru inch",
 "pret": 1759.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/481387/full/apple-ceas-smartwatch-apple-watch-se-3-gps-plus-cellular-40mm-aluminiu-midnight-sport-band-navy-blue-m-l-albastru-inchis-1529212.jpg",
@@ -15342,17 +15322,6 @@
 "id": "ts90fEkOpTTx",
 "brand": "Apple",
 "url_magazin": "https://www.dwyn.ro/smartwatch-gear/apple/481387-ceas-smartwatch-apple-watch-se-3-gps-plus-cellular-40mm-aluminiu-midnight-sport-band-navy-blue-m-l-albastru-inchis/",
-"pret_vechi": null
-},
-{
-"titlu": "Motorola Ceas smartwatch Motorola moto watch ultra LTE 46 mm, pOLED 1.5 inch, GPS dual-band, Wear OS, NFC, Black Beauty,",
-"pret": 2019.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/480346/full/motorola-ceas-smartwatch-motorola-moto-watch-ultra-lte-46-mm-poled-1-5-inch-gps-dual-band-wear-os-nfc-black-beauty-negru-1519264.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fsmartwatch-gear%2Fmotorola%2F480346-ceas-smartwatch-motorola-moto-watch-ultra-lte-46-mm-poled-1-5-inch-gps-dual-band-wear-os-nfc-black-beauty-negru%2F",
-"magazin": "dwyn.ro",
-"id": "gvjca8yaVTHK",
-"brand": "Motorola",
-"url_magazin": "https://www.dwyn.ro/smartwatch-gear/motorola/480346-ceas-smartwatch-motorola-moto-watch-ultra-lte-46-mm-poled-1-5-inch-gps-dual-band-wear-os-nfc-black-beauty-negru/",
 "pret_vechi": null
 }
 ],
@@ -23301,7 +23270,7 @@
 "titlu": "Bucătării de jucărie",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-14",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 5171,
@@ -23321,18 +23290,6 @@
 }
 ],
 "produse": [
-{
-"titlu": "Set de Bucatarie, Jucarie Interactiv cu 13 piese – Lumini si Sunete pentru Copii, 3ani+",
-"pret": 84.0,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/270955171/image-5253a0f1b41d40d6a78e6eed445bf647.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fset-de-bucatarie-jucarie-interactiv-cu-13-piese-lumini-si-sunete-pentru-copii-3ani-9060517%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "uDgn7mJdExlp",
-"brand": "IQ Toys",
-"url_magazin": "https://infinity.ro/set-de-bucatarie-jucarie-interactiv-cu-13-piese-lumini-si-sunete-pentru-copii-3ani-9060517/p?utm_source=2performant",
-"pret_vechi": null,
-"verificat": "2026-11-05"
-},
 {
 "titlu": "Set de bucatarie troler pentru copii Engros, cu 37 de piese, 49x18x23 cm",
 "pret": 88.0,
@@ -23358,7 +23315,7 @@
 {
 "titlu": "Bucatarie copii, abur rece, robinet pompa apa, accesorii gatit si alimente, 61x56x25.5 cm Engros",
 "pret": 124.3,
-"imagine": "https://bazarulonline.ro/images/detailed/2796/bucatarie-copii-abur-rece-robinet-pompa-apa-accesorii-gatit-si-alimente-61x56x255-cm.jpg",
+"imagine": "https://bazarulonline.ro/images/detailed/13272/bucatarie-copii-abur-rece-robinet-pompa-apa-accesorii-gatit-si-alimente-61x56x255-cm.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fbucatarie-copii-abur-rece-robinet-pompa-apa-accesorii-gatit-si-alimente-61x56x25-5-cm-engros",
 "magazin": "bazarulonline.ro",
 "id": "Wd74T2JjTUEj",
@@ -23447,14 +23404,14 @@
 "verificat": "2026-11-05"
 },
 {
-"titlu": "Bucatarie de jucarie copii Dream Kitchen 66 cm cu abur lumini si sunete, set complet cu peste 40 accesorii, chiuveta cu",
+"titlu": "Bucatarie de jucarie copii Dream Kitchen roz 66 cm cu abur apa lumini si sunete, set complet peste 40 accesorii, cuptor",
 "pret": 363.0,
-"imagine": "https://bazarulonline.ro/images/detailed/4371/img_0588.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fbucatarie-de-jucarie-copii-dream-kitchen-66-cm-cu-abur-lumini-si-sunete-set-complet-cu-peste-40-accesorii-chiuveta-cu-apa-si-cuptor-jucarie-interactiva-3-ani-plus-vanzare-angro",
+"imagine": "https://bazarulonline.ro/images/detailed/4371/img_0590.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fbucatarie-de-jucarie-copii-dream-kitchen-roz-66-cm-cu-abur-apa-lumini-si-sunete-set-complet-peste-40-accesorii-cuptor-si-chiuveta-functionala-jucarie-interactiva-3-ani-plus-vanzare-angro",
 "magazin": "bazarulonline.ro",
-"id": "uqbNjo0N8UHq",
+"id": "7XymIPD_dwAm",
 "brand": "",
-"url_magazin": "https://bazarulonline.ro/bucatarie-de-jucarie-copii-dream-kitchen-66-cm-cu-abur-lumini-si-sunete-set-complet-cu-peste-40-accesorii-chiuveta-cu-apa-si-cuptor-jucarie-interactiva-3-ani-plus-vanzare-angro",
+"url_magazin": "https://bazarulonline.ro/bucatarie-de-jucarie-copii-dream-kitchen-roz-66-cm-cu-abur-apa-lumini-si-sunete-set-complet-peste-40-accesorii-cuptor-si-chiuveta-functionala-jucarie-interactiva-3-ani-plus-vanzare-angro",
 "pret_vechi": null
 },
 {
@@ -23468,24 +23425,11 @@
 "url_magazin": "https://babyroll.ro/jucarii-copii/2369-bucatarie-din-lemn-pentru-copii-36-luni-masina-de-spalat-44x10x63-cm-alb-kb0108.html?utm_source=2performant",
 "pret_vechi": null,
 "verificat": "2026-11-05"
-},
-{
-"titlu": "Bucatarie de jucarie pentru copii, multicolor, 80x30x85 cm, MDF",
-"pret": 458.36,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/257009255/8719883608600_a_en_hd_1.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fbucatarie-de-jucarie-pentru-copii-multicolor-80x30x85-cm-mdf-444597%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "P-0vUxibjTU1",
-"brand": "VidaXL",
-"url_magazin": "https://infinity.ro/bucatarie-de-jucarie-pentru-copii-multicolor-80x30x85-cm-mdf-444597/p?utm_source=2performant",
-"pret_vechi": null,
-"verificat": "2026-11-05"
 }
 ],
 "magazine": [
 "babyroll.ro",
-"bazarulonline.ro",
-"infinity.ro"
+"bazarulonline.ro"
 ]
 },
 {
@@ -23495,7 +23439,7 @@
 "titlu": "Triciclete pentru copii",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-14",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 9441,
@@ -23611,17 +23555,6 @@
 "pret_vechi": 228.9
 },
 {
-"titlu": "Tricicleta copii la cosa dragster",
-"pret": 673.9,
-"imagine": "https://kivi.ro/105412-large_default/tricicleta-copii-la-cosa-dragster.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fkivi.ro%2Fjucarii-de-exterior%2F36133-tricicleta-copii-la-cosa-dragster.html",
-"magazin": "kivi.ro",
-"id": "9d41cbdde",
-"brand": "Italtrike",
-"url_magazin": "https://kivi.ro/jucarii-de-exterior/36133-tricicleta-copii-la-cosa-dragster.html",
-"pret_vechi": null
-},
-{
 "titlu": "Tricicleta copii la cosa chopper",
 "pret": 673.9,
 "imagine": "https://kivi.ro/105374-large_default/tricicleta-copii-la-cosa-chopper.jpg",
@@ -23641,6 +23574,17 @@
 "id": "9d1bba04d",
 "brand": "Italtrike",
 "url_magazin": "https://kivi.ro/jucarii-de-exterior/36132-tricicleta-copii-la-cosa-red.html",
+"pret_vechi": null
+},
+{
+"titlu": "Tricicleta copii la cosa dragster",
+"pret": 673.9,
+"imagine": "https://kivi.ro/105412-large_default/tricicleta-copii-la-cosa-dragster.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fkivi.ro%2Fjucarii-de-exterior%2F36133-tricicleta-copii-la-cosa-dragster.html",
+"magazin": "kivi.ro",
+"id": "9d41cbdde",
+"brand": "Italtrike",
+"url_magazin": "https://kivi.ro/jucarii-de-exterior/36133-tricicleta-copii-la-cosa-dragster.html",
 "pret_vechi": null
 },
 {
@@ -23711,7 +23655,7 @@
 "titlu": "Biciclete pentru copii de 16 inch",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-14",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 723,
@@ -23950,6 +23894,17 @@
 "pret_vechi": 1086.9
 },
 {
+"titlu": "Bicicleta cu pedale, Dino Bikes, Goldrake, Cu roti ajutatoare, Suport cu sticla de apa, 16 inch, Pana la 125 cm",
+"pret": 645.99,
+"imagine": "https://cdn13.avanticart.ro/babyneeds.ro/pictures/products/800/bicicleta-cu-pedale-dino-bikes-goldrake-cu-roti-ajutatoare-16-inch-pana-la-125-cm-3434034.jpeg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.babyneeds.ro%2Fbicicleta-cu-pedale-dino-bikes-goldrake-cu-roti-ajutatoare-16-inch-pana-la-125-cm.html",
+"magazin": "babyneeds.ro",
+"id": "XSVN7xIVJ3Hj",
+"brand": "Dino Bikes",
+"url_magazin": "https://www.babyneeds.ro/bicicleta-cu-pedale-dino-bikes-goldrake-cu-roti-ajutatoare-16-inch-pana-la-125-cm.html",
+"pret_vechi": 1212.07
+},
+{
 "titlu": "Bicicleta pentru copii NOVOKIDS SplendOr Boom PRO Edition Albastru Cu bidon pentru apa, Roti 16 inch, Greutate admisa 50",
 "pret": 646.0,
 "imagine": "https://img.nichiduta.ro/produse/2025/04/Bicicleta-pentru-copii-NOVOKIDS-SplendOr-Boom-PRO-Edition-Cu-bidon-pentru-apa-Roti-16-inch-Maxim-50-kg-Cadru-din-otel-Roti-ajutatoare-detasabi-414880-1.jpg",
@@ -23959,17 +23914,6 @@
 "brand": "Novokids",
 "url_magazin": "https://www.nichiduta.ro/bicicleta-pentru-copii-novokids-splendor-boom-pro-edition-albastru-cu-bidon-pentru-apa-roti-16-inch--414880",
 "pret_vechi": 873.0
-},
-{
-"titlu": "Bicicleta pentru copii Novokids My first Bike Rosu, roti 16 inch, greutate admisa 35 kg, cadru din otel, roti ajutatoare",
-"pret": 646.0,
-"imagine": "https://img.nichiduta.ro/produse/2025/03/Bicicleta-pentru-copii-NOVOKIDS-My-first-Bike-roti-16-inch-maxim-35-kg-cadru-din-otel-roti-ajutatoare-ghidon-reglabil-pe-inaltime-Rosu-412945-0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.nichiduta.ro%2Fbicicleta-pentru-copii-novokids-my-first-bike-rosu-roti-16-inch-greutate-admisa-35-kg-cadru-din-otel-412945",
-"magazin": "nichiduta.ro",
-"id": "1e5c9a6a6",
-"brand": "Novokids",
-"url_magazin": "https://www.nichiduta.ro/bicicleta-pentru-copii-novokids-my-first-bike-rosu-roti-16-inch-greutate-admisa-35-kg-cadru-din-otel-412945",
-"pret_vechi": 850.0
 },
 {
 "titlu": "Bicicleta pentru copii Novokids My first Bike Verde Negru, roti 16 inch, greutate admisa 35 kg, cadru din otel, roti aju",
@@ -23983,6 +23927,17 @@
 "pret_vechi": 839.0
 },
 {
+"titlu": "Bicicleta pentru copii Novokids My first Bike Rosu, roti 16 inch, greutate admisa 35 kg, cadru din otel, roti ajutatoare",
+"pret": 646.0,
+"imagine": "https://img.nichiduta.ro/produse/2025/03/Bicicleta-pentru-copii-NOVOKIDS-My-first-Bike-roti-16-inch-maxim-35-kg-cadru-din-otel-roti-ajutatoare-ghidon-reglabil-pe-inaltime-Rosu-412945-0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.nichiduta.ro%2Fbicicleta-pentru-copii-novokids-my-first-bike-rosu-roti-16-inch-greutate-admisa-35-kg-cadru-din-otel-412945",
+"magazin": "nichiduta.ro",
+"id": "1e5c9a6a6",
+"brand": "Novokids",
+"url_magazin": "https://www.nichiduta.ro/bicicleta-pentru-copii-novokids-my-first-bike-rosu-roti-16-inch-greutate-admisa-35-kg-cadru-din-otel-412945",
+"pret_vechi": 850.0
+},
+{
 "titlu": "Bicicleta pentru copii NOVOKIDS SplendOr Boom PRO Edition Verde Cu bidon pentru apa, Roti 16 inch, Greutate admisa 50 kg",
 "pret": 647.0,
 "imagine": "https://img.nichiduta.ro/produse/2025/04/Bicicleta-pentru-copii-NOVOKIDS-SplendOr-Boom-PRO-Edition-Cu-bidon-pentru-apa-Roti-16-inch-Maxim-50-kg-Cadru-din-otel-Roti-ajutatoare-detasabi-414881-1.jpg",
@@ -23992,17 +23947,6 @@
 "brand": "Novokids",
 "url_magazin": "https://www.nichiduta.ro/bicicleta-pentru-copii-novokids-splendor-boom-pro-edition-verde-cu-bidon-pentru-apa-roti-16-inch-gre-414881",
 "pret_vechi": 830.0
-},
-{
-"titlu": "Bicicleta pentru copii Novokids SplendOr Boom PRO Edition Mov, Cosulet pentru papusi, Roti 16 inch, Greutate admisa 50 k",
-"pret": 647.0,
-"imagine": "https://img.nichiduta.ro/produse/2025/04/Bicicleta-pentru-copii-NOVOKIDS-SplendOr-Boom-PRO-Edition-Cu-cosulet-pentru-papusi-Roti-16-inch-Maxim-50-kg-Cadru-din-otel-Roti-ajutatoare-det-414889-1.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.nichiduta.ro%2Fbicicleta-pentru-copii-novokids-splendor-boom-pro-edition-mov-cosulet-pentru-papusi-roti-16-inch-gre-414889",
-"magazin": "nichiduta.ro",
-"id": "df9557b09",
-"brand": "Novokids",
-"url_magazin": "https://www.nichiduta.ro/bicicleta-pentru-copii-novokids-splendor-boom-pro-edition-mov-cosulet-pentru-papusi-roti-16-inch-gre-414889",
-"pret_vechi": 863.0
 }
 ],
 "magazine": [
@@ -24019,7 +23963,7 @@
 "titlu": "Sănii pentru copii",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-14",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 723,
@@ -24103,28 +24047,6 @@
 "id": "aoogUcepKZEY",
 "brand": "Moni",
 "url_magazin": "https://www.ozone.ro/product/sanie-moni-race-albastra/",
-"pret_vechi": null
-},
-{
-"titlu": "Sanie Moni Race - Verde",
-"pret": 66.88,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/h/shejna-race-zelen.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fsanie-moni-race-verde%2F",
-"magazin": "ozone.ro",
-"id": "3A_g-OpGF86h",
-"brand": "Moni",
-"url_magazin": "https://www.ozone.ro/product/sanie-moni-race-verde/",
-"pret_vechi": null
-},
-{
-"titlu": "Sanie Moni Big - Rosie",
-"pret": 68.7,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/h/shejna-big-chervena_1.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fsanie-moni-big-rosie%2F",
-"magazin": "ozone.ro",
-"id": "slmnc1LSa--3",
-"brand": "Moni",
-"url_magazin": "https://www.ozone.ro/product/sanie-moni-big-rosie/",
 "pret_vechi": null
 },
 {
@@ -24216,17 +24138,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Sanie pentru copii Marmat Mini Albastru cu centura de siguranta, franghie cu maner inclusa",
-"pret": 149.0,
-"imagine": "https://img.nichiduta.ro/produse/2020/11/Sanie-copii-Marmat-Mini---Albastru-278605-0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.nichiduta.ro%2Fsanie-pentru-copii-marmat-mini-albastru-cu-centura-de-siguranta-franghie-cu-maner-inclusa-278605",
-"magazin": "nichiduta.ro",
-"id": "1915525a0",
-"brand": "Marmat",
-"url_magazin": "https://www.nichiduta.ro/sanie-pentru-copii-marmat-mini-albastru-cu-centura-de-siguranta-franghie-cu-maner-inclusa-278605",
-"pret_vechi": 179.0
-},
-{
 "titlu": "Sanie copii Marmat Niko cu manere, frana si volan negru",
 "pret": 168.0,
 "imagine": "https://img.nichiduta.ro/produse/2024/12/Sanie-copii-Marmat-Niko-cu-manere-frana-si-volan---Negru-405429-0.jpg",
@@ -24302,10 +24213,44 @@
 "brand": "Marmat",
 "url_magazin": "https://www.nichiduta.ro/sanie-pentru-copii-tip-bob-marmat-speed-roz-cu-frana-manuala-pe-ambele-parti-franghie-inclusa-278588",
 "pret_vechi": null
+},
+{
+"titlu": "Sanie pentru copii Bezzy Rosie cu sina alunecare din otel si spatar 87x45x26 cm",
+"pret": 236.0,
+"imagine": "https://img.nichiduta.ro/produse/2025/10/Sanie-Bezzy-rosie-cu-scaun-ergonomic-pentru-copii-sina-alunecare-din-otel87x45x26cm-429810-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.nichiduta.ro%2Fsanie-pentru-copii-bezzy-rosie-cu-sina-alunecare-din-otel-si-spatar-87x45x26-cm-429810",
+"magazin": "nichiduta.ro",
+"id": "rkrDxU6vAxHl",
+"brand": "Prosperplast",
+"url_magazin": "https://www.nichiduta.ro/sanie-pentru-copii-bezzy-rosie-cu-sina-alunecare-din-otel-si-spatar-87x45x26-cm-429810",
+"pret_vechi": 254.0
+},
+{
+"titlu": "Sanie pentru copii, rosie, polipropilena",
+"pret": 384.73,
+"imagine": "https://kivi.ro/112111-large_default/sanie-pentru-copiirosie-polipropilena.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fkivi.ro%2Fsaniute%2F37258-sanie-pentru-copiirosie-polipropilena.html",
+"magazin": "kivi.ro",
+"id": "f8bb150aa",
+"brand": "Alti producatori",
+"url_magazin": "https://kivi.ro/saniute/37258-sanie-pentru-copiirosie-polipropilena.html",
+"pret_vechi": 499.65
+},
+{
+"titlu": "Sanie pentru copii Moni - Moni - Bullet Control, albastră",
+"pret": 385.39,
+"imagine": "https://www.ozone.ro/media/catalog/product/d/e/detska_sheyna_moni_bullet_control_sinya_1638346737_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fsanie-pentru-copii-moni-moni-bullet-control-albastr%2F",
+"magazin": "ozone.ro",
+"id": "Sq3SLOixdE9-",
+"brand": "Moni",
+"url_magazin": "https://www.ozone.ro/product/sanie-pentru-copii-moni-moni-bullet-control-albastr/",
+"pret_vechi": null
 }
 ],
 "magazine": [
 "bazarulonline.ro",
+"kivi.ro",
 "nichiduta.ro",
 "ozone.ro"
 ]
@@ -24317,7 +24262,7 @@
 "titlu": "Brazi artificiali de 150 cm",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-14",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 9434,
@@ -24330,14 +24275,25 @@
 ],
 "produse": [
 {
-"titlu": "vidaXL Brad de Crăciun artificial 150 cm 150 LED-uri Alb cald",
-"pret": 256.79,
-"imagine": "https://vdxl.im/8721567803218_ai-mo-im_en_px16_11.jpg?t=1794295605344&ai=true",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.vidaxl.ro%2Fe%2FvidaXLBraddeCr%C4%83ciunartificial150cm150LED-uriAlbcald%2F8721567803218.html%3Futm_source%3D2performant%26utm_medium%3Daffiliate",
+"titlu": "vidaXL Brad de Crăciun artificial 150 cm 150 LED-uri Alb, Gri",
+"pret": 242.89,
+"imagine": "https://vdxl.im/8721364888418_mo-im_en_px16_1.jpg?t=1762011644248",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.vidaxl.ro%2Fe%2FvidaXLBraddeCr%C4%83ciunartificial150cm150LED-uriAlb%2CGri%2F8721364888418.html%3Futm_source%3D2performant%26utm_medium%3Daffiliate",
 "magazin": "vidaxl.ro",
-"id": "zflLuE_4zxji",
+"id": "ITr00iFuRZ60",
 "brand": "vidaXL",
-"url_magazin": "https://www.vidaxl.ro/e/vidaXLBraddeCrăciunartificial150cm150LED-uriAlbcald/8721567803218.html?utm_source=2performant&utm_medium=affiliate",
+"url_magazin": "https://www.vidaxl.ro/e/vidaXLBraddeCrăciunartificial150cm150LED-uriAlb,Gri/8721364888418.html?utm_source=2performant&utm_medium=affiliate",
+"pret_vechi": null
+},
+{
+"titlu": "vidaXL Brad de Crăciun artificial 150 cm 150 LED-uri Roz PVC și Oțel",
+"pret": 306.29,
+"imagine": "https://vdxl.im/8721364888449_mo-im_en_px16_1.jpg?t=1762011789461",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.vidaxl.ro%2Fe%2FvidaXLBraddeCr%C4%83ciunartificial150cm150LED-uriRozPVC%C8%99iO%C8%9Bel%2F8721364888449.html%3Futm_source%3D2performant%26utm_medium%3Daffiliate",
+"magazin": "vidaxl.ro",
+"id": "ef0oJYL1U4uz",
+"brand": "vidaXL",
+"url_magazin": "https://www.vidaxl.ro/e/vidaXLBraddeCrăciunartificial150cm150LED-uriRozPVCșiOțel/8721364888449.html?utm_source=2performant&utm_medium=affiliate",
 "pret_vechi": null
 },
 {
@@ -24374,15 +24330,48 @@
 "pret_vechi": 399.99
 },
 {
-"titlu": "Brad artificial de Crăciun Bucegi, 2D+3D, 150 cm, 757 ramificații",
-"pret": 499.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-royal-felara-2d-3d-U-Royal-Umb-150-1.png?v=1794851516",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-royal-felara-2d-3d-150cm%3Fvariant%3D60386334048640",
-"magazin": "timebox.ro",
-"id": "JDon1_KqxucS",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-royal-felara-2d-3d-150cm?variant=60386334048640",
-"pret_vechi": 589.99
+"titlu": "vidaXL Brad de Crăciun artificial cu ramuri articulare 150 cm",
+"pret": 349.89,
+"imagine": "https://vdxl.im/8721364887343_mo-im_en_px16_1.jpg?t=1762011558986",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.vidaxl.ro%2Fe%2FvidaXLBraddeCr%C4%83ciunartificialcuramuriarticulare150cm%2F8721364887343.html%3Futm_source%3D2performant%26utm_medium%3Daffiliate",
+"magazin": "vidaxl.ro",
+"id": "sG-BA7MLbkS6",
+"brand": "vidaXL",
+"url_magazin": "https://www.vidaxl.ro/e/vidaXLBraddeCrăciunartificialcuramuriarticulare150cm/8721364887343.html?utm_source=2performant&utm_medium=affiliate",
+"pret_vechi": null
+},
+{
+"titlu": "vidaXL Brad de Crăciun artificial cu glob 150 cm 150 LED-uri Alb cald",
+"pret": 432.99,
+"imagine": "https://vdxl.im/8721567803010_ai-mo-im_en_px16_13.jpg?t=1794295602785&ai=true",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.vidaxl.ro%2Fe%2FvidaXLBraddeCr%C4%83ciunartificialcuglob150cm150LED-uriAlbcald%2F8721567803010.html%3Futm_source%3D2performant%26utm_medium%3Daffiliate",
+"magazin": "vidaxl.ro",
+"id": "okjr8XvZMHiQ",
+"brand": "vidaXL",
+"url_magazin": "https://www.vidaxl.ro/e/vidaXLBraddeCrăciunartificialcuglob150cm150LED-uriAlbcald/8721567803010.html?utm_source=2performant&utm_medium=affiliate",
+"pret_vechi": null
+},
+{
+"titlu": "vidaXL Brad de Crăciun 150 cm 150 LED-uri Alb cald PE și PVC Verde",
+"pret": 476.99,
+"imagine": "https://vdxl.im/8721567804215_ai-mo-im_en_px16_13.jpg?t=1794295603687&ai=true",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.vidaxl.ro%2Fe%2FvidaXLBraddeCr%C4%83ciun150cm150LED-uriAlbcaldPE%C8%99iPVCVerde%2F8721567804215.html%3Futm_source%3D2performant%26utm_medium%3Daffiliate",
+"magazin": "vidaxl.ro",
+"id": "8tnRAlJQ1tpl",
+"brand": "vidaXL",
+"url_magazin": "https://www.vidaxl.ro/e/vidaXLBraddeCrăciun150cm150LED-uriAlbcaldPEșiPVCVerde/8721567804215.html?utm_source=2performant&utm_medium=affiliate",
+"pret_vechi": null
+},
+{
+"titlu": "vidaXL Brad de Crăciun artificial cu ramuri articulate 150 cm",
+"pret": 573.99,
+"imagine": "https://vdxl.im/8721288284334_wbg-an-m_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.vidaxl.ro%2Fe%2FvidaXLBraddeCr%C4%83ciunartificialcuramuriarticulate150cm%2F8721288284334.html%3Futm_source%3D2performant%26utm_medium%3Daffiliate",
+"magazin": "vidaxl.ro",
+"id": "plJjDEl9mSrp",
+"brand": "vidaXL",
+"url_magazin": "https://www.vidaxl.ro/e/vidaXLBraddeCrăciunartificialcuramuriarticulate150cm/8721288284334.html?utm_source=2performant&utm_medium=affiliate",
+"pret_vechi": null
 },
 {
 "titlu": "Brad artificial de Crăciun Alpin, nins, 3D, 150 cm, 197 ramificații",
@@ -24419,7 +24408,7 @@
 "titlu": "Brazi artificiali de 180 cm",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-14",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 9434,
@@ -24462,6 +24451,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "vidaXL Brad de Crăciun artificial 180 cm PVC și Metal Verde",
+"pret": 300.39,
+"imagine": "https://vdxl.im/8721567939252_ai-mo-im_en_px16_11.jpg?t=1794393145950&ai=true",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.vidaxl.ro%2Fe%2FvidaXLBraddeCr%C4%83ciunartificial180cmPVC%C8%99iMetalVerde%2F8721567939252.html%3Futm_source%3D2performant%26utm_medium%3Daffiliate",
+"magazin": "vidaxl.ro",
+"id": "BDYQT8GBNE-g",
+"brand": "vidaXL",
+"url_magazin": "https://www.vidaxl.ro/e/vidaXLBraddeCrăciunartificial180cmPVCșiMetalVerde/8721567939252.html?utm_source=2performant&utm_medium=affiliate",
+"pret_vechi": null
+},
+{
 "titlu": "Brad artificial de Crăciun Fulg de Nea, nins cu merișoare albe, 2D, 180 cm, 368 ramificații",
 "pret": 329.99,
 "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-de-craciun-fulg-de-U-Crystal-Bry-180-1_e89eb63c-1005-4d6e-8e79-5e6aae939bf6.png?v=1792150789",
@@ -24484,6 +24484,17 @@
 "pret_vechi": 479.99
 },
 {
+"titlu": "vidaXL Brad de Crăciun artificial 180 cm 300 LED-uri Roșu PVC și Oțel",
+"pret": 393.89,
+"imagine": "https://vdxl.im/8721364888555_mo-im_en_px16_1.jpg?t=1762013354513",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.vidaxl.ro%2Fe%2FvidaXLBraddeCr%C4%83ciunartificial180cm300LED-uriRo%C8%99uPVC%C8%99iO%C8%9Bel%2F8721364888555.html%3Futm_source%3D2performant%26utm_medium%3Daffiliate",
+"magazin": "vidaxl.ro",
+"id": "56mb1dAAieSZ",
+"brand": "vidaXL",
+"url_magazin": "https://www.vidaxl.ro/e/vidaXLBraddeCrăciunartificial180cm300LED-uriRoșuPVCșiOțel/8721364888555.html?utm_source=2performant&utm_medium=affiliate",
+"pret_vechi": null
+},
+{
 "titlu": "vidaXL Brad de Crăciun 180 cm PE și PVC Verde",
 "pret": 404.99,
 "imagine": "https://vdxl.im/8721567939306_ai-mo-im_en_px16_11.jpg?t=1794393120966&ai=true",
@@ -24492,6 +24503,17 @@
 "id": "xEhUQf4-U784",
 "brand": "vidaXL",
 "url_magazin": "https://www.vidaxl.ro/e/vidaXLBraddeCrăciun180cmPEșiPVCVerde/8721567939306.html?utm_source=2performant&utm_medium=affiliate",
+"pret_vechi": null
+},
+{
+"titlu": "vidaXL Brad de Crăciun artificial 180 cm 300 LED-uri Albastru",
+"pret": 408.99,
+"imagine": "https://vdxl.im/8721364888623_mo-im_en_px16_1.jpg?t=1762012659037",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.vidaxl.ro%2Fe%2FvidaXLBraddeCr%C4%83ciunartificial180cm300LED-uriAlbastru%2F8721364888623.html%3Futm_source%3D2performant%26utm_medium%3Daffiliate",
+"magazin": "vidaxl.ro",
+"id": "T3cS4qQ2Tqux",
+"brand": "vidaXL",
+"url_magazin": "https://www.vidaxl.ro/e/vidaXLBraddeCrăciunartificial180cm300LED-uriAlbastru/8721364888623.html?utm_source=2performant&utm_medium=affiliate",
 "pret_vechi": null
 },
 {
@@ -24517,15 +24539,15 @@
 "pret_vechi": 489.99
 },
 {
-"titlu": "Brad artificial de Crăciun Iarna Albă, nins, 2D, 180 cm, 474 ramificații",
-"pret": 449.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-victoria-nins-2d-180cm-U-Victoria-Snow-180-1.png?v=1794858661",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-victoria-nins-2d-180cm%3Fvariant%3D60386060337536",
-"magazin": "timebox.ro",
-"id": "7U27ndCsimD1",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-victoria-nins-2d-180cm?variant=60386060337536",
-"pret_vechi": 549.99
+"titlu": "vidaXL Brad de Crăciun artificial 180 cm 300 LED-uri Violet",
+"pret": 464.99,
+"imagine": "https://vdxl.im/8721364888616_mo-im_en_px16_1.jpg?t=1762012720343",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.vidaxl.ro%2Fe%2FvidaXLBraddeCr%C4%83ciunartificial180cm300LED-uriViolet%2F8721364888616.html%3Futm_source%3D2performant%26utm_medium%3Daffiliate",
+"magazin": "vidaxl.ro",
+"id": "iak9BmU3NonH",
+"brand": "vidaXL",
+"url_magazin": "https://www.vidaxl.ro/e/vidaXLBraddeCrăciunartificial180cm300LED-uriViolet/8721364888616.html?utm_source=2performant&utm_medium=affiliate",
+"pret_vechi": null
 },
 {
 "titlu": "Brad artificial cu lumini, Alska, 180 cm",
@@ -24552,13 +24574,13 @@
 },
 {
 "titlu": "vidaXL Brad de Crăciun artificial cu ramuri articulare 180 cm",
-"pret": 582.99,
-"imagine": "https://vdxl.im/8721288286277_mo-im_en_hd_1.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.vidaxl.ro%2Fe%2FvidaXLBraddeCr%C4%83ciunartificialcuramuriarticulare180cm%2F8721288286277.html%3Futm_source%3D2performant%26utm_medium%3Daffiliate",
+"pret": 547.99,
+"imagine": "https://vdxl.im/8721288286253_mo-im_en_hd_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.vidaxl.ro%2Fe%2FvidaXLBraddeCr%C4%83ciunartificialcuramuriarticulare180cm%2F8721288286253.html%3Futm_source%3D2performant%26utm_medium%3Daffiliate",
 "magazin": "vidaxl.ro",
-"id": "uYPc9cycjRp8",
+"id": "HIi6MCsLXW17",
 "brand": "vidaXL",
-"url_magazin": "https://www.vidaxl.ro/e/vidaXLBraddeCrăciunartificialcuramuriarticulare180cm/8721288286277.html?utm_source=2performant&utm_medium=affiliate",
+"url_magazin": "https://www.vidaxl.ro/e/vidaXLBraddeCrăciunartificialcuramuriarticulare180cm/8721288286253.html?utm_source=2performant&utm_medium=affiliate",
 "pret_vechi": null
 },
 {
@@ -24584,17 +24606,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Brad artificial de Crăciun Postăvaru, integral 3D, 180 cm, 629 ramificații",
-"pret": 729.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-laponia-select-integral-3d-SYG-Lapland-Green-180-1.png?v=1794857346",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-laponia-select-integral-3d-180cm%3Fvariant%3D60386329952640",
-"magazin": "timebox.ro",
-"id": "mJt6VlebrKgZ",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-laponia-select-integral-3d-180cm?variant=60386329952640",
-"pret_vechi": 899.99
-},
-{
 "titlu": "Brad artificial de Crăciun Postăvaru, argintiu, integral 3D, 180 cm, 629 ramificații",
 "pret": 729.99,
 "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-laponia-select-argintiu-integral-SYG-Lapland-Blue-180-1.png?v=1794857312",
@@ -24604,6 +24615,28 @@
 "brand": "Timebox",
 "url_magazin": "https://timebox.ro/products/brad-artificial-laponia-select-argintiu-integral-3d-180cm?variant=60386331492736",
 "pret_vechi": 889.99
+},
+{
+"titlu": "Brad artificial de Crăciun Alpin, nins, 3D, 180 cm, 317 ramificații",
+"pret": 829.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-viena-nins-3d-180cm-U-Viena-Snow-180-1.png?v=1794858838",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-viena-nins-3d-180cm%3Fvariant%3D60386318877056",
+"magazin": "timebox.ro",
+"id": "0NmuvaQN6To0",
+"brand": "Timebox",
+"url_magazin": "https://timebox.ro/products/brad-artificial-viena-nins-3d-180cm?variant=60386318877056",
+"pret_vechi": 969.99
+},
+{
+"titlu": "Brad artificial de Crăciun Alpin, nins, integral 3D, 180 cm, 586 ramificații",
+"pret": 869.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-viena-select-nins-integral-SYG-Vienna-Flocked-180-1.png?v=1794854572",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-viena-select-nins-integral-3d-180cm%3Fvariant%3D60386292138368",
+"magazin": "timebox.ro",
+"id": "5UbVhLQuw9QT",
+"brand": "Timebox",
+"url_magazin": "https://timebox.ro/products/brad-artificial-viena-select-nins-integral-3d-180cm?variant=60386292138368",
+"pret_vechi": 1079.99
 }
 ],
 "magazine": [
@@ -24620,7 +24653,7 @@
 "titlu": "Brazi artificiali de 210 cm",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-14",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 9434,
@@ -24653,7 +24686,7 @@
 },
 {
 "titlu": "vidaXL Brad de Crăciun 210 cm PE și PVC Verde",
-"pret": 524.99,
+"pret": 528.99,
 "imagine": "https://vdxl.im/8721567939313_ai-mo-im_en_px16_11.jpg?t=1794393539333&ai=true",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.vidaxl.ro%2Fe%2FvidaXLBraddeCr%C4%83ciun210cmPE%C8%99iPVCVerde%2F8721567939313.html%3Futm_source%3D2performant%26utm_medium%3Daffiliate",
 "magazin": "vidaxl.ro",
@@ -24686,19 +24719,30 @@
 "pret_vechi": null
 },
 {
-"titlu": "Brad artificial de Crăciun Carpați, cu vârfuri verzi, 2D+3D, 210 cm, 1048 ramificații",
-"pret": 729.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-carpati-cu-varfuri-verzi-U-Carpati-GrTips-210-1.png?v=1794858767",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-carpati-cu-varfuri-verzi-2d-3d-210cm%3Fvariant%3D60386103361920",
+"titlu": "vidaXL Brad de Crăciun artificial cu ramuri articulare 210 cm",
+"pret": 655.99,
+"imagine": "https://vdxl.im/8721364887510_mo-im_en_px16_1.jpg?t=1762013037223",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.vidaxl.ro%2Fe%2FvidaXLBraddeCr%C4%83ciunartificialcuramuriarticulare210cm%2F8721364887510.html%3Futm_source%3D2performant%26utm_medium%3Daffiliate",
+"magazin": "vidaxl.ro",
+"id": "OoVlD9zYMXdZ",
+"brand": "vidaXL",
+"url_magazin": "https://www.vidaxl.ro/e/vidaXLBraddeCrăciunartificialcuramuriarticulare210cm/8721364887510.html?utm_source=2performant&utm_medium=affiliate",
+"pret_vechi": null
+},
+{
+"titlu": "Brad artificial de Crăciun Alpin, 2D+3D, 210 cm, 1077 ramificații",
+"pret": 719.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-viena-slim-2d-3d-U-Viena-Slim-210-1.png?v=1794850353",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-viena-slim-2d-3d-210cm%3Fvariant%3D60386308882816",
 "magazin": "timebox.ro",
-"id": "8WqEUCdO1xpR",
+"id": "98h5jD9wCMmI",
 "brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-carpati-cu-varfuri-verzi-2d-3d-210cm?variant=60386103361920",
-"pret_vechi": 899.99
+"url_magazin": "https://timebox.ro/products/brad-artificial-viena-slim-2d-3d-210cm?variant=60386308882816",
+"pret_vechi": 889.99
 },
 {
 "titlu": "vidaXL Brad de Crăciun 210 cm 300 LED-uri Alb cald PE și PVC Verde",
-"pret": 762.99,
+"pret": 767.99,
 "imagine": "https://vdxl.im/8721567804130_ai-mo-im_en_px16_11.jpg?t=1794362469140&ai=true",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.vidaxl.ro%2Fe%2FvidaXLBraddeCr%C4%83ciun210cm300LED-uriAlbcaldPE%C8%99iPVCVerde%2F8721567804130.html%3Futm_source%3D2performant%26utm_medium%3Daffiliate",
 "magazin": "vidaxl.ro",
@@ -24719,15 +24763,15 @@
 "pret_vechi": 929.99
 },
 {
-"titlu": "Brad artificial de Crăciun Iarna Nordică, verde, mix 2D+3D, 210 cm, 815 ramificații",
-"pret": 839.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-norvegia-verde-mix-2d-U-Norvegia-210-1.png?v=1794850516",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-norvegia-verde-mix-2d-3d-210-cm%3Fvariant%3D60386310193536",
+"titlu": "Brad artificial de Crăciun Făgăraș, mix, 2D+3D, 210 cm, 1272 ramificații",
+"pret": 779.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-de-craciun-fagaras-mix-U-Canada--PVC-PE-green-210-1.png?v=1795091540",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-canada-mix-2d-3d-210cm%3Fvariant%3D60386325135744",
 "magazin": "timebox.ro",
-"id": "wOLgU6zaIZ_c",
+"id": "kEXw1-HlIEmR",
 "brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-norvegia-verde-mix-2d-3d-210-cm?variant=60386310193536",
-"pret_vechi": 1009.99
+"url_magazin": "https://timebox.ro/products/brad-artificial-canada-mix-2d-3d-210cm?variant=60386325135744",
+"pret_vechi": 959.99
 },
 {
 "titlu": "Brad artificial de Crăciun Nordic, argintiu, integral 3D, 210 cm, 484 ramificații",
@@ -24739,17 +24783,6 @@
 "brand": "Timebox",
 "url_magazin": "https://timebox.ro/products/brad-artificial-kovalivka-select-argintiu-integral-3d-210-cm?variant=60386308686208",
 "pret_vechi": 1059.99
-},
-{
-"titlu": "Brad artificial de Crăciun Nordic, integral 3D, 210 cm, 484 ramificații",
-"pret": 869.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-kovalivka-select-integral-3d-SYG-Kovalivka-Green-210-1.png?v=1794850413",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-kovalivka-select-integral-3d-210cm%3Fvariant%3D60386306228608",
-"magazin": "timebox.ro",
-"id": "84EkKaEu5i0a",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-kovalivka-select-integral-3d-210cm?variant=60386306228608",
-"pret_vechi": 1079.99
 },
 {
 "titlu": "Brad artificial de Crăciun Nordic, verde, 3D, 210 cm, 470 ramificații",
@@ -24785,26 +24818,15 @@
 "pret_vechi": 1129.99
 },
 {
-"titlu": "vidaXL Brad de Crăciun artificial 210 cm 300 LED-uri Alb cald",
-"pret": 997.99,
-"imagine": "https://vdxl.im/8721288283283_mo-im_en_hd_1.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.vidaxl.ro%2Fe%2FvidaXLBraddeCr%C4%83ciunartificial210cm300LED-uriAlbcald%2F8721288283283.html%3Futm_source%3D2performant%26utm_medium%3Daffiliate",
-"magazin": "vidaxl.ro",
-"id": "-fdVel9wvZZv",
-"brand": "vidaXL",
-"url_magazin": "https://www.vidaxl.ro/e/vidaXLBraddeCrăciunartificial210cm300LED-uriAlbcald/8721288283283.html?utm_source=2performant&utm_medium=affiliate",
-"pret_vechi": null
-},
-{
-"titlu": "vidaXL Brad de Crăciun artificial cu ramuri articulare 210 cm",
-"pret": 1328.99,
-"imagine": "https://vdxl.im/8721288287571_mo-im_en_px16_1.jpg?t=1775057391095",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.vidaxl.ro%2Fe%2FvidaXLBraddeCr%C4%83ciunartificialcuramuriarticulare210cm%2F8721288287571.html%3Futm_source%3D2performant%26utm_medium%3Daffiliate",
-"magazin": "vidaxl.ro",
-"id": "V69vrRjg-jLb",
-"brand": "vidaXL",
-"url_magazin": "https://www.vidaxl.ro/e/vidaXLBraddeCrăciunartificialcuramuriarticulare210cm/8721288287571.html?utm_source=2performant&utm_medium=affiliate",
-"pret_vechi": null
+"titlu": "Brad artificial de Crăciun Alpin, nins, 3D, 210 cm, 504 ramificații",
+"pret": 1079.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-viena-nins-3d-210cm-U-Viena-Snow-210-1.png?v=1794858735",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-viena-nins-3d-210cm%3Fvariant%3D60386065088896",
+"magazin": "timebox.ro",
+"id": "8brHQzovPVX7",
+"brand": "Timebox",
+"url_magazin": "https://timebox.ro/products/brad-artificial-viena-nins-3d-210cm?variant=60386065088896",
+"pret_vechi": 1279.99
 }
 ],
 "magazine": [
@@ -27658,7 +27680,7 @@
 "titlu": "Baterii externe de 20.000 mAh",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-14",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 1539,
@@ -27679,14 +27701,14 @@
 ],
 "produse": [
 {
-"titlu": "Dudao Baterie Externa Dudao K11 Pro, 20000mAh, 10W, 1 x Lightning - 1 x microUSB - 1 x USB-A - 1 x USB-C, Alba",
-"pret": 81.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202508191322/336413/full/dudao-baterie-externa-dudao-k11-pro-20000mah-10w-1-x-lightning-1-x-microusb-1-x-usb-a-1-x-usb-c-alba-854069.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fdudao%2F336413-baterie-externa-dudao-k11-pro-20000mah-10w-1-x-lightning-1-x-microusb-1-x-usb-a-1-x-usb-c-alba%2F",
-"magazin": "dwyn.ro",
-"id": "wbLI9D3DWIS7",
-"brand": "Dudao",
-"url_magazin": "https://www.dwyn.ro/baterii-powerbank/dudao/336413-baterie-externa-dudao-k11-pro-20000mah-10w-1-x-lightning-1-x-microusb-1-x-usb-a-1-x-usb-c-alba/",
+"titlu": "Power bank 20000 mAh 10W Digital display Negru, XO PR279",
+"pret": 96.0,
+"imagine": "https://conectica.ro/fisiere/produse/principala/8/XO-PR279.jpeg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fconectica.ro%2Falte-accesorii%2Fbaterii-acumulatori-incarcatoare%2Fpower-bank-20000-mah-10w-digital-display-negru-xo-pr279",
+"magazin": "conectica.ro",
+"id": "Cq1dHO9d_dmM",
+"brand": "XO",
+"url_magazin": "https://conectica.ro/alte-accesorii/baterii-acumulatori-incarcatoare/power-bank-20000-mah-10w-digital-display-negru-xo-pr279",
 "pret_vechi": null
 },
 {
@@ -27737,17 +27759,6 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "MaXlife Baterie Externa MaXlife MXPB-02, 20000mAh, 20W, 1 x USB-A, 1 x USB-C, 1 x MicroUSB, Neagra",
-"pret": 108.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202404261115/265137/full/maxlife-baterie-externa-maxlife-mxpb-02-20000mah-20w-1-x-usb-a-1-x-usb-c-neagra-575263.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fmaxlife%2F265137-baterie-externa-maxlife-mxpb-02-20000mah-20w-1-x-usb-a-1-x-usb-c-1-x-microusb-neagra%2F",
-"magazin": "dwyn.ro",
-"id": "bad8ae040",
-"brand": "MaXlife",
-"url_magazin": "https://www.dwyn.ro/baterii-powerbank/maxlife/265137-baterie-externa-maxlife-mxpb-02-20000mah-20w-1-x-usb-a-1-x-usb-c-1-x-microusb-neagra/",
-"pret_vechi": null
-},
-{
 "titlu": "Baterie externa VEGER L20S, 20000 mAh, 2x USB, 1x USB-C (Alb)",
 "pret": 111.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4235%2F4235393%2Fpower-bank-usb-20000mahl20s-w-68762aba07fe6.jpg&type=auto&width=500&sign=hzHMP2gA0QPDmUs0S1YAof4GnPKZvgJLtBO4beDXSsU",
@@ -27758,6 +27769,17 @@
 "url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi/veger-baterie-externa-veger-l20s-20000-mah-2x-usb-1x-usb-c-alb-4235393.html",
 "pret_vechi": null,
 "verificat": "2026-11-04"
+},
+{
+"titlu": "HOCO Baterie externa Hoco J101A Astute, 20000 mAh, USB-A 22.5W, USB-C PD 20W, alba",
+"pret": 112.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202404261115/265071/full/hoco-baterie-externa-hoco-j101a-20000mah-22-5w-qc-plus-pd-1-x-usb-c-2-x-usb-a-alba-575197.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fhoco%2F265071-baterie-externa-hoco-j101a-astute-20000-mah-usb-a-22-5w-usb-c-pd-20w-alba%2F",
+"magazin": "dwyn.ro",
+"id": "cT_hYFdwIoDk",
+"brand": "HOCO",
+"url_magazin": "https://www.dwyn.ro/baterii-powerbank/hoco/265071-baterie-externa-hoco-j101a-astute-20000-mah-usb-a-22-5w-usb-c-pd-20w-alba/",
+"pret_vechi": null
 },
 {
 "titlu": "JOYROOM Baterie Externa Joyroom JR-PBF14, 20000mAh, 12W, 1 x USB-C - 2 x USB-A, Neagra",
@@ -27782,6 +27804,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Canyon Baterie externa Canyon OnPower 200, 20000 mAh, 10 W per port USB-A, negru",
+"pret": 123.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/486958/full/canyon-baterie-externa-canyon-onpower-200-20000-mah-10-w-per-port-usb-a-negru-1611262.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fcanyon%2F486958-baterie-externa-canyon-onpower-200-20000-mah-10-w-per-port-usb-a-negru%2F",
+"magazin": "dwyn.ro",
+"id": "mHHDQKmWqu9I",
+"brand": "Canyon",
+"url_magazin": "https://www.dwyn.ro/baterii-powerbank/canyon/486958-baterie-externa-canyon-onpower-200-20000-mah-10-w-per-port-usb-a-negru/",
+"pret_vechi": null
+},
+{
 "titlu": "Xiaomi Baterie externa universala Xiaomi BHR9740GL, 22.5 W, 20000 mAh, cablu integrat USB-C, Li-Ion, Gri inchis",
 "pret": 125.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/390517/full/xiaomi-baterie-externa-universala-xiaomi-bhr9740gl-22-5-w-20000-mah-cablu-integrat-usb-c-li-ion-gri-inchis-1198723.jpg",
@@ -27793,14 +27826,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Baterie externa portabila Joyroom JR-QP192, 20000 mAh, LED, 22.5W, 2x USB-C, 1x USB-A, Negru",
-"pret": 125.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4300%2F4300482%2F6a215e8dc208a.jpg&type=auto&width=500&sign=qjeVs2-t3N8UNTgiapL_wS2NLzOMf0cWINEAouxRCfg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi%2Fjoyroom-baterie-externa-portabila-joyroom-jr-qp192-20000-mah-led-22.5w-2x-usb-c-1x-usb-a-negru-4300482.html",
-"magazin": "evomag.ro",
-"id": "wyZ-_ibV8_u2",
-"brand": "Joyroom",
-"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi/joyroom-baterie-externa-portabila-joyroom-jr-qp192-20000-mah-led-22.5w-2x-usb-c-1x-usb-a-negru-4300482.html",
+"titlu": "Canyon Acumulator Extern Canyon PB-2002, 20000 mAh, 2x USB-A, 1x USB Type-C, PD, 20W, Alb",
+"pret": 126.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202305231058/220445/full/canyon-acumulator-extern-canyon-pb-2002-20000-mah-2x-usb-a-1x-usb-type-c-pd-20w-alb-426208.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fcanyon%2F220445-acumulator-extern-canyon-pb-2002-20000-mah-2x-usb-a-1x-usb-type-c-pd-20w-alb%2F",
+"magazin": "dwyn.ro",
+"id": "goitNC9GvK8o",
+"brand": "Canyon",
+"url_magazin": "https://www.dwyn.ro/baterii-powerbank/canyon/220445-acumulator-extern-canyon-pb-2002-20000-mah-2x-usb-a-1x-usb-type-c-pd-20w-alb/",
 "pret_vechi": null
 },
 {
@@ -27815,26 +27848,15 @@
 "pret_vechi": null
 },
 {
-"titlu": "BASEUS Baterie Externa Baseus Star Lord, 20000mAh, 22.5W, QC + PD, 1 x USB-C - 2 x USB-A, Alba PPXJ080002",
-"pret": 128.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202508191322/336428/full/baseus-baterie-externa-baseus-star-lord-20000mah-22-5w-qc-plus-pd-1-x-usb-c-2-x-usb-a-alba-ppxj080002-854084.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fbaseus%2F336428-baterie-externa-baseus-star-lord-20000mah-22-5w-qc-plus-pd-1-x-usb-c-2-x-usb-a-alba-ppxj080002%2F",
-"magazin": "dwyn.ro",
-"id": "6UQF29zDAE4R",
-"brand": "BASEUS",
-"url_magazin": "https://www.dwyn.ro/baterii-powerbank/baseus/336428-baterie-externa-baseus-star-lord-20000mah-22-5w-qc-plus-pd-1-x-usb-c-2-x-usb-a-alba-ppxj080002/",
-"pret_vechi": null
-},
-{
 "titlu": "Baterie Externa Baseus Star Lord PPXJ080001, 20000mAh, 22.5W, QC + PD, 1 x USB-C - 2 x USB-A (Negru)",
-"pret": 130.98,
+"pret": 129.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4196%2F4196885%2Fbaterie-externa-baseus-star-2-1732008972.jpg&type=auto&width=500&sign=w919Zhqnrlax6wU7DSDcraHNPQen4ouvGjGR90Uaybk",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi%2Fbaseus-baterie-externa-baseus-star-lord-ppxj080001-20000mah-22.5w-qc-pd-1-x-usb-c-2-x-usb-a-negru-4196885.html",
 "magazin": "evomag.ro",
 "id": "wxrJgSMB2ktu",
 "brand": "BASEUS",
 "url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi/baseus-baterie-externa-baseus-star-lord-ppxj080001-20000mah-22.5w-qc-pd-1-x-usb-c-2-x-usb-a-negru-4196885.html",
-"pret_vechi": 151.99
+"pret_vechi": null
 },
 {
 "titlu": "Baterie Externa Dudao K15Pro, 20000mAh, 22.5W, QC + PD, 1 x USB-A - 1 x USB-C, Alba",
@@ -27857,9 +27879,21 @@
 "brand": "BASEUS",
 "url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi/baseus-baterie-externa-baseus-star-lord-ppxj080002-20000mah-22.5w-qc-pd-1-x-usb-c-2-x-usb-a-alb-4281968.html",
 "pret_vechi": null
+},
+{
+"titlu": "Baterie Externa Cuktech, 20000mAh, 55W, QC + PD, 1 x USB-A - 2 x USB-C (Gri)",
+"pret": 150.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4308%2F4308063%2Fbaterie-externa-cuktech-20000mah-1-1770809783.png&type=auto&width=500&sign=AZkgyCMvEeJnhqhmdObCUhLa6AjiAP4Py9ty8nwjOTk",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi%2Fcuktech-baterie-externa-cuktech-20000mah-55w-qc-pd-1-x-usb-a-2-x-usb-c-gri-4308063.html",
+"magazin": "evomag.ro",
+"id": "qZfY47vClzEw",
+"brand": "Cuktech",
+"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi/cuktech-baterie-externa-cuktech-20000mah-55w-qc-pd-1-x-usb-a-2-x-usb-c-gri-4308063.html",
+"pret_vechi": 170.99
 }
 ],
 "magazine": [
+"conectica.ro",
 "dwyn.ro",
 "evomag.ro"
 ]
