@@ -1,5 +1,31 @@
 [
   {
+    "id": 277990,
+    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/277949/original/277949.jpg",
+    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=955183924&aff_code=541547473&campaign_unique=cc08e2536",
+    "landing_raw": "https://www.pensulemachiaj.ro",
+    "width": 1200,
+    "height": 1200,
+    "merchant": "pensulemachiaj.ro",
+    "merchant_slug": "pensulemachiaj-ro",
+    "name": "-80% STAR XMAS,SECRET CELEBRITY BAG GRATUIT",
+    "category": "-80% STAR XMAS,SECRET CELEBRITY BAG GRATUIT",
+    "b_type": "image"
+  },
+  {
+    "id": 277977,
+    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/277936/original/277936.jpg",
+    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=cf2b5ce7d&aff_code=541547473&campaign_unique=4b9a6d5ea",
+    "landing_raw": "https://www.kitunghii.ro",
+    "width": 1200,
+    "height": 1200,
+    "merchant": "kitunghii.ro",
+    "merchant_slug": "kitunghii-ro",
+    "name": "-80% STAR XMAS, CELEBRITY SECRET BAG GRATUIT",
+    "category": "-80% STAR XMAS, CELEBRITY SECRET BAG GRATUIT",
+    "b_type": "image"
+  },
+  {
     "id": 277947,
     "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/277906/original/277906.jpg",
     "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=aaca06c64&aff_code=541547473&campaign_unique=a5e9e1225",
@@ -23,32 +49,6 @@
     "merchant_slug": "libris-ro",
     "name": "Cadouri pe ultima sută de metri? Pregătește-i un CRĂCIUN de POVESTE!",
     "category": "Cadouri pe ultima sută de metri? Pregătește-i un CRĂCIUN de POVESTE!",
-    "b_type": "image"
-  },
-  {
-    "id": 277939,
-    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/277898/original/277898.jpg",
-    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=40fcd1626&aff_code=541547473&campaign_unique=cc08e2536",
-    "landing_raw": "https://www.pensulemachiaj.ro",
-    "width": 1200,
-    "height": 1200,
-    "merchant": "pensulemachiaj.ro",
-    "merchant_slug": "pensulemachiaj-ro",
-    "name": "-80% STAR XMAS,SECRET CELEBRITY BAG GRATUIT",
-    "category": "-80% STAR XMAS,SECRET CELEBRITY BAG GRATUIT",
-    "b_type": "image"
-  },
-  {
-    "id": 277918,
-    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/277877/original/277877.jpg",
-    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=bd071bfa6&aff_code=541547473&campaign_unique=4b9a6d5ea",
-    "landing_raw": "https://www.kitunghii.ro",
-    "width": 1200,
-    "height": 1200,
-    "merchant": "kitunghii.ro",
-    "merchant_slug": "kitunghii-ro",
-    "name": "-80% STAR XMAS, CELEBRITY SECRET BAG GRATUIT",
-    "category": "-80% STAR XMAS, CELEBRITY SECRET BAG GRATUIT",
     "b_type": "image"
   },
   {
@@ -101,19 +101,6 @@
     "merchant_slug": "libris-ro",
     "name": "Noutăți de pe la Tărguri fără taxă de livrare peste 75 lei!",
     "category": "Noutăți de pe la Tărguri fără taxă de livrare peste 75 lei!",
-    "b_type": "image"
-  },
-  {
-    "id": 277749,
-    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/277708/original/277708.jpg",
-    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=11b988b92&aff_code=541547473&campaign_unique=54d396a54",
-    "landing_raw": "https://www.edituracasa.ro/hoinari-prin-anotimpuri",
-    "width": 780,
-    "height": 780,
-    "merchant": "edituracasa.ro/ ",
-    "merchant_slug": "edituracasa-ro",
-    "name": "Bannere colecții",
-    "category": "Bannere colecții",
     "b_type": "image"
   }
 ]

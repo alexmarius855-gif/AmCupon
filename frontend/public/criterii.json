@@ -9,7 +9,7 @@
 "titlu": "Friteuze cu aer cald de 5-6 litri",
 "nota": "Pentru 3-4 persoane, alege în jur de 4-6 litri.",
 "in_text": "\\b4-6 litri\\b",
-"actualizat": "2026-12-16",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 6119,
@@ -62,7 +62,7 @@
 "id": "YfkCfLrYpcP_",
 "brand": "CAMRY",
 "url_magazin": "https://infinity.ro/friteuza-cu-aer-cald-5-l-camry-cr-6311-9-programe-2500-w-9029748/p?utm_source=2performant",
-"pret_vechi": 637.98,
+"pret_vechi": 381.14,
 "verificat": "2026-12-16"
 },
 {
@@ -127,7 +127,7 @@
 "titlu": "Friteuze cu aer cald de 8 litri sau mai mari",
 "nota": "Pentru 5 persoane sau două feluri deodată, caută 8-10 litri, de obicei în două coșuri.",
 "in_text": "\\b8-10 litri\\b",
-"actualizat": "2026-12-16",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 6407,
@@ -208,7 +208,7 @@
 "titlu": "Friteuze cu aer cald sub 300 lei",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-16",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 1539,
@@ -1167,6 +1167,88 @@
 "magazine": [
 "brico.ro",
 "itarena.ro"
+],
+"publicat": true
+},
+{
+"slug": "espressor-cu-capsule",
+"tema": "cafetiere",
+"tema_nume": "Espressoare",
+"titlu": "Espressoare cu capsule",
+"nota": null,
+"in_text": "\\bcapsule\\b",
+"actualizat": "2026-12-17",
+"feeduri": [
+{
+"id": 9053,
+"magazin": "brico.ro"
+},
+{
+"id": 6119,
+"magazin": "infinity.ro"
+},
+{
+"id": 1096,
+"magazin": "evomag.ro"
+},
+{
+"id": 1539,
+"magazin": "dwyn.ro"
+}
+],
+"produse": [
+{
+"titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A3B10, 1600W, 15 bari, functie eco, 0.8L, negru-gri",
+"pret": 239.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3b10-1600w-15-bari-functie-eco-0-8l-negru-gri-309666.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-piccolo-xs-kp1a3b10-1600w-15-bari-functie-eco-0-8l-negru-gri.html",
+"magazin": "brico.ro",
+"id": "8JV6aWRzsQmG",
+"brand": "Krups",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-piccolo-xs-kp1a3b10-1600w-15-bari-functie-eco-0-8l-negru-gri.html",
+"pret_vechi": null,
+"verificat": "2026-12-21"
+},
+{
+"titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A3510, 1600W, 15 bari presiune, capacitate rezervor 0.8 L,",
+"pret": 309.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3510-1600w-15-bari-presiune-capacitate-rezervor-0-8-l-functie-eco-negru-rosu-365441.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-piccolo-xs-kp1a3510-1600w-15-bari-presiune-capacitate-rezervor-0-8-l-functie-eco-negru-rosu.html",
+"magazin": "brico.ro",
+"id": "EgWzSDpxamyq",
+"brand": "Krups",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-piccolo-xs-kp1a3510-1600w-15-bari-presiune-capacitate-rezervor-0-8-l-functie-eco-negru-rosu.html",
+"pret_vechi": null,
+"verificat": "2026-12-21"
+},
+{
+"titlu": "Espressor KRUPS cu capsule NESCAFÉ® Dolce Gusto® Piccolo XS KP1A3110, 1600 W, functie Eco, alb & rosu",
+"pret": 370.79,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/276920124/Image-5.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fespressor-krups-cu-capsule-nescafe-dolce-gusto-piccolo-xs-kp1a3110-1600-w-functie-eco-alb-rosu-9204418%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "Udx5w69nr1X4",
+"brand": "Krups",
+"url_magazin": "https://infinity.ro/espressor-krups-cu-capsule-nescafe-dolce-gusto-piccolo-xs-kp1a3110-1600-w-functie-eco-alb-rosu-9204418/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Espressor cu capsule Krups NESCAFÉ® Dolce Gusto® Piccolo XS KP1A3AF0, 1600W, 15 bari, rezervor apa 0.8L, bauturi reci &",
+"pret": 370.79,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/274001892/2.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fespressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3af0-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-9317178%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "wdR_4BJzjltc",
+"brand": "Krups",
+"url_magazin": "https://infinity.ro/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3af0-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-9317178/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+}
+],
+"magazine": [
+"brico.ro",
+"infinity.ro"
 ],
 "publicat": true
 },

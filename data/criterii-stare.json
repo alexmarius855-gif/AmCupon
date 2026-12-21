@@ -743,7 +743,7 @@
 "titlu": "Mașini de spălat cu uscător",
 "nota": null,
 "in_text": "\\buscător\\b",
-"actualizat": "2026-12-16",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 1096,
@@ -763,17 +763,6 @@
 }
 ],
 "produse": [
-{
-"titlu": "Masina de spalat rufe incorporabila cu uscator CANDY CBD 485D1E/1-S, 8/5 kg, 1400rpm, Clasa E (Alb)",
-"pret": 1784.0,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4092%2F4092291%2Fmasina-de-spalat-rufe-incorpor-645cb411cc2e2.JPG&type=auto&width=500&sign=R7_7Hnf_32i49SyGGRYPZgVTanUXzg9sbXJEz-jlTBw",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fcandy-masina-de-spalat-rufe-incorporabila-cu-uscator-candy-cbd-485d1e-1-s-8-5-kg-1400rpm-clasa-e-alb-4092291.html",
-"magazin": "evomag.ro",
-"id": "aCNycW76kTGb",
-"brand": "Candy",
-"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/candy-masina-de-spalat-rufe-incorporabila-cu-uscator-candy-cbd-485d1e-1-s-8-5-kg-1400rpm-clasa-e-alb-4092291.html",
-"pret_vechi": null
-},
 {
 "titlu": "Masina de spalat rufe cu uscator LDK Higeea 8614DIA, 8 Kg Spalare / 6 Kg Uscare, 1400 rpm, Clasa A, Prespalare, Calcare",
 "pret": 1930.98,
@@ -808,6 +797,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Masina de spalat rufe cu uscator incorporabila Candy BC4S485M4D8-S, Wi-Fi, 8/5 kg, 1400 rpm, Clasa A/D, 16 programe (Alb",
+"pret": 2076.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4290%2F4290364%2F69c7c2bd09269.jpg&type=auto&width=500&sign=m1SpNxpICkXAkpbLXd1T73EPmDDcxYTI32Td-BbEtj8",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fcandy-masina-de-spalat-rufe-cu-uscator-incorporabila-candy-bc4s485m4d8-s-wi-fi-8-5-kg-1400-rpm-clasa-a-d-16-programe-alb-4290364.html",
+"magazin": "evomag.ro",
+"id": "5-mbdOBXY9gc",
+"brand": "Candy",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/candy-masina-de-spalat-rufe-cu-uscator-incorporabila-candy-bc4s485m4d8-s-wi-fi-8-5-kg-1400-rpm-clasa-a-d-16-programe-alb-4290364.html",
+"pret_vechi": null
+},
+{
 "titlu": "Masina de spalat rufe cu uscator Candy BWR 485SBL6G-S, 8/5 kg, 1400 rpm, Clasa A/E, Wi-Fi + Bluetooth, ProActive Wash, S",
 "pret": 2149.0,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4290%2F4290371%2F69c7c2d74622d.jpg&type=auto&width=500&sign=XJ96qFR7o4Dg1CWNXm4sPOnZBG-zT_LEdZsE3uoKoxA",
@@ -824,7 +824,7 @@
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4235%2F4235706%2Foverlay_76c68ea4e72c77c5fb371087d601db70.jpg&type=auto&width=500&sign=ikRf8_TFxBy8OaEHssY2Lo8aKrhgaXYKQMZkdf3uoRg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fheinner-masina-de-spalat-rufe-cu-uscator-heinner-hwdm-m1014ivkb-10-kg-spalare-7-kg-uscare-1400-rpm-clasa-b-15-programe-alb-4235706.html",
 "magazin": "evomag.ro",
-"id": "tmpxuybhrt9Y",
+"id": "wlsu_WibLUnE",
 "brand": "Heinner",
 "url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/heinner-masina-de-spalat-rufe-cu-uscator-heinner-hwdm-m1014ivkb-10-kg-spalare-7-kg-uscare-1400-rpm-clasa-b-15-programe-alb-4235706.html",
 "pret_vechi": null
@@ -852,17 +852,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "CANDY Masina de spalat rufe cu uscator CANDY CSO486TWMB6/1-S, 8 kg, 1400 rpm, Clasa A, Wi-Fi, Alb",
-"pret": 2219.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/399793/full/candy-candy-cso486twmb6-1-s-washing-machine-a-inverter-front-loading-8kg-depth-54-cm-white-1238914.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F399793-masina-de-spalat-rufe-cu-uscator-candy-cso486twmb6-1-s-8-kg-1400-rpm-clasa-a-wi-fi-alb%2F",
-"magazin": "dwyn.ro",
-"id": "TmqhDjWEWqcm",
-"brand": "CANDY",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/399793-masina-de-spalat-rufe-cu-uscator-candy-cso486twmb6-1-s-8-kg-1400-rpm-clasa-a-wi-fi-alb/",
-"pret_vechi": null
-},
-{
 "titlu": "LDK Masina de spalat rufe cu uscator LDK Higeea 8614DIA, 8 Kg Spalare / 6 Kg Uscare, 1400 rpm, Clasa A, Prespalare, Calc",
 "pret": 2220.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/410767/full/ldk-masina-de-spalat-rufe-cu-uscator-ldk-higeea-8614dia-8-kg-spalare-6-kg-uscare-1400-rpm-clasa-a-prespalare-calcare-usoara-anti-alergic-selectare-timp-uscare-selectare-nivel-temperatura-amanare-porni-1334347.jpg",
@@ -874,8 +863,30 @@
 "pret_vechi": null
 },
 {
+"titlu": "CANDY Masina de spalat rufe cu uscator CANDY CSO486TWMB6/1-S, 8 kg, 1400 rpm, Clasa A, Wi-Fi, Alb",
+"pret": 2233.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/399793/full/candy-candy-cso486twmb6-1-s-washing-machine-a-inverter-front-loading-8kg-depth-54-cm-white-1238914.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F399793-masina-de-spalat-rufe-cu-uscator-candy-cso486twmb6-1-s-8-kg-1400-rpm-clasa-a-wi-fi-alb%2F",
+"magazin": "dwyn.ro",
+"id": "TmqhDjWEWqcm",
+"brand": "CANDY",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/399793-masina-de-spalat-rufe-cu-uscator-candy-cso486twmb6-1-s-8-kg-1400-rpm-clasa-a-wi-fi-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "Beko Masina de spalat rufe cu uscator Beko BMM5DFO5741WPB, 7 kg spalare, 5 kg uscare, 1400 rpm, Clasa A spalare, Alb",
+"pret": 2561.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/380081/full/beko-beko-bmm5dfo5741wpb-washing-machine-with-dryer-free-standing-front-loading-washing-7-kg-drying-5-kg-white-1117205.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fbeko%2F380081-masina-de-spalat-rufe-cu-uscator-beko-bmm5dfo5741wpb-7-kg-spalare-5-kg-uscare-1400-rpm-clasa-a-spalare-alb%2F",
+"magazin": "dwyn.ro",
+"id": "JmsNcRpO-5fR",
+"brand": "Beko",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/beko/380081-masina-de-spalat-rufe-cu-uscator-beko-bmm5dfo5741wpb-7-kg-spalare-5-kg-uscare-1400-rpm-clasa-a-spalare-alb/",
+"pret_vechi": null
+},
+{
 "titlu": "Midea Masina de spalat rufe cu uscator Midea MF200D80WB/W-HR, 8/6 kg, 1400 rpm, clasa A/E, alb",
-"pret": 2942.99,
+"pret": 2943.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/380009/full/midea-midea-mf200d80wb-w-hr-washing-machine-with-dryer-a-e-front-loading-depth-47-5-cm-washing-8-kg-drying-6-kg-white-1116635.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fmidea%2F380009-masina-de-spalat-rufe-cu-uscator-midea-mf200d80wb-w-hr-8-6-kg-1400-rpm-clasa-a-e-alb%2F",
 "magazin": "dwyn.ro",
@@ -885,47 +896,36 @@
 "pret_vechi": null
 },
 {
-"titlu": "BOSCH Masina de spalat rufe cu uscator BOSCH Serie 4 WNA13401BY, 8kg spalare, 5kg uscare, 1400rpm, Clasa D, Alb",
-"pret": 4344.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/482830/full/bosch-ma-in-de-sp-lat-rufe-cu-usc-tor-bosch-serie-4-wna13401by-8kg-sp-lare-5kg-uscare-1400rpm-clasa-d-1522135.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fbosch%2F482830-masina-de-spalat-rufe-cu-uscator-bosch-serie-4-wna13401by-8kg-spalare-5kg-uscare-1400rpm-clasa-d-alb%2F",
+"titlu": "Beko Masina de spalat rufe cu uscator Beko BM5DFT49442WB, SteamCure, 9/6 kg, 1400rpm, alb",
+"pret": 3323.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/383417/full/beko-masina-de-spalat-rufe-cu-uscator-beko-bm5dft49442wb-steamcure-9-6-kg-1400rpm-alb-1167350.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fbeko%2F383417-masina-de-spalat-rufe-cu-uscator-beko-bm5dft49442wb-steamcure-9-6-kg-1400rpm-alb%2F",
 "magazin": "dwyn.ro",
-"id": "3vOmltubSVxr",
-"brand": "BOSCH",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/bosch/482830-masina-de-spalat-rufe-cu-uscator-bosch-serie-4-wna13401by-8kg-spalare-5kg-uscare-1400rpm-clasa-d-alb/",
+"id": "ecIUfHHYFylN",
+"brand": "Beko",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/beko/383417-masina-de-spalat-rufe-cu-uscator-beko-bm5dft49442wb-steamcure-9-6-kg-1400rpm-alb/",
 "pret_vechi": null
 },
 {
-"titlu": "Xiaomi Masina de spalat rufe cu uscator Xiaomi Mijia Front Load Washer Dryer Pro 9kg EU, 9 kg spalare, 6 kg uscare, 1400",
-"pret": 4484.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/380000/full/xiaomi-mijia-front-load-washer-dryer-pro-9kg-eu-1116584.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fxiaomi%2F380000-masina-de-spalat-rufe-cu-uscator-xiaomi-mijia-front-load-washer-dryer-pro-9kg-eu-9-kg-spalare-6-kg-uscare-1400-rpm-clasa-a-d-alb%2F",
+"titlu": "Beko Masina de spalat rufe cu uscator Beko BM5DFT49442PB, Clasa D, SteamCure, 9/6 kg, 1400 rpm, Negru",
+"pret": 3419.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/398707/full/beko-masina-de-spalat-rufe-cu-uscator-beko-bm5dft49442pb-clasa-d-steamcure-9-6-kg-1400-rpm-negru-1234690.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fbeko%2F398707-masina-de-spalat-rufe-cu-uscator-beko-bm5dft49442pb-clasa-d-steamcure-9-6-kg-1400-rpm-negru%2F",
 "magazin": "dwyn.ro",
-"id": "9nZvVZLjkDn4",
-"brand": "Xiaomi",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/xiaomi/380000-masina-de-spalat-rufe-cu-uscator-xiaomi-mijia-front-load-washer-dryer-pro-9kg-eu-9-kg-spalare-6-kg-uscare-1400-rpm-clasa-a-d-alb/",
+"id": "Ao9y6vG32lSb",
+"brand": "Beko",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/beko/398707-masina-de-spalat-rufe-cu-uscator-beko-bm5dft49442pb-clasa-d-steamcure-9-6-kg-1400-rpm-negru/",
 "pret_vechi": null
 },
 {
-"titlu": "BOSCH Masina de spalat rufe cu uscator Bosch Seria 4 WNA14401BY, 9kg spalare, 5kg uscare, 1400rpm, Clasa D, Alb",
-"pret": 4619.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/482827/full/bosch-ma-in-de-sp-lat-rufe-cu-usc-tor-bosch-serie-4-wna14401by-9kg-sp-lare-5kg-uscare-1400rpm-clasa-d-1522132.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fbosch%2F482827-masina-de-spalat-rufe-cu-uscator-bosch-seria-4-wna14401by-9kg-spalare-5kg-uscare-1400rpm-clasa-d-alb%2F",
+"titlu": "Beko Masina de spalat rufe cu uscator Beko B7DFT68442MES, Clasa D, SteamCure, 8/5 kg, 1400rpm, HomeWhiz, Gri",
+"pret": 3632.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/371060/full/beko-masina-de-spalat-rufe-cu-uscator-beko-b7dft68442mes-clasa-d-steamcure-8-5-kg-1400rpm-homewhiz-gri-1057436.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fbeko%2F371060-masina-de-spalat-rufe-cu-uscator-beko-b7dft68442mes-clasa-d-steamcure-8-5-kg-1400rpm-homewhiz-gri%2F",
 "magazin": "dwyn.ro",
-"id": "ynJHmP-etexM",
-"brand": "BOSCH",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/bosch/482827-masina-de-spalat-rufe-cu-uscator-bosch-seria-4-wna14401by-9kg-spalare-5kg-uscare-1400rpm-clasa-d-alb/",
-"pret_vechi": null
-},
-{
-"titlu": "BOSCH Masina de spalat rufe cu uscator Bosch Serie 6 WNG25401BY, 10.5kg spalare, 6kg uscare, 1400rpm, Clasa D, Alb",
-"pret": 5004.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/482824/full/bosch-ma-in-de-sp-lat-rufe-cu-usc-tor-bosch-serie-6-wng25401by-10-5kg-sp-lare-6kg-uscare-1400rpm-clasa-d-1522129.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fbosch%2F482824-masina-de-spalat-rufe-cu-uscator-bosch-serie-6-wng25401by-10-5kg-spalare-6kg-uscare-1400rpm-clasa-d-alb%2F",
-"magazin": "dwyn.ro",
-"id": "u7iamwCnXyE_",
-"brand": "BOSCH",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/bosch/482824-masina-de-spalat-rufe-cu-uscator-bosch-serie-6-wng25401by-10-5kg-spalare-6kg-uscare-1400rpm-clasa-d-alb/",
+"id": "SOitcRyfE91m",
+"brand": "Beko",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/beko/371060-masina-de-spalat-rufe-cu-uscator-beko-b7dft68442mes-clasa-d-steamcure-8-5-kg-1400rpm-homewhiz-gri/",
 "pret_vechi": null
 }
 ],
@@ -941,7 +941,7 @@
 "titlu": "Mașini de spălat slim",
 "nota": null,
 "in_text": "\\bslim\\b",
-"actualizat": "2026-12-16",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 1539,
@@ -974,7 +974,7 @@
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4131%2F4131402%2F656ee7af680d2.jpg&type=auto&width=500&sign=GcKCtkvKfAOjzKMl5J4nsJEktyPHfYGdM_abw_LWBkA",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fheinner-masina-de-spalat-rufe-slim-heinner-hwm-m6010smd-6-kg-1000-rpm-clasa-d-dislay-digital-blocare-acces-copii-alb-4131402.html",
 "magazin": "evomag.ro",
-"id": "RFqsiqNHwkf8",
+"id": "8UwVBE562wfh",
 "brand": "Heinner",
 "url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/heinner-masina-de-spalat-rufe-slim-heinner-hwm-m6010smd-6-kg-1000-rpm-clasa-d-dislay-digital-blocare-acces-copii-alb-4131402.html",
 "pret_vechi": 1199.99
@@ -1003,17 +1003,6 @@
 "verificat": "2026-11-04"
 },
 {
-"titlu": "HEINNER Masina de spalat Heinner Slim HWM-VT1610SMCHD++, 1000rpm, 15 programe, clasa energetica D, Alb",
-"pret": 1261.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202404261115/240499/full/heinner-masina-de-spalat-heinner-slim-hwm-vt1610smchd-plus-plus-1000rpm-15-programe-clasa-enegetica-d-alb-549641.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fheinner%2F240499-masina-de-spalat-heinner-slim-hwm-vt1610smchd-plus-plus-1000rpm-15-programe-clasa-energetica-d-alb%2F",
-"magazin": "dwyn.ro",
-"id": "KLCFrPu7XQ7b",
-"brand": "HEINNER",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/heinner/240499-masina-de-spalat-heinner-slim-hwm-vt1610smchd-plus-plus-1000rpm-15-programe-clasa-energetica-d-alb/",
-"pret_vechi": null
-},
-{
 "titlu": "Masina de spalat rufe Slim Candy EY 07SB7-S, ProActive Wash, Fresh Vapor, Tambur delicat, Antibacterian, Clean Shield, A",
 "pret": 1449.0,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4290%2F4290361%2F69c7c2bcc1cbe.jpg&type=auto&width=500&sign=T5zS5PDnSUfNC8kGr3PVuUoSfDEOTU7o_3h7W4qXhIw",
@@ -1036,17 +1025,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "CANDY Masina de spalat rufe Slim Candy, ProActive Wash, Fresh Vapor, Tambur delicat, Antibacterian, Clean Shield, AI Sil",
-"pret": 1629.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/446704/full/candy-masina-de-spalat-rufe-slim-candy-proactive-wash-fresh-vapor-tambur-delicat-antibacterian-clean-shield-ai-silent-start-intarziat-7kg-1200rpm-clasa-a-gri-inchis-1434259.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F446704-masina-de-spalat-rufe-slim-candy-proactive-wash-fresh-vapor-tambur-delicat-antibacterian-clean-shield-ai-silent-start-intarziat-7kg-1200rpm-clasa-a-gri-inchis%2F",
-"magazin": "dwyn.ro",
-"id": "y2BJ16RRDQyx",
-"brand": "CANDY",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/446704-masina-de-spalat-rufe-slim-candy-proactive-wash-fresh-vapor-tambur-delicat-antibacterian-clean-shield-ai-silent-start-intarziat-7kg-1200rpm-clasa-a-gri-inchis/",
-"pret_vechi": null
-},
-{
 "titlu": "CANDY Masina de spalat rufe slim Candy Smart CSS4 272DWB4/1-S, 7 kg, 1200 rpm, abur, Kilo Detector, clasa B",
 "pret": 1657.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/424933/full/candy-masina-de-spalat-rufe-slim-candy-smart-css4-272dwb4-1-s-7-kg-1200-rpm-abur-kilo-detector-clasa-b-1596424.jpg",
@@ -1059,7 +1037,7 @@
 },
 {
 "titlu": "Masina de spalat rufe Slim Candy EY 27SB7G-S, ProActive Wash, Fresh Vapor, Tambur delicat, Antibacterian, Clean Shield,",
-"pret": 1660.99,
+"pret": 1699.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4290%2F4290366%2F69c7c2d706172.jpg&type=auto&width=500&sign=B02wY0LM2g_PWBHFBnODiG40VcskT_Ug_Vm5PTdgYIA",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fcandy-masina-de-spalat-rufe-slim-candy-ey-27sb7g-s-proactive-wash-fresh-vapor-tambur-delicat-antibacterian-clean-shield-ai-silent-start-intarziat-7-kg-1200-rpm-clasa-a-gri-inchis-4290366.html",
 "magazin": "evomag.ro",
@@ -1103,6 +1081,17 @@
 "verificat": "2026-11-04"
 },
 {
+"titlu": "CANDY Masina de spalat rufe slim Candy ProWash 550 BP 48SBL6-S, 8 kg, 1400 rpm, Wi-Fi, Inverter, abur, clasa A",
+"pret": 1828.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/455596/full/candy-masina-de-spalat-rufe-slim-candy-prowash-550-bp-48sbl6-s-8-kg-1400-rpm-wi-fi-inverter-abur-clasa-a-1596478.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F455596-masina-de-spalat-rufe-slim-candy-prowash-550-bp-48sbl6-s-8-kg-1400-rpm-wi-fi-inverter-abur-clasa-a%2F",
+"magazin": "dwyn.ro",
+"id": "k-bxifs4-BcC",
+"brand": "CANDY",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/455596-masina-de-spalat-rufe-slim-candy-prowash-550-bp-48sbl6-s-8-kg-1400-rpm-wi-fi-inverter-abur-clasa-a/",
+"pret_vechi": null
+},
+{
 "titlu": "HEINNER Masina de spalat rufe slim Heinner HWM-M814IVKA30, 8 kg, 1400 rpm, clasa A, Inverter, abur, alb",
 "pret": 1902.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/489715/full/heinner-masina-de-spalat-rufe-slim-heinner-hwm-m814ivka30-8-kg-1400-rpm-clasa-a-inverter-abur-alb-1596772.jpg",
@@ -1135,6 +1124,17 @@
 "url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/beko-masina-de-spalat-rufe-frontala-slim-beko-bm3wfus48415wbee-8-kg-1400rpm-15-programe-clasa-a-steamcure-alb-4318760.html",
 "pret_vechi": null,
 "verificat": "2026-11-04"
+},
+{
+"titlu": "Midea Masina de spalat rufe slim Midea MF100W70/W-HR, 7 kg, 1200 rpm, clasa D, LED, alb",
+"pret": 1933.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/380003/full/midea-midea-mf100w70-w-hr-washing-machine-d-front-loading-depth-40-cm-7-kg-white-1116599.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fmidea%2F380003-masina-de-spalat-rufe-slim-midea-mf100w70-w-hr-7-kg-1200-rpm-clasa-d-led-alb%2F",
+"magazin": "dwyn.ro",
+"id": "xPSw5rUbg3ix",
+"brand": "Midea",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/midea/380003-masina-de-spalat-rufe-slim-midea-mf100w70-w-hr-7-kg-1200-rpm-clasa-d-led-alb/",
+"pret_vechi": null
 }
 ],
 "magazine": [
@@ -1149,7 +1149,7 @@
 "titlu": "Mașini de spălat sub 1.500 lei",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-16",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 1539,
@@ -1161,40 +1161,6 @@
 }
 ],
 "produse": [
-{
-"titlu": "Allview Masina de spalat rufe Allview Sensy W710E, Slim, 7 kg, 1200 rpm, Inverter, abur, clasa A, Alb",
-"pret": 1219.0,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/484969/full/allview-masina-de-spalat-rufe-allview-sensy-w710e-slim-7-kg-1200-rpm-inverter-abur-clasa-a-alb-1532737.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fallview%2F484969-masina-de-spalat-rufe-allview-sensy-w710e-slim-7-kg-1200-rpm-inverter-abur-clasa-a-alb%2F",
-"magazin": "dwyn.ro",
-"id": "yC0lP6EAro7R",
-"brand": "Allview",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/allview/484969-masina-de-spalat-rufe-allview-sensy-w710e-slim-7-kg-1200-rpm-inverter-abur-clasa-a-alb/",
-"pret_vechi": null,
-"verificat": "2026-11-04"
-},
-{
-"titlu": "CANDY Masina de spalat rufe Candy GD 48SE6-S, 8 kg, 1400 rpm, Clasa A, Alb",
-"pret": 1412.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/483823/full/candy-masina-de-spalat-rufe-candy-gd-48se6-s-8-kg-1400-rpm-clasa-a-alb-1525153.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F483823-masina-de-spalat-rufe-candy-gd-48se6-s-8-kg-1400-rpm-clasa-a-alb%2F",
-"magazin": "dwyn.ro",
-"id": "gKHnMCRjAZQT",
-"brand": "CANDY",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/483823-masina-de-spalat-rufe-candy-gd-48se6-s-8-kg-1400-rpm-clasa-a-alb/",
-"pret_vechi": null
-},
-{
-"titlu": "Samus Masina de spalat rufe cu incarcare verticala Samus WTS-70122, 7kg, 1200rpm, alb",
-"pret": 1444.0,
-"imagine": "https://www.dwyn.ro/images/products/img_202404261115/241871/full/samus-masina-de-spalat-rufe-verticala-samus-wts-70122-7kg-1200-rpm-latime-40-cm-clasa-c-15-programe-panou-control-cu-leduri-pornire-intarziata-auto-echilibrare-tambur-blocare-acces-copii-527505.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fsamus%2F241871-masina-de-spalat-rufe-cu-incarcare-verticala-samus-wts-70122-7kg-1200rpm-alb%2F",
-"magazin": "dwyn.ro",
-"id": "h-jyV9qavnES",
-"brand": "Samus",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/samus/241871-masina-de-spalat-rufe-cu-incarcare-verticala-samus-wts-70122-7kg-1200rpm-alb/",
-"pret_vechi": null
-},
 {
 "titlu": "CANDY Masina de spalat rufe slim Candy ProWash 300 GD 38SB6-S, 8 kg, 1300 rpm, Inverter, abur, clasa A",
 "pret": 1494.99,
@@ -1218,7 +1184,7 @@
 "titlu": "Mașini de spălat vase de 45 cm",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-16",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 1539,
@@ -1268,23 +1234,12 @@
 "pret_vechi": null
 },
 {
-"titlu": "Masina de spalat vase Candy CDPH 2L1049W, 10 seturi, 5 programe, Clasa E, 45 cm (Alb)",
-"pret": 1399.0,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4168%2F4168868%2F668bbc5071a6c.jpg&type=auto&width=500&sign=kV_tK0lpcG2Ukel10UJMb3Nkj5Sc1r7iQ6uP8mpCVVU",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-vase%2Fcandy-masina-de-spalat-vase-candy-cdph-2l1049w-10-seturi-5-programe-clasa-e-45-cm-alb-4168868.html",
-"magazin": "evomag.ro",
-"id": "95beada36",
-"brand": "Candy",
-"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-vase/candy-masina-de-spalat-vase-candy-cdph-2l1049w-10-seturi-5-programe-clasa-e-45-cm-alb-4168868.html",
-"pret_vechi": null
-},
-{
 "titlu": "Masina de spalat vase Candy CDPH 2L1047B, 10 seturi, 5 programe, Clasa E, 45 cm (Negru)",
 "pret": 1499.0,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4168%2F4168865%2F668bbc149eb82.jpg&type=auto&width=500&sign=7lxqnFECpBxuN7nT3EBp6nm4M8alpSfO4ntKI5Y8qWM",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-vase%2Fcandy-masina-de-spalat-vase-candy-cdph-2l1047b-10-seturi-5-programe-clasa-e-45-cm-negru-4168865.html",
 "magazin": "evomag.ro",
-"id": "39146c796",
+"id": "ZeF5c9LRODlV",
 "brand": "Candy",
 "url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-vase/candy-masina-de-spalat-vase-candy-cdph-2l1047b-10-seturi-5-programe-clasa-e-45-cm-negru-4168865.html",
 "pret_vechi": null
@@ -1323,17 +1278,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "CANDY Masina de spalat vase Candy CDPH 2L1049W, 10 seturi, 5 programe, Clasa E, 45 cm, Alb",
-"pret": 1759.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/392083/full/candy-masina-de-spalat-vase-candy-cdph-2l1049w-10-seturi-5-programe-clasa-e-45-cm-alb-1206340.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-vase%2Fcandy%2F392083-masina-de-spalat-vase-candy-cdph-2l1049w-10-seturi-5-programe-clasa-e-45-cm-alb%2F",
-"magazin": "dwyn.ro",
-"id": "kBc3ooIljMtv",
-"brand": "CANDY",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-vase/candy/392083-masina-de-spalat-vase-candy-cdph-2l1049w-10-seturi-5-programe-clasa-e-45-cm-alb/",
-"pret_vechi": null
-},
-{
 "titlu": "Masina de spalat vase incorporabila Hansa ZIM435H, 9 seturi, 5 programe, Clasa E, HalfLoad, Pornire programabila, 45 cm",
 "pret": 2079.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4221%2F4221387%2F6822f353988cd.jpg&type=auto&width=500&sign=iW93pFEoG0JAoo5I5CZZNpDjSW_QHu3NCQwtbi5bYM4",
@@ -1346,13 +1290,35 @@
 },
 {
 "titlu": "INDESIT Masina de spalat vase incorporabila DSIO3T224CEID, 10 seturi, 9 programe, A++, 45cm, Alb",
-"pret": 2254.99,
+"pret": 2266.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/438628/full/indesit-dishwasher-dsio3t224ceid-1430347.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-vase%2Findesit%2F438628-masina-de-spalat-vase-incorporabila-dsio3t224ceid-10-seturi-9-programe-a-plus-plus-45cm-alb%2F",
 "magazin": "dwyn.ro",
 "id": "hpu5B8qY5tOA",
 "brand": "INDESIT",
 "url_magazin": "https://www.dwyn.ro/masina-de-spalat-vase/indesit/438628-masina-de-spalat-vase-incorporabila-dsio3t224ceid-10-seturi-9-programe-a-plus-plus-45cm-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "Masina de spalat vase incorporabila Bosch SPV2IKX10E, 9 seturi, 5 programe, Clasa F, Home Connect, 45 cm",
+"pret": 2299.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F3813%2F3813914%2Fmasina-de-spalat-vase-incorpor-607e716d76389.JPG&type=auto&width=500&sign=OADkQOVJ5JANEqoEnzgUOtZlDzqV4iAaCDTFSjzHMpo",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-vase%2Fbosch-masina-de-spalat-vase-incorporabila-bosch-spv2ikx10e-9-seturi-5-programe-clasa-f-home-connect-45-cm-3813914.html",
+"magazin": "evomag.ro",
+"id": "gYx_-Ek-Ri0O",
+"brand": "BOSCH",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-vase/bosch-masina-de-spalat-vase-incorporabila-bosch-spv2ikx10e-9-seturi-5-programe-clasa-f-home-connect-45-cm-3813914.html",
+"pret_vechi": null
+},
+{
+"titlu": "Beko Masina de spalat vase semi-incorporabila Beko DVS05024S, 10 seturi, 5 programe, 45 cm, Argintiu",
+"pret": 2438.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202305231058/203102/full/beko-masina-de-spalat-vase-beko-dvs05024s-10-seturi-5-programe-argintiu-423188.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-vase%2Fbeko%2F203102-masina-de-spalat-vase-semi-incorporabila-beko-dvs05024s-10-seturi-5-programe-45-cm-argintiu%2F",
+"magazin": "dwyn.ro",
+"id": "BcagmEU2tse2",
+"brand": "Beko",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-vase/beko/203102-masina-de-spalat-vase-semi-incorporabila-beko-dvs05024s-10-seturi-5-programe-45-cm-argintiu/",
 "pret_vechi": null
 }
 ],
@@ -1368,7 +1334,7 @@
 "titlu": "Mașini de spălat vase de 60 cm",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-16",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 1539,
@@ -1385,41 +1351,8 @@
 ],
 "produse": [
 {
-"titlu": "CANDY Masina de spalat vase independenta CANDY Rapido CF 3E9E0W, 13 seturi, 5 programe, 60 cm, Clasa E, alb",
-"pret": 1494.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202404261115/231507/full/candy-masina-de-spalat-vase-independenta-candy-rapido-cf-3e9e0w-13-seturi-5-programe-60-cm-clasa-e-alb-470895.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-vase%2Fcandy%2F231507-masina-de-spalat-vase-independenta-candy-rapido-cf-3e9e0w-13-seturi-5-programe-60-cm-clasa-e-alb%2F",
-"magazin": "dwyn.ro",
-"id": "xrUFTy_cBbCf",
-"brand": "CANDY",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-vase/candy/231507-masina-de-spalat-vase-independenta-candy-rapido-cf-3e9e0w-13-seturi-5-programe-60-cm-clasa-e-alb/",
-"pret_vechi": null
-},
-{
-"titlu": "Masina de spalat vase incorporabila CANDY Rapido CI 3E7L0W, 13 seturi, 5 programe, 60 cm, Clasa E, panou comanda alb (Al",
-"pret": 1738.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4212%2F4212994%2Fci-3e7l0w-67ebaad2aa214.jpg&type=auto&width=500&sign=hQ03gKgXej8gXXVawDf1IfcaJO5LFzJQdUD4fCSMhMc",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-vase%2Fcandy-masina-de-spalat-vase-incorporabila-candy-rapido-ci-3e7l0w-13-seturi-5-programe-60-cm-clasa-e-panou-comanda-alb-alb-4212994.html",
-"magazin": "evomag.ro",
-"id": "nAcwQNECqYbR",
-"brand": "Candy",
-"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-vase/candy-masina-de-spalat-vase-incorporabila-candy-rapido-ci-3e7l0w-13-seturi-5-programe-60-cm-clasa-e-panou-comanda-alb-alb-4212994.html",
-"pret_vechi": null
-},
-{
-"titlu": "Midea Masina de spalat vase Midea MDWEF1433DSS-W, 14 seturi, 9 programe, 60 cm, Clasa C, Argintiu",
-"pret": 2039.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/440326/full/midea-dishawsher-mdwef1433dss-w-60-cm-1415794.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-vase%2Fmidea%2F440326-masina-de-spalat-vase-midea-mdwef1433dss-w-14-seturi-9-programe-60-cm-clasa-c-argintiu%2F",
-"magazin": "dwyn.ro",
-"id": "BurbP8W_RYS3",
-"brand": "Midea",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-vase/midea/440326-masina-de-spalat-vase-midea-mdwef1433dss-w-14-seturi-9-programe-60-cm-clasa-c-argintiu/",
-"pret_vechi": null
-},
-{
 "titlu": "Masina de spalat vase incorporabila Amica DIM64C7EMONqH, 60 cm, 14 seturi, 7 programe, 3 sertare, Clasa C, ECO, AquaStop",
-"pret": 2128.99,
+"pret": 2129.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4321%2F4321483%2F6ae8917d335b4.jpg&type=auto&width=500&sign=YJEjrIOihbXeymkxEIGWkv-bufLXXyzUpJ-tvz5B-ZY",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-vase%2Famica-masina-de-spalat-vase-incorporabila-amica-dim64c7emonqh-60-cm-14-seturi-7-programe-3-sertare-clasa-c-eco-aquastop-dedurizare-halfload-sistem-deschidere-automata-a-usii-indicator-luminos-multi-color-negru-4321483.html",
 "magazin": "evomag.ro",
@@ -1429,19 +1362,8 @@
 "pret_vechi": null
 },
 {
-"titlu": "Masina de spalat vase independenta Whirlpool WFC3C26PFX, 14 seturi, 8 programe, Clasa E, 60 cm (Inox)",
-"pret": 2132.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4288%2F4288050%2Fwfc3c26pfx-69b17a597fe6c.jpg&type=auto&width=500&sign=hQl-dJHs3YaK-ameybRYbsWAEDLVLxw2Tzx9d_lzpNo",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-vase%2Fwhirlpool-masina-de-spalat-vase-independenta-whirlpool-wfc3c26pfx-14-seturi-8-programe-clasa-e-60-cm-inox-4288050.html",
-"magazin": "evomag.ro",
-"id": "nziPwg-W0WFL",
-"brand": "Whirlpool",
-"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-vase/whirlpool-masina-de-spalat-vase-independenta-whirlpool-wfc3c26pfx-14-seturi-8-programe-clasa-e-60-cm-inox-4288050.html",
-"pret_vechi": null
-},
-{
 "titlu": "Midea Masina de spalat vase incorporabila Midea MDWEB1403MB-WI, 14 seturi, 60 cm, 9 programe, clasa C, Wi-Fi",
-"pret": 2252.99,
+"pret": 2264.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/438601/full/midea-dishwasher-mdweb1403mb-wi-60-cm-1597642.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-vase%2Fmidea%2F438601-masina-de-spalat-vase-incorporabila-midea-mdweb1403mb-wi-14-seturi-60-cm-9-programe-clasa-c-wi-fi%2F",
 "magazin": "dwyn.ro",
@@ -1462,6 +1384,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Masina de spalat vase incorporabila ELECTROLUX E52LE120S, AirDry, 13 seturi, 6 programe, 60 cm, Clasa E, panou comanda (",
+"pret": 2477.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4311%2F4311575%2Fe52le120s-6a88359ae9f00.jpg&type=auto&width=500&sign=3QD55UpH1lNYv3NN20y8yaKzCsuMVoz_-a-yvYGfz2s",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-vase%2Felectrolux-masina-de-spalat-vase-incorporabila-electrolux-e52le120s-airdry-13-seturi-6-programe-60-cm-clasa-e-panou-comanda-negru-4311575.html",
+"magazin": "evomag.ro",
+"id": "vIWQnXUOteQj",
+"brand": "Electrolux",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-vase/electrolux-masina-de-spalat-vase-incorporabila-electrolux-e52le120s-airdry-13-seturi-6-programe-60-cm-clasa-e-panou-comanda-negru-4311575.html",
+"pret_vechi": null
+},
+{
 "titlu": "BOSCH Masina de spalat vase independenta Bosch Serie 2 SMS2ITW66E, 12 seturi, 6 programe, 60 cm, Clasa D, Wi-Fi, Alb",
 "pret": 2529.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/482803/full/bosch-ma-in-de-sp-lat-vase-independent-bosch-serie-2-sms2itw66e-60cm-2400w-clasa-d-alb-1522108.jpg",
@@ -1473,8 +1406,41 @@
 "pret_vechi": null
 },
 {
+"titlu": "Masina de spalat vase incorporabila ELECTROLUX E52LE210S, AirDry, 14 seturi, 6 programe, 60 cm, Clasa E (Negru)",
+"pret": 2568.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4311%2F4311578%2Fe52le210s-6a883d4760f5e.jpg&type=auto&width=500&sign=VYfAgXxxXEnxSuPXGvFCCDuIqjuyX1EB96DjQDhrgzg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-vase%2Felectrolux-masina-de-spalat-vase-incorporabila-electrolux-e52le210s-airdry-14-seturi-6-programe-60-cm-clasa-e-negru-4311578.html",
+"magazin": "evomag.ro",
+"id": "8R9DP86ybfGS",
+"brand": "Electrolux",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-vase/electrolux-masina-de-spalat-vase-incorporabila-electrolux-e52le210s-airdry-14-seturi-6-programe-60-cm-clasa-e-negru-4311578.html",
+"pret_vechi": null
+},
+{
+"titlu": "Beko Masina de spalat vase incorporabila BEKO BDIN25323, 15 seturi, 5 programe, 60 cm, Clasa D, alb",
+"pret": 2612.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/383429/full/beko-masina-de-spalat-vase-incorporabila-beko-bdin25323-15-seturi-5-programe-60-cm-clasa-d-alb-1166873.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-vase%2Fbeko%2F383429-masina-de-spalat-vase-incorporabila-beko-bdin25323-15-seturi-5-programe-60-cm-clasa-d-alb%2F",
+"magazin": "dwyn.ro",
+"id": "utmSdDTi00F8",
+"brand": "Beko",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-vase/beko/383429-masina-de-spalat-vase-incorporabila-beko-bdin25323-15-seturi-5-programe-60-cm-clasa-d-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "Masina de spalat vase incorporabila Electrolux EEA27200L, 13 seturi, 6 programe, 60 cm, Clasa E (Alb)",
+"pret": 2651.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F3760%2F3760205%2Fmasina-de-spalat-vase-incorpor-67b5f30876ab7.jpg&type=auto&width=500&sign=se2OGV8AzdPtCQ686glPHIyjCSnq9pQgnlxML7FAArY",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-vase%2Felectrolux-masina-de-spalat-vase-incorporabila-electrolux-eea27200l-13-seturi-6-programe-clasa-a-60-cm-alb-3760205.html",
+"magazin": "evomag.ro",
+"id": "n7XdvLHVhj0S",
+"brand": "Electrolux",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-vase/electrolux-masina-de-spalat-vase-incorporabila-electrolux-eea27200l-13-seturi-6-programe-clasa-a-60-cm-alb-3760205.html",
+"pret_vechi": null
+},
+{
 "titlu": "Whirlpool Masina de spalat vase Whirlpool W7F HP33 X, 15 seturi, 10 programe, Clasa D, PowerClean, 6th Sense, 60 cm, Ino",
-"pret": 2658.99,
+"pret": 2672.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202508191322/322978/full/whirlpool-masina-de-spalat-vase-whirlpool-w7f-hp33-x-15-seturi-10-programe-clasa-d-powerclean-6th-sense-60-cm-inox-842669.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-vase%2Fwhirlpool%2F322978-masina-de-spalat-vase-whirlpool-w7f-hp33-x-15-seturi-10-programe-clasa-d-powerclean-6th-sense-60-cm-inox%2F",
 "magazin": "dwyn.ro",
@@ -1496,7 +1462,7 @@
 "titlu": "Mașini de spălat vase încorporabile",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-16",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 1096,
@@ -1535,28 +1501,6 @@
 "pret_vechi": 1332.99
 },
 {
-"titlu": "Masina de spalat vase incorporabila Candy CDIH 2T1145, 11 seturi, 8 programe, Clasa energetica E (Argintiu)",
-"pret": 1499.0,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4289%2F4289782%2Fmasina-de-spalat-vase-incorpor-69c246f57bfcc.jpg&type=auto&width=500&sign=GjfuVBsuB5v_wfR7D37VJF74TR-BzVr3YRddlSPkfu0",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-vase%2Fcandy-masina-de-spalat-vase-incorporabila-candy-cdih-2t1145-11-seturi-8-programe-clasa-energetica-e-argintiu-4289782.html",
-"magazin": "evomag.ro",
-"id": "8OD5l1aBmKpk",
-"brand": "Candy",
-"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-vase/candy-masina-de-spalat-vase-incorporabila-candy-cdih-2t1145-11-seturi-8-programe-clasa-energetica-e-argintiu-4289782.html",
-"pret_vechi": null
-},
-{
-"titlu": "Masina de spalat vase incorporabila Beko DIS35026, 11.9 l, 10 seturi, 5 programe, Extra Drying, Quick&Shine, Flexible Ha",
-"pret": 1578.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4288%2F4288535%2F69b3fdccf0150.png&type=auto&width=500&sign=sVUq4w3OyF850j86voM6WjtU5KBZuUhJTwXKodZD2XQ",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-vase%2Fbeko-masina-de-spalat-vase-incorporabila-beko-dis35026-11.9-l-10-seturi-5-programe-extra-drying-quick-shine-flexible-halfload-clasa-e-45-cm-4288535.html",
-"magazin": "evomag.ro",
-"id": "pvWnTRQlYPb3",
-"brand": "Beko",
-"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-vase/beko-masina-de-spalat-vase-incorporabila-beko-dis35026-11.9-l-10-seturi-5-programe-extra-drying-quick-shine-flexible-halfload-clasa-e-45-cm-4288535.html",
-"pret_vechi": null
-},
-{
 "titlu": "hansa Masina de spalat vase incorporabila Hansa ZIM435H, 9 seturi, 5 programe, Clasa E, HalfLoad, Pornire programabila,",
 "pret": 1587.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202206212004/187009/full/hansa-masina-de-spalat-vase-incorporabila-hansa-zim435h-9-seturi-5-programe-clasa-e-halfload-pornire-programabila-45-cm-343366.jpg",
@@ -1565,28 +1509,6 @@
 "id": "4nhpSWYZTKx2",
 "brand": "hansa",
 "url_magazin": "https://www.dwyn.ro/masina-de-spalat-vase/hansa/187009-masina-de-spalat-vase-incorporabila-hansa-zim435h-9-seturi-5-programe-clasa-e-halfload-pornire-programabila-45-cm/",
-"pret_vechi": null
-},
-{
-"titlu": "Masina de spalat vase incorporabila Beko BDIN16435, Clasa D, Capacitate 14 seturi, 6 programe, AutoDoor Opening, Clean&S",
-"pret": 1726.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4282%2F4282582%2Fart14515-6992e1e2cb08b.jpg&type=auto&width=500&sign=U3MDKrnG1FpKuQQBM0glrgSzwGXiXDWlv1e2w_5na_Q",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-vase%2Fbeko-masina-de-spalat-vase-incorporabila-beko-bdin16435-clasa-d-capacitate-14-seturi-6-programe-autodoor-opening-clean-shine-60-cm-alb-4282582.html",
-"magazin": "evomag.ro",
-"id": "dO0FPRIMbpl1",
-"brand": "Beko",
-"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-vase/beko-masina-de-spalat-vase-incorporabila-beko-bdin16435-clasa-d-capacitate-14-seturi-6-programe-autodoor-opening-clean-shine-60-cm-alb-4282582.html",
-"pret_vechi": null
-},
-{
-"titlu": "Masina de spalat vase incorporabila CANDY Rapido CI 3E7L0W, 13 seturi, 5 programe, 60 cm, Clasa E, panou comanda alb (Al",
-"pret": 1738.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4212%2F4212994%2Fci-3e7l0w-67ebaad2aa214.jpg&type=auto&width=500&sign=hQ03gKgXej8gXXVawDf1IfcaJO5LFzJQdUD4fCSMhMc",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-vase%2Fcandy-masina-de-spalat-vase-incorporabila-candy-rapido-ci-3e7l0w-13-seturi-5-programe-60-cm-clasa-e-panou-comanda-alb-alb-4212994.html",
-"magazin": "evomag.ro",
-"id": "nAcwQNECqYbR",
-"brand": "Candy",
-"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-vase/candy-masina-de-spalat-vase-incorporabila-candy-rapido-ci-3e7l0w-13-seturi-5-programe-60-cm-clasa-e-panou-comanda-alb-alb-4212994.html",
 "pret_vechi": null
 },
 {
@@ -1601,8 +1523,52 @@
 "pret_vechi": null
 },
 {
+"titlu": "Masina de spalat vase incorporabila Amica DIM64C7EMONqH, 60 cm, 14 seturi, 7 programe, 3 sertare, Clasa C, ECO, AquaStop",
+"pret": 2129.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4321%2F4321483%2F6ae8917d335b4.jpg&type=auto&width=500&sign=YJEjrIOihbXeymkxEIGWkv-bufLXXyzUpJ-tvz5B-ZY",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-vase%2Famica-masina-de-spalat-vase-incorporabila-amica-dim64c7emonqh-60-cm-14-seturi-7-programe-3-sertare-clasa-c-eco-aquastop-dedurizare-halfload-sistem-deschidere-automata-a-usii-indicator-luminos-multi-color-negru-4321483.html",
+"magazin": "evomag.ro",
+"id": "vjxdI5lSutbA",
+"brand": "Amica",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-vase/amica-masina-de-spalat-vase-incorporabila-amica-dim64c7emonqh-60-cm-14-seturi-7-programe-3-sertare-clasa-c-eco-aquastop-dedurizare-halfload-sistem-deschidere-automata-a-usii-indicator-luminos-multi-color-negru-4321483.html",
+"pret_vechi": null
+},
+{
+"titlu": "Masina de spalat vase incorporabila Bosch SMV2ITX09E, 13 seturi, 5 programe, ExtraDry, Functie silence, InfoLight, Tab-c",
+"pret": 2199.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4316%2F4316394%2Fsmv2itx09e-6aad156314a97.jpg&type=auto&width=500&sign=kDF0SPBucy9CZ-GGIeGceZ3njZKAq6hq5SZEgCxRcMo",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-vase%2Fbosch-masina-de-spalat-vase-incorporabila-bosch-smv2itx09e-13-seturi-5-programe-extradry-functie-silence-infolight-tab-count-home-connect-60-cm-clasa-e-negru-4316394.html",
+"magazin": "evomag.ro",
+"id": "Elx6aBGQf4uI",
+"brand": "BOSCH",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-vase/bosch-masina-de-spalat-vase-incorporabila-bosch-smv2itx09e-13-seturi-5-programe-extradry-functie-silence-infolight-tab-count-home-connect-60-cm-clasa-e-negru-4316394.html",
+"pret_vechi": null
+},
+{
+"titlu": "Whirlpool Masina de spalat vase incorporabila Whirlpool WI 7020 PF, 14 seturi, 8 programe, PowerClean, NaturalDry, clasa",
+"pret": 2235.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/438622/full/whirlpool-masina-de-spalat-vase-incorporabila-whirlpool-wi-7020-pf-14-seturi-8-programe-powerclean-naturaldry-clasa-e-60-cm-1601962.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-vase%2Fwhirlpool%2F438622-masina-de-spalat-vase-incorporabila-whirlpool-wi-7020-pf-14-seturi-8-programe-powerclean-naturaldry-clasa-e-60-cm%2F",
+"magazin": "dwyn.ro",
+"id": "KW-8vRBYiLRO",
+"brand": "Whirlpool",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-vase/whirlpool/438622-masina-de-spalat-vase-incorporabila-whirlpool-wi-7020-pf-14-seturi-8-programe-powerclean-naturaldry-clasa-e-60-cm/",
+"pret_vechi": null
+},
+{
+"titlu": "Masina de spalat vase incorporabila Bosch SMV2ITX18E, 12 seturi, 5 programe, Home Connect, ExtraDry, Easy Start, Clasa E",
+"pret": 2249.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4077%2F4077676%2F63e396c2ea73f.jpg&type=auto&width=500&sign=siwD7FDpdtlL3UHYUwpp5-JziM02-FCjSddms-uwRpM",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-vase%2Fbosch-masina-de-spalat-vase-incorporabila-bosch-smv2itx18e-12-seturi-5-programe-home-connect-extradry-easy-start-clasa-e-60-cm-alb-4077676.html",
+"magazin": "evomag.ro",
+"id": "3Z31zMJKjWMu",
+"brand": "BOSCH",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-vase/bosch-masina-de-spalat-vase-incorporabila-bosch-smv2itx18e-12-seturi-5-programe-home-connect-extradry-easy-start-clasa-e-60-cm-alb-4077676.html",
+"pret_vechi": null
+},
+{
 "titlu": "Midea Masina de spalat vase incorporabila Midea MDWEB1403MB-WI, 14 seturi, 60 cm, 9 programe, clasa C, Wi-Fi",
-"pret": 2252.99,
+"pret": 2264.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/438601/full/midea-dishwasher-mdweb1403mb-wi-60-cm-1597642.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-vase%2Fmidea%2F438601-masina-de-spalat-vase-incorporabila-midea-mdweb1403mb-wi-14-seturi-60-cm-9-programe-clasa-c-wi-fi%2F",
 "magazin": "dwyn.ro",
@@ -1613,7 +1579,7 @@
 },
 {
 "titlu": "INDESIT Masina de spalat vase incorporabila DSIO3T224CEID, 10 seturi, 9 programe, A++, 45cm, Alb",
-"pret": 2254.99,
+"pret": 2266.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/438628/full/indesit-dishwasher-dsio3t224ceid-1430347.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-vase%2Findesit%2F438628-masina-de-spalat-vase-incorporabila-dsio3t224ceid-10-seturi-9-programe-a-plus-plus-45cm-alb%2F",
 "magazin": "dwyn.ro",
@@ -1624,7 +1590,7 @@
 },
 {
 "titlu": "AMICA Masina de spalat vase incorporabila Amica DIM62E6EBqO, 14 seturi, 6 programe, clasa E, 59.8cm, Alb",
-"pret": 2258.99,
+"pret": 2270.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/438619/full/amica-dim62e6ebqo-dishwasher-1430323.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-vase%2Famica%2F438619-masina-de-spalat-vase-incorporabila-amica-dim62e6ebqo-14-seturi-6-programe-clasa-e-59-8cm-alb%2F",
 "magazin": "dwyn.ro",
@@ -1635,7 +1601,7 @@
 },
 {
 "titlu": "Whirlpool Masina de spalat vase incorporabila Whirlpool W2I HD524 AS, 14 seturi, 9 programe, clasa energetica E, Aquasto",
-"pret": 2439.99,
+"pret": 2283.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202503142150/275969/full/whirlpool-masina-de-spalat-vase-incorporabila-whirlpool-w2i-hd524-as-14-seturi-9-programe-clasa-energetica-e-aquastop-60-cm-latime-alb-630199.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-vase%2Fwhirlpool%2F275969-masina-de-spalat-vase-incorporabila-whirlpool-w2i-hd524-as-14-seturi-9-programe-clasa-energetica-e-aquastop-60-cm-latime-alb%2F",
 "magazin": "dwyn.ro",
@@ -1645,8 +1611,19 @@
 "pret_vechi": null
 },
 {
+"titlu": "Masina de spalat vase incorporabila Haier XI0C3TB3FB, 10 seturi, 8 programe, Clasa C, Wi-Fi, Aquastop (Alb)",
+"pret": 2299.0,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4168%2F4168634%2Fmasina-de-spalat-vase-incorpor-66867bc063490.jpg&type=auto&width=500&sign=sPHY-zHeKTm03fxlsDsVU9mFFz8dLMjBy1FcMGYDEi8",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-vase%2Fhaier-masina-de-spalat-vase-incorporabila-haier-xi0c3tb3fb-10-seturi-8-programe-clasa-c-wi-fi-aquastop-alb-4168634.html",
+"magazin": "evomag.ro",
+"id": "G2U1Fi6SEh56",
+"brand": "Haier",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-vase/haier-masina-de-spalat-vase-incorporabila-haier-xi0c3tb3fb-10-seturi-8-programe-clasa-c-wi-fi-aquastop-alb-4168634.html",
+"pret_vechi": null
+},
+{
 "titlu": "AMICA Masina de spalat vase incorporabila Amica DIM44C6EMONqH, 10 seturi, 6 programe, clasa C, OpenDry, 45 cm",
-"pret": 2597.99,
+"pret": 2610.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/438610/full/amica-dishwasher-dim44c6emonqh-1596967.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-vase%2Famica%2F438610-masina-de-spalat-vase-incorporabila-amica-dim44c6emonqh-10-seturi-6-programe-clasa-c-opendry-45-cm%2F",
 "magazin": "dwyn.ro",
@@ -1656,25 +1633,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "BOSCH Masina de spalat vase incorporabila Bosch Serie 4 SPV4HKX12E, 10 seturi, 6 programe, clasa D, ExtraDry, Wi-Fi, 45",
-"pret": 2981.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/438625/full/bosch-dishwasher-spv4hkx12e-series-4-with-home-connect-1597018.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-vase%2Fbosch%2F438625-masina-de-spalat-vase-incorporabila-bosch-serie-4-spv4hkx12e-10-seturi-6-programe-clasa-d-extradry-wi-fi-45-cm%2F",
+"titlu": "Beko Masina de spalat vase incorporabila BEKO BDIN25323, 15 seturi, 5 programe, 60 cm, Clasa D, alb",
+"pret": 2612.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/383429/full/beko-masina-de-spalat-vase-incorporabila-beko-bdin25323-15-seturi-5-programe-60-cm-clasa-d-alb-1166873.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-vase%2Fbeko%2F383429-masina-de-spalat-vase-incorporabila-beko-bdin25323-15-seturi-5-programe-60-cm-clasa-d-alb%2F",
 "magazin": "dwyn.ro",
-"id": "zL_a5bxNDAAP",
-"brand": "BOSCH",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-vase/bosch/438625-masina-de-spalat-vase-incorporabila-bosch-serie-4-spv4hkx12e-10-seturi-6-programe-clasa-d-extradry-wi-fi-45-cm/",
-"pret_vechi": null
-},
-{
-"titlu": "BOSCH Masina de spalat vase incorporabila Bosch Serie 4 SPV4EKX24E, 10 seturi, 6 programe, clasa C, EfficientDry, Wi-Fi,",
-"pret": 3149.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/438598/full/bosch-dishwasher-spv4ekx24e-1596997.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-vase%2Fbosch%2F438598-masina-de-spalat-vase-incorporabila-bosch-serie-4-spv4ekx24e-10-seturi-6-programe-clasa-c-efficientdry-wi-fi-45-cm%2F",
-"magazin": "dwyn.ro",
-"id": "J2Ra-wEhUYZa",
-"brand": "BOSCH",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-vase/bosch/438598-masina-de-spalat-vase-incorporabila-bosch-serie-4-spv4ekx24e-10-seturi-6-programe-clasa-c-efficientdry-wi-fi-45-cm/",
+"id": "utmSdDTi00F8",
+"brand": "Beko",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-vase/beko/383429-masina-de-spalat-vase-incorporabila-beko-bdin25323-15-seturi-5-programe-60-cm-clasa-d-alb/",
 "pret_vechi": null
 }
 ],
@@ -1690,7 +1656,7 @@
 "titlu": "Friteuze cu aer cald de 3-4 litri",
 "nota": "Pentru 1-2 persoane sunt de obicei suficienți 3-4 litri.",
 "in_text": "\\b3-4 litri\\b",
-"actualizat": "2026-12-16",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 1096,
@@ -1757,7 +1723,7 @@
 },
 {
 "titlu": "Friteuza cu aer cald Clatronic FR 3195, 4 l, 2000 W (Negru/Inox)",
-"pret": 401.99,
+"pret": 404.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4207%2F4207271%2Fclatronic-fr-3195-fryer-4-l-20-67c175f6635dc.jpg&type=auto&width=500&sign=7huULB6NxtY5CYqKVimK7VuBxI-HqN-giDKoT6LyI8g",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-pentru-bucatarie-friteuze%2Fclatronic-friteuza-cu-aer-cald-clatronic-fr-3195-4-l-2000-w-negru-inox-4207271.html",
 "magazin": "evomag.ro",
@@ -1792,7 +1758,7 @@
 "titlu": "Friteuze cu aer cald de 5-6 litri",
 "nota": "Pentru 3-4 persoane, alege în jur de 4-6 litri.",
 "in_text": "\\b4-6 litri\\b",
-"actualizat": "2026-12-16",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 6119,
@@ -1826,7 +1792,7 @@
 },
 {
 "titlu": "Friteuza cu aer cald Camry CR 6313, fara ulei, 1500W, 5 litri, 12 programe de gatit, reglare temperatura 80 la 200 C, co",
-"pret": 263.99,
+"pret": 264.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4186%2F4186069%2F6717707059f2d.jpg&type=auto&width=500&sign=prn9DuS0n7AtwGgBzwTgX1bDBBcRk5l8AJCwbuBVS-g",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-pentru-bucatarie-friteuze%2Fcamry-friteuza-cu-aer-cald-camry-cr-6313-fara-ulei-1500w-5-litri-12-programe-de-gatit-reglare-temperatura-80-la-200-c-convectie-panou-de-comanda-tactil-fereastra-de-vizitare-alb-4186069.html",
 "magazin": "evomag.ro",
@@ -1848,7 +1814,7 @@
 },
 {
 "titlu": "HEINRICH'S Friteuza cu aer cald Heinrich‘’s HFR 8216 Air fryer, capacitate 5 L, putere 1450 W, Roz",
-"pret": 306.99,
+"pret": 308.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/329369/full/heinrich-s-friteuza-cu-aer-cald-heinrich-s-hfr-8216-air-fryer-capacitate-5-l-putere-1450-w-roz-1305700.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ffriteuze%2Fheinrich-s%2F329369-friteuza-cu-aer-cald-heinrich-s-hfr-8216-air-fryer-capacitate-5-l-putere-1450-w-roz%2F",
 "magazin": "dwyn.ro",
@@ -1858,19 +1824,8 @@
 "pret_vechi": null
 },
 {
-"titlu": "Moulinex Friteuza cu aer cald Moulinex EZ245A20, capacitate 5 L, 1500 W, tehnologie de gatire fara ulei, circulatie rapi",
-"pret": 306.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/424447/full/moulinex-friteuza-cu-aer-cald-moulinex-ez245a20-capacitate-5-l-1500-w-tehnologie-de-gatire-fara-ulei-circulatie-rapida-a-aerului-control-mecanic-functii-multiple-de-prajire-si-coacere-alb-1369330.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ffriteuze%2Fmoulinex%2F424447-friteuza-cu-aer-cald-moulinex-ez245a20-capacitate-5-l-1500-w-tehnologie-de-gatire-fara-ulei-circulatie-rapida-a-aerului-control-mecanic-functii-multiple-de-prajire-si-coacere-alb%2F",
-"magazin": "dwyn.ro",
-"id": "akoW28Vd_RWZ",
-"brand": "Moulinex",
-"url_magazin": "https://www.dwyn.ro/friteuze/moulinex/424447-friteuza-cu-aer-cald-moulinex-ez245a20-capacitate-5-l-1500-w-tehnologie-de-gatire-fara-ulei-circulatie-rapida-a-aerului-control-mecanic-functii-multiple-de-prajire-si-coacere-alb/",
-"pret_vechi": null
-},
-{
 "titlu": "SEVERIN Friteuza cu aer cald Severin FR 2445 XXL, 5 l, 2000 W, 8 programe, control tactil, negru/argintiu",
-"pret": 323.99,
+"pret": 324.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/459709/full/severin-friteuza-cu-aer-cald-severin-fr-2445-xxl-5-l-2000-w-8-programe-control-tactil-negru-argintiu-1601536.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ffriteuze%2Fseverin%2F459709-friteuza-cu-aer-cald-severin-fr-2445-xxl-5-l-2000-w-8-programe-control-tactil-negru-argintiu%2F",
 "magazin": "dwyn.ro",
@@ -1881,7 +1836,7 @@
 },
 {
 "titlu": "ADLER Friteuza cu aer cald Camry CR 6313, fara ulei, 1500W, 5 litri, 12 programe de gatit, reglare temperatura 80 la 200",
-"pret": 345.99,
+"pret": 346.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202508191322/329393/full/adler-friteuza-cu-aer-cald-camry-cr-6313-fara-ulei-1500w-5-litri-12-programe-de-gatit-reglare-temperatura-80-la-200-c-convectie-panou-de-comanda-tactil-fereastra-de-vizitare-alb-884126.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ffriteuze%2Fadler%2F329393-friteuza-cu-aer-cald-camry-cr-6313-fara-ulei-1500w-5-litri-12-programe-de-gatit-reglare-temperatura-80-la-200-c-convectie-panou-de-comanda-tactil-fereastra-de-vizitare-alb%2F",
 "magazin": "dwyn.ro",
@@ -1911,7 +1866,7 @@
 "id": "YfkCfLrYpcP_",
 "brand": "CAMRY",
 "url_magazin": "https://infinity.ro/friteuza-cu-aer-cald-5-l-camry-cr-6311-9-programe-2500-w-9029748/p?utm_source=2performant",
-"pret_vechi": 637.98,
+"pret_vechi": 381.14,
 "verificat": "2026-12-16"
 },
 {
@@ -1988,7 +1943,7 @@
 "titlu": "Friteuze cu aer cald de 8 litri sau mai mari",
 "nota": "Pentru 5 persoane sau două feluri deodată, caută 8-10 litri, de obicei în două coșuri.",
 "in_text": "\\b8-10 litri\\b",
-"actualizat": "2026-12-16",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 6407,
@@ -2008,6 +1963,17 @@
 }
 ],
 "produse": [
+{
+"titlu": "Friteuza cu aer cald Esperanza EKA004, 8 l, 1700 W (Negru/Inox)",
+"pret": 200.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4240%2F4240519%2Ffriteuza-cu-aer-cald-esperanza-689318681c338.jpg&type=auto&width=500&sign=79hYJf3sLKOpay5jG7ZLHg-cSJHOBQb3GZ9gIR0jFDQ",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-pentru-bucatarie-friteuze%2Fesperanza-friteuza-cu-aer-cald-esperanza-eka004-8-l-1700-w-negru-inox-4240519.html",
+"magazin": "evomag.ro",
+"id": "ydqPGSpksTp7",
+"brand": "ESPERANZA",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-pentru-bucatarie-friteuze/esperanza-friteuza-cu-aer-cald-esperanza-eka004-8-l-1700-w-negru-inox-4240519.html",
+"pret_vechi": null
+},
 {
 "titlu": "Friteuza cu aer cald HEINNER HAF-H9DB17BKS, 1700 W, 8.6 l, 8 programe, Temperatura 80-200 C (Gri/Argintiu)",
 "pret": 283.99,
@@ -2031,20 +1997,9 @@
 "pret_vechi": null
 },
 {
-"titlu": "Friteuza cu aer cald tip Air Fryer capacitate mare 8 litri putere 2400W afisaj digital",
-"pret": 299.0,
-"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/Screenshot 2026-04-09 at 15.20.51.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Ffriteuza-cu-aer-cald-tip-air-fryer-capacitate-mare-8-litri-putere-2400w-afisaj-digital",
-"magazin": "gave.ro",
-"id": "YaE6MOGWkbmy",
-"brand": "GAVE",
-"url_magazin": "https://gave.ro/friteuza-cu-aer-cald-tip-air-fryer-capacitate-mare-8-litri-putere-2400w-afisaj-digital",
-"pret_vechi": 599.0
-},
-{
 "titlu": "Friteuza digitala cu aer cald 8 litri Air Fryer SN 9018 putere 1800W cu 8 programe temperatura reglabila",
 "pret": 309.0,
-"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/Screenshot 2026-05-06 at 14.25.23.png",
+"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/Screenshot%202026-05-06%20at%2014.25.23.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Ffriteuza-digitala-cu-aer-cald-8-litri-air-fryer-sn-9018-putere-1800w-cu-8-programe-temperatura-reglabila",
 "magazin": "gave.ro",
 "id": "09tx7eY9TA2C",
@@ -2076,7 +2031,7 @@
 },
 {
 "titlu": "Ufesa Friteuza cu aer cald, Ufesa Air Fryer Heron, capacitate 8 L, 1800W, 10 meniuri automate, Negru",
-"pret": 574.3,
+"pret": 574.34,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/393577/full/ufesa-air-fryer-8l-heron-72806012-ufesa-1209232.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ffriteuze%2Fufesa%2F393577-friteuza-cu-aer-cald-ufesa-air-fryer-heron-capacitate-8-l-1800w-10-meniuri-automate-negru%2F",
 "magazin": "dwyn.ro",
@@ -2087,7 +2042,7 @@
 },
 {
 "titlu": "Friteuza dubla cu aer cald Xiaomi Smart Double Stack Air Fryer, 12 L, 2800 W, 14 prgorame, Temperatura ajustabila 40-230",
-"pret": 677.99,
+"pret": 662.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4278%2F4278194%2Fxiaomi-smart-double-stack-air-69807bdb3d353.jpg&type=auto&width=500&sign=On2Hi7luBm7lYHy99vaF_at5mKVBl1ACl1jtOJuoMuQ",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-pentru-bucatarie-friteuze%2Fxiaomi-friteuza-dubla-cu-aer-cald-xiaomi-smart-double-stack-air-fryer-12-l-2800-w-14-prgorame-temperatura-ajustabila-40-230-c-negru-4278194.html",
 "magazin": "evomag.ro",
@@ -2170,7 +2125,7 @@
 "titlu": "Friteuze cu două coșuri",
 "nota": "Cu două coșuri gătești două feluri la temperaturi diferite.",
 "in_text": "\\b(un coș sau două|două coșuri)\\b",
-"actualizat": "2026-12-16",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 1539,
@@ -2248,7 +2203,7 @@
 },
 {
 "titlu": "Friteuza dubla cu aer cald Xiaomi Smart Double Stack Air Fryer, 12 L, 2800 W, 14 prgorame, Temperatura ajustabila 40-230",
-"pret": 677.99,
+"pret": 662.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4278%2F4278194%2Fxiaomi-smart-double-stack-air-69807bdb3d353.jpg&type=auto&width=500&sign=On2Hi7luBm7lYHy99vaF_at5mKVBl1ACl1jtOJuoMuQ",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-pentru-bucatarie-friteuze%2Fxiaomi-friteuza-dubla-cu-aer-cald-xiaomi-smart-double-stack-air-fryer-12-l-2800-w-14-prgorame-temperatura-ajustabila-40-230-c-negru-4278194.html",
 "magazin": "evomag.ro",
@@ -2326,7 +2281,7 @@
 },
 {
 "titlu": "NINJA Friteuza cu aer cald Ninja Airfryer Foodi Pro DualZone DZ400EU, 2470W, 9.5L, 6 functii de gatit, 2 cosuri de 4.75L",
-"pret": 1146.99,
+"pret": 1065.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/400702/full/ninja-ninja-dz400eu-dual-zone-air-fryer-9-5-l-grey-1247437.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ffriteuze%2Fninja%2F400702-friteuza-cu-aer-cald-ninja-airfryer-foodi-pro-dualzone-dz400eu-2470w-9-5l-6-functii-de-gatit-2-cosuri-de-4-75l-functie-max-crisp-functie-deshidratare-panou-digital-cosuri-si-placi-cu-invelis-ceramic-g%2F",
 "magazin": "dwyn.ro",
@@ -2382,7 +2337,7 @@
 "titlu": "Friteuze cu aer cald sub 300 lei",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-16",
+"actualizat": "2026-12-21",
 "feeduri": [
 {
 "id": 1539,
@@ -2447,17 +2402,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "FRITEUZA FARA ULEI CU AER CALD, 2400 W FUNCTIE DE COACERE, PRAJIRE 6L AIR FRYER",
-"pret": 130.0,
-"imagine": "https://bazarulonline.ro/images/detailed/1593/main_image04-5L-Oil-Free-Air-Fryer-Oven-Oilless-Cooker-LCD-Digital-Screen-Electric-Fryer-360-Baking_720x720_800x_bd148511-500d-474b-bc67-8a88bdee9dbb-600x600.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Ffriteuza-fara-ulei-cu-aer-cald-2400-w-functie-de-coacere-prajire-6l-air-fryer-ro",
-"magazin": "bazarulonline.ro",
-"id": "KUcFzrXqWc6m",
-"brand": "",
-"url_magazin": "https://bazarulonline.ro/friteuza-fara-ulei-cu-aer-cald-2400-w-functie-de-coacere-prajire-6l-air-fryer-ro",
-"pret_vechi": null
-},
-{
 "titlu": "Friteuza cu aer cald, putere 1000W, capacitate 1.5 litri, ZILAN / ZLN4185 Engros",
 "pret": 131.04,
 "imagine": "https://bazarulonline.ro/images/detailed/10108/432.jpg",
@@ -2469,14 +2413,36 @@
 "pret_vechi": null
 },
 {
-"titlu": "Friteuză cu aer cald Air Fryer, 5L, 1500W, 7 moduri de coacere Engros",
+"titlu": "Friteuză cu aer cald, 8 programe, 1500 W, 5,5 L – Engros",
+"pret": 132.59,
+"imagine": "https://bazarulonline.ro/images/detailed/13457/26717ba8621b2b3a650c3e362b823dda.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Ffriteuz-cu-aer-cald-8-programe-1500-w-5-5-l-engros",
+"magazin": "bazarulonline.ro",
+"id": "2W6TKd1Q_W8F",
+"brand": "",
+"url_magazin": "https://bazarulonline.ro/friteuz-cu-aer-cald-8-programe-1500-w-5-5-l-engros",
+"pret_vechi": null
+},
+{
+"titlu": "Friteuză cu aer cald Air Fryer, 5L, 1500W, 7 moduri de coacere – Engros",
 "pret": 143.03,
-"imagine": "https://bazarulonline.ro/images/detailed/11992/2c02653da20d5f85e4bfe3e281255601.jpg",
+"imagine": "https://bazarulonline.ro/images/detailed/13459/29aaf884ca985ce229fef5937f661dc2.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Ffriteuz-cu-aer-cald-air-fryer-5l-1500w-7-moduri-de-coacere-engros",
 "magazin": "bazarulonline.ro",
 "id": "cJbS4rrhQvaH",
 "brand": "",
 "url_magazin": "https://bazarulonline.ro/friteuz-cu-aer-cald-air-fryer-5l-1500w-7-moduri-de-coacere-engros",
+"pret_vechi": null
+},
+{
+"titlu": "CECOTEC Friteuza cu aer cald Cecotec Cecofry Fantastik Inox 4000, 1400 W, capacitate 4l, 9 programe, Negru - Argintiu",
+"pret": 153.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/498052/full/cecotec-friteuza-cu-aer-cald-cecotec-cecofry-fantastik-inox-4000-1400-w-capacitate-4l-9-programe-negru-argintiu-1587277.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ffriteuze%2Fcecotec%2F498052-friteuza-cu-aer-cald-cecotec-cecofry-fantastik-inox-4000-1400-w-capacitate-4l-9-programe-negru-argintiu%2F",
+"magazin": "dwyn.ro",
+"id": "WThvwRFK6vul",
+"brand": "CECOTEC",
+"url_magazin": "https://www.dwyn.ro/friteuze/cecotec/498052-friteuza-cu-aer-cald-cecotec-cecofry-fantastik-inox-4000-1400-w-capacitate-4l-9-programe-negru-argintiu/",
 "pret_vechi": null
 },
 {
@@ -2587,25 +2553,25 @@
 "verificat": "2026-12-16"
 },
 {
+"titlu": "HEINRICH'S Friteuza cu aer cald Heinrich HFR 8216, Capacitate 5,0 l, Putere 1450 W, Alb",
+"pret": 287.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202508191322/329372/full/heinrich-s-friteuza-cu-aer-cald-heinrich-hfr-8216-capacitate-5-0-l-putere-1450-w-alb-944738.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ffriteuze%2Fheinrich-s%2F329372-friteuza-cu-aer-cald-heinrich-hfr-8216-capacitate-5-0-l-putere-1450-w-alb%2F",
+"magazin": "dwyn.ro",
+"id": "JJ9W-aRGitL_",
+"brand": "HEINRICH'S",
+"url_magazin": "https://www.dwyn.ro/friteuze/heinrich-s/329372-friteuza-cu-aer-cald-heinrich-hfr-8216-capacitate-5-0-l-putere-1450-w-alb/",
+"pret_vechi": null
+},
+{
 "titlu": "Ariete Friteuza cu aer cald Ariete AIRY FRYER XXL 4618/02, 1800W, 5.5 L, 7 programe, Timer, Ecran tactil LCD, Bej",
-"pret": 298.99,
+"pret": 299.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/414418/full/ariete-friteuza-cu-aer-cald-ariete-airy-fryer-xxl-4618-02-1800w-5-5-l-7-programe-timer-ecran-tactil-lcd-bej-1317019.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ffriteuze%2Fariete%2F414418-friteuza-cu-aer-cald-ariete-airy-fryer-xxl-4618-02-1800w-5-5-l-7-programe-timer-ecran-tactil-lcd-bej%2F",
 "magazin": "dwyn.ro",
 "id": "pO2X5rmyHnGk",
 "brand": "Ariete",
 "url_magazin": "https://www.dwyn.ro/friteuze/ariete/414418-friteuza-cu-aer-cald-ariete-airy-fryer-xxl-4618-02-1800w-5-5-l-7-programe-timer-ecran-tactil-lcd-bej/",
-"pret_vechi": null
-},
-{
-"titlu": "CECOTEC Friteuza cu aer cald Cecotec Cecofry Pixel 2500, 2.5 l, 1200 W, PerfectCook, temporizator 30 min, negru",
-"pret": 299.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/446779/full/cecotec-friteuza-cu-aer-cald-cecotec-cecofry-pixel-2500-2-5-l-1200-w-perfectcook-temporizator-30-min-negru-1601530.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ffriteuze%2Fcecotec%2F446779-friteuza-cu-aer-cald-cecotec-cecofry-pixel-2500-2-5-l-1200-w-perfectcook-temporizator-30-min-negru%2F",
-"magazin": "dwyn.ro",
-"id": "_ik3S8TnjHQ5",
-"brand": "CECOTEC",
-"url_magazin": "https://www.dwyn.ro/friteuze/cecotec/446779-friteuza-cu-aer-cald-cecotec-cecofry-pixel-2500-2-5-l-1200-w-perfectcook-temporizator-30-min-negru/",
 "pret_vechi": null
 }
 ],
@@ -5091,7 +5057,8 @@
 "id": "EgWzSDpxamyq",
 "brand": "Krups",
 "url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-piccolo-xs-kp1a3510-1600w-15-bari-presiune-capacitate-rezervor-0-8-l-functie-eco-negru-rosu.html",
-"pret_vechi": null
+"pret_vechi": null,
+"verificat": "2026-12-21"
 },
 {
 "titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A3110, 1600W, 15 bari, capacitate rezervor 0.8 L, functie E",
