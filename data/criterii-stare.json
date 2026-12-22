@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-22",
 "criterii": [
 {
 "slug": "masina-de-spalat-6-kg",
@@ -3456,7 +3456,7 @@
 "titlu": "Televizoare de 55 inch",
 "nota": null,
 "in_text": "\\b55\\s*(inch|\\\")",
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 235,
@@ -3478,14 +3478,14 @@
 "produse": [
 {
 "titlu": "Televizor LED TCL 139 cm (55inch) 55P6L, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 1674.99,
+"pret": 1699.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4327%2F4327402%2Ftelevizor-led-tcl-139-cm-55-6b226a7180709.JPG&type=auto&width=500&sign=RHYSd8TfrhWAM8PfGDOLWWPhsSPfC5ll7AKAkUBwlVg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Ftcl-televizor-led-tcl-139-cm-55-55p6l-ultra-hd-4k-smart-tv-wifi-ci-4327402.html",
 "magazin": "evomag.ro",
 "id": "GDtRwyKt55cY",
 "brand": "TCL",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/tcl-televizor-led-tcl-139-cm-55-55p6l-ultra-hd-4k-smart-tv-wifi-ci-4327402.html",
-"pret_vechi": null
+"pret_vechi": 1799.99
 },
 {
 "titlu": "Televizor LED LG 139 cm (55inch) 55NU85CB6LA, Ultra HD 4K, Smart TV, WiFi, CI",
@@ -3499,17 +3499,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor QNED LG 139 cm (55inch) 55QNED70A6A, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 1769.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4291%2F4291944%2F55qned70a6aaeu-69ddd7f5a0ceb.JPG&type=auto&width=500&sign=Ts4iID-76_8ah9EaX1-1glrif7X2S20pzQpDCHrZiZY",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Flg-televizor-qned-lg-139-cm-55-55qned70a6a-ultra-hd-4k-smart-tv-wifi-ci-4291944.html",
-"magazin": "evomag.ro",
-"id": "XODYBh-bJnmf",
-"brand": "LG",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/lg-televizor-qned-lg-139-cm-55-55qned70a6a-ultra-hd-4k-smart-tv-wifi-ci-4291944.html",
-"pret_vechi": null
-},
-{
 "titlu": "Televizor LED Samsung 139 cm (55inch) UE55U7000HUXZT, Ultra HD 4K, Smart TV, WiFi, CI+",
 "pret": 1799.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4323%2F4323200%2Ftelevizor-led-samsung-139-cm-6af70db4cdebf.JPG&type=auto&width=500&sign=rqt2l8F_-Vul958MeCEV3AVon7Oi_4wduLop_nHSzBs",
@@ -3519,6 +3508,17 @@
 "brand": "Samsung",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-led-samsung-139-cm-55-ue55u7000huxzt-ultra-hd-4k-smart-tv-wifi-ci-4323200.html",
 "pret_vechi": null
+},
+{
+"titlu": "Televizor QNED LG 139 cm (55inch) 55QNED70A6A, Ultra HD 4K, Smart TV, WiFi, CI+",
+"pret": 1799.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4291%2F4291944%2F55qned70a6aaeu-69ddd7f5a0ceb.JPG&type=auto&width=500&sign=Ts4iID-76_8ah9EaX1-1glrif7X2S20pzQpDCHrZiZY",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Flg-televizor-qned-lg-139-cm-55-55qned70a6a-ultra-hd-4k-smart-tv-wifi-ci-4291944.html",
+"magazin": "evomag.ro",
+"id": "XODYBh-bJnmf",
+"brand": "LG",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/lg-televizor-qned-lg-139-cm-55-55qned70a6a-ultra-hd-4k-smart-tv-wifi-ci-4291944.html",
+"pret_vechi": 1899.99
 },
 {
 "titlu": "Televizor MiniLED Samsung 139 cm (55inch) UE55M1EHAUXXH, Ultra HD 4K, Smart TV, WiFi, CI+",
@@ -3648,6 +3648,18 @@
 "verificat": "2026-12-17"
 },
 {
+"titlu": "Televizor QLED TCL 55QLED780L 55 inch (138 cm) 4K Google TV QLED TV 4K 55''(138 cm) TCL 55QLED780L",
+"pret": 3343.61,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1091807/overlay_9d0c8b60dce9bcd4d7bae392f6603968.png.png?v=639246843755230000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F55qled780l-qled-tv-4k-55---138-cm--tcl-55qled780l%2Fp%3FskuId%3D252856",
+"magazin": "dacris.net",
+"id": "l9vcMBKyHp1p",
+"brand": "TCL",
+"url_magazin": "https://www.dacris.net/55qled780l-qled-tv-4k-55---138-cm--tcl-55qled780l/p?skuId=252856",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
 "titlu": "Televizor QLED+ Horizon 55HQ9730U/B 55 inch 4K UHD HOS 3.0 JBL QLED TV 55` HORIZON 4K-SMART 55HQ9730U/B",
 "pret": 3515.5,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/654673/QLED-TV-55-HORIZON-4K-SMART-55HQ9730U-B-0.jpg?v=638962897332570000",
@@ -3661,7 +3673,7 @@
 },
 {
 "titlu": "Xiaomi Televizor Xiaomi TV S Pro Mini LED 55 2026 (67524), 55 Inch, 138 CM, MINILED, 4K UHD, Smart TV, Wi-Fi, Bluetooth,",
-"pret": 3561.99,
+"pret": 3575.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202508191322/357908/full/xiaomi-xiaomi-tv-s-pro-mini-led-55-2026-67524-1010600.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fxiaomi%2F357908-televizor-xiaomi-tv-s-pro-mini-led-55-2026-67524-55-inch-138-cm-miniled-4k-uhd-smart-tv-wi-fi-bluetooth-negru%2F",
 "magazin": "dwyn.ro",
@@ -3671,20 +3683,8 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor QD-MiniLED TCL 55MQLED75L 55 inch (138 cm) 4K UHD 144Hz Google TV Onkyo QD-MiniLED TV 55''(138 cm) TCL MQLED75",
-"pret": 3630.92,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1075049/overlay_757e9b4e608dda868bf02f39c350a647.png.png?v=639182043073770000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F55mqled75l-qd-miniled-tv-55---138-cm--tcl-mqled75l%2Fp%3FskuId%3D250156",
-"magazin": "dacris.net",
-"id": "eMRubSdd4JKv",
-"brand": "TCL",
-"url_magazin": "https://www.dacris.net/55mqled75l-qd-miniled-tv-55---138-cm--tcl-mqled75l/p?skuId=250156",
-"pret_vechi": null,
-"verificat": "2026-12-17"
-},
-{
 "titlu": "LG Televizor Smart LG OLED55G57LW evo TV, OLED TV, 55 inch, 138.8 cm, UltraHD 4K, tuner triplu, HDR, 120Hz panel, Negru-",
-"pret": 10533.99,
+"pret": 10539.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202503142150/295345/full/lg-electronics-lg-oled55g57lw-aeud-evo-tv-oled-tv-55-silver-black-ultrahd-4k-triple-tuner-hdr-120hz-panel-729299.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Flg%2F295345-televizor-smart-lg-oled55g57lw-evo-tv-oled-tv-55-inch-138-8-cm-ultrahd-4k-tuner-triplu-hdr-120hz-panel-negru-argintiu%2F",
 "magazin": "dwyn.ro",
@@ -3718,7 +3718,7 @@
 "titlu": "Televizoare de 65 inch",
 "nota": null,
 "in_text": "\\b65\\s*(inch|\\\")",
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 235,
@@ -3736,7 +3736,7 @@
 "produse": [
 {
 "titlu": "Televizor LED TCL 165 cm (65inch) 65P6L, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 2061.99,
+"pret": 1999.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4327%2F4327409%2Ftelevizor-led-tcl-165-cm-65-6b226dbc5012d.JPG&type=auto&width=500&sign=mwSDLSFki2bfY6LAsbS3vui2kh8nH8AuHwIIlnO98ns",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Ftcl-televizor-led-tcl-165-cm-65-65p6l-ultra-hd-4k-smart-tv-wifi-ci-4327409.html",
 "magazin": "evomag.ro",
@@ -3747,7 +3747,7 @@
 },
 {
 "titlu": "Televizor QLED TCL 165 cm (65inch) 65P89K, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 2132.99,
+"pret": 2133.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4327%2F4327393%2Ftelevizor-qled-tcl-165-cm-65-6b2264e1e36d7.JPG&type=auto&width=500&sign=8XWpf9INy02WTqKJupkH9YLXXZu93ZXEGNpGVOKY3GA",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Ftcl-televizor-qled-tcl-165-cm-65-65p89k-ultra-hd-4k-smart-tv-wifi-ci-4327393.html",
 "magazin": "evomag.ro",
@@ -3779,36 +3779,36 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor QLED MiniLED CHiQ 165 cm (65inch) M65QN9V, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 2771.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4320%2F4320714%2Fm65qn9v-6ae0456d374df.JPG&type=auto&width=500&sign=rEjWAeT4X9DR_KGQkYi8NRPOWbukNTKpOMYGBRR6Xb8",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fchiq-televizor-qled-miniled-chiq-165-cm-65-m65qn9v-ultra-hd-4k-smart-tv-wifi-ci-4320714.html",
+"titlu": "Televizor LED Samsung 165 cm (65inch) UE65U8072HUXXH, ultra HD 4K, Smart TV, WiFi, CI+",
+"pret": 2399.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4313%2F4313208%2Ftelewizor-65-samsung-ue65u807-6a96bda563a1d.JPG&type=auto&width=500&sign=WY_t66hlbEi_Q--2nnonzX_jJmkO8PHKFU7Vnsnjegk",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsamsung-televizor-led-samsung-165-cm-65-ue65u8072huxxh-ultra-hd-4k-smart-tv-wifi-ci-4313208.html",
 "magazin": "evomag.ro",
-"id": "8Jl4ZkHFEUt9",
-"brand": "CHiQ",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/chiq-televizor-qled-miniled-chiq-165-cm-65-m65qn9v-ultra-hd-4k-smart-tv-wifi-ci-4320714.html",
-"pret_vechi": 3057.99
-},
-{
-"titlu": "Televizor Neo QLED Samsung 165 cm (65inch) QE65QN1EHAUXXH, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 2999.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4322%2F4322538%2Ftelevizor-neo-qled-samsung-165-6af177b72f44a.JPG&type=auto&width=500&sign=Ms9yr7DmKcQ9OfqVtuuqAHu2PaIYwpn1-ZSNbR7LBnk",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsamsung-televizor-neo-qled-samsung-165-cm-65-qe65qn1ehauxxh-ultra-hd-4k-smart-tv-wifi-ci-4322538.html",
-"magazin": "evomag.ro",
-"id": "dUljKy-G-92_",
+"id": "k3LbAanzQgTc",
 "brand": "Samsung",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-neo-qled-samsung-165-cm-65-qe65qn1ehauxxh-ultra-hd-4k-smart-tv-wifi-ci-4322538.html",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-led-samsung-165-cm-65-ue65u8072huxxh-ultra-hd-4k-smart-tv-wifi-ci-4313208.html",
 "pret_vechi": null
 },
 {
-"titlu": "Televizor QLED Sharp 165 cm (65inch) 65HP6265E, Ultra HD 4K, Smart TV, WiFi",
-"pret": 2999.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4321%2F4321213%2Fqled-tv-65-sharp-4k-gtv-65hp6-6ae48052b2468.JPG&type=auto&width=500&sign=K4lb93OQTBBzltKRcNgtqM2wIw4lf_MWsO488NjsYmw",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsharp-televizor-qled-sharp-165-cm-65-65hp6265e-ultra-hd-4k-smart-tv-wifi-4321213.html",
+"titlu": "Televizor Mini LED TCL 165 cm (65inch) 65C61KS, Ultra HD 4K, Smart TV, CI+",
+"pret": 2599.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4210%2F4210677%2Fmini-led-tv-4k-65164-cm-tc-67dbd5b966706.JPG&type=auto&width=500&sign=8l5dZy1HiCF1T6Vdc-2IBFjb7IcOnI4mPnkibn0qQAU",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Ftcl-televizor-mini-led-tcl-165-cm-65-65c61ks-ultra-hd-4k-smart-tv-ci-4210677.html",
 "magazin": "evomag.ro",
-"id": "GpUMcVAtwaki",
-"brand": "Sharp",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/sharp-televizor-qled-sharp-165-cm-65-65hp6265e-ultra-hd-4k-smart-tv-wifi-4321213.html",
+"id": "TF_LrgtcFraL",
+"brand": "TCL",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/tcl-televizor-mini-led-tcl-165-cm-65-65c61ks-ultra-hd-4k-smart-tv-ci-4210677.html",
+"pret_vechi": 5352.99
+},
+{
+"titlu": "Televizor LED Kruger&Matz 165 cm (65inch) KM0265UHD-V2, Ultra HD 4K, Smart TV, WiFi, CI+",
+"pret": 2626.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4211%2F4211537%2Ftv-ultrahd-4k-65-inch-165cm-sm-67e29a840bad2.JPG&type=auto&width=500&sign=xK2zmCY3xgdjM9Vx51FVmqfPZymEFaTgxqMRzsZvGfY",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fkruger-matz-televizor-led-kruger-matz-165-cm-65-km0265uhd-v2-ultra-hd-4k-smart-tv-wifi-ci-4211537.html",
+"magazin": "evomag.ro",
+"id": "037abUvYjT8b",
+"brand": "Kruger&Matz",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/kruger-matz-televizor-led-kruger-matz-165-cm-65-km0265uhd-v2-ultra-hd-4k-smart-tv-wifi-ci-4211537.html",
 "pret_vechi": null
 },
 {
@@ -3822,6 +3822,18 @@
 "url_magazin": "https://www.dacris.net/65nu850b3la-aeu-led-tv-65--lg-65nu850b3la-aeu/p?skuId=258282",
 "pret_vechi": null,
 "verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor Mini LED Samsung 65M70H 65 inch (165 cm) 4K Smart TV MiniLED TV 4K 65'' SAMSUNG UE65M70HAUXXH",
+"pret": 3657.68,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1113673/overlay_f2dd4c8b64078eeb24d582fe3379f50d.png.png?v=639281422709230000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fue65m70hauxxh-miniled-tv-4k-65---samsung-ue65m70hauxxh%2Fp%3FskuId%3D258277",
+"magazin": "dacris.net",
+"id": "hTEMnuuGjQ20",
+"brand": "Samsung",
+"url_magazin": "https://www.dacris.net/ue65m70hauxxh-miniled-tv-4k-65---samsung-ue65m70hauxxh/p?skuId=258277",
+"pret_vechi": null,
+"verificat": "2026-12-22"
 },
 {
 "titlu": "Televizor LED LG 65NU85CB6LA 65 inch (164 cm) 4K UHD Smart TV LED TV 4K 65''(164cm) LG 65NU85CB6LA",
@@ -3894,18 +3906,6 @@
 "url_magazin": "https://www.dacris.net/65mqled75l-qd-miniled-tv-65---164cm--tcl-65mqled75l/p?skuId=252858",
 "pret_vechi": null,
 "verificat": "2026-12-17"
-},
-{
-"titlu": "Televizor LED Sony BRAVIA 2 II 65S25VM2 65 inch (164 cm) 4K UHD Google TV LED TV 65`(165cm) SONY K65S25VM2PB.CEI",
-"pret": 6774.64,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116000/c1d0f1089de0cf516e01e23cebfda8ae.jpeg.jpg?v=639312551109970000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fk65s25vm2pb-cei-led-tv-65--165cm--sony-k65s25vm2pb-cei%2Fp%3FskuId%3D259005",
-"magazin": "dacris.net",
-"id": "TGtYAi_hwuMa",
-"brand": "Sony",
-"url_magazin": "https://www.dacris.net/k65s25vm2pb-cei-led-tv-65--165cm--sony-k65s25vm2pb-cei/p?skuId=259005",
-"pret_vechi": null,
-"verificat": "2026-12-17"
 }
 ],
 "magazine": [
@@ -3920,7 +3920,7 @@
 "titlu": "Televizoare de 75 inch",
 "nota": null,
 "in_text": "\\b75\\s*(inch|\\\")",
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 235,
@@ -4015,17 +4015,17 @@
 "id": "_eBpwd1_dikN",
 "brand": "Samsung",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-miniled-samsung-190-cm-75-ue75m70hauxxh-ultra-hd-4k-smart-tv-wifi-ci-4306633.html",
-"pret_vechi": null
+"pret_vechi": 3799.99
 },
 {
-"titlu": "Televizor LED Samsung 190 cm (75inch) UE75U8092HUXXH, Ultra HD 4K, Smart TV, WiFi, CI+",
+"titlu": "Televizor Mini LED TCL 190 cm (75inch) 75C69KS, Ultra HD 4K, Smart TV, WiFi, CI+",
 "pret": 3699.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4317%2F4317519%2Fsamsung-ue75u8092huxxh-tv-190-6abcf3cc258b7.JPG&type=auto&width=500&sign=XPgj27_hApBet6S1fSd0kzkcmJa7hsu1SkxDH6bdlNE",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsamsung-televizor-led-samsung-190-cm-75-ue75u8092huxxh-ultra-hd-4k-smart-tv-wifi-ci-4317519.html",
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4299%2F4299990%2Ftelevizor-mini-led-tcl-190-cm-6a1ec125c856a.JPG&type=auto&width=500&sign=fbXGl0TJfz1rAHf06aO2D7mdO8eR82Mn71Ts5Cy5YX8",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Ftcl-televizor-mini-led-tcl-190-cm-75-75c69ks-ultra-hd-4k-smart-tv-wifi-ci-4299990.html",
 "magazin": "evomag.ro",
-"id": "y9sz6W7c33Yq",
-"brand": "Samsung",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-led-samsung-190-cm-75-ue75u8092huxxh-ultra-hd-4k-smart-tv-wifi-ci-4317519.html",
+"id": "pTSUQ6TkXhhd",
+"brand": "TCL",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/tcl-televizor-mini-led-tcl-190-cm-75-75c69ks-ultra-hd-4k-smart-tv-wifi-ci-4299990.html",
 "pret_vechi": null
 },
 {
@@ -4147,17 +4147,6 @@
 "verificat": "2026-12-17"
 },
 {
-"titlu": "Philips Televizor Philips 75HFL6214U-12, LED 4K Ultra HD, 75 inch, 189 cm, 3840x2160 pixeli, Android tv OS, clasa energe",
-"pret": 16388.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202503142150/268293/full/philips-televizor-philips-75hfl6214u-12-led-4k-ultra-hd-75-inch-189-cm-3840x2160-pixeli-android-tv-os-clasa-energetica-e-gri-antracit-588289.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fphilips%2F268293-televizor-philips-75hfl6214u-12-led-4k-ultra-hd-75-inch-189-cm-3840x2160-pixeli-android-tv-os-clasa-energetica-e-gri-antracit%2F",
-"magazin": "dwyn.ro",
-"id": "H-KfSzBq2XNX",
-"brand": "Philips",
-"url_magazin": "https://www.dwyn.ro/televizoare/philips/268293-televizor-philips-75hfl6214u-12-led-4k-ultra-hd-75-inch-189-cm-3840x2160-pixeli-android-tv-os-clasa-energetica-e-gri-antracit/",
-"pret_vechi": null
-},
-{
 "titlu": "Sony Televizor LED Sony Smart Bravia 9 FWD-75XR90 Seria FWD-XR90, 75 inch, 189 cm, Ultra HD 4K, Negru",
 "pret": 24832.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202404261115/265475/full/sony-tv-signage-sony-fwd-75xr90-578211.jpg",
@@ -4183,7 +4172,7 @@
 "titlu": "Televizoare OLED",
 "nota": null,
 "in_text": "\\bOLED\\b",
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 1539,
@@ -4238,18 +4227,29 @@
 },
 {
 "titlu": "Televizor OLED LG 106 cm (42inch) OLED42C61LA, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 4866.99,
+"pret": 4899.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4316%2F4316085%2Flg-oled-evo-ai-oled42c61la-tv-6aabbeec2f8b7.JPG&type=auto&width=500&sign=3HxYUBYMggtwFYA-rfHIc6FFINcfthvAGmXN3OeX-nU",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Flg-televizor-oled-lg-106-cm-42-oled42c61la-ultra-hd-4k-smart-tv-wifi-ci-4316085.html",
 "magazin": "evomag.ro",
 "id": "o6d3AN2rN5no",
 "brand": "LG",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/lg-televizor-oled-lg-106-cm-42-oled42c61la-ultra-hd-4k-smart-tv-wifi-ci-4316085.html",
-"pret_vechi": 5139.99
+"pret_vechi": null
+},
+{
+"titlu": "Samsung Televizor SAMSUNG OLED 42S90H, 105 cm, Smart, 4K Ultra HD, 165 Hz, Clasa G (Model 2026), Negru",
+"pret": 4932.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/455491/full/samsung-televizor-samsung-oled-42s90h-105-cm-smart-4k-ultra-hd-165-hz-clasa-g-model-2026-negru-1449652.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fsamsung%2F455491-televizor-samsung-oled-42s90h-105-cm-smart-4k-ultra-hd-165-hz-clasa-g-model-2026-negru%2F",
+"magazin": "dwyn.ro",
+"id": "r0jbz_FkFXlE",
+"brand": "Samsung",
+"url_magazin": "https://www.dwyn.ro/televizoare/samsung/455491-televizor-samsung-oled-42s90h-105-cm-smart-4k-ultra-hd-165-hz-clasa-g-model-2026-negru/",
+"pret_vechi": null
 },
 {
 "titlu": "Televizor OLED LG 106 cm (42inch) OLED42C65LA, Ultra HD 4K, Smart TV, WiFi, CI",
-"pret": 5099.99,
+"pret": 5143.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4327%2F4327262%2Foled42c65la-6b20d7b4b402a.JPG&type=auto&width=500&sign=WVxXOhwsekzUBwVxF644e73DUGaqEnnspYbJL5XdO-U",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Flg-televizor-oled-lg-106-cm-42-oled42c65la-ultra-hd-4k-smart-tv-wifi-ci-4327262.html",
 "magazin": "evomag.ro",
@@ -4259,8 +4259,19 @@
 "pret_vechi": null
 },
 {
+"titlu": "Televizor OLED Samsung 122 cm (48inch) QE48S90HAEXXH, Ultra HD 4K, Smart TV, WiFi",
+"pret": 5171.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4316%2F4316391%2Fsamsung-qe48s90haexxh-48-oled-6aad127fab622.JPG&type=auto&width=500&sign=wxCkjMwgDWUYWV-bWNb30nE65Pa3wPTGI1X5-Uik33E",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsamsung-televizor-oled-samsung-122-cm-48-qe48s90haexxh-ultra-hd-4k-smart-tv-wifi-4316391.html",
+"magazin": "evomag.ro",
+"id": "Xd9HtjvEiDDb",
+"brand": "Samsung",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-oled-samsung-122-cm-48-qe48s90haexxh-ultra-hd-4k-smart-tv-wifi-4316391.html",
+"pret_vechi": 5799.99
+},
+{
 "titlu": "Samsung Televizor SAMSUNG OLED 48S85H, 120 cm, Smart, 4K Ultra HD, 120 Hz, Clasa G (Model 2026)",
-"pret": 5200.99,
+"pret": 5215.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/455341/full/samsung-televizor-samsung-oled-48s85h-120-cm-smart-4k-ultra-hd-120-hz-clasa-g-model-2026-1453087.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fsamsung%2F455341-televizor-samsung-oled-48s85h-120-cm-smart-4k-ultra-hd-120-hz-clasa-g-model-2026%2F",
 "magazin": "dwyn.ro",
@@ -4271,7 +4282,7 @@
 },
 {
 "titlu": "Televizor OLED LG 106 cm (42inch) OLED42C68LA, Ultra HD 4K, Smart TV, WiFi, CI",
-"pret": 5452.99,
+"pret": 5456.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4317%2F4317377%2Flg-oled42c68laaeu-6abba3d7c83b1.JPG&type=auto&width=500&sign=BOiqz-gtp3xD79m6yN8GemYboPbY8yOKBdsyBiN09cI",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Flg-televizor-oled-lg-106-cm-42-oled42c68la-ultra-hd-4k-smart-tv-wifi-ci-4317377.html",
 "magazin": "evomag.ro",
@@ -4289,28 +4300,6 @@
 "id": "QO1ajk-U-saX",
 "brand": "LG",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/lg-televizor-oled-lg-122-cm-48-oled48c61la-ultra-hd-4k-smart-tv-wifi-ci-4316014.html",
-"pret_vechi": 5746.99
-},
-{
-"titlu": "Televizor OLED Samsung 122 cm (48inch) QE48S90HAEXXH, Ultra HD 4K, Smart TV, WiFi",
-"pret": 5633.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4316%2F4316391%2Fsamsung-qe48s90haexxh-48-oled-6aad127fab622.JPG&type=auto&width=500&sign=wxCkjMwgDWUYWV-bWNb30nE65Pa3wPTGI1X5-Uik33E",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsamsung-televizor-oled-samsung-122-cm-48-qe48s90haexxh-ultra-hd-4k-smart-tv-wifi-4316391.html",
-"magazin": "evomag.ro",
-"id": "Xd9HtjvEiDDb",
-"brand": "Samsung",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-oled-samsung-122-cm-48-qe48s90haexxh-ultra-hd-4k-smart-tv-wifi-4316391.html",
-"pret_vechi": null
-},
-{
-"titlu": "Samsung Televizor SAMSUNG OLED 42S90H, 105 cm, Smart, 4K Ultra HD, 165 Hz, Clasa G (Model 2026), Negru",
-"pret": 5831.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/455491/full/samsung-televizor-samsung-oled-42s90h-105-cm-smart-4k-ultra-hd-165-hz-clasa-g-model-2026-negru-1449652.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fsamsung%2F455491-televizor-samsung-oled-42s90h-105-cm-smart-4k-ultra-hd-165-hz-clasa-g-model-2026-negru%2F",
-"magazin": "dwyn.ro",
-"id": "r0jbz_FkFXlE",
-"brand": "Samsung",
-"url_magazin": "https://www.dwyn.ro/televizoare/samsung/455491-televizor-samsung-oled-42s90h-105-cm-smart-4k-ultra-hd-165-hz-clasa-g-model-2026-negru/",
 "pret_vechi": null
 },
 {
@@ -4349,7 +4338,7 @@
 },
 {
 "titlu": "Samsung Televizor SAMSUNG OLED 48S95H, 120 cm, Smart, 4K Ultra HD, 165 Hz, Clasa F (Model 2026)",
-"pret": 7292.99,
+"pret": 7295.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/455281/full/samsung-televizor-samsung-oled-48s95h-120-cm-smart-4k-ultra-hd-165-hz-clasa-f-model-2026-1453294.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fsamsung%2F455281-televizor-samsung-oled-48s95h-120-cm-smart-4k-ultra-hd-165-hz-clasa-f-model-2026%2F",
 "magazin": "dwyn.ro",
@@ -4442,7 +4431,7 @@
 "titlu": "Televizoare QLED",
 "nota": null,
 "in_text": "\\bQLED\\b",
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 1096,
@@ -4470,7 +4459,7 @@
 "id": "4rsvjZ2pEs3R",
 "brand": "CHiQ",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/chiq-televizor-qled-chiq-101-cm-40-l40qm10v-full-hd-smart-tv-wifi-ci-4320716.html",
-"pret_vechi": 1299.99
+"pret_vechi": null
 },
 {
 "titlu": "Televizor QLED SmartTech 40FQ11KW, 100 cm, Google TV, FHD, Clasa E",
@@ -4495,6 +4484,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Televizor QLED Coocaa 101 cm (40inch) 40CGQH40Z, Full HD, Smart TV, WiFi, CI",
+"pret": 1232.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4317%2F4317446%2Foverlay_dd8532a370245de45608d3f9b15b8225.png&type=auto&width=500&sign=9ThvYCo10vvt0qAjeKV6bbs_j4Lf-mkS_Gn4caVJRyA",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fcoocaa-televizor-qled-coocaa-101-cm-40-40cgqh40z-full-hd-smart-tv-wifi-ci-4317446.html",
+"magazin": "evomag.ro",
+"id": "IYwLBRFMOV3y",
+"brand": "Coocaa",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/coocaa-televizor-qled-coocaa-101-cm-40-40cgqh40z-full-hd-smart-tv-wifi-ci-4317446.html",
+"pret_vechi": 1306.99
+},
+{
 "titlu": "Televizor QLED Sharp 101 cm (40inch) 40HF3265E, Full HD, Smart TV, WiFi, CI+",
 "pret": 1257.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4318%2F4318034%2Fsharp-40hf3265e-40-smart-6ac363e166fdf.JPG&type=auto&width=500&sign=0Or_n3HS56sn0UdFnKyYd-o0lzkWFTv_O9MpHlcHw_c",
@@ -4506,36 +4506,25 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor QLED Coocaa 101 cm (40inch) 40CGQH40Z, Full HD, Smart TV, WiFi, CI",
-"pret": 1305.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4317%2F4317446%2Foverlay_dd8532a370245de45608d3f9b15b8225.png&type=auto&width=500&sign=9ThvYCo10vvt0qAjeKV6bbs_j4Lf-mkS_Gn4caVJRyA",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fcoocaa-televizor-qled-coocaa-101-cm-40-40cgqh40z-full-hd-smart-tv-wifi-ci-4317446.html",
-"magazin": "evomag.ro",
-"id": "IYwLBRFMOV3y",
-"brand": "Coocaa",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/coocaa-televizor-qled-coocaa-101-cm-40-40cgqh40z-full-hd-smart-tv-wifi-ci-4317446.html",
-"pret_vechi": null
-},
-{
-"titlu": "Televizor QLED CHiQ 109 cm (43inch) U43QM10V, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 1415.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4320%2F4320729%2Ftelewizor-43-cale-qled-u43qm10-6ae057c9aa34b.JPG&type=auto&width=500&sign=N2bUgoqBUgiuDVRkSHu68O-5NJulBd0mou_x0WagxqE",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fchiq-televizor-qled-chiq-109-cm-43-u43qm10v-ultra-hd-4k-smart-tv-wifi-ci-4320729.html",
-"magazin": "evomag.ro",
-"id": "9eLdREsO-DO2",
-"brand": "CHiQ",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/chiq-televizor-qled-chiq-109-cm-43-u43qm10v-ultra-hd-4k-smart-tv-wifi-ci-4320729.html",
-"pret_vechi": 1587.99
-},
-{
 "titlu": "Televizor QLED Coocaa 109 cm (43inch) 43CGQH40Z, Full HD, Smart TV, WiFi, CI",
-"pret": 1450.99,
+"pret": 1340.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4317%2F4317445%2Foverlay_53b2e6c4a5ef9f292e5133d8dbb7f5cf.png&type=auto&width=500&sign=KLvdBjcPgmflBGRdwsp2uY2Z316RDs5_7CbZXl5RZAA",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fcoocaa-televizor-qled-coocaa-109-cm-43-43cgqh40z-full-hd-smart-tv-wifi-ci-4317445.html",
 "magazin": "evomag.ro",
 "id": "JJ_3uRzCOfR-",
 "brand": "Coocaa",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/coocaa-televizor-qled-coocaa-109-cm-43-43cgqh40z-full-hd-smart-tv-wifi-ci-4317445.html",
+"pret_vechi": 1450.99
+},
+{
+"titlu": "Televizor QLED CHiQ 109 cm (43inch) U43QM10V, Ultra HD 4K, Smart TV, WiFi, CI+",
+"pret": 1425.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4320%2F4320729%2Ftelewizor-43-cale-qled-u43qm10-6ae057c9aa34b.JPG&type=auto&width=500&sign=N2bUgoqBUgiuDVRkSHu68O-5NJulBd0mou_x0WagxqE",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fchiq-televizor-qled-chiq-109-cm-43-u43qm10v-ultra-hd-4k-smart-tv-wifi-ci-4320729.html",
+"magazin": "evomag.ro",
+"id": "9eLdREsO-DO2",
+"brand": "CHiQ",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/chiq-televizor-qled-chiq-109-cm-43-u43qm10v-ultra-hd-4k-smart-tv-wifi-ci-4320729.html",
 "pret_vechi": null
 }
 ],
@@ -4550,7 +4539,7 @@
 "titlu": "Televizoare sub 2.000 lei",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 8969,
@@ -4564,7 +4553,7 @@
 "produse": [
 {
 "titlu": "Televizor Metz – 40MTH2020Z, 40\", LED, 2K Full HD, negru",
-"pret": 822.59,
+"pret": 790.75,
 "imagine": "https://www.ozone.ro/media/catalog/product/t/e/televizor_metz_40mth2020z_40_led_full_hd_cheren_1797262471_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-metz-40mth2020z-40-led-full-hd-negru%2F",
 "magazin": "ozone.ro",
@@ -4575,7 +4564,7 @@
 },
 {
 "titlu": "Televizor smart Metz – 32MQH7000Z, 32\", QLED+, HD, Google TV, negru",
-"pret": 896.89,
+"pret": 875.69,
 "imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_metz_32mqh7000z_32_qled_hd_google_tv_cheren_1787810956_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-metz-32mqh7000z-32-qled-hd-google-tv-negru%2F",
 "magazin": "ozone.ro",
@@ -4586,7 +4575,7 @@
 },
 {
 "titlu": "Televizor smart LG - 32LB651C6LA, 32\", LED, HD, 10 W, AI Sound Pro, webOS 26, negru",
-"pret": 949.99,
+"pret": 896.89,
 "imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_32lb651c6la_32_led_hd_cheren_1791893756_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-32lb651c6la-32-led-hd-negru%2F",
 "magazin": "ozone.ro",
@@ -4597,7 +4586,7 @@
 },
 {
 "titlu": "Televizor smart Philips – 32PFS6050/12, 32\", FHD, DLED, negru",
-"pret": 1003.99,
+"pret": 981.8,
 "imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_32pfs6050_12_32_fhd_dled_cheren_1787752574_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-philips-32pfs6050-12-32-fhd-dled-negru%2F",
 "magazin": "ozone.ro",
@@ -4619,7 +4608,7 @@
 },
 {
 "titlu": "Televizor Smart METZ - 43MQH7030Z, 43\", QLED+, 2K Full HD, HDR10, Dolby Audio 2x10W, Google TV, negru",
-"pret": 1109.99,
+"pret": 1087.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_metz_43mqh7030z_43_qled_full_hd_google_tv_cheren_1795700868_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-inteligent-metz-43mqh7030z-43-qled-full-hd-google-tv-negru%2F",
 "magazin": "ozone.ro",
@@ -4630,7 +4619,7 @@
 },
 {
 "titlu": "Televizor inteligent Philips - 32PQS6901/12, 32'', QLED, FHD, Titan OS, negru",
-"pret": 1247.99,
+"pret": 1215.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_32pqs6901_12_32_qled_fhd_titan_os_cheren_1790750760_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-inteligent-philips-32pqs6901-12-32-qled-fhd-titan-os-negru%2F",
 "magazin": "ozone.ro",
@@ -4640,14 +4629,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor smart portabil METZ - 24MPE7300Z, 24'', LED, FHD, roz",
-"pret": 1374.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/p/o/portativen_smart_televizor_metz_24mpe7300z_24_led_fhd_rozov_1756156169_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-portabil-metz-24mpe7300z-24-led-fhd-roz%2F",
+"titlu": "Televizor smart TCL - 40S5L, 40\", 2K, QLED, FHD, Dolby Audio 2x10 W, Android TV, negru",
+"pret": 1321.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tcl_40s5l_40_qled_fhd_android_tv_cheren_1789478599_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-tcl-40s5l-40-qled-fhd-android-tv-negru%2F",
 "magazin": "ozone.ro",
-"id": "sjVGGbG1pnoR",
-"brand": "METZ",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-portabil-metz-24mpe7300z-24-led-fhd-roz/",
+"id": "BV2fhMCnpSwN",
+"brand": "TCL",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-tcl-40s5l-40-qled-fhd-android-tv-negru/",
 "pret_vechi": null
 },
 {
@@ -4675,7 +4664,7 @@
 "titlu": "Espressoare automate",
 "nota": null,
 "in_text": "\\bautomat\\w*\\b",
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 9053,
@@ -4697,7 +4686,7 @@
 "produse": [
 {
 "titlu": "CECOTEC Espressor Cecotec Cafelizzia 890, Espresso si cappuccino, 1350 W, sistem termobloc, presiune 20 bar, mod automat",
-"pret": 594.99,
+"pret": 596.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/420619/full/cecotec-espressor-cecotec-cafelizzia-890-gri-espresso-si-cappuccino-1350-w-sistem-termobloc-presiune-20-bar-mod-automat-pentru-1-2-cafele-bagheta-de-abur-pivotanta-capacitate-1-2-litri-1352716.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcafetiera-espressor%2Fcecotec%2F420619-espressor-cecotec-cafelizzia-890-espresso-si-cappuccino-1350-w-sistem-termobloc-presiune-20-bar-mod-automat-pentru-1-2-cafele-bagheta-de-abur-pivotanta-capacitate-1-2-litri-gri%2F",
 "magazin": "dwyn.ro",
@@ -4732,7 +4721,7 @@
 },
 {
 "titlu": "KRUPS Espressor automat Krups Coffee Crush SA401LE0, 1370W, 1.8l, 15 bar, 3 setari macinare, Verde/Negru",
-"pret": 1532.99,
+"pret": 1536.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/483835/full/krups-espressor-automat-krups-coffee-crush-sa401le0-1370w-1-8l-15-bar-3-setari-macinare-verde-negru-1526086.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcafetiera-espressor%2Fkrups%2F483835-espressor-automat-krups-coffee-crush-sa401le0-1370w-1-8l-15-bar-3-setari-macinare-verde-negru%2F",
 "magazin": "dwyn.ro",
@@ -4789,7 +4778,7 @@
 },
 {
 "titlu": "Delonghi Espressor Automat De'Longhi, ECAM 21.117 Wh, 1450W, 15 bar, Rasnita cafea integrata, Alb",
-"pret": 1860.99,
+"pret": 1875.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202106242018/177416/full/delonghi-espressor-automat-de-longhi-ecam-21-117-wh-1450w-15-bar-rasnita-cafea-integrata-alb-312064.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcafetiera-espressor%2Fdelonghi%2F177416-espressor-automat-de-longhi-ecam-21-117-wh-1450w-15-bar-rasnita-cafea-integrata-alb%2F",
 "magazin": "dwyn.ro",
@@ -4835,7 +4824,7 @@
 },
 {
 "titlu": "Philips Espressor automat Philips EP3326/90 seria 3300, 1500 W, 15 bar, sistem clasic de spumare, 5 tipuri de bauturi, e",
-"pret": 2139.99,
+"pret": 2141.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202508191322/352025/full/philips-espressor-automat-philips-ep3326-90-seria-3300-sistem-clasic-de-spumare-5-tipuri-de-bauturi-ecran-tactil-intuitiv-tehnologie-noua-silentbrew-aplicatie-homeid-negru-argintiu-988889.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcafetiera-espressor%2Fphilips%2F352025-espressor-automat-philips-ep3326-90-seria-3300-1500-w-15-bar-sistem-clasic-de-spumare-5-tipuri-de-bauturi-ecran-tactil-intuitiv-tehnologie-noua-silentbrew-aplicatie-homeid-negru-argintiu%2F",
 "magazin": "dwyn.ro",
@@ -4870,7 +4859,7 @@
 },
 {
 "titlu": "Delonghi Espressor automat DeLonghi ECAM290.85.SBX, 1450 W, 15 bar, 1.8 l, Argintiu / Negru",
-"pret": 2571.99,
+"pret": 2580.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/420616/full/delonghi-espressor-automat-delonghi-ecam290-85-sbx-1450-w-15-bar-1-8-l-argintiu-negru-1351597.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcafetiera-espressor%2Fdelonghi%2F420616-espressor-automat-delonghi-ecam290-85-sbx-1450-w-15-bar-1-8-l-argintiu-negru%2F",
 "magazin": "dwyn.ro",
@@ -4917,7 +4906,7 @@
 "titlu": "Espressoare cu capsule",
 "nota": null,
 "in_text": "\\bcapsule\\b",
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 9053,
@@ -4994,7 +4983,7 @@
 },
 {
 "titlu": "Espressor automat cu capsule BOSCH Tassimo Happy Friendly TAS102E, Rezervor 0.7 l, 1400 W (Negru)",
-"pret": 235.99,
+"pret": 237.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4269%2F4269051%2Ftas102e-6946af6d0161a.jpg&type=auto&width=500&sign=ocaT3bUIK2FBJYhNn0x0Fa0s8HlFp07KVxwCN7A-bm4",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-cafea-aparate-si-espressoare-de-cafea-automate-si-manuale%2Fbosch-espressor-automat-cu-capsule-bosch-tassimo-happy-friendly-tas102e-rezervor-0.7-l-1400-w-negru-4269051.html",
 "magazin": "evomag.ro",
@@ -5017,14 +5006,14 @@
 },
 {
 "titlu": "Espressor cu capsule DeLonghi Small XS EDG210.A, 1400 W, 15 Bari, 0.8 L (Negru)",
-"pret": 262.99,
+"pret": 250.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4319%2F4319299%2Fdelonghi-dolce-gusto-piccolo-6acf670be70fe.jpg&type=auto&width=500&sign=Z3ALmf6Nxa_QsQ-ZyeuT3CpD1JcMjfrvH4hF6BipuQI",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-cafea-aparate-si-espressoare-de-cafea-automate-si-manuale%2Fdelonghi-espressor-cu-capsule-delonghi-small-xs-edg210.a-1400-w-15-bari-0.8-l-negru-4319299.html",
 "magazin": "evomag.ro",
 "id": "Q52ztO4-9i3D",
 "brand": "Delonghi",
 "url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-cafea-aparate-si-espressoare-de-cafea-automate-si-manuale/delonghi-espressor-cu-capsule-delonghi-small-xs-edg210.a-1400-w-15-bari-0.8-l-negru-4319299.html",
-"pret_vechi": 294.99
+"pret_vechi": 262.99
 },
 {
 "titlu": "Espressor cafea Krups Piccolo XS KP1A3110, cu capsule, 15 bar, 1600 W, capacitate 0.8 litri, functie pentru bauturi cald",
@@ -5049,18 +5038,6 @@
 "pret_vechi": 329.99
 },
 {
-"titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A3510, 1600W, 15 bari presiune, capacitate rezervor 0.8 L,",
-"pret": 309.0,
-"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3510-1600w-15-bari-presiune-capacitate-rezervor-0-8-l-functie-eco-negru-rosu-365441.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-piccolo-xs-kp1a3510-1600w-15-bari-presiune-capacitate-rezervor-0-8-l-functie-eco-negru-rosu.html",
-"magazin": "brico.ro",
-"id": "EgWzSDpxamyq",
-"brand": "Krups",
-"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-piccolo-xs-kp1a3510-1600w-15-bari-presiune-capacitate-rezervor-0-8-l-functie-eco-negru-rosu.html",
-"pret_vechi": null,
-"verificat": "2026-12-21"
-},
-{
 "titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A3110, 1600W, 15 bari, capacitate rezervor 0.8 L, functie E",
 "pret": 309.0,
 "imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3110-1600w-15-bari-capacitate-rezervor-0-8-l-functie-eco-alb-rosu-433635.jpg",
@@ -5069,6 +5046,18 @@
 "id": "yhPm_aM5p5FB",
 "brand": "Krups",
 "url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-piccolo-xs-kp1a3110-1600w-15-bari-capacitate-rezervor-0-8-l-functie-eco-alb-rosu.html",
+"pret_vechi": null,
+"verificat": "2026-12-21"
+},
+{
+"titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A3510, 1600W, 15 bari presiune, capacitate rezervor 0.8 L,",
+"pret": 309.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3510-1600w-15-bari-presiune-capacitate-rezervor-0-8-l-functie-eco-negru-rosu-365441.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-piccolo-xs-kp1a3510-1600w-15-bari-presiune-capacitate-rezervor-0-8-l-functie-eco-negru-rosu.html",
+"magazin": "brico.ro",
+"id": "EgWzSDpxamyq",
+"brand": "Krups",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-piccolo-xs-kp1a3510-1600w-15-bari-presiune-capacitate-rezervor-0-8-l-functie-eco-negru-rosu.html",
 "pret_vechi": null,
 "verificat": "2026-12-21"
 },
@@ -5086,7 +5075,7 @@
 },
 {
 "titlu": "KRUPS Espressor cu capsule Krups NESCAFÉ® Dolce Gusto Piccolo XS KP1A3B31, 1600W, 15 bari, functie eco, capacitate rezer",
-"pret": 320.99,
+"pret": 322.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202503142150/287915/full/krups-espressor-cu-capsule-krups-nescaf-dolce-gusto-piccolo-xs-kp1a3b31-1600w-15-bari-functie-eco-capacitate-rezervor-0-8l-negru-gri-696959.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcafetiera-espressor%2Fkrups%2F287915-espressor-cu-capsule-krups-nescaf-dolce-gusto-piccolo-xs-kp1a3b31-1600w-15-bari-functie-eco-capacitate-rezervor-0-8l-negru-gri%2F",
 "magazin": "dwyn.ro",
@@ -5097,13 +5086,24 @@
 },
 {
 "titlu": "KRUPS Espressor cu capsule KRUPS NESCAFÉ® Dolce Gusto® Piccolo XS KP1A3110, 15 bari presiune, 1600 W, capacitate rezervo",
-"pret": 323.99,
+"pret": 325.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202503142150/297177/full/krups-espressor-cu-capsule-krups-nescaf-dolce-gusto-piccolo-xs-kp1a3110-15-bari-presiune-1600-w-capacitate-rezervor-0-8-l-functie-eco-alb-735101.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcafetiera-espressor%2Fkrups%2F297177-espressor-cu-capsule-krups-nescaf-dolce-gusto-piccolo-xs-kp1a3110-15-bari-presiune-1600-w-capacitate-rezervor-0-8-l-functie-eco-alb%2F",
 "magazin": "dwyn.ro",
 "id": "RYiuxemgtoIF",
 "brand": "KRUPS",
 "url_magazin": "https://www.dwyn.ro/cafetiera-espressor/krups/297177-espressor-cu-capsule-krups-nescaf-dolce-gusto-piccolo-xs-kp1a3110-15-bari-presiune-1600-w-capacitate-rezervor-0-8-l-functie-eco-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "Delonghi Espressor cu capsule presurizate De'Longhi Dolce Gusto Piccolo XS EDG210.A Cold Coffee, 1400 W, 15 bar, Antraci",
+"pret": 328.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/420667/full/delonghi-de-longhi-dolce-gusto-piccolo-xs-edg210-a-zimna-kawa-antracytowy-1356040.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcafetiera-espressor%2Fdelonghi%2F420667-espressor-cu-capsule-presurizate-de-longhi-dolce-gusto-piccolo-xs-edg210-a-cold-coffee-1400-w-15-bar-antracit%2F",
+"magazin": "dwyn.ro",
+"id": "7d9eNU_K4oJI",
+"brand": "Delonghi",
+"url_magazin": "https://www.dwyn.ro/cafetiera-espressor/delonghi/420667-espressor-cu-capsule-presurizate-de-longhi-dolce-gusto-piccolo-xs-edg210-a-cold-coffee-1400-w-15-bar-antracit/",
 "pret_vechi": null
 },
 {
@@ -5115,17 +5115,6 @@
 "id": "HgbSTmp-ySA8",
 "brand": "HEINNER",
 "url_magazin": "https://www.dwyn.ro/cafetiera-espressor/heinner/345227-espressor-cu-capsule-heinner-hemc-dd15red-1525-w-rezervor-1-5-l-ecran-digital-si-control-tactil-compatibil-cu-nespresso-dolce-gusto-ese-pods-pudra-rosu/",
-"pret_vechi": null
-},
-{
-"titlu": "Delonghi Espressor cu capsule presurizate De'Longhi Dolce Gusto Piccolo XS EDG210.A Cold Coffee, 1400 W, 15 bar, Antraci",
-"pret": 344.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/420667/full/delonghi-de-longhi-dolce-gusto-piccolo-xs-edg210-a-zimna-kawa-antracytowy-1356040.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcafetiera-espressor%2Fdelonghi%2F420667-espressor-cu-capsule-presurizate-de-longhi-dolce-gusto-piccolo-xs-edg210-a-cold-coffee-1400-w-15-bar-antracit%2F",
-"magazin": "dwyn.ro",
-"id": "7d9eNU_K4oJI",
-"brand": "Delonghi",
-"url_magazin": "https://www.dwyn.ro/cafetiera-espressor/delonghi/420667-espressor-cu-capsule-presurizate-de-longhi-dolce-gusto-piccolo-xs-edg210-a-cold-coffee-1400-w-15-bar-antracit/",
 "pret_vechi": null
 },
 {
@@ -5141,18 +5130,6 @@
 "verificat": "2026-12-21"
 },
 {
-"titlu": "Espressor KRUPS cu capsule NESCAFÉ® Dolce Gusto® Piccolo XS KP1A3110, 1600 W, functie Eco, alb & rosu",
-"pret": 370.79,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/276920124/Image-5.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fespressor-krups-cu-capsule-nescafe-dolce-gusto-piccolo-xs-kp1a3110-1600-w-functie-eco-alb-rosu-9204418%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "Udx5w69nr1X4",
-"brand": "Krups",
-"url_magazin": "https://infinity.ro/espressor-krups-cu-capsule-nescafe-dolce-gusto-piccolo-xs-kp1a3110-1600-w-functie-eco-alb-rosu-9204418/p?utm_source=2performant",
-"pret_vechi": null,
-"verificat": "2026-12-17"
-},
-{
 "titlu": "Espressor cu capsule Krups NESCAFÉ® Dolce Gusto® Piccolo XS KP1A3AF0, 1600W, 15 bari, rezervor apa 0.8L, bauturi reci &",
 "pret": 370.79,
 "imagine": "https://infinityro.vteximg.com.br/arquivos/ids/274001892/2.jpg",
@@ -5161,6 +5138,18 @@
 "id": "wdR_4BJzjltc",
 "brand": "Krups",
 "url_magazin": "https://infinity.ro/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3af0-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-9317178/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Espressor KRUPS cu capsule NESCAFÉ® Dolce Gusto® Piccolo XS KP1A3110, 1600 W, functie Eco, alb & rosu",
+"pret": 370.79,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/276920124/Image-5.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fespressor-krups-cu-capsule-nescafe-dolce-gusto-piccolo-xs-kp1a3110-1600-w-functie-eco-alb-rosu-9204418%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "Udx5w69nr1X4",
+"brand": "Krups",
+"url_magazin": "https://infinity.ro/espressor-krups-cu-capsule-nescafe-dolce-gusto-piccolo-xs-kp1a3110-1600-w-functie-eco-alb-rosu-9204418/p?utm_source=2performant",
 "pret_vechi": null,
 "verificat": "2026-12-17"
 },
@@ -5213,7 +5202,7 @@
 "titlu": "Laptopuri cu 16 GB RAM",
 "nota": null,
 "in_text": "\\b16 GB\\b",
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 8937,
@@ -5248,6 +5237,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Laptop Lenovo - IdeaPad Slim 3, 15.3'', WUXGA, 16GB/512GB, Cosmic Blue",
+"pret": 3125.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/l/a/laptop_lenovo_ideapad_slim_3_15_3_wuxga_16gb_512gb_cosmic_blue_1793695714_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-lenovo-ideapad-slim-3-15-3-wuxga-16gb-512gb-cosmic-blue%2F",
+"magazin": "ozone.ro",
+"id": "H4PbeRg70r0z",
+"brand": "Lenovo",
+"url_magazin": "https://www.ozone.ro/product/laptop-lenovo-ideapad-slim-3-15-3-wuxga-16gb-512gb-cosmic-blue/",
+"pret_vechi": null
+},
+{
 "titlu": "Laptop Acer Aspire Go 16, Core 5 120U, 16GB RAM, 512GB SSD, 120Hz, Free DOS AG16 16 WUXGA CORE5 120U 16 512 UMA DOS",
 "pret": 3771.87,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/1113640/overlay_d25defdc8e33e8955ab9e1fd00e94025.png.png?v=639280550009230000",
@@ -5268,17 +5268,6 @@
 "id": "xIeLh4bbgD18",
 "brand": "ASUS",
 "url_magazin": "https://www.ozone.ro/product/laptop-asus-expertbook-p1503cvay-15-6-fhd-core-5-16gb-512gb/",
-"pret_vechi": null
-},
-{
-"titlu": "Laptop Lenovo - IdeaPad Slim 3, 15.3'', WUXGA, 16GB/512GB, Cosmic Blue",
-"pret": 4028.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/l/a/laptop_lenovo_ideapad_slim_3_15_3_wuxga_16gb_512gb_cosmic_blue_1793695714_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-lenovo-ideapad-slim-3-15-3-wuxga-16gb-512gb-cosmic-blue%2F",
-"magazin": "ozone.ro",
-"id": "H4PbeRg70r0z",
-"brand": "Lenovo",
-"url_magazin": "https://www.ozone.ro/product/laptop-lenovo-ideapad-slim-3-15-3-wuxga-16gb-512gb-cosmic-blue/",
 "pret_vechi": null
 },
 {
@@ -5377,6 +5366,28 @@
 "verificat": "2026-12-17"
 },
 {
+"titlu": "Laptop de gaming Acer - Nitro V 16 ANV16S-I51-70WA, 16'', Ultra 7, 16GB/1TB, RTX 5060",
+"pret": 11779.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_acer_nitro_v_16_anv16s_i51_70wa_16_ultra_7_16gb_1tb_rtx_5060_1796634691_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-acer-nitro-v-16-anv16s-i51-70wa-16-ultra-7-16gb-1tb-rtx-5060%2F",
+"magazin": "ozone.ro",
+"id": "boxKT4VZaahk",
+"brand": "Acer",
+"url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-acer-nitro-v-16-anv16s-i51-70wa-16-ultra-7-16gb-1tb-rtx-5060/",
+"pret_vechi": null
+},
+{
+"titlu": "Laptop Apple - MacBook Pro 14, 14.2'', M6, 16GB/1TB, Negru Spațial",
+"pret": 12099.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/l/a/laptop_apple_macbook_pro_14_14_2_m6_16gb_1tb_space_black_1794922943_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-apple-macbook-pro-14-14-2-m6-16gb-1tb-negru-spatial%2F",
+"magazin": "ozone.ro",
+"id": "MZQGCM96n7Q6",
+"brand": "Apple",
+"url_magazin": "https://www.ozone.ro/product/laptop-apple-macbook-pro-14-14-2-m6-16gb-1tb-negru-spatial/",
+"pret_vechi": null
+},
+{
 "titlu": "Laptop Apple - MacBook Pro 14, 14.2'', M6, 16GB/1TB, Argintiu",
 "pret": 12149.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/l/a/laptop_apple_macbook_pro_14_14_2_m6_16gb_1tb_silver_1795096340_0.jpg",
@@ -5385,17 +5396,6 @@
 "id": "nmm-9Igd8lLc",
 "brand": "Apple",
 "url_magazin": "https://www.ozone.ro/product/laptop-apple-macbook-pro-14-14-2-m6-16gb-1tb-argintiu/",
-"pret_vechi": null
-},
-{
-"titlu": "Laptop Apple - MacBook Pro 14, 14.2'', M6, 16GB/1TB, Negru Spațial",
-"pret": 12149.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/l/a/laptop_apple_macbook_pro_14_14_2_m6_16gb_1tb_space_black_1794922943_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-apple-macbook-pro-14-14-2-m6-16gb-1tb-negru-spatial%2F",
-"magazin": "ozone.ro",
-"id": "MZQGCM96n7Q6",
-"brand": "Apple",
-"url_magazin": "https://www.ozone.ro/product/laptop-apple-macbook-pro-14-14-2-m6-16gb-1tb-negru-spatial/",
 "pret_vechi": null
 }
 ],
@@ -5411,7 +5411,7 @@
 "titlu": "Laptopuri cu 32 GB RAM",
 "nota": null,
 "in_text": "\\b32 GB\\b",
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 8937,
@@ -5468,28 +5468,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Laptop gaming ASUS - TUF F16 FA607NUG-RL117, 16'', WUXGA, Ryzen 7, 144 Hz, RTX 4050, 32GB/512GB",
-"pret": 6369.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_asus_tuf_f16_fa607nug_rl117_16_wuxga_ryzen_7_144_hz_rtx_4050_1780339827_0_2.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-gaming-asus-tuf-f16-fa607nug-rl117-16-wuxga-ryzen-7-144-hz-rtx-4050-32gb-512gb%2F",
-"magazin": "ozone.ro",
-"id": "8KgEk-YLMhtj",
-"brand": "ASUS",
-"url_magazin": "https://www.ozone.ro/product/laptop-gaming-asus-tuf-f16-fa607nug-rl117-16-wuxga-ryzen-7-144-hz-rtx-4050-32gb-512gb/",
-"pret_vechi": null
-},
-{
-"titlu": "Laptop Lenovo - IdeaPad Slim 5, 14\", WUXGA, Ryzen 7, 32GB/512GB, albastru",
-"pret": 6529.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/l/a/laptop_lenovo_ideapad_slim_5_14_wuxga_ryzen_7_32gb_512gb_sin_1781761003_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-lenovo-ideapad-slim-5-14-wuxga-ryzen-7-32gb-512gb-sin%2F",
-"magazin": "ozone.ro",
-"id": "DcZeO4gHCyXs",
-"brand": "Lenovo",
-"url_magazin": "https://www.ozone.ro/product/laptop-lenovo-ideapad-slim-5-14-wuxga-ryzen-7-32gb-512gb-sin/",
-"pret_vechi": null
-},
-{
 "titlu": "Acer Laptop de gaming - Nitro V 15 ANV15-52-77S6, 15.6'', FHD, i7, 32GB/512GB",
 "pret": 7159.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_acer_nitro_v_15_anv15_52_77s6_15_6_fhd_i7_16gb_512gb_1795166407_4_2.jpg",
@@ -5509,6 +5487,28 @@
 "id": "MvmtCvs4tEXu",
 "brand": "HP",
 "url_magazin": "https://www.ozone.ro/product/laptop-hp-probook-4-g1a-16-wuxga-ryzen-7-32gb-512gb/",
+"pret_vechi": null
+},
+{
+"titlu": "Laptop de gaming HP - Omen 16, 16'', WUXGA, Ryzen AI 5, 144Hz, RTX 5050, 32GB/1TB, negru",
+"pret": 7959.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_hp_omen_16_16_fhd_ryzen_ai_5_144hz_rtx_5050_cheren_1770649727_0_2.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-hp-omen-16-16-wuxga-ryzen-ai-5-144hz-rtx-5050-32gb-1tb-negru%2F",
+"magazin": "ozone.ro",
+"id": "VvJ7NPZ9Ol66",
+"brand": "HP",
+"url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-hp-omen-16-16-wuxga-ryzen-ai-5-144hz-rtx-5050-32gb-1tb-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Laptop de gaming ASUS - TUF Gaming A16, 16'', WUXGA, 144Hz, Ryzen 7, 32GB/512GB",
+"pret": 8119.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_asus_tuf_gaming_a16_16_wuxga_144hz_ryzen_7_1781702628_0_2.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-asus-tuf-gaming-a16-16-wuxga-144hz-ryzen-7-32gb-512gb%2F",
+"magazin": "ozone.ro",
+"id": "LBOo421DgcIV",
+"brand": "ASUS",
+"url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-asus-tuf-gaming-a16-16-wuxga-144hz-ryzen-7-32gb-512gb/",
 "pret_vechi": null
 },
 {
@@ -5546,6 +5546,18 @@
 "url_magazin": "https://www.dacris.net/e13v3ea-hp-8g2i-16--u5-335-32-1t-uma-w11p-3y/p?skuId=258424",
 "pret_vechi": null,
 "verificat": "2026-12-17"
+},
+{
+"titlu": "Laptop Dell Pro 14, Core Ultra 7 255U, 32GB RAM, 512GB SSD, Ubuntu DL PC14250 FHD+ U7-255U 32 512 UBU",
+"pret": 11021.83,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1114119/780c9550ef5eb9bf9f0bddf36f8dafd5.png.png?v=639290946774970000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fbto108_pc14250_emea_ubu-dl-pc14250-fhd--u7-255u-32-512-ubu%2Fp%3FskuId%3D258451",
+"magazin": "dacris.net",
+"id": "zNBFuHyTKUfZ",
+"brand": "Dell",
+"url_magazin": "https://www.dacris.net/bto108_pc14250_emea_ubu-dl-pc14250-fhd--u7-255u-32-512-ubu/p?skuId=258451",
+"pret_vechi": null,
+"verificat": "2026-12-22"
 },
 {
 "titlu": "Laptop Lenovo ThinkPad E16 Gen 4 16`, Ryzen AI 7 345, 32GB RAM, 1TB SSD, Free DOS E16 G4 R7-345 WUXGA 32 1Ts 3YO DOS",
@@ -5594,18 +5606,6 @@
 "url_magazin": "https://www.dacris.net/da15260_edb3_spl-aw-da15260-wuxga-c5-210h-32-1-4050-w11p/p?skuId=258540",
 "pret_vechi": null,
 "verificat": "2026-12-17"
-},
-{
-"titlu": "Laptop ASUS ExpertBook B3 16`, Core Ultra 7 356H, 32GB RAM, 1TB SSD, Windows 11 Pro AS 16 U7-356H 32 1TB WQXGA W11P",
-"pret": 12995.51,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116231/fddc9ce19f9ead9dedf200850b3dd918.png.png?v=639319458655400000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fb3605caa-pl0033x-as-16-u7-356h-32-1tb-wqxga-w11p%2Fp%3FskuId%3D259077",
-"magazin": "dacris.net",
-"id": "NR9F9qDuK5SW",
-"brand": "ASUS",
-"url_magazin": "https://www.dacris.net/b3605caa-pl0033x-as-16-u7-356h-32-1tb-wqxga-w11p/p?skuId=259077",
-"pret_vechi": null,
-"verificat": "2026-12-17"
 }
 ],
 "magazine": [
@@ -5620,7 +5620,7 @@
 "titlu": "Laptopuri de gaming",
 "nota": null,
 "in_text": "\\bgaming\\b",
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 5717,
@@ -5705,6 +5705,18 @@
 "verificat": "2026-12-17"
 },
 {
+"titlu": "Laptop gaming GIGABYTE A16 16`, Ryzen 7 260, 16GB RAM, 1TB SSD, RTX 5060 GB A16 3VHK3EE894SD 16` Ryzen 7 RTX 5060",
+"pret": 8591.29,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1044127/overlay_d674bdc2c49d2c30dbe48c8c81f5bbda.jpg?v=638993725144970000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F3vhk3ee894sd-gb-a16-3vhk3ee894sd-16--ryzen-7-rtx-5060%2Fp%3FskuId%3D242450",
+"magazin": "dacris.net",
+"id": "Qm6NEiUlBx9m",
+"brand": "Gigabyte",
+"url_magazin": "https://www.dacris.net/3vhk3ee894sd-gb-a16-3vhk3ee894sd-16--ryzen-7-rtx-5060/p?skuId=242450",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
 "titlu": "Laptop gaming Dell Alienware 15.3`, Core 5 210H, 16GB RAM, 512GB SSD, RTX 3050, Windows 11 Pro AW DA15260 WUXGA C5-210H",
 "pret": 8823.32,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/1114121/eec5f2f09b60c079e40090075e1113fc.png.png?v=639290948025700000",
@@ -5713,18 +5725,6 @@
 "id": "_M94sM64SkhB",
 "brand": "Dell",
 "url_magazin": "https://www.dacris.net/da15260_edb6_spl-aw-da15260-wuxga-c5-210h-16-512-3050-wp/p?skuId=258454",
-"pret_vechi": null,
-"verificat": "2026-12-17"
-},
-{
-"titlu": "Laptop gaming GIGABYTE A16 16`, Ryzen 7 260, 16GB RAM, 1TB SSD, RTX 5070 GB A16 3WHK3EE894SD Ryzen 7 260 RTX 5070",
-"pret": 9399.49,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1044128/overlay_bd12635a6ae6bdaa5b21f14f5d38b1e6.jpg?v=638993725145270000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F3whk3ee894sd-gb-a16-3whk3ee894sd-ryzen-7-260-rtx-5070%2Fp%3FskuId%3D242452",
-"magazin": "dacris.net",
-"id": "23SythJTHEnT",
-"brand": "Gigabyte",
-"url_magazin": "https://www.dacris.net/3whk3ee894sd-gb-a16-3whk3ee894sd-ryzen-7-260-rtx-5070/p?skuId=242452",
 "pret_vechi": null,
 "verificat": "2026-12-17"
 }
@@ -5752,7 +5752,7 @@
 "titlu": "Laptopuri cu Intel Core i5",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 8937,
@@ -5856,7 +5856,7 @@
 "titlu": "Laptopuri cu AMD Ryzen 7",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 8969,
@@ -5874,7 +5874,7 @@
 "produse": [
 {
 "titlu": "Acer Laptop Acer Aspire Go 15, AMD Ryzen 7 5825U, 15.6 inch Full HD IPS, 16GB DDR4, SSD 512GB, AMD Radeon Graphics, Argi",
-"pret": 3476.99,
+"pret": 3478.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/508873/full/acer-laptop-acer-aspire-go-15-amd-ryzen-7-5825u-15-6-inch-full-hd-ips-16gb-ddr4-ssd-512gb-amd-radeon-graphics-argintiu-1649431.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Facer%2F508873-laptop-acer-aspire-go-15-amd-ryzen-7-5825u-15-6-inch-full-hd-ips-16gb-ddr4-ssd-512gb-amd-radeon-graphics-argintiu%2F",
 "magazin": "dwyn.ro",
@@ -5908,13 +5908,24 @@
 },
 {
 "titlu": "Lenovo Laptop Lenovo IdeaPad Slim 3, AMD Ryzen 7 155, 16GB DDR5, SSD 512GB, 15.3 inch WUXGA IPS, Gri",
-"pret": 4291.99,
+"pret": 4294.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/505663/full/lenovo-nb-ips3-15ahp10-r7-155-15-16-512gb-83ka00fgrm-lenovo-1626922.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Flenovo%2F505663-laptop-lenovo-ideapad-slim-3-amd-ryzen-7-155-16gb-ddr5-ssd-512gb-15-3-inch-wuxga-ips-gri%2F",
 "magazin": "dwyn.ro",
 "id": "9pzBFbmLWuQJ",
 "brand": "Lenovo",
 "url_magazin": "https://www.dwyn.ro/laptop-notebook/lenovo/505663-laptop-lenovo-ideapad-slim-3-amd-ryzen-7-155-16gb-ddr5-ssd-512gb-15-3-inch-wuxga-ips-gri/",
+"pret_vechi": null
+},
+{
+"titlu": "Asus Laptop Asus M1652XA-MB028, AMD Ryzen 7 7840HS, 16 inch WUXGA, 8GB RAM, 512GB SSD, No OS, Argintiu",
+"pret": 4606.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/486169/full/asus-laptop-asus-m1652xa-mb028-amd-ryzen-7-7840hs-16-inch-wuxga-8gb-ram-512gb-ssd-no-os-argintiu-1572982.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fasus%2F486169-laptop-asus-m1652xa-mb028-amd-ryzen-7-7840hs-16-inch-wuxga-8gb-ram-512gb-ssd-no-os-argintiu%2F",
+"magazin": "dwyn.ro",
+"id": "qA-8DaRM1wb_",
+"brand": "Asus",
+"url_magazin": "https://www.dwyn.ro/laptop-notebook/asus/486169-laptop-asus-m1652xa-mb028-amd-ryzen-7-7840hs-16-inch-wuxga-8gb-ram-512gb-ssd-no-os-argintiu/",
 "pret_vechi": null
 },
 {
@@ -5963,17 +5974,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Laptop de gaming Acer - Nitro V 16 ANV16-42-R6RY, 16\", Ryzen 7, 180Hz, RTX 5050, 16GB/512GB",
-"pret": 5999.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_acer_nitro_v_16_anv16_42_r6ry_16_ryzen_7_180hz_rtx_5050_1787234205_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-acer-nitro-v-16-anv16-42-r6ry-16-ryzen-7-180hz-rtx-5050%2F",
-"magazin": "ozone.ro",
-"id": "BaaCuIK3o5v8",
-"brand": "Acer",
-"url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-acer-nitro-v-16-anv16-42-r6ry-16-ryzen-7-180hz-rtx-5050/",
-"pret_vechi": null
-},
-{
 "titlu": "Asus Laptop ASUS ExpertBook P1, AMD Ryzen 7 170, 15.6 inch Full HD, 16GB DDR5, SSD 512GB, Radeon 680M, No OS, Misty Grey",
 "pret": 6241.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/454471/full/asus-laptop-asus-expertbook-p1-amd-ryzen-7-170-15-6-inch-full-hd-16gb-ddr5-ssd-512gb-radeon-680m-no-os-misty-grey-1593457.jpg",
@@ -5982,17 +5982,6 @@
 "id": "V7P6BE_y9VtG",
 "brand": "Asus",
 "url_magazin": "https://www.dwyn.ro/laptop-notebook/asus/454471-laptop-asus-expertbook-p1-amd-ryzen-7-170-15-6-inch-full-hd-16gb-ddr5-ssd-512gb-radeon-680m-no-os-misty-grey/",
-"pret_vechi": null
-},
-{
-"titlu": "Laptop de gaming Acer – Nitro V 15 AI, 15.6'', FHD, Ryzen 7, 165Hz, negru, 32GB/512GB",
-"pret": 6259.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_acer_nitro_v_15_ai_15_6_fhd_ryzen_7_165hz_cheren_1782826884_0_2.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-acer-nitro-v-15-ai-15-6-fhd-ryzen-7-165hz-cheren-32gb-512gb%2F",
-"magazin": "ozone.ro",
-"id": "TTVMYjaDl-ea",
-"brand": "Acer",
-"url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-acer-nitro-v-15-ai-15-6-fhd-ryzen-7-165hz-cheren-32gb-512gb/",
 "pret_vechi": null
 },
 {
@@ -6007,17 +5996,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Laptop gaming ASUS - TUF F16 FA607NUG-RL117, 16'', WUXGA, Ryzen 7, 144 Hz, RTX 4050, 32GB/512GB",
-"pret": 6369.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_asus_tuf_f16_fa607nug_rl117_16_wuxga_ryzen_7_144_hz_rtx_4050_1780339827_0_2.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-gaming-asus-tuf-f16-fa607nug-rl117-16-wuxga-ryzen-7-144-hz-rtx-4050-32gb-512gb%2F",
-"magazin": "ozone.ro",
-"id": "8KgEk-YLMhtj",
-"brand": "ASUS",
-"url_magazin": "https://www.ozone.ro/product/laptop-gaming-asus-tuf-f16-fa607nug-rl117-16-wuxga-ryzen-7-144-hz-rtx-4050-32gb-512gb/",
-"pret_vechi": null
-},
-{
 "titlu": "Laptop de gaming ASUS - TUF Gaming A16, 16'', WUXGA, 144Hz, Ryzen 7, 24GB/512GB",
 "pret": 6369.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_asus_tuf_gaming_a16_16_wuxga_144hz_ryzen_7_1781702628_0_1.jpg",
@@ -6029,20 +6007,41 @@
 "pret_vechi": null
 },
 {
-"titlu": "Laptop Lenovo ThinkBook 16 G9 AHP, Ryzen 7 250, 16GB RAM, 512GB SSD, Free DOS TB 16 G9 R7-250 WUXGA 16 512 3YD DOS",
-"pret": 6421.07,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1089167/2cad7e0694c9282a2414fc51e1ee1dba.png.png?v=639221785969700000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F21ut009yri-tb-16-g9-r7-250-wuxga-16-512-3yd-dos%2Fp%3FskuId%3D252255",
-"magazin": "dacris.net",
-"id": "vaHaY3yxOWiu",
+"titlu": "Laptop de gaming Acer – Nitro V17 NG-ANV17-41-R14D, 17,3\", FHD, Ryzen 7, 16 GB/1 TB",
+"pret": 6369.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_acer_nitro_v17_ng_anv17_41_r14d_17_3_fhd_ryzen_7_144hz_1779780259_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-de-gaming-acer-nitro-v17-ng-anv17-41-r14d-17-3-fhd-ryzen-7-144hz%2F",
+"magazin": "ozone.ro",
+"id": "CEVgyXDb1rmM",
+"brand": "Acer",
+"url_magazin": "https://www.ozone.ro/product/laptop-de-gaming-acer-nitro-v17-ng-anv17-41-r14d-17-3-fhd-ryzen-7-144hz/",
+"pret_vechi": null
+},
+{
+"titlu": "Gaming laptop MSI - Cyborg A15 AI B2HWFKG, 15,6'', FHD, Ryzen 7, 144Hz, 24GB/512GB",
+"pret": 6419.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_msi_cyborg_a15_ai_b2hwfkg_15_6_fhd_ryzen_7_144hz_1764174671_0_1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fgaming-laptop-msi-cyborg-a15-ai-b2hwfkg-15-6-fhd-ryzen-7-144hz-24gb-512gb%2F",
+"magazin": "ozone.ro",
+"id": "axtuD2j2ocre",
+"brand": "MSI",
+"url_magazin": "https://www.ozone.ro/product/gaming-laptop-msi-cyborg-a15-ai-b2hwfkg-15-6-fhd-ryzen-7-144hz-24gb-512gb/",
+"pret_vechi": null
+},
+{
+"titlu": "Laptop Lenovo - IdeaPad Slim 5, 14\", WUXGA, Ryzen 7, 32GB/512GB, albastru",
+"pret": 6529.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/l/a/laptop_lenovo_ideapad_slim_5_14_wuxga_ryzen_7_32gb_512gb_sin_1781761003_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-lenovo-ideapad-slim-5-14-wuxga-ryzen-7-32gb-512gb-sin%2F",
+"magazin": "ozone.ro",
+"id": "DcZeO4gHCyXs",
 "brand": "Lenovo",
-"url_magazin": "https://www.dacris.net/21ut009yri-tb-16-g9-r7-250-wuxga-16-512-3yd-dos/p?skuId=252255",
-"pret_vechi": null,
-"verificat": "2026-12-17"
+"url_magazin": "https://www.ozone.ro/product/laptop-lenovo-ideapad-slim-5-14-wuxga-ryzen-7-32gb-512gb-sin/",
+"pret_vechi": null
 },
 {
 "titlu": "Lenovo Laptop gaming Lenovo LOQ 15AHP9, AMD Ryzen 7 7445HS, 15.6 inch IPS Full HD 144Hz, 16GB DDR5, SSD 1TB, RTX 4050 6G",
-"pret": 7262.99,
+"pret": 7268.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/499204/full/lenovo-laptop-gaming-lenovo-loq-15ahp9-amd-ryzen-7-7445hs-15-6-inch-ips-full-hd-144hz-16gb-ddr5-ssd-1tb-rtx-4050-6gb-gri-1610536.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Flenovo%2F499204-laptop-gaming-lenovo-loq-15ahp9-amd-ryzen-7-7445hs-15-6-inch-ips-full-hd-144hz-16gb-ddr5-ssd-1tb-rtx-4050-6gb-gri%2F",
 "magazin": "dwyn.ro",
@@ -6061,18 +6060,6 @@
 "brand": "HP",
 "url_magazin": "https://www.dwyn.ro/laptop-notebook/hp/457003-laptop-hp-200-g2a-16-amd-ryzen-7-250-24gb-ddr5-ssd-512gb-radeon-780m-ecran-ips-wuxga-freedos-argintiu/",
 "pret_vechi": null
-},
-{
-"titlu": "Laptop gaming GIGABYTE A16 16`, Ryzen 7 260, 16GB RAM, 512GB SSD, RTX 5060 GB A16 3VHK3EE893SD 16` Ryzen 7 RTX 5060",
-"pret": 8018.8,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1044126/overlay_4bf4a108a30ce1dbe158d87caacfe891.jpg?v=638993725144330000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F3vhk3ee893sd-gb-a16-3vhk3ee893sd-16--ryzen-7-rtx-5060%2Fp%3FskuId%3D242449",
-"magazin": "dacris.net",
-"id": "qNa_qhCsR98p",
-"brand": "Gigabyte",
-"url_magazin": "https://www.dacris.net/3vhk3ee893sd-gb-a16-3vhk3ee893sd-16--ryzen-7-rtx-5060/p?skuId=242449",
-"pret_vechi": null,
-"verificat": "2026-12-17"
 },
 {
 "titlu": "Asus Laptop ASUS ExpertBook P3 G2 PM3606CHA, procesor AMD Ryzen 7 8840HS pana la 5.1GHz, 16 inch, WUXGA, 16GB DDR5, 512G",
@@ -6096,17 +6083,6 @@
 "url_magazin": "https://www.dacris.net/3vhk3ee894sd-gb-a16-3vhk3ee894sd-16--ryzen-7-rtx-5060/p?skuId=242450",
 "pret_vechi": null,
 "verificat": "2026-12-17"
-},
-{
-"titlu": "Lenovo Laptop Gaming Lenovo LOQ 15AHP11, procesor AMD Ryzen 7 250, 15.3 inch, WUXGA, RAM 16GB, SSD 1TB, nVidia GeForce R",
-"pret": 9455.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/508924/full/lenovo-laptop-gaming-lenovo-loq-15ahp11-procesor-amd-ryzen-7-250-15-3-inch-wuxga-ram-16gb-ssd-1tb-nvidia-geforce-rtx-5060-8gb-no-os-verde-neon-1649362.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Flenovo%2F508924-laptop-gaming-lenovo-loq-15ahp11-procesor-amd-ryzen-7-250-15-3-inch-wuxga-ram-16gb-ssd-1tb-nvidia-geforce-rtx-5060-8gb-no-os-verde-neon%2F",
-"magazin": "dwyn.ro",
-"id": "yIzjZbXBNlAi",
-"brand": "Lenovo",
-"url_magazin": "https://www.dwyn.ro/laptop-notebook/lenovo/508924-laptop-gaming-lenovo-loq-15ahp11-procesor-amd-ryzen-7-250-15-3-inch-wuxga-ram-16gb-ssd-1tb-nvidia-geforce-rtx-5060-8gb-no-os-verde-neon/",
-"pret_vechi": null
 },
 {
 "titlu": "Laptop gaming GIGABYTE 3VHK3EEC94SD 18`, Ryzen 7 260, 16GB RAM, 1TB SSD, RTX 5060, Free DOS GB 3VHK3EEC94SD 16GB RTX 506",

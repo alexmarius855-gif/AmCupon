@@ -847,10 +847,6 @@
 "pret": 3515.5,
 "data": "2026-12-17"
 },
-"https://www.dacris.net/55mqled75l-qd-miniled-tv-55---138-cm--tcl-mqled75l/p?skuId=250156": {
-"pret": 3630.92,
-"data": "2026-12-17"
-},
 "https://www.dacris.net/65nu850b3la-aeu-led-tv-65--lg-65nu850b3la-aeu/p?skuId=258282": {
 "pret": 3318.88,
 "data": "2026-12-17"
@@ -877,10 +873,6 @@
 },
 "https://www.dacris.net/65mqled75l-qd-miniled-tv-65---164cm--tcl-65mqled75l/p?skuId=252858": {
 "pret": 5007.25,
-"data": "2026-12-17"
-},
-"https://www.dacris.net/k65s25vm2pb-cei-led-tv-65--165cm--sony-k65s25vm2pb-cei/p?skuId=259005": {
-"pret": 6774.64,
 "data": "2026-12-17"
 },
 "https://www.dacris.net/ue75m74hauxxh-miniled-tv-75--samsung-ue75m74hauxxh/p?skuId=258359": {
@@ -1003,10 +995,6 @@
 "pret": 12627.95,
 "data": "2026-12-17"
 },
-"https://www.dacris.net/b3605caa-pl0033x-as-16-u7-356h-32-1tb-wqxga-w11p/p?skuId=259077": {
-"pret": 12995.51,
-"data": "2026-12-17"
-},
 "https://www.dacris.net/fx707vjb-hx082-as-17-3-i5-210h-16-512-3050-fhd-dos/p?skuId=252447": {
 "pret": 6855.98,
 "data": "2026-12-17"
@@ -1035,10 +1023,6 @@
 "pret": 8823.32,
 "data": "2026-12-17"
 },
-"https://www.dacris.net/3whk3ee894sd-gb-a16-3whk3ee894sd-ryzen-7-260-rtx-5070/p?skuId=242452": {
-"pret": 9399.49,
-"data": "2026-12-17"
-},
 "https://www.dacris.net/pv15250_rplu_001_p8l-dl-pv15250-fhd-i5-1334u-8-512-w11p/p?skuId=251998": {
 "pret": 4530.58,
 "data": "2026-12-17"
@@ -1061,14 +1045,6 @@
 },
 "https://www.dacris.net/m1652xa-mb028-as-16-r7-7840hs-8-512-dos-no-charger/p?skuId=259086": {
 "pret": 4852.21,
-"data": "2026-12-17"
-},
-"https://www.dacris.net/21ut009yri-tb-16-g9-r7-250-wuxga-16-512-3yd-dos/p?skuId=252255": {
-"pret": 6421.07,
-"data": "2026-12-17"
-},
-"https://www.dacris.net/3vhk3ee893sd-gb-a16-3vhk3ee893sd-16--ryzen-7-rtx-5060/p?skuId=242449": {
-"pret": 8018.8,
 "data": "2026-12-17"
 },
 "https://www.dacris.net/3vhk3ee894sd-gb-a16-3vhk3ee894sd-16--ryzen-7-rtx-5060/p?skuId=242450": {
@@ -1406,5 +1382,17 @@
 "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-genio-s-kp243110-1500w-15-bari-presiune-rezervor-0-8-l-functie-xl-peste-30-retete-bauturi.html": {
 "pret": 399.0,
 "data": "2026-12-21"
+},
+"https://www.dacris.net/55qled780l-qled-tv-4k-55---138-cm--tcl-55qled780l/p?skuId=252856": {
+"pret": 3343.61,
+"data": "2026-12-22"
+},
+"https://www.dacris.net/ue65m70hauxxh-miniled-tv-4k-65---samsung-ue65m70hauxxh/p?skuId=258277": {
+"pret": 3657.68,
+"data": "2026-12-22"
+},
+"https://www.dacris.net/bto108_pc14250_emea_ubu-dl-pc14250-fhd--u7-255u-32-512-ubu/p?skuId=258451": {
+"pret": 11021.83,
+"data": "2026-12-22"
 }
 }

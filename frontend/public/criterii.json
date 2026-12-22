@@ -1,6 +1,6 @@
 {
 "_nota": "Generat de scripts/criterii_produse.py. Doar pagini aprobate, doar produse cu pretul confirmat pe site-ul magazinului.",
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-22",
 "criterii": [
 {
 "slug": "friteuza-aer-cald-5-6-litri",
@@ -547,7 +547,7 @@
 "titlu": "Televizoare de 55 inch",
 "nota": null,
 "in_text": "\\b55\\s*(inch|\\\")",
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 235,
@@ -640,6 +640,18 @@
 "verificat": "2026-12-17"
 },
 {
+"titlu": "Televizor QLED TCL 55QLED780L 55 inch (138 cm) 4K Google TV QLED TV 4K 55''(138 cm) TCL 55QLED780L",
+"pret": 3343.61,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1091807/overlay_9d0c8b60dce9bcd4d7bae392f6603968.png.png?v=639246843755230000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F55qled780l-qled-tv-4k-55---138-cm--tcl-55qled780l%2Fp%3FskuId%3D252856",
+"magazin": "dacris.net",
+"id": "l9vcMBKyHp1p",
+"brand": "TCL",
+"url_magazin": "https://www.dacris.net/55qled780l-qled-tv-4k-55---138-cm--tcl-55qled780l/p?skuId=252856",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
 "titlu": "Televizor QLED+ Horizon 55HQ9730U/B 55 inch 4K UHD HOS 3.0 JBL QLED TV 55` HORIZON 4K-SMART 55HQ9730U/B",
 "pret": 3515.5,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/654673/QLED-TV-55-HORIZON-4K-SMART-55HQ9730U-B-0.jpg?v=638962897332570000",
@@ -648,18 +660,6 @@
 "id": "HAJoiMF5ucy4",
 "brand": "Horizon",
 "url_magazin": "https://www.dacris.net/55hq9730u-b-qled-tv-55--horizon-4k-smart-55hq9730u-b/p?skuId=228431",
-"pret_vechi": null,
-"verificat": "2026-12-17"
-},
-{
-"titlu": "Televizor QD-MiniLED TCL 55MQLED75L 55 inch (138 cm) 4K UHD 144Hz Google TV Onkyo QD-MiniLED TV 55''(138 cm) TCL MQLED75",
-"pret": 3630.92,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1075049/overlay_757e9b4e608dda868bf02f39c350a647.png.png?v=639182043073770000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F55mqled75l-qd-miniled-tv-55---138-cm--tcl-mqled75l%2Fp%3FskuId%3D250156",
-"magazin": "dacris.net",
-"id": "eMRubSdd4JKv",
-"brand": "TCL",
-"url_magazin": "https://www.dacris.net/55mqled75l-qd-miniled-tv-55---138-cm--tcl-mqled75l/p?skuId=250156",
 "pret_vechi": null,
 "verificat": "2026-12-17"
 }
@@ -676,7 +676,7 @@
 "titlu": "Televizoare de 65 inch",
 "nota": null,
 "in_text": "\\b65\\s*(inch|\\\")",
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 235,
@@ -703,6 +703,18 @@
 "url_magazin": "https://www.dacris.net/65nu850b3la-aeu-led-tv-65--lg-65nu850b3la-aeu/p?skuId=258282",
 "pret_vechi": null,
 "verificat": "2026-12-17"
+},
+{
+"titlu": "Televizor Mini LED Samsung 65M70H 65 inch (165 cm) 4K Smart TV MiniLED TV 4K 65'' SAMSUNG UE65M70HAUXXH",
+"pret": 3657.68,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1113673/overlay_f2dd4c8b64078eeb24d582fe3379f50d.png.png?v=639281422709230000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fue65m70hauxxh-miniled-tv-4k-65---samsung-ue65m70hauxxh%2Fp%3FskuId%3D258277",
+"magazin": "dacris.net",
+"id": "hTEMnuuGjQ20",
+"brand": "Samsung",
+"url_magazin": "https://www.dacris.net/ue65m70hauxxh-miniled-tv-4k-65---samsung-ue65m70hauxxh/p?skuId=258277",
+"pret_vechi": null,
+"verificat": "2026-12-22"
 },
 {
 "titlu": "Televizor LED LG 65NU85CB6LA 65 inch (164 cm) 4K UHD Smart TV LED TV 4K 65''(164cm) LG 65NU85CB6LA",
@@ -775,18 +787,6 @@
 "url_magazin": "https://www.dacris.net/65mqled75l-qd-miniled-tv-65---164cm--tcl-65mqled75l/p?skuId=252858",
 "pret_vechi": null,
 "verificat": "2026-12-17"
-},
-{
-"titlu": "Televizor LED Sony BRAVIA 2 II 65S25VM2 65 inch (164 cm) 4K UHD Google TV LED TV 65`(165cm) SONY K65S25VM2PB.CEI",
-"pret": 6774.64,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116000/c1d0f1089de0cf516e01e23cebfda8ae.jpeg.jpg?v=639312551109970000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fk65s25vm2pb-cei-led-tv-65--165cm--sony-k65s25vm2pb-cei%2Fp%3FskuId%3D259005",
-"magazin": "dacris.net",
-"id": "TGtYAi_hwuMa",
-"brand": "Sony",
-"url_magazin": "https://www.dacris.net/k65s25vm2pb-cei-led-tv-65--165cm--sony-k65s25vm2pb-cei/p?skuId=259005",
-"pret_vechi": null,
-"verificat": "2026-12-17"
 }
 ],
 "magazine": [
@@ -801,7 +801,7 @@
 "titlu": "Televizoare de 75 inch",
 "nota": null,
 "in_text": "\\b75\\s*(inch|\\\")",
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 235,
@@ -930,7 +930,7 @@
 "titlu": "Televizoare OLED",
 "nota": null,
 "in_text": "\\bOLED\\b",
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 1539,
@@ -1023,7 +1023,7 @@
 "titlu": "Espressoare automate",
 "nota": null,
 "in_text": "\\bautomat\\w*\\b",
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 9053,
@@ -1177,7 +1177,7 @@
 "titlu": "Espressoare cu capsule",
 "nota": null,
 "in_text": "\\bcapsule\\b",
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 9053,
@@ -1210,18 +1210,6 @@
 "verificat": "2026-12-21"
 },
 {
-"titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A3510, 1600W, 15 bari presiune, capacitate rezervor 0.8 L,",
-"pret": 309.0,
-"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3510-1600w-15-bari-presiune-capacitate-rezervor-0-8-l-functie-eco-negru-rosu-365441.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-piccolo-xs-kp1a3510-1600w-15-bari-presiune-capacitate-rezervor-0-8-l-functie-eco-negru-rosu.html",
-"magazin": "brico.ro",
-"id": "EgWzSDpxamyq",
-"brand": "Krups",
-"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-piccolo-xs-kp1a3510-1600w-15-bari-presiune-capacitate-rezervor-0-8-l-functie-eco-negru-rosu.html",
-"pret_vechi": null,
-"verificat": "2026-12-21"
-},
-{
 "titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A3110, 1600W, 15 bari, capacitate rezervor 0.8 L, functie E",
 "pret": 309.0,
 "imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3110-1600w-15-bari-capacitate-rezervor-0-8-l-functie-eco-alb-rosu-433635.jpg",
@@ -1230,6 +1218,18 @@
 "id": "yhPm_aM5p5FB",
 "brand": "Krups",
 "url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-piccolo-xs-kp1a3110-1600w-15-bari-capacitate-rezervor-0-8-l-functie-eco-alb-rosu.html",
+"pret_vechi": null,
+"verificat": "2026-12-21"
+},
+{
+"titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A3510, 1600W, 15 bari presiune, capacitate rezervor 0.8 L,",
+"pret": 309.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3510-1600w-15-bari-presiune-capacitate-rezervor-0-8-l-functie-eco-negru-rosu-365441.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-piccolo-xs-kp1a3510-1600w-15-bari-presiune-capacitate-rezervor-0-8-l-functie-eco-negru-rosu.html",
+"magazin": "brico.ro",
+"id": "EgWzSDpxamyq",
+"brand": "Krups",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-piccolo-xs-kp1a3510-1600w-15-bari-presiune-capacitate-rezervor-0-8-l-functie-eco-negru-rosu.html",
 "pret_vechi": null,
 "verificat": "2026-12-21"
 },
@@ -1258,18 +1258,6 @@
 "verificat": "2026-12-21"
 },
 {
-"titlu": "Espressor KRUPS cu capsule NESCAFÉ® Dolce Gusto® Piccolo XS KP1A3110, 1600 W, functie Eco, alb & rosu",
-"pret": 370.79,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/276920124/Image-5.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fespressor-krups-cu-capsule-nescafe-dolce-gusto-piccolo-xs-kp1a3110-1600-w-functie-eco-alb-rosu-9204418%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "Udx5w69nr1X4",
-"brand": "Krups",
-"url_magazin": "https://infinity.ro/espressor-krups-cu-capsule-nescafe-dolce-gusto-piccolo-xs-kp1a3110-1600-w-functie-eco-alb-rosu-9204418/p?utm_source=2performant",
-"pret_vechi": null,
-"verificat": "2026-12-17"
-},
-{
 "titlu": "Espressor cu capsule Krups NESCAFÉ® Dolce Gusto® Piccolo XS KP1A3AF0, 1600W, 15 bari, rezervor apa 0.8L, bauturi reci &",
 "pret": 370.79,
 "imagine": "https://infinityro.vteximg.com.br/arquivos/ids/274001892/2.jpg",
@@ -1278,6 +1266,18 @@
 "id": "wdR_4BJzjltc",
 "brand": "Krups",
 "url_magazin": "https://infinity.ro/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3af0-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-9317178/p?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
+"titlu": "Espressor KRUPS cu capsule NESCAFÉ® Dolce Gusto® Piccolo XS KP1A3110, 1600 W, functie Eco, alb & rosu",
+"pret": 370.79,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/276920124/Image-5.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fespressor-krups-cu-capsule-nescafe-dolce-gusto-piccolo-xs-kp1a3110-1600-w-functie-eco-alb-rosu-9204418%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "Udx5w69nr1X4",
+"brand": "Krups",
+"url_magazin": "https://infinity.ro/espressor-krups-cu-capsule-nescafe-dolce-gusto-piccolo-xs-kp1a3110-1600-w-functie-eco-alb-rosu-9204418/p?utm_source=2performant",
 "pret_vechi": null,
 "verificat": "2026-12-17"
 },
@@ -1307,7 +1307,7 @@
 "titlu": "Laptopuri cu 16 GB RAM",
 "nota": null,
 "in_text": "\\b16 GB\\b",
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 8937,
@@ -1428,7 +1428,7 @@
 "titlu": "Laptopuri cu 32 GB RAM",
 "nota": null,
 "in_text": "\\b32 GB\\b",
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 8937,
@@ -1477,6 +1477,18 @@
 "verificat": "2026-12-17"
 },
 {
+"titlu": "Laptop Dell Pro 14, Core Ultra 7 255U, 32GB RAM, 512GB SSD, Ubuntu DL PC14250 FHD+ U7-255U 32 512 UBU",
+"pret": 11021.83,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1114119/780c9550ef5eb9bf9f0bddf36f8dafd5.png.png?v=639290946774970000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fbto108_pc14250_emea_ubu-dl-pc14250-fhd--u7-255u-32-512-ubu%2Fp%3FskuId%3D258451",
+"magazin": "dacris.net",
+"id": "zNBFuHyTKUfZ",
+"brand": "Dell",
+"url_magazin": "https://www.dacris.net/bto108_pc14250_emea_ubu-dl-pc14250-fhd--u7-255u-32-512-ubu/p?skuId=258451",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
 "titlu": "Laptop Lenovo ThinkPad E16 Gen 4 16`, Ryzen AI 7 345, 32GB RAM, 1TB SSD, Free DOS E16 G4 R7-345 WUXGA 32 1Ts 3YO DOS",
 "pret": 11241.37,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/1090879/7bb7ff8ed4ca4ff912884c87a2059aab.png.png?v=639235610322200000",
@@ -1523,18 +1535,6 @@
 "url_magazin": "https://www.dacris.net/da15260_edb3_spl-aw-da15260-wuxga-c5-210h-32-1-4050-w11p/p?skuId=258540",
 "pret_vechi": null,
 "verificat": "2026-12-17"
-},
-{
-"titlu": "Laptop ASUS ExpertBook B3 16`, Core Ultra 7 356H, 32GB RAM, 1TB SSD, Windows 11 Pro AS 16 U7-356H 32 1TB WQXGA W11P",
-"pret": 12995.51,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116231/fddc9ce19f9ead9dedf200850b3dd918.png.png?v=639319458655400000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fb3605caa-pl0033x-as-16-u7-356h-32-1tb-wqxga-w11p%2Fp%3FskuId%3D259077",
-"magazin": "dacris.net",
-"id": "NR9F9qDuK5SW",
-"brand": "ASUS",
-"url_magazin": "https://www.dacris.net/b3605caa-pl0033x-as-16-u7-356h-32-1tb-wqxga-w11p/p?skuId=259077",
-"pret_vechi": null,
-"verificat": "2026-12-17"
 }
 ],
 "magazine": [
@@ -1549,7 +1549,7 @@
 "titlu": "Laptopuri de gaming",
 "nota": null,
 "in_text": "\\bgaming\\b",
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 5717,
@@ -1634,6 +1634,18 @@
 "verificat": "2026-12-17"
 },
 {
+"titlu": "Laptop gaming GIGABYTE A16 16`, Ryzen 7 260, 16GB RAM, 1TB SSD, RTX 5060 GB A16 3VHK3EE894SD 16` Ryzen 7 RTX 5060",
+"pret": 8591.29,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1044127/overlay_d674bdc2c49d2c30dbe48c8c81f5bbda.jpg?v=638993725144970000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F3vhk3ee894sd-gb-a16-3vhk3ee894sd-16--ryzen-7-rtx-5060%2Fp%3FskuId%3D242450",
+"magazin": "dacris.net",
+"id": "Qm6NEiUlBx9m",
+"brand": "Gigabyte",
+"url_magazin": "https://www.dacris.net/3vhk3ee894sd-gb-a16-3vhk3ee894sd-16--ryzen-7-rtx-5060/p?skuId=242450",
+"pret_vechi": null,
+"verificat": "2026-12-17"
+},
+{
 "titlu": "Laptop gaming Dell Alienware 15.3`, Core 5 210H, 16GB RAM, 512GB SSD, RTX 3050, Windows 11 Pro AW DA15260 WUXGA C5-210H",
 "pret": 8823.32,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/1114121/eec5f2f09b60c079e40090075e1113fc.png.png?v=639290948025700000",
@@ -1642,18 +1654,6 @@
 "id": "_M94sM64SkhB",
 "brand": "Dell",
 "url_magazin": "https://www.dacris.net/da15260_edb6_spl-aw-da15260-wuxga-c5-210h-16-512-3050-wp/p?skuId=258454",
-"pret_vechi": null,
-"verificat": "2026-12-17"
-},
-{
-"titlu": "Laptop gaming GIGABYTE A16 16`, Ryzen 7 260, 16GB RAM, 1TB SSD, RTX 5070 GB A16 3WHK3EE894SD Ryzen 7 260 RTX 5070",
-"pret": 9399.49,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1044128/overlay_bd12635a6ae6bdaa5b21f14f5d38b1e6.jpg?v=638993725145270000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F3whk3ee894sd-gb-a16-3whk3ee894sd-ryzen-7-260-rtx-5070%2Fp%3FskuId%3D242452",
-"magazin": "dacris.net",
-"id": "23SythJTHEnT",
-"brand": "Gigabyte",
-"url_magazin": "https://www.dacris.net/3whk3ee894sd-gb-a16-3whk3ee894sd-ryzen-7-260-rtx-5070/p?skuId=242452",
 "pret_vechi": null,
 "verificat": "2026-12-17"
 }
@@ -1670,7 +1670,7 @@
 "titlu": "Laptopuri cu AMD Ryzen 7",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 8969,
@@ -1707,30 +1707,6 @@
 "id": "tzPwZ-OKh1Sx",
 "brand": "ASUS",
 "url_magazin": "https://www.dacris.net/m1652xa-mb028-as-16-r7-7840hs-8-512-dos-no-charger/p?skuId=259086",
-"pret_vechi": null,
-"verificat": "2026-12-17"
-},
-{
-"titlu": "Laptop Lenovo ThinkBook 16 G9 AHP, Ryzen 7 250, 16GB RAM, 512GB SSD, Free DOS TB 16 G9 R7-250 WUXGA 16 512 3YD DOS",
-"pret": 6421.07,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1089167/2cad7e0694c9282a2414fc51e1ee1dba.png.png?v=639221785969700000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F21ut009yri-tb-16-g9-r7-250-wuxga-16-512-3yd-dos%2Fp%3FskuId%3D252255",
-"magazin": "dacris.net",
-"id": "vaHaY3yxOWiu",
-"brand": "Lenovo",
-"url_magazin": "https://www.dacris.net/21ut009yri-tb-16-g9-r7-250-wuxga-16-512-3yd-dos/p?skuId=252255",
-"pret_vechi": null,
-"verificat": "2026-12-17"
-},
-{
-"titlu": "Laptop gaming GIGABYTE A16 16`, Ryzen 7 260, 16GB RAM, 512GB SSD, RTX 5060 GB A16 3VHK3EE893SD 16` Ryzen 7 RTX 5060",
-"pret": 8018.8,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1044126/overlay_4bf4a108a30ce1dbe158d87caacfe891.jpg?v=638993725144330000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F3vhk3ee893sd-gb-a16-3vhk3ee893sd-16--ryzen-7-rtx-5060%2Fp%3FskuId%3D242449",
-"magazin": "dacris.net",
-"id": "qNa_qhCsR98p",
-"brand": "Gigabyte",
-"url_magazin": "https://www.dacris.net/3vhk3ee893sd-gb-a16-3vhk3ee893sd-16--ryzen-7-rtx-5060/p?skuId=242449",
 "pret_vechi": null,
 "verificat": "2026-12-17"
 },

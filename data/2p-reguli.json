@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-22",
 "magazine": {
 "10qaroma.ro": {
 "cupoane": "yes",
@@ -535,11 +535,6 @@
 "cupoane": "no",
 "google_ads": "yes",
 "cashback": "yes"
-},
-"dacobi.ro": {
-"cupoane": "no",
-"google_ads": "no",
-"cashback": "no"
 },
 "dacris.net": {
 "cupoane": "yes",
@@ -1092,11 +1087,6 @@
 "cashback": "no"
 },
 "imatrend.ro": {
-"cupoane": "yes",
-"google_ads": "yes",
-"cashback": "yes"
-},
-"importdirect.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"
