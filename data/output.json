@@ -3488,41 +3488,6 @@
     "unique_code": "322bda0fb"
   },
   {
-    "magazin": "automobilus.ro",
-    "url": "https://automobilus.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fautomobilus.ro",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/12225/medium/12225.png",
-    "categorie": "Auto & Moto",
-    "categorie_slug": "auto-moto",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 9,
-    "promotii": [
-      {
-        "nume": "CADOU DE CRĂCIUN PENTRU PASIONAȚII AUTO!",
-        "descriere": "Crăciunul acesta, oferă mai mult decât un cadou! Oferă o soluție practică pentru mașina celor dragi! Mini Kit-ul Automobilus pentru restaurarea farurilor cu polimer lichid este o idee inspirată de cadou pentru orice șofer sau pasionat auto. De ce este o alegere potrivită pentru Crăciun? Un cadou practic, care poate fi folosit pentru întreținerea mașinii. O soluție accesibilă pentru farurile mate sau îngălbenite.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fautomobilus.ro%2Fmini-kit-restaurare-faruri-cu-polimer-lichid-automobilus-include-100ml-substanta",
-        "zile_ramase": 9,
-        "expira": "2026-12-31",
-        "incepe": "2026-12-07T18:30:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-22",
-    "scor_final": 30.0,
-    "program_id": 10862,
-    "unique_code": "ef2621c0a"
-  },
-  {
     "magazin": "ozone.ro",
     "url": "https://www.ozone.ro",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro",
@@ -5096,6 +5061,41 @@
     "scor_final": 30.0,
     "program_id": 10246,
     "unique_code": "f06f31c09"
+  },
+  {
+    "magazin": "automobilus.ro",
+    "url": "https://automobilus.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fautomobilus.ro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/12225/medium/12225.png",
+    "categorie": "Auto & Moto",
+    "categorie_slug": "auto-moto",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": true,
+    "cod_cupon": false,
+    "zile_ramase": 9,
+    "promotii": [
+      {
+        "nume": "CADOU DE CRĂCIUN PENTRU PASIONAȚII AUTO!",
+        "descriere": "Crăciunul acesta, oferă mai mult decât un cadou! Oferă o soluție practică pentru mașina celor dragi! Mini Kit-ul Automobilus pentru restaurarea farurilor cu polimer lichid este o idee inspirată de cadou pentru orice șofer sau pasionat auto. De ce este o alegere potrivită pentru Crăciun? Un cadou practic, care poate fi folosit pentru întreținerea mașinii. O soluție accesibilă pentru farurile mate sau îngălbenite.",
+        "cod_cupon": "",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fautomobilus.ro%2Fmini-kit-restaurare-faruri-cu-polimer-lichid-automobilus-include-100ml-substanta",
+        "zile_ramase": 9,
+        "expira": "2026-12-31",
+        "incepe": "2026-12-07T18:30:00Z",
+        "sursa": "2performant_api"
+      }
+    ],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-22",
+    "scor_final": 30.0,
+    "program_id": 10862,
+    "unique_code": "ef2621c0a"
   },
   {
     "magazin": "countryhome.ro",

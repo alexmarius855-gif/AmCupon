@@ -16,14 +16,6 @@
   "oferta": "Economisește până la 25% cu Abonamentul Femi.Eko – Protecție lunară fă"
  },
  {
-  "magazin": "mobilstore.ro",
-  "nume": "Mobilstore",
-  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14674/medium/14674.png",
-  "categorie": "Electronice & IT",
-  "are_cod": true,
-  "oferta": "Cadouri de Crăciun: -10% cu codul CRACIUN10"
- },
- {
   "magazin": "intimplay.ro",
   "nume": "Intimplay",
   "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14306/medium/14306.jpg",
@@ -94,5 +86,13 @@
   "categorie": "Cărți & Educație",
   "are_cod": false,
   "oferta": "Pana la 90% reducere"
+ },
+ {
+  "magazin": "participi.ro",
+  "nume": "Participi",
+  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14622/medium/14622.png",
+  "categorie": "Marketplace",
+  "are_cod": false,
+  "oferta": "Ofertă de Crăciun: -33% la invitații digitale și -50% la albumul QR"
  }
 ]

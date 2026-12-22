@@ -737,15 +737,6 @@
   ],
   "sursa": "data-template"
  },
- "automobilus.ro": {
-  "titlu": "Despre codurile de reducere Automobilus",
-  "paragrafe": [
-   "Dacă te interesează piese auto, accesorii și produse pentru mașini, Automobilus este o opțiune solidă pentru cumpărăturile tale online.",
-   "Automobilus are în acest moment 1 ofertă activă, cum este „CADOU DE CRĂCIUN PENTRU PASIONAȚII AUTO!”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
-   "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Automobilus, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
-  ],
-  "sursa": "data-template"
- },
  "ozone.ro": {
   "titlu": "Despre codurile de reducere Ozone",
   "paragrafe": [
@@ -1094,6 +1085,15 @@
    "Hyllanpharma este un magazin online din categoria farmacie, suplimente și sănătate, unde găsești o gamă variată de produse la prețuri competitive.",
    "Momentan găsești 1 ofertă activă pentru Hyllanpharma, inclusiv „70% discount la produsele selectate”. Pe AmCupon.ro actualizăm aceste reduceri de mai multe ori pe zi.",
    "Ca să economisești, copiază codul Hyllanpharma de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
+  ],
+  "sursa": "data-template"
+ },
+ "automobilus.ro": {
+  "titlu": "Despre codurile de reducere Automobilus",
+  "paragrafe": [
+   "Dacă te interesează piese auto, accesorii și produse pentru mașini, Automobilus este o opțiune solidă pentru cumpărăturile tale online.",
+   "Automobilus are în acest moment 1 ofertă activă, cum este „CADOU DE CRĂCIUN PENTRU PASIONAȚII AUTO!”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
+   "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Automobilus, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
   ],
   "sursa": "data-template"
  },

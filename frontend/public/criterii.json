@@ -1771,7 +1771,7 @@
 "titlu": "Monitoare de 24 inch",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 8527,
@@ -1816,16 +1816,16 @@
 "verificat": "2026-12-17"
 },
 {
-"titlu": "Monitor Dell P2425D 24 inch IPS QHD 100Hz DL MONITOR 24'' P2425D LED QHD 2560x1440",
-"pret": 1178.69,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1008924/DL-MONITOR-24-P2425D-LED-QHD-2560x1440-0.jpg?v=638963017126200000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fp2425d-dl-monitor-24---p2425d-led-qhd-2560x1440%2Fp%3FskuId%3D233831",
+"titlu": "Monitor AOC X24E4U 24 inch IPS WUXGA 100Hz MONITOR 24` AOC X24E4U",
+"pret": 1132.41,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1058703/e391495b8551de133b61b6c9621d1a11.png.png?v=639107747391870000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fx24e4u-monitor-24--aoc-x24e4u%2Fp%3FskuId%3D245699",
 "magazin": "dacris.net",
-"id": "t-e8jtTJc1m2",
-"brand": "Dell",
-"url_magazin": "https://www.dacris.net/p2425d-dl-monitor-24---p2425d-led-qhd-2560x1440/p?skuId=233831",
+"id": "LsDBw6vnpz0r",
+"brand": "AOC",
+"url_magazin": "https://www.dacris.net/x24e4u-monitor-24--aoc-x24e4u/p?skuId=245699",
 "pret_vechi": null,
-"verificat": "2026-12-17"
+"verificat": "2026-12-22"
 },
 {
 "titlu": "Monitor Dell Pro P2426HEV 24 inch IPS Full HD 120Hz USB-C cu cameră web DL MON 23.8` P2426HEV LED 1920x1080",
@@ -1840,6 +1840,18 @@
 "verificat": "2026-12-17"
 },
 {
+"titlu": "Monitor ASUS PA248CRV 24 inch IPS WUXGA 75Hz MONITOR 24` ASUS PA248CRV",
+"pret": 1603.61,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/971517/MONITOR-24-ASUS-PA248CRV-0.jpg?v=638962970549530000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fpa248crv-monitor-24--asus-pa248crv%2Fp%3FskuId%3D231241",
+"magazin": "dacris.net",
+"id": "7cdth3wRxZVc",
+"brand": "ASUS",
+"url_magazin": "https://www.dacris.net/pa248crv-monitor-24--asus-pa248crv/p?skuId=231241",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
 "titlu": "Monitor Dell Pro P2426HEB 24 inch IPS Full HD 120Hz USB-C cu cameră web DL MON LED 24` P2426HEB 1920x1080",
 "pret": 1711.1,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/1062667/a7eb00d71fd02a8d33cf0d74d597fea1.png.png?v=639137986168170000",
@@ -1852,6 +1864,30 @@
 "verificat": "2026-12-17"
 },
 {
+"titlu": "Monitor BenQ RD240Q 24 inch IPS 2560x1600 60Hz Monitor BenQ 24` RD240Q",
+"pret": 2593.1,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1013597/Monitor-BenQ-24-RD240Q-0.jpg?v=638963033516730000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Frd240q-monitor-benq-24--rd240q%2Fp%3FskuId%3D234424",
+"magazin": "dacris.net",
+"id": "y8SXtUx_gsRD",
+"brand": "Benq",
+"url_magazin": "https://www.dacris.net/rd240q-monitor-benq-24--rd240q/p?skuId=234424",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
+"titlu": "Monitor BenQ SW242Q 24 inch IPS 2560x1600 60Hz Monitor BenQ 24.2` SW242Q",
+"pret": 2785.23,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/669637/Monitor-BenQ-24-2-SW242Q-0.jpg?v=638962926822800000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fsw242q-monitor-benq-24-2--sw242q%2Fp%3FskuId%3D229597",
+"magazin": "dacris.net",
+"id": "2ufxDzg7Xm03",
+"brand": "Benq",
+"url_magazin": "https://www.dacris.net/sw242q-monitor-benq-24-2--sw242q/p?skuId=229597",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
 "titlu": "Monitor touch Samsung QB24C-T 24 inch Full HD Tizen 7.0 Monitor touch SAMSUNG QB24C-T",
 "pret": 3531.65,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/971064/Monitor-touch-SAMSUNG-QB24C-T-0.jpg?v=638962910420070000",
@@ -1862,6 +1898,18 @@
 "url_magazin": "https://www.dacris.net/lh24qbctbgcxen-monitor-touch-samsung-qb24c-t/p?skuId=228907",
 "pret_vechi": null,
 "verificat": "2026-12-17"
+},
+{
+"titlu": "Monitor gaming AOC AG246FK6 24 inch Ultra-Fast TN eSports Full HD 600Hz Monitor AOC 24` AG246FK6",
+"pret": 3604.36,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1088459/f8d82cc8521a54017e0147fe23af6f8e.png.png?v=639213149382170000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fag246fk6-monitor-aoc-24--ag246fk6%2Fp%3FskuId%3D252081",
+"magazin": "dacris.net",
+"id": "ptQlGjXbsoGN",
+"brand": "AOC",
+"url_magazin": "https://www.dacris.net/ag246fk6-monitor-aoc-24--ag246fk6/p?skuId=252081",
+"pret_vechi": null,
+"verificat": "2026-12-22"
 }
 ],
 "magazine": [
@@ -1878,7 +1926,7 @@
 "titlu": "Monitoare de 27 inch",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 8527,
@@ -1907,6 +1955,42 @@
 "verificat": "2026-12-17"
 },
 {
+"titlu": "Monitor AOC 27B3HA2 27 inch IPS Full HD 100Hz Monitor AOC 27` 27B3HA2",
+"pret": 581.49,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/965432/Monitor-AOC-27-27B3HA2-0.jpg?v=638962412637470000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F27b3ha2-monitor-aoc-27--27b3ha2%2Fp%3FskuId%3D223235",
+"magazin": "dacris.net",
+"id": "Q383YT5-Pukv",
+"brand": "AOC",
+"url_magazin": "https://www.dacris.net/27b3ha2-monitor-aoc-27--27b3ha2/p?skuId=223235",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
+"titlu": "Monitor BenQ GW2791 27 inch IPS Full HD 100Hz Monitor BenQ 27` GW2791",
+"pret": 617.73,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/990838/Monitor-BenQ-27-GW2791-0.jpg?v=638962953490570000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fgw2791-monitor-benq-27--gw2791%2Fp%3FskuId%3D230537",
+"magazin": "dacris.net",
+"id": "HIJNDS_b_SgJ",
+"brand": "Benq",
+"url_magazin": "https://www.dacris.net/gw2791-monitor-benq-27--gw2791/p?skuId=230537",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
+"titlu": "Monitor Philips 27E1N1200A 27 inch IPS Full HD 120Hz Monitor Philips 27` 27E1N1200A/00",
+"pret": 618.65,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1045202/a4b3afb8a89bd5848593b13b276cb930.png?v=639007549191830000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F27e1n1200a-00-monitor-philips-27--27e1n1200a-00%2Fp%3FskuId%3D242817",
+"magazin": "dacris.net",
+"id": "XqG-QzobCfCa",
+"brand": "Philips",
+"url_magazin": "https://www.dacris.net/27e1n1200a-00-monitor-philips-27--27e1n1200a-00/p?skuId=242817",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
 "titlu": "Monitor LED Xiaomi Mi Desktop Monitor 27 inch EU Full HD 100% sRGB",
 "pret": 679.0,
 "imagine": "https://cdn.shopify.com/s/files/1/0954/2244/7951/files/6115.jpg?v=1759584017",
@@ -1931,6 +2015,30 @@
 "verificat": "2026-12-17"
 },
 {
+"titlu": "Monitor Philips 27E3C2200 27 inch Full HD MONITOR 27` PHILIPS 27E3C2200/00",
+"pret": 697.47,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1114833/7710f915616f7d4c8ae8724173840bc6.png.png?v=639295262809600000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F27e3c2200-00-monitor-27--philips-27e3c2200-00%2Fp%3FskuId%3D258570",
+"magazin": "dacris.net",
+"id": "aUEE8zX6Tk3j",
+"brand": "Philips",
+"url_magazin": "https://www.dacris.net/27e3c2200-00-monitor-27--philips-27e3c2200-00/p?skuId=258570",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
+"titlu": "Monitor gaming LG 27G523B-B 27 inch Full HD MONITOR 27` LG 27G523B-B.AEU",
+"pret": 713.51,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1114136/c368e902e2b9e592b63b85c553d9a002.jpeg.jpg?v=639291807048230000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F27g523b-b-aeu-monitor-27--lg-27g523b-b-aeu%2Fp%3FskuId%3D258462",
+"magazin": "dacris.net",
+"id": "LBhAOCD0mTxg",
+"brand": "LG",
+"url_magazin": "https://www.dacris.net/27g523b-b-aeu-monitor-27--lg-27g523b-b-aeu/p?skuId=258462",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
 "titlu": "Monitor Consumer ViewSonic VA2708-HDJ, 27\", 1920 x 1080 pixeli, Black, 2 ani Garantie",
 "pret": 719.65,
 "imagine": "http://1cctv.ro/167922/monitor-consumer-viewsonic-va2708-hdj-27-1920-x-1080-pixeli-black-2-ani-garantie.jpg",
@@ -1941,6 +2049,18 @@
 "url_magazin": "https://1cctv.ro/ro/monitoare/43274-monitor-consumer-viewsonic-va2708-hdj-27-1920-x-1080-pixeli-black-2-ani-garantie.html?utm_source=2performant",
 "pret_vechi": null,
 "verificat": "2026-12-17"
+},
+{
+"titlu": "Monitor MSI MAG 276CF E20 27 inch Full HD MSI MAG 276CF E20 computer monitor",
+"pret": 773.12,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1095645/0642f0bdbb9e4616f26165aa46005164.jpeg.jpg?v=639271907139300000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fmag-276cf-e20-msi-mag-276cf-e20-computer-monitor%2Fp%3FskuId%3D253797",
+"magazin": "dacris.net",
+"id": "8_S4FQ9D0HqU",
+"brand": "MSI",
+"url_magazin": "https://www.dacris.net/mag-276cf-e20-msi-mag-276cf-e20-computer-monitor/p?skuId=253797",
+"pret_vechi": null,
+"verificat": "2026-12-22"
 },
 {
 "titlu": "Monitor Gaming ViewSonic VX2757-2K-PRO, 27\", 2560 x 1440 pixeli, Black, 2 ani Garantie",
@@ -1955,6 +2075,18 @@
 "verificat": "2026-12-17"
 },
 {
+"titlu": "Monitor AOC 27E3QAF 27 inch VA Full HD 75Hz Monitor AOC 27` 27E3QAF",
+"pret": 820.71,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/965569/Monitor-AOC-27-27E3QAF-0.jpg?v=638962412858130000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F27e3qaf-monitor-aoc-27--27e3qaf%2Fp%3FskuId%3D223238",
+"magazin": "dacris.net",
+"id": "D3TFveY0JtBx",
+"brand": "AOC",
+"url_magazin": "https://www.dacris.net/27e3qaf-monitor-aoc-27--27e3qaf/p?skuId=223238",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
 "titlu": "Monitor Gaming Philips Evnia 3000 27M2N3500NF/00, 27\", 2560 x 1440 pixeli, Black, 3 ani Garantie",
 "pret": 897.4,
 "imagine": "http://1cctv.ro/166331/monitor-gaming-philips-evnia-3000-27m2n3500nf-00-27-2560-x-1440-pixeli-black-3-ani-garantie.jpg",
@@ -1965,6 +2097,18 @@
 "url_magazin": "https://1cctv.ro/ro/monitoare/42546-monitor-gaming-philips-evnia-3000-27m2n3500nf-00-27-2560-x-1440-pixeli-black-3-ani-garantie.html?utm_source=2performant",
 "pret_vechi": null,
 "verificat": "2026-12-17"
+},
+{
+"titlu": "Monitor gaming Philips Evnia 5000 27M2N5201P 27 inch Full HD Monitor Philips 27` 27M2N5201P/00",
+"pret": 914.95,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1113305/256b8269c00c9971c48f1c7a99451fcb.png.png?v=639277946815930000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F27m2n5201p-00-monitor-philips-27--27m2n5201p-00%2Fp%3FskuId%3D258170",
+"magazin": "dacris.net",
+"id": "vKDDNEV2fUrv",
+"brand": "Philips",
+"url_magazin": "https://www.dacris.net/27m2n5201p-00-monitor-philips-27--27m2n5201p-00/p?skuId=258170",
+"pret_vechi": null,
+"verificat": "2026-12-22"
 },
 {
 "titlu": "Monitor Samsung 27\" LS27H700EAUXEN, Diagonal (inch): 27, Diagonal (cm): 68, Aspect ratio: 16:9, Panel: IPS, Resolution:",
@@ -2001,78 +2145,6 @@
 "url_magazin": "https://1cctv.ro/ro/monitoare/43255-monitor-gaming-philips-evnia-3000-27m2n3500pf-00-27-2560-x-1440-pixeli-black-3-ani-garantie.html?utm_source=2performant",
 "pret_vechi": null,
 "verificat": "2026-12-17"
-},
-{
-"titlu": "Monitor gaming Dell Alienware AW2726DL 27 inch IPS QHD 280Hz DL AW MONITOR 27` AW2726DL 2560x1440",
-"pret": 1047.21,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1101785/9a5f1ad47919be349b38557c1f219f4b.png.png?v=639272765932200000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Faw2726dl-dl-aw-monitor-27--aw2726dl-2560x1440%2Fp%3FskuId%3D255235",
-"magazin": "dacris.net",
-"id": "qYF-FdnnIvyR",
-"brand": "Dell",
-"url_magazin": "https://www.dacris.net/aw2726dl-dl-aw-monitor-27--aw2726dl-2560x1440/p?skuId=255235",
-"pret_vechi": null,
-"verificat": "2026-12-17"
-},
-{
-"titlu": "Monitor gaming ASRock Phantom Gaming PG27QFT1B 27 inch QHD 180Hz ASROCK PG27QFT1B 27`GAMING MONITOR",
-"pret": 1087.57,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/786400/ASROCK-PG27QFT1B-27-GAMING-MONITOR-0.png?v=638962404537770000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fpg27qft1b-asrock--pg27qft1b-27-gaming-monitor%2Fp%3FskuId%3D222936",
-"magazin": "dacris.net",
-"id": "r68OgaKi58xz",
-"brand": "ASRock",
-"url_magazin": "https://www.dacris.net/pg27qft1b-asrock--pg27qft1b-27-gaming-monitor/p?skuId=222936",
-"pret_vechi": null,
-"verificat": "2026-12-17"
-},
-{
-"titlu": "Monitor gaming Lenovo Legion 27Q-2c 27 inch VA QHD 240Hz Legion 27Q-2c 27` Curved QHD VA 240Hz",
-"pret": 1167.82,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1083946/overlay_5d8fcd0e759becca21f37f1c2b8e6868.png.png?v=639187228005970000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F67efgac1eu-legion-27q-2c-27--curved-qhd-va-240hz%2Fp%3FskuId%3D251462",
-"magazin": "dacris.net",
-"id": "zHwuNKuU607h",
-"brand": "Lenovo",
-"url_magazin": "https://www.dacris.net/67efgac1eu-legion-27q-2c-27--curved-qhd-va-240hz/p?skuId=251462",
-"pret_vechi": null,
-"verificat": "2026-12-17"
-},
-{
-"titlu": "Monitor gaming Gigabyte G27Q26 27 inch QHD GIGABYTE G27Q26 computer monitor",
-"pret": 1223.12,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116677/1bf58ede7d38e64e29e52289e94a4ef6.png.png?v=639324645905370000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fg27q26-gigabyte-g27q26-computer-monitor%2Fp%3FskuId%3D259153",
-"magazin": "dacris.net",
-"id": "RrjPIIy2iInG",
-"brand": "Gigabyte",
-"url_magazin": "https://www.dacris.net/g27q26-gigabyte-g27q26-computer-monitor/p?skuId=259153",
-"pret_vechi": null,
-"verificat": "2026-12-17"
-},
-{
-"titlu": "Monitor gaming Gigabyte M27Q2 27 inch SS IPS QHD USB-C GIGABYTE M27Q2 Gaming Monitor 27` 2K",
-"pret": 1229.15,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1043624/e969564945894b41b4156b160c885a49.png?v=638986819649000000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fm27q2-gigabyte-m27q2-gaming-monitor-27--2k%2Fp%3FskuId%3D242289",
-"magazin": "dacris.net",
-"id": "HDzxBEfzOzYU",
-"brand": "Gigabyte",
-"url_magazin": "https://www.dacris.net/m27q2-gigabyte-m27q2-gaming-monitor-27--2k/p?skuId=242289",
-"pret_vechi": null,
-"verificat": "2026-12-17"
-},
-{
-"titlu": "Monitor Dell P2725D 27 inch QHD 2560x1440 DL MONITOR 27'' P2725D LED QHD 2560x1440",
-"pret": 1414.11,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1115725/d51eeb10b64db71274b1d5186f95f976.png.png?v=639303915509100000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fp2725d-s-dl-monitor-27---p2725d-led-qhd-2560x1440%2Fp%3FskuId%3D258878",
-"magazin": "dacris.net",
-"id": "oPXz5ZdxeTuI",
-"brand": "Dell",
-"url_magazin": "https://www.dacris.net/p2725d-s-dl-monitor-27---p2725d-led-qhd-2560x1440/p?skuId=258878",
-"pret_vechi": null,
-"verificat": "2026-12-17"
 }
 ],
 "magazine": [
@@ -2089,7 +2161,7 @@
 "titlu": "Monitoare de 32 inch",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 8527,
@@ -2142,6 +2214,18 @@
 "verificat": "2026-12-17"
 },
 {
+"titlu": "Monitor Samsung LS32H700EAUXEN 32 inch VA 4K UHD 60Hz Monitor Samsung 32` LS32H700EAUXEN",
+"pret": 1287.44,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1092603/overlay_862408bdaed5428d7a93108d7852695a.png.png?v=639247714306400000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fls32h700eauxen-monitor-samsung-32--ls32h700eauxen%2Fp%3FskuId%3D252961",
+"magazin": "dacris.net",
+"id": "cDg4Sa2Iksym",
+"brand": "Samsung",
+"url_magazin": "https://www.dacris.net/ls32h700eauxen-monitor-samsung-32--ls32h700eauxen/p?skuId=252961",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
 "titlu": "Monitor Samsung 32\" LS32FG502EUXEN, Diagonal (inch): 32, Diagonal (cm): 81, Aspect ratio: 16:9, Panel: IPS, Resolution:",
 "pret": 1290.1,
 "imagine": "http://1cctv.ro/165952/monitor-samsung-32-ls32fg502euxen-diagonal-inch-32-diagonal-cm-81-aspect-ratio-169-panel-ips-resolution-2560x144.jpg",
@@ -2152,6 +2236,18 @@
 "url_magazin": "https://1cctv.ro/ro/monitoare/42290-monitor-samsung-32-ls32fg502euxen-diagonal-inch-32-diagonal-cm-81-aspect-ratio-169-panel-ips-resolution-2560x144.html?utm_source=2performant",
 "pret_vechi": null,
 "verificat": "2026-12-17"
+},
+{
+"titlu": "Monitor Samsung LS32FG502EUXEN 32 inch IPS QHD 180Hz Monitor Samsung 32` LS32FG502EUXEN",
+"pret": 1314.54,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1054767/92f5a6c27885ce0956054827c7a36a5e.png?v=639078403645170000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fls32fg502euxen-monitor-samsung-32--ls32fg502euxen%2Fp%3FskuId%3D244571",
+"magazin": "dacris.net",
+"id": "3GfU3vLxB0cL",
+"brand": "Samsung",
+"url_magazin": "https://www.dacris.net/ls32fg502euxen-monitor-samsung-32--ls32fg502euxen/p?skuId=244571",
+"pret_vechi": null,
+"verificat": "2026-12-22"
 },
 {
 "titlu": "Monitor Samsung 32\" LS32FM700UUXDU, Diagonal (inch): 32, Diagonal (cm): 81, Aspect ratio: 16:9, Panel: VA, Resolution: 3",
@@ -2178,6 +2274,18 @@
 "verificat": "2026-12-18"
 },
 {
+"titlu": "Monitor Samsung LS32FM700UUXDU 32 inch VA 4K UHD 60Hz MONITOR 32` SAMSUNG LS32FM700UUXDU",
+"pret": 1714.33,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1044807/6ab57463e6e15355e4ba5b82ca4b177f.jpg?v=639000643296670000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fls32fm700uuxdu-monitor-32--samsung-ls32fm700uuxdu%2Fp%3FskuId%3D242670",
+"magazin": "dacris.net",
+"id": "X_86P81DYNWX",
+"brand": "Samsung",
+"url_magazin": "https://www.dacris.net/ls32fm700uuxdu-monitor-32--samsung-ls32fm700uuxdu/p?skuId=242670",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
 "titlu": "Monitor Samsung 32\" LS32H800UAUXEN, Diagonal (inch): 32, Diagonal (cm): 81, Aspect ratio: 16:9, Panel: VA, Resolution: 3",
 "pret": 1995.0,
 "imagine": "http://1cctv.ro/168129/monitor-samsung-32-ls32h800uauxen-diagonal-inch-32-diagonal-cm-81-aspect-ratio-169-panel-va-resolution-3840x2160.jpg",
@@ -2188,6 +2296,18 @@
 "url_magazin": "https://1cctv.ro/ro/monitoare/43161-monitor-samsung-32-ls32h800uauxen-diagonal-inch-32-diagonal-cm-81-aspect-ratio-169-panel-va-resolution-3840x2160.html?utm_source=2performant",
 "pret_vechi": null,
 "verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor Samsung LS32H800UAUXEN 32 inch VA 4K UHD 60Hz Monitor Samsung 32` LS32H800UAUXEN",
+"pret": 2032.8,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1104892/48ca9f02ee3eac047210aec15df0bff8.png.png?v=639275362049170000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fls32h800uauxen-monitor-samsung-32--ls32h800uauxen%2Fp%3FskuId%3D255847",
+"magazin": "dacris.net",
+"id": "yymDSfeIrB6P",
+"brand": "Samsung",
+"url_magazin": "https://www.dacris.net/ls32h800uauxen-monitor-samsung-32--ls32h800uauxen/p?skuId=255847",
+"pret_vechi": null,
+"verificat": "2026-12-22"
 },
 {
 "titlu": "Monitor Dell P3225DE 32 inch IPS QHD 100Hz USB-C RJ45 DL MONITOR 32` P3225DE LED QHD 2560x1440",
@@ -2226,6 +2346,18 @@
 "verificat": "2026-12-18"
 },
 {
+"titlu": "Monitor Samsung LS32HG730SUXEN 32 inch OLED 4K UHD 165Hz Monitor Samsung 32` LS32HG730SUXEN",
+"pret": 3930.08,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1089665/overlay_ef4b650b9723d0f0c07b07785567e895.png.png?v=639226627223900000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fls32hg730suxen-monitor-samsung-32--ls32hg730suxen%2Fp%3FskuId%3D252374",
+"magazin": "dacris.net",
+"id": "R8yXuPt00Tol",
+"brand": "Samsung",
+"url_magazin": "https://www.dacris.net/ls32hg730suxen-monitor-samsung-32--ls32hg730suxen/p?skuId=252374",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
 "titlu": "Monitor Samsung 32\" LS32HG800SUXEN, Diagonal (inch): 32, Diagonal (cm): 80, Aspect ratio: 16:9, Panel: OLED, Resolution:",
 "pret": 4921.0,
 "imagine": "http://1cctv.ro/167853/monitor-samsung-32-ls32hg800suxen-diagonal-inch-32-diagonal-cm-80-aspect-ratio-169-panel-oled-resolution-3840x21.jpg",
@@ -2234,18 +2366,6 @@
 "id": "ZchVX9xY_IBZ",
 "brand": "SAMSUNG",
 "url_magazin": "https://1cctv.ro/ro/monitoare/42850-monitor-samsung-32-ls32hg800suxen-diagonal-inch-32-diagonal-cm-80-aspect-ratio-169-panel-oled-resolution-3840x21.html?utm_source=2performant",
-"pret_vechi": null,
-"verificat": "2026-12-18"
-},
-{
-"titlu": "Monitor touch Samsung QM32C-T 32 inch Full HD Monitor touch SAMSUNG QM32C-T",
-"pret": 5683.71,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1104889/80edfece2007ae5193f7ae65e2224260.png.png?v=639275361940300000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Flh32qmctbgcxen-monitor-touch-samsung-qm32c-t%2Fp%3FskuId%3D255844",
-"magazin": "dacris.net",
-"id": "RUBPy21VrhxA",
-"brand": "Samsung",
-"url_magazin": "https://www.dacris.net/lh32qmctbgcxen-monitor-touch-samsung-qm32c-t/p?skuId=255844",
 "pret_vechi": null,
 "verificat": "2026-12-18"
 },
@@ -2272,18 +2392,6 @@
 "url_magazin": "https://1cctv.ro/ro/monitoare/43317-monitor-commercial-dell-ultrasharp-32-4k-qd-oled-u3226q-315-3840-x-2160-pixeli-black-3-ani-garantie.html?utm_source=2performant",
 "pret_vechi": null,
 "verificat": "2026-12-18"
-},
-{
-"titlu": "Monitor Dell UltraSharp U3226Q 32 inch QD-OLED 4K UHD 120Hz Thunderbolt 4 DL MON 4K 32'' U3226Q LED 3840x2160",
-"pret": 14737.41,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1071762/efb73f6864a3457b50471bcf1debaca0.png.png?v=639150090609200000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fu3226q-dl-mon-4k-32---u3226q-led-3840x2160%2Fp%3FskuId%3D248831",
-"magazin": "dacris.net",
-"id": "hcMZI0wntLhK",
-"brand": "Dell",
-"url_magazin": "https://www.dacris.net/u3226q-dl-mon-4k-32---u3226q-led-3840x2160/p?skuId=248831",
-"pret_vechi": null,
-"verificat": "2026-12-18"
 }
 ],
 "magazine": [
@@ -2294,13 +2402,131 @@
 "publicat": true
 },
 {
+"slug": "monitor-144-hz",
+"tema": "monitoare",
+"tema_nume": "Monitoare",
+"titlu": "Monitoare de 144 Hz sau mai rapide",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-22",
+"feeduri": [
+{
+"id": 8969,
+"magazin": "ozone.ro"
+},
+{
+"id": 8937,
+"magazin": "dacris.net"
+},
+{
+"id": 8527,
+"magazin": "1cctv.ro"
+},
+{
+"id": 1539,
+"magazin": "dwyn.ro"
+}
+],
+"produse": [
+{
+"titlu": "Monitor Philips 27M2N3500NF 27 inch IPS QHD 144Hz Monitor Philips 27` 27M2N3500NF/00",
+"pret": 914.95,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1058763/ffca4e300f080ef8f580a0d9294eb3b9.png.png?v=639109465515800000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F27m2n3500nf-00-monitor-philips-27--27m2n3500nf-00%2Fp%3FskuId%3D245717",
+"magazin": "dacris.net",
+"id": "mAM4iSth5DNi",
+"brand": "Philips",
+"url_magazin": "https://www.dacris.net/27m2n3500nf-00-monitor-philips-27--27m2n3500nf-00/p?skuId=245717",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
+"titlu": "Monitor gaming Philips 27M2N3500PF 27 inch Fast IPS QHD 144Hz Monitor Philips 27` 27M2N3500PF/00",
+"pret": 1045.43,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1091416/ec7b07b16455b08833085a2fabda23a8.png.png?v=639240794233730000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F27m2n3500pf-00-monitor-philips-27--27m2n3500pf-00%2Fp%3FskuId%3D252774",
+"magazin": "dacris.net",
+"id": "HQ7CclhjC1nB",
+"brand": "Philips",
+"url_magazin": "https://www.dacris.net/27m2n3500pf-00-monitor-philips-27--27m2n3500pf-00/p?skuId=252774",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
+"titlu": "Monitor LG 34U640B-B 34 inch curbat VA UWQHD 144Hz MONITOR 34` LG 34U640B-B.AEU",
+"pret": 1795.64,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1085579/40199d21668bfaabcced253ff2e127af.jpeg.jpg?v=639198458530930000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F34u640b-b-aeu-monitor-34--lg-34u640b-b-aeu%2Fp%3FskuId%3D251714",
+"magazin": "dacris.net",
+"id": "evBBgnqQ9fAk",
+"brand": "LG",
+"url_magazin": "https://www.dacris.net/34u640b-b-aeu-monitor-34--lg-34u640b-b-aeu/p?skuId=251714",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
+"titlu": "IIYAMA Gaming Monitor 32 VA Gaming G-Master Red Eagle FreeSync Premium 3840x2160 144Hz 400cd/m2 2xHDMI 2.1 DisplayPort U",
+"pret": 1964.33,
+"imagine": "http://1cctv.ro/167330/iiyama-gaming-monitor-32-va-gaming-g-master-red-eagle-freesync-premium-3840x2160-144hz-400cd-m2-2xhdmi-21-displayport-usb-c-95w.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F42908-iiyama-gaming-monitor-32-va-gaming-g-master-red-eagle-freesync-premium-3840x2160-144hz-400cd-m2-2xhdmi-21-displayport-usb-c-95w.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "QVQrqop7wy-A",
+"brand": "IIYAMA",
+"url_magazin": "https://1cctv.ro/ro/monitoare/42908-iiyama-gaming-monitor-32-va-gaming-g-master-red-eagle-freesync-premium-3840x2160-144hz-400cd-m2-2xhdmi-21-displayport-usb-c-95w.html?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor gaming Gigabyte CO49DQ 49 inch DQHD 5120x1440 144Hz GIGABYTE CO49DQ 49` GAMING MONITOR",
+"pret": 5230.77,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1062643/0cb349b793ce12be1f16548933c5666d.png.png?v=639137979426800000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Faorus-co49dq-gigabyte-co49dq-49--gaming-monitor%2Fp%3FskuId%3D246434",
+"magazin": "dacris.net",
+"id": "bbLlzVTOIVwq",
+"brand": "Gigabyte",
+"url_magazin": "https://www.dacris.net/aorus-co49dq-gigabyte-co49dq-49--gaming-monitor/p?skuId=246434",
+"pret_vechi": null,
+"verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor Samsung LS49DG910SUXEN 49 inch curbat QD-OLED DQHD 144Hz Monitor Samsung 49` LS49DG910SUXEN",
+"pret": 5420.8,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/950063/Monitor-Samsung-49-LS49DG910SUXEN-0.jpg?v=638962962972830000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fls49dg910suxen-monitor-samsung-49--ls49dg910suxen%2Fp%3FskuId%3D230968",
+"magazin": "dacris.net",
+"id": "wpiK_crqyxrG",
+"brand": "Samsung",
+"url_magazin": "https://www.dacris.net/ls49dg910suxen-monitor-samsung-49--ls49dg910suxen/p?skuId=230968",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
+"titlu": "Monitor Samsung LS40H850TAUXEN 40 inch curbat VA 5120x2160 144Hz MONITOR 40` SAMSUNG LS40H850TAUXEN",
+"pret": 6166.16,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1092607/overlay_36b55eccf2b5c0bd4b41874c5a47529b.png.png?v=639247714314400000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fls40h850tauxen-monitor-40--samsung-ls40h850tauxen%2Fp%3FskuId%3D252963",
+"magazin": "dacris.net",
+"id": "56bOeJXl9WFG",
+"brand": "Samsung",
+"url_magazin": "https://www.dacris.net/ls40h850tauxen-monitor-40--samsung-ls40h850tauxen/p?skuId=252963",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+}
+],
+"magazine": [
+"1cctv.ro",
+"dacris.net"
+],
+"publicat": true
+},
+{
 "slug": "monitor-gaming",
 "tema": "monitoare",
 "tema_nume": "Monitoare",
 "titlu": "Monitoare de gaming",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 8969,
@@ -2369,16 +2595,16 @@
 "verificat": "2026-12-18"
 },
 {
-"titlu": "Monitor gaming Gigabyte GS25F14 24.5 inch Full HD GIGABYTE Gaming Monitor 24,5` GS25F14",
-"pret": 549.95,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1062976/3dbb0cdf5e400b8456b7ee65443a47c1.png.png?v=639138846695100000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fgs25f14-gigabyte-gaming-monitor-24-5--gs25f14%2Fp%3FskuId%3D246478",
-"magazin": "dacris.net",
-"id": "lnPaLBeVyAG4",
-"brand": "Gigabyte",
-"url_magazin": "https://www.dacris.net/gs25f14-gigabyte-gaming-monitor-24-5--gs25f14/p?skuId=246478",
+"titlu": "Monitor Gaming LG UltraGear G4 24G411B-B.AEU, 23.8\", 1920 x 1080 pixeli, Black, 2 ani Garantie",
+"pret": 532.0,
+"imagine": "http://1cctv.ro/168231/monitor-gaming-lg-ultragear-g4-24g411b-baeu-238-1920-x-1080-pixeli-black-2-ani-garantie.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43422-monitor-gaming-lg-ultragear-g4-24g411b-baeu-238-1920-x-1080-pixeli-black-2-ani-garantie.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "N7_miu5MFETY",
+"brand": "LG",
+"url_magazin": "https://1cctv.ro/ro/monitoare/43422-monitor-gaming-lg-ultragear-g4-24g411b-baeu-238-1920-x-1080-pixeli-black-2-ani-garantie.html?utm_source=2performant",
 "pret_vechi": null,
-"verificat": "2026-12-18"
+"verificat": "2026-12-22"
 },
 {
 "titlu": "Monitor Gaming MSI MAG 256F E20, 24.5\", 1920 x 1080 pixeli, Black, 2 ani Garantie",
@@ -2417,6 +2643,18 @@
 "verificat": "2026-12-17"
 },
 {
+"titlu": "Monitor gaming Philips Evnia 3000 24M2N3201PL 23.8 inch Full HD Monitor Philips 24` 24M2N3201PL/00",
+"pret": 686.41,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1113200/743aa018d0d5726eaf86bfa313c3d1bd.png.png?v=639277946527930000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F24m2n3201pl-00-monitor-philips-24--24m2n3201pl-00%2Fp%3FskuId%3D258159",
+"magazin": "dacris.net",
+"id": "Q9TBTpyFqRBO",
+"brand": "Philips",
+"url_magazin": "https://www.dacris.net/24m2n3201pl-00-monitor-philips-24--24m2n3201pl-00/p?skuId=258159",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
 "titlu": "Monitor Gaming LG 27G523B-B.AEU, 27\", 1920 x 1080 pixeli, Black, 2 ani Garantie",
 "pret": 700.25,
 "imagine": "http://1cctv.ro/168242/monitor-gaming-lg-27g523b-baeu-27-1920-x-1080-pixeli-black-2-ani-garantie.jpg",
@@ -2427,6 +2665,18 @@
 "url_magazin": "https://1cctv.ro/ro/monitoare/43430-monitor-gaming-lg-27g523b-baeu-27-1920-x-1080-pixeli-black-2-ani-garantie.html?utm_source=2performant",
 "pret_vechi": null,
 "verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor Gaming LG UltraGear G4 27G411B-B.AEU, 27\", 1920 x 1080 pixeli, Black, 2 ani Garantie",
+"pret": 704.9,
+"imagine": "http://1cctv.ro/168230/monitor-gaming-lg-ultragear-g4-27g411b-baeu-27-1920-x-1080-pixeli-black-2-ani-garantie.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43421-monitor-gaming-lg-ultragear-g4-27g411b-baeu-27-1920-x-1080-pixeli-black-2-ani-garantie.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "muBi1SBcqpw1",
+"brand": "LG",
+"url_magazin": "https://1cctv.ro/ro/monitoare/43421-monitor-gaming-lg-ultragear-g4-27g411b-baeu-27-1920-x-1080-pixeli-black-2-ani-garantie.html?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-22"
 },
 {
 "titlu": "Monitor Gaming AOC 25G4ZR, 24.5\", 1920 x 1080 pixeli, Black-Red, 3 ani Garantie",
@@ -2441,76 +2691,52 @@
 "verificat": "2026-12-18"
 },
 {
-"titlu": "Monitor Gaming LG 25G523B-B.AEU, 24.4\", 1920 x 1080 pixeli, Black, 2 ani Garantie",
-"pret": 718.2,
-"imagine": "http://1cctv.ro/168229/monitor-gaming-lg-25g523b-baeu-244-1920-x-1080-pixeli-black-2-ani-garantie.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43420-monitor-gaming-lg-25g523b-baeu-244-1920-x-1080-pixeli-black-2-ani-garantie.html%3Futm_source%3D2performant",
-"magazin": "1cctv.ro",
-"id": "_avvaG3CaewN",
+"titlu": "Monitor gaming LG 27G523B-B 27 inch Full HD MONITOR 27` LG 27G523B-B.AEU",
+"pret": 713.51,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1114136/c368e902e2b9e592b63b85c553d9a002.jpeg.jpg?v=639291807048230000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F27g523b-b-aeu-monitor-27--lg-27g523b-b-aeu%2Fp%3FskuId%3D258462",
+"magazin": "dacris.net",
+"id": "LBhAOCD0mTxg",
 "brand": "LG",
-"url_magazin": "https://1cctv.ro/ro/monitoare/43420-monitor-gaming-lg-25g523b-baeu-244-1920-x-1080-pixeli-black-2-ani-garantie.html?utm_source=2performant",
+"url_magazin": "https://www.dacris.net/27g523b-b-aeu-monitor-27--lg-27g523b-b-aeu/p?skuId=258462",
 "pret_vechi": null,
-"verificat": "2026-12-18"
+"verificat": "2026-12-22"
 },
 {
-"titlu": "Monitor Gaming MSI MAG 275F E20, 27\", 1920 x 1080 pixeli, Black, 2 ani Garantie",
-"pret": 739.72,
-"imagine": "http://1cctv.ro/168117/monitor-gaming-msi-mag-275f-e20-27-1920-x-1080-pixeli-black-2-ani-garantie.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43364-monitor-gaming-msi-mag-275f-e20-27-1920-x-1080-pixeli-black-2-ani-garantie.html%3Futm_source%3D2performant",
-"magazin": "1cctv.ro",
-"id": "EbCTu-Hog6XI",
+"titlu": "Monitor gaming AOC G4 25G4ZR 24.5 inch Full HD Monitor AOC 25` 25G4ZR",
+"pret": 726.47,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1115136/a88eb771a43fb96b1f262ef0d5643164.png.png?v=639296990903600000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F25g4zr-monitor-aoc-25--25g4zr%2Fp%3FskuId%3D258601",
+"magazin": "dacris.net",
+"id": "l17i46ljE4bn",
+"brand": "AOC",
+"url_magazin": "https://www.dacris.net/25g4zr-monitor-aoc-25--25g4zr/p?skuId=258601",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
+"titlu": "Monitor gaming LG 25G523B-B 24.4 inch Full HD MONITOR 25` LG 25G523B-B.AEU",
+"pret": 731.81,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1113979/c710904d81af18ec551723342a647c29.jpeg.jpg?v=639289214841570000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F25g523b-b-aeu-monitor-25--lg-25g523b-b-aeu%2Fp%3FskuId%3D258403",
+"magazin": "dacris.net",
+"id": "WyCIkJgkhYyN",
+"brand": "LG",
+"url_magazin": "https://www.dacris.net/25g523b-b-aeu-monitor-25--lg-25g523b-b-aeu/p?skuId=258403",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
+"titlu": "Monitor gaming MSI MAG 275F E20 27 inch Full HD Monitor MSI 27` MAG 275F E20",
+"pret": 752.83,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1101794/8488500bc1eb564323731c558b78b221.jpeg.jpg?v=639272770945300000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fmag-275f-e20-monitor-msi-27--mag-275f-e20%2Fp%3FskuId%3D255244",
+"magazin": "dacris.net",
+"id": "DJWZKrLdqbG2",
 "brand": "MSI",
-"url_magazin": "https://1cctv.ro/ro/monitoare/43364-monitor-gaming-msi-mag-275f-e20-27-1920-x-1080-pixeli-black-2-ani-garantie.html?utm_source=2performant",
+"url_magazin": "https://www.dacris.net/mag-275f-e20-monitor-msi-27--mag-275f-e20/p?skuId=255244",
 "pret_vechi": null,
-"verificat": "2026-12-18"
-},
-{
-"titlu": "Monitor gaming Lenovo Legion 27-15 27 inch IPS Full HD 240Hz Legion 27-15 27` Flat FHD IPS 240Hz",
-"pret": 834.71,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1074936/e2552b4fac8e93d9d6896d44d7e271d8.jpeg.jpg?v=639179451314730000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F67e6gac4eu-legion-27-15-27--flat-fhd-ips-240hz%2Fp%3FskuId%3D250100",
-"magazin": "dacris.net",
-"id": "6WA4dvBhPpBl",
-"brand": "Lenovo",
-"url_magazin": "https://www.dacris.net/67e6gac4eu-legion-27-15-27--flat-fhd-ips-240hz/p?skuId=250100",
-"pret_vechi": null,
-"verificat": "2026-12-18"
-},
-{
-"titlu": "Monitor gaming Gigabyte GS27QCA 27 inch QHD 180Hz GIGABYTE GS27QCA Gaming Monitor",
-"pret": 962.56,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/767054/GIGABYTE-GS27QCA-Gaming-Monitor-0.jpg?v=638962931953200000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fgs27qca-gigabyte-gs27qca-gaming-monitor%2Fp%3FskuId%3D229761",
-"magazin": "dacris.net",
-"id": "4d9BDvOdr9c9",
-"brand": "Gigabyte",
-"url_magazin": "https://www.dacris.net/gs27qca-gigabyte-gs27qca-gaming-monitor/p?skuId=229761",
-"pret_vechi": null,
-"verificat": "2026-12-18"
-},
-{
-"titlu": "Monitor gaming Dell Alienware AW2726DL 27 inch IPS QHD 280Hz DL AW MONITOR 27` AW2726DL 2560x1440",
-"pret": 1047.21,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1101785/9a5f1ad47919be349b38557c1f219f4b.png.png?v=639272765932200000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Faw2726dl-dl-aw-monitor-27--aw2726dl-2560x1440%2Fp%3FskuId%3D255235",
-"magazin": "dacris.net",
-"id": "qYF-FdnnIvyR",
-"brand": "Dell",
-"url_magazin": "https://www.dacris.net/aw2726dl-dl-aw-monitor-27--aw2726dl-2560x1440/p?skuId=255235",
-"pret_vechi": null,
-"verificat": "2026-12-17"
-},
-{
-"titlu": "Monitor LED Gaming Curbat 34 inch OptimX MT34J, Ultra Wide Quad HD 3440 x 1440 2K, 100Hz, 2x HDMI, 2x DisplayPort, Slim,",
-"pret": 1079.0,
-"imagine": "https://www.interlink.ro/image/catalog/Alex/Produse/MONITOARE/imagini-editare-full-hd-monitoare/mt34j-34.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.interlink.ro%2Fmonitor-led-gaming-curbat-34-inch-optimx-mt34j-ultra-wide-quad-h-p75258",
-"magazin": "interlink.ro",
-"id": "pOZfMllVugUk",
-"brand": "OptimX",
-"url_magazin": "https://www.interlink.ro/monitor-led-gaming-curbat-34-inch-optimx-mt34j-ultra-wide-quad-h-p75258",
-"pret_vechi": 1899.0,
-"verificat": "2026-12-18"
+"verificat": "2026-12-22"
 }
 ],
 "magazine": [
@@ -2527,7 +2753,7 @@
 "titlu": "Monitoare 4K",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 1256,
@@ -2584,6 +2810,18 @@
 "verificat": "2026-12-18"
 },
 {
+"titlu": "Monitor Samsung LS32H700EAUXEN 32 inch VA 4K UHD 60Hz Monitor Samsung 32` LS32H700EAUXEN",
+"pret": 1287.44,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1092603/overlay_862408bdaed5428d7a93108d7852695a.png.png?v=639247714306400000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fls32h700eauxen-monitor-samsung-32--ls32h700eauxen%2Fp%3FskuId%3D252961",
+"magazin": "dacris.net",
+"id": "cDg4Sa2Iksym",
+"brand": "Samsung",
+"url_magazin": "https://www.dacris.net/ls32h700eauxen-monitor-samsung-32--ls32h700eauxen/p?skuId=252961",
+"pret_vechi": null,
+"verificat": "2026-12-22"
+},
+{
 "titlu": "Monitor LED AOC U27B3A 27\" 4K Ultra HD 60Hz HDMI DP Black",
 "pret": 1306.63,
 "imagine": "http://www.itarena.ro/images/products/2024-11-05/original/474614_jpg.webp",
@@ -2620,18 +2858,6 @@
 "verificat": "2026-12-19"
 },
 {
-"titlu": "Monitor SAMSUNG Smart LS32FM700UUXDU 32\" 4K Ultra HD 60Hz 4ms Negru",
-"pret": 1608.01,
-"imagine": "http://www.itarena.ro/images/products/2026-05-12/original/517437_jpg.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fmonitoare%2Fmonitor_samsung_smart_ls32fm700uuxdu_32_4k_ultra_hd_60hz_4ms_negru.html",
-"magazin": "itarena.ro",
-"id": "5sKru7dUm3Zv",
-"brand": "Samsung",
-"url_magazin": "https://www.itarena.ro/monitoare/monitor_samsung_smart_ls32fm700uuxdu_32_4k_ultra_hd_60hz_4ms_negru.html",
-"pret_vechi": null,
-"verificat": "2026-12-19"
-},
-{
 "titlu": "Monitor gaming Gigabyte G27UP 27 inch IPS 4K UHD 160Hz Dual Mode FHD 320Hz GIGABYTE Gaming Monitor 27` G27UP",
 "pret": 1681.5,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/1064911/d51b91e496f3b0c6d541795938ef5218.png.png?v=639148350917470000",
@@ -2642,30 +2868,6 @@
 "url_magazin": "https://www.dacris.net/g27up-gigabyte-gaming-monitor-27--g27up/p?skuId=246760",
 "pret_vechi": null,
 "verificat": "2026-12-19"
-},
-{
-"titlu": "DL MONITOR 31.5 S3225QS 4K UHD 3840x216 DL MONITOR 31.5` S3225QS 4K UHD 3840x216",
-"pret": 2002.5,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1008532/DL-MONITOR-31-5-S3225QS-4K-UHD-3840x216-0.jpg?v=638963014605900000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fs3225qs-dl-monitor-31-5--s3225qs-4k-uhd-3840x216%2Fp%3FskuId%3D233742",
-"magazin": "dacris.net",
-"id": "bYGcvszPvR89",
-"brand": "Dell",
-"url_magazin": "https://www.dacris.net/s3225qs-dl-monitor-31-5--s3225qs-4k-uhd-3840x216/p?skuId=233742",
-"pret_vechi": null,
-"verificat": "2026-12-19"
-},
-{
-"titlu": "DL MONITOR 27 P2725QE LED 4K 3840x2160 DL MONITOR 27` P2725QE LED 4K 3840x2160",
-"pret": 2531.5,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1026786/overlay_bb2c5db225f6b9cac9787eff8782ef45.jpg?v=638871027119430000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fp2725qe-dl-monitor-27--p2725qe-led-4k-3840x2160%2Fp%3FskuId%3D238575",
-"magazin": "dacris.net",
-"id": "JBJWy_5Iba7X",
-"brand": "Dell",
-"url_magazin": "https://www.dacris.net/p2725qe-dl-monitor-27--p2725qe-led-4k-3840x2160/p?skuId=238575",
-"pret_vechi": null,
-"verificat": "2026-12-20"
 }
 ],
 "magazine": [

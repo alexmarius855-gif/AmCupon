@@ -1,7 +1,7 @@
 {
-  "data": "2026-12-21",
-  "data_afisata": "21 decembrie 2026",
-  "titlu": "Radarul AmCupon — 21 decembrie 2026",
+  "data": "2026-12-22",
+  "data_afisata": "22 decembrie 2026",
+  "titlu": "Radarul AmCupon — 22 decembrie 2026",
   "intro": "Selecția de azi e făcută automat din ofertele active, după reducere, cod și termen. Primele sunt Laavooextensions și Geekbuying, dar mai jos ai toată selecția. Ofertele vin de la magazine prin rețeaua de afiliere; nu le încercăm în coș, așa că citește condițiile înainte să comanzi. Cele care expiră curând sunt marcate.",
   "picks": [
     {
@@ -15,7 +15,7 @@
       "descriere": "Christmas Sale 16% off!",
       "cod": "CS16",
       "url": "https://amcupon.ro/cod-reducere/laavooextensions.com",
-      "zile_ramase": 7,
+      "zile_ramase": 6,
       "take": "Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
@@ -29,8 +29,8 @@
       "descriere": "USD $12 Off Coupon Code: LONGERR, For LONGER Laser Engraver Y-axis Rotary Roller with Bracket. Available Countries: ALL",
       "cod": "LONGERR",
       "url": "https://amcupon.ro/cod-reducere/geekbuying.com",
-      "zile_ramase": 3,
-      "take": "Grăbește-te: expiră în 3 zile. Ofertă activă — bună dacă te încadrezi în categorie."
+      "zile_ramase": 2,
+      "take": "Grăbește-te: expiră în 2 zile. Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
       "scor": 100,
@@ -43,22 +43,22 @@
       "descriere": "Până la -30% la produse selectate sau -70lei peste 699lei!",
       "cod": "GIFT70",
       "url": "https://amcupon.ro/cod-reducere/aosom.ro",
-      "zile_ramase": 6,
-      "take": "Ofertă activă — bună dacă te încadrezi în categorie."
+      "zile_ramase": 5,
+      "take": "Grăbește-te: expiră în 5 zile. Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
       "scor": 75,
-      "magazin": "carturesti.ro",
-      "nume_afisat": "Carturesti",
+      "magazin": "libris.ro",
+      "nume_afisat": "Libris",
       "categorie": "Cărți & Educație",
       "categorie_slug": "carti-educatie",
-      "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11380/medium/11380.png",
-      "titlu": "Calendar de Advent",
-      "descriere": "Din 1 până în 24 decembrie, deschidem în fiecare zi câte o surpriză de Crăciun: de la cadouri și lecturi de sărbătoare la mici bucurii de iarnă. Un Calendar de Advent plin de magie, gata să te însoțească până în Ajunul Crăciunului.",
+      "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/9868/medium/9868.gif",
+      "titlu": "Ai uitat pe cineva? Alege Cardul CADOU »",
+      "descriere": "Ai uitat pe cineva? Alege Cardul CADOU Libris si lasa-i bucuria de a-si alege singur povestea preferata!",
       "cod": "",
-      "url": "https://amcupon.ro/cod-reducere/carturesti.ro",
-      "zile_ramase": 3,
-      "take": "Grăbește-te: expiră în 3 zile. Ofertă activă — bună dacă te încadrezi în categorie."
+      "url": "https://amcupon.ro/cod-reducere/libris.ro",
+      "zile_ramase": 1,
+      "take": "Grăbește-te: expiră în 1 zi. Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
       "scor": 75,
@@ -71,8 +71,8 @@
       "descriere": "Magia Craciunului vine cu super premii! Doua excursii la Disneyland Paris, 4 tablete iPad si 4 console Xbox pot ajunge la tine! Cumpara produse de minimum 150 lei, inscrie-te la concurs pe noriel.ro si poti avea parte de o surpriza magica! Campanie valabila in perioada 16.11-27.12.2026.",
       "cod": "",
       "url": "https://amcupon.ro/cod-reducere/noriel.ro",
-      "zile_ramase": 6,
-      "take": "Ofertă activă — bună dacă te încadrezi în categorie."
+      "zile_ramase": 5,
+      "take": "Grăbește-te: expiră în 5 zile. Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
       "scor": 70,
@@ -85,7 +85,7 @@
       "descriere": "Save $6 on orders over $50 using coupon DH2026DECSAVE6 at DHgate.",
       "cod": "DH2026DECSAVE6",
       "url": "https://amcupon.ro/cod-reducere/dhgate.com",
-      "zile_ramase": 10,
+      "zile_ramase": 9,
       "take": "Bun de prins dacă oricum voiai să-ți reîmprospătezi garderoba."
     }
   ],
