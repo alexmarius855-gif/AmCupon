@@ -236,11 +236,6 @@
 "google_ads": "no",
 "cashback": "yes"
 },
-"bagno.ro": {
-"cupoane": "yes",
-"google_ads": "yes",
-"cashback": "yes"
-},
 "bagstodoor.ro": {
 "cupoane": "no",
 "google_ads": "yes",
@@ -1352,6 +1347,11 @@
 "cashback": "yes"
 },
 "lovepadel.ie": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
+"lovesense.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"

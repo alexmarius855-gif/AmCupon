@@ -708,8 +708,8 @@
    "magazine": 124
   },
   "2026-12-22": {
-   "promotii": 223,
-   "magazine": 125
+   "promotii": 219,
+   "magazine": 123
   }
  },
  "magazine": {
@@ -6171,7 +6171,7 @@
     "prima": "2026-12-03",
     "ultima": "2026-12-22",
     "expira": "2026-12-22",
-    "activa": true
+    "activa": false
    },
    {
     "k": "ainceputcampaniade1decembrie|",
@@ -8816,7 +8816,7 @@
     "prima": "2026-12-17",
     "ultima": "2026-12-22",
     "expira": "2026-12-22",
-    "activa": true
+    "activa": false
    },
    {
     "k": "nadulabranddaychristmasdeals59mysterybox79bogo119wigs|",
@@ -8825,7 +8825,7 @@
     "prima": "2026-12-17",
     "ultima": "2026-12-22",
     "expira": "2026-12-22",
-    "activa": true
+    "activa": false
    },
    {
     "k": "nadulawintersaleupto90offcodewinter|winter",
@@ -10569,7 +10569,7 @@
     "prima": "2026-12-04",
     "ultima": "2026-12-22",
     "expira": "2026-12-22",
-    "activa": true
+    "activa": false
    },
    {
     "k": "blackfriday|",

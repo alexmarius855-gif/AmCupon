@@ -8141,7 +8141,8 @@
 "id": "Dm_iNmlUwMWT",
 "brand": "Samsung",
 "url_magazin": "https://www.dacris.net/ls27h700eauxen-monitor-samsung-27--ls27h700eauxen/p?skuId=252960",
-"pret_vechi": null
+"pret_vechi": null,
+"verificat": "2026-12-22"
 },
 {
 "titlu": "Monitor MSI PRO MP273U 27 inch IPS 4K UHD 60Hz MONITOR 27` MSI PRO MP273U",
@@ -8152,7 +8153,8 @@
 "id": "Mh2ea9ffS2xZ",
 "brand": "MSI",
 "url_magazin": "https://www.dacris.net/pro-mp273u-monitor-27--msi-pro-mp273u/p?skuId=244580",
-"pret_vechi": null
+"pret_vechi": null,
+"verificat": "2026-12-22"
 },
 {
 "titlu": "Monitor LED Samsung ViewFinity LS27D700EAUXEN 27\" 4K Ultra HD 60Hz 5ms Black",
@@ -8175,7 +8177,8 @@
 "id": "K_YzKGhsrbqw",
 "brand": "Samsung",
 "url_magazin": "https://www.dacris.net/ls27d700eauxen-monitor-samsung-27--ls27d700eauxen/p?skuId=224865",
-"pret_vechi": null
+"pret_vechi": null,
+"verificat": "2026-12-22"
 },
 {
 "titlu": "Monitor LED Samsung ViewFinity S7 S70H LS32H700EAUXEN 32\" 4K Ultra HD 60Hz 5ms Black",
@@ -8290,7 +8293,8 @@
 "id": "BX0wCxcDEM_B",
 "brand": "Gigabyte",
 "url_magazin": "https://www.dacris.net/g27u-monitor-gaming-gigabyte-27--g27u/p?skuId=246438",
-"pret_vechi": null
+"pret_vechi": null,
+"verificat": "2026-12-22"
 },
 {
 "titlu": "Philips Monitor Gaming Philips Evnia 27M2N3800A/00, 27, Dual Mode 4K UHD (3840x2160) 160Hz/Full HD (1920x1080) 320Hz, Fa",
@@ -8346,7 +8350,8 @@
 "id": "3OkMR9knoMo6",
 "brand": "Samsung",
 "url_magazin": "https://www.dacris.net/ls27h800uauxen-monitor-samsung-27--ls27h800uauxen/p?skuId=253568",
-"pret_vechi": null
+"pret_vechi": null,
+"verificat": "2026-12-22"
 },
 {
 "titlu": "Monitor Philips 32B1U3900 31.5 inch VA 4K UHD 60Hz Monitor Philips 31.5` 32B1U3900/00",
@@ -8357,7 +8362,8 @@
 "id": "Ft9MxxqLGWJt",
 "brand": "Philips",
 "url_magazin": "https://www.dacris.net/32b1u3900-00-monitor-philips-31-5--32b1u3900-00/p?skuId=252078",
-"pret_vechi": null
+"pret_vechi": null,
+"verificat": "2026-12-22"
 },
 {
 "titlu": "Monitor Samsung - ViewFinity S8 S80UH, 27'', 4K, IPS, negru",
@@ -8616,7 +8622,7 @@
 "titlu": "Tablete iPad",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 1096,
@@ -8721,47 +8727,25 @@
 "pret_vechi": null
 },
 {
-"titlu": "Apple Tableta Apple iPad Air 11 M4, Procesor Apple M4 Octa-Core, Ecran Liquid Retina IPS 11, 12GB RAM, 128GB Flash, Came",
-"pret": 4290.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/398041/full/apple-tableta-apple-ipad-air-11-m4-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-ipados-gri-1229803.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fapple%2F398041-tableta-apple-ipad-air-11-m4-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-ipados-gri%2F",
-"magazin": "dwyn.ro",
-"id": "nSyyKNbXwxdg",
-"brand": "Apple",
-"url_magazin": "https://www.dwyn.ro/tablete-pc/apple/398041-tableta-apple-ipad-air-11-m4-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-ipados-gri/",
-"pret_vechi": null
-},
-{
 "titlu": "Tableta Apple iPad Air 11 M3 Cellular, Procesor Apple M3 Octa-Core, Liquid Retina IPS 11inch, 8GB RAM, 128GB Flash, Came",
-"pret": 4832.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4209%2F4209897%2Ftableta-apple-ipad-air-11-m3-c-67d7eb27a86f3.png&type=auto&width=500&sign=Aqj0iF5dkl39ZR1wPXw-_R2KvQNea2IYo59NiB0M5qk",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-tablete-si-accesorii-tablete%2Fapple-tableta-apple-ipad-air-11-m3-cellular-procesor-apple-m3-octa-core-liquid-retina-ips-11-8gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-5g-ipados-mov-4209897.html",
+"pret": 4074.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4209%2F4209899%2F11-in-ipad-air-wi-ficell-128g-67d7ebcbdc23e.png&type=auto&width=500&sign=AG164HB8UNjOh61Obudd4MeanH0qslCzr67iSissHBE",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-tablete-si-accesorii-tablete%2Fapple-tableta-apple-ipad-air-11-m3-cellular-procesor-apple-m3-octa-core-liquid-retina-ips-11-8gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-5g-ipados-albastru-4209899.html",
 "magazin": "evomag.ro",
-"id": "xeqvrlh_rFgZ",
+"id": "KgL2CCkMX8QO",
 "brand": "Apple",
-"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-tablete-si-accesorii-tablete/apple-tableta-apple-ipad-air-11-m3-cellular-procesor-apple-m3-octa-core-liquid-retina-ips-11-8gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-5g-ipados-mov-4209897.html",
-"pret_vechi": null
+"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-tablete-si-accesorii-tablete/apple-tableta-apple-ipad-air-11-m3-cellular-procesor-apple-m3-octa-core-liquid-retina-ips-11-8gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-5g-ipados-albastru-4209899.html",
+"pret_vechi": 4832.99
 },
 {
 "titlu": "Apple Tableta Apple iPad Air 11 M4 Cellular, Procesor Apple M4 Octa-Core, Ecran Liquid Retina IPS 11, 12GB RAM, 128GB Fl",
-"pret": 5255.99,
+"pret": 5258.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/398044/full/apple-tableta-apple-ipad-air-11-m4-cellular-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-gps-5g-ipados-auriu-1229839.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fapple%2F398044-tableta-apple-ipad-air-11-m4-cellular-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-gps-5g-ipados-auriu%2F",
 "magazin": "dwyn.ro",
 "id": "w8U_sS7Rp5cN",
 "brand": "Apple",
 "url_magazin": "https://www.dwyn.ro/tablete-pc/apple/398044-tableta-apple-ipad-air-11-m4-cellular-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-gps-5g-ipados-auriu/",
-"pret_vechi": null
-},
-{
-"titlu": "Apple Tableta Apple iPad Air 13 M4, Procesor Apple M4 Octa-Core, Ecran Liquid Retina IPS 13, 12GB RAM, 128GB Flash, Came",
-"pret": 5503.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/398035/full/apple-tableta-apple-ipad-air-13-m4-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-13-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-ipados-albastru-1229794.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fapple%2F398035-tableta-apple-ipad-air-13-m4-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-13-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-ipados-albastru%2F",
-"magazin": "dwyn.ro",
-"id": "S0evJFMFu_1b",
-"brand": "Apple",
-"url_magazin": "https://www.dwyn.ro/tablete-pc/apple/398035-tableta-apple-ipad-air-13-m4-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-13-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-ipados-albastru/",
 "pret_vechi": null
 },
 {
@@ -8776,14 +8760,36 @@
 "pret_vechi": null
 },
 {
+"titlu": "Apple Tableta Apple iPad Air 13 M4, Procesor Apple M4 Octa-Core, Ecran Liquid Retina IPS 13, 12GB RAM, 256GB Flash, Came",
+"pret": 6246.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/398581/full/apple-tableta-apple-ipad-air-13-m4-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-13-12gb-ram-256gb-flash-camera-12mp-wi-fi-bluetooth-ipados-auriu-1229899.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fapple%2F398581-tableta-apple-ipad-air-13-m4-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-13-12gb-ram-256gb-flash-camera-12mp-wi-fi-bluetooth-ipados-auriu%2F",
+"magazin": "dwyn.ro",
+"id": "wksoPON2jsJN",
+"brand": "Apple",
+"url_magazin": "https://www.dwyn.ro/tablete-pc/apple/398581-tableta-apple-ipad-air-13-m4-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-13-12gb-ram-256gb-flash-camera-12mp-wi-fi-bluetooth-ipados-auriu/",
+"pret_vechi": null
+},
+{
 "titlu": "Apple Tableta Apple iPad Air 13 M4 Cellular, Procesor Apple M4 Octa-Core, Ecran Liquid Retina IPS 13, 12GB RAM, 128GB Fl",
-"pret": 6521.99,
+"pret": 6403.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/398032/full/apple-tableta-apple-ipad-air-13-m4-cellular-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-13-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-5g-ipados-violet-1229866.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fapple%2F398032-tableta-apple-ipad-air-13-m4-cellular-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-13-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-5g-ipados-violet%2F",
 "magazin": "dwyn.ro",
 "id": "CBJOEvX3q9El",
 "brand": "Apple",
 "url_magazin": "https://www.dwyn.ro/tablete-pc/apple/398032-tableta-apple-ipad-air-13-m4-cellular-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-13-12gb-ram-128gb-flash-camera-12mp-wi-fi-bluetooth-5g-ipados-violet/",
+"pret_vechi": null
+},
+{
+"titlu": "Apple Tableta Apple iPad Air 11 M4, Procesor Apple M4 Octa-Core, Ecran Liquid Retina IPS 11, 12GB RAM, 512GB Flash, Came",
+"pret": 6455.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/428119/full/apple-ipad-air-11-m4-wifi-512gb-purple-mh3e4hc-a-timbru-verde-0-9-lei-1381816.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fapple%2F428119-tableta-apple-ipad-air-11-m4-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-512gb-flash-camera-12mp-wi-fi-bluetooth-ipados-violet%2F",
+"magazin": "dwyn.ro",
+"id": "FHLCgWJahXiE",
+"brand": "Apple",
+"url_magazin": "https://www.dwyn.ro/tablete-pc/apple/428119-tableta-apple-ipad-air-11-m4-procesor-apple-m4-octa-core-ecran-liquid-retina-ips-11-12gb-ram-512gb-flash-camera-12mp-wi-fi-bluetooth-ipados-violet/",
 "pret_vechi": null
 },
 {
@@ -8798,14 +8804,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Apple Tableta Apple iPad Air 13 M4, 12GB RAM, 512GB, Wi-Fi 7 + Cellular 5G, Liquid Retina, Purple",
-"pret": 8570.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/454072/full/apple-apple-13-inch-ipad-air-m4-cellular-512gb-purple-1447642.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fapple%2F454072-tableta-apple-ipad-air-13-m4-12gb-ram-512gb-wi-fi-7-plus-cellular-5g-liquid-retina-purple%2F",
+"titlu": "Apple Tableta Apple iPad Pro 11 (2025), M5, 12GB RAM, 256GB, Wi-Fi 7, OLED Ultra Retina XDR, Space Black",
+"pret": 7554.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/458386/full/apple-tableta-apple-ipad-pro-11-2025-m5-12gb-ram-256gb-wi-fi-7-oled-ultra-retina-xdr-space-black-1510606.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftablete-pc%2Fapple%2F458386-tableta-apple-ipad-pro-11-2025-m5-12gb-ram-256gb-wi-fi-7-oled-ultra-retina-xdr-space-black%2F",
 "magazin": "dwyn.ro",
-"id": "RiRuhhwgAXqC",
+"id": "2ER1WNcxoZtc",
 "brand": "Apple",
-"url_magazin": "https://www.dwyn.ro/tablete-pc/apple/454072-tableta-apple-ipad-air-13-m4-12gb-ram-512gb-wi-fi-7-plus-cellular-5g-liquid-retina-purple/",
+"url_magazin": "https://www.dwyn.ro/tablete-pc/apple/458386-tableta-apple-ipad-pro-11-2025-m5-12gb-ram-256gb-wi-fi-7-oled-ultra-retina-xdr-space-black/",
 "pret_vechi": null
 }
 ],
@@ -8833,7 +8839,7 @@
 "titlu": "Aspiratoare robot cu mop",
 "nota": null,
 "in_text": "\\bmop\\w*\\b",
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 8964,
@@ -8865,14 +8871,14 @@
 "pret_vechi": 1299.0
 },
 {
-"titlu": "Statie de incarcare si golire automata pentru Aspirator robot cu mop Xiaomi Mi Robot Vacuum-Mop 2 Ultra EU",
-"pret": 1049.0,
-"imagine": "https://cdn.shopify.com/s/files/1/0954/2244/7951/files/13010.jpg?v=1759584227",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fblacktech.ro%2Fproducts%2Fstatie-de-incarcare-si-golire-automata-pentru-aspirator-robot-cu-mop-xiaomi-mi-robot-vacuum-mop-2-ultra-eu%3Fvariant%3D56071235207503",
-"magazin": "blacktech.ro",
-"id": "I-RnuVJ9sfNx",
-"brand": "XIAOMI",
-"url_magazin": "https://blacktech.ro/products/statie-de-incarcare-si-golire-automata-pentru-aspirator-robot-cu-mop-xiaomi-mi-robot-vacuum-mop-2-ultra-eu?variant=56071235207503",
+"titlu": "Aspirator robot cu mop Dreame RLF41GD-WH, F20 Plus, 20.000 Pa, statie cu golire automata, autonomie 150 min (Alb)",
+"pret": 1073.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4316%2F4316979%2Faspirator-robot-cu-mop-dreame-6ab4e20a4340d.jpg&type=auto&width=500&sign=Cu5jrDaX_kSXw6Whi0qDtAjwkDSeubKfv9c9NSjPrYk",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aspiratoare-aspiratoare-robot%2Fdreame-aspirator-robot-cu-mop-dreame-rlf41gd-wh-f20-plus-20.000-pa-statie-cu-golire-automata-autonomie-150-min-alb-4316979.html",
+"magazin": "evomag.ro",
+"id": "F4x4O27ORbek",
+"brand": "Dreame",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aspiratoare-aspiratoare-robot/dreame-aspirator-robot-cu-mop-dreame-rlf41gd-wh-f20-plus-20.000-pa-statie-cu-golire-automata-autonomie-150-min-alb-4316979.html",
 "pret_vechi": null
 },
 {
@@ -8920,17 +8926,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Aspirator robot cu mop Dreame D30 Ultra RTD31TE-WH, 25.000 Pa, statie multifunctionala, golire automata (Alb)",
-"pret": 1731.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4322%2F4322233%2Fvacuum-cleaner-robot-d30-ultra-6aeb1e4e9984f.jpg&type=auto&width=500&sign=N3rwW3xlEL5S0xGZmkeKyDsIcvlXTC55jET_qBDkSZc",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aspiratoare-aspiratoare-robot%2Fdreame-aspirator-robot-cu-mop-dreame-d30-ultra-rtd31te-wh-25.000-pa-statie-multifunctionala-golire-automata-alb-4322233.html",
-"magazin": "evomag.ro",
-"id": "pgLjVrcLtQO7",
-"brand": "Dreame",
-"url_magazin": "https://www.evomag.ro/electrocasnice-aspiratoare-aspiratoare-robot/dreame-aspirator-robot-cu-mop-dreame-d30-ultra-rtd31te-wh-25.000-pa-statie-multifunctionala-golire-automata-alb-4322233.html",
-"pret_vechi": 2117.99
-},
-{
 "titlu": "Aspirator robot cu mop Viomi Robot Vacuum V2 Pro EU, 33 W, 2100Pa",
 "pret": 1749.0,
 "imagine": "https://cdn.shopify.com/s/files/1/0954/2244/7951/files/7241.jpg?v=1759583382",
@@ -8951,17 +8946,6 @@
 "brand": "Dreame",
 "url_magazin": "https://blacktech.ro/products/aspirator-robot-cu-mop-dreame-l10s-pro-gen-2-7000pa-5200mah-autonomie-de-pana-la-155-minute?variant=56071289667919",
 "pret_vechi": 2349.0
-},
-{
-"titlu": "Aspirator robot Roborock QREVO 5AE QRSP02-00, 12000 Pa, 0.33 l, Autonomie 180 minute, 60 W, Navigare LDS, FlexiArm Mop (",
-"pret": 2149.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4255%2F4255249%2Foverlay_08190dca8f50f77fe20391d824246449.png&type=auto&width=500&sign=2czmfrK7wdLRTAY509Pe_y8cLWsLM6K4KLs9MTBfNyM",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aspiratoare-aspiratoare-robot%2Froborock-aspirator-robot-roborock-qrevo-5ae-qrsp02-00-12000-pa-0.33-l-autonomie-180-minute-60-w-navigare-lds-flexiarm-mop-alb-4255249.html",
-"magazin": "evomag.ro",
-"id": "9_8XqqXEhS83",
-"brand": "Roborock",
-"url_magazin": "https://www.evomag.ro/electrocasnice-aspiratoare-aspiratoare-robot/roborock-aspirator-robot-roborock-qrevo-5ae-qrsp02-00-12000-pa-0.33-l-autonomie-180-minute-60-w-navigare-lds-flexiarm-mop-alb-4255249.html",
-"pret_vechi": null
 },
 {
 "titlu": "Aspirator robot cu mop MOVA E50 Pro Ultra Robot Vacuum, 30.000 Pa, 5.200mAh, 200 min, MaxiReach™, statie inteligenta, Wh",
@@ -8986,15 +8970,15 @@
 "pret_vechi": 3599.0
 },
 {
-"titlu": "Aspirator robot eufy Clean X9 Pro, Vacuum-Mop 2-in-1, Statie inteligenta de curatare automata, iPath Laser Navigation, W",
-"pret": 2640.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4202%2F4202087%2Faspirator-robot-eufy-clean-x9-pro-vacuum-mop-2-in-1-statie-inteligenta-de-curatare-automata-ipath-laser-navigation-wi-fi-5500pa-negru-79496-4.jpeg&type=auto&width=500&sign=9oCn63GppcxpjS4fP3ui54vi2a_inLZzorlG2b-ov_U",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aspiratoare-aspiratoare-robot%2Feufy-aspirator-robot-eufy-clean-x9-pro-vacuum-mop-2-in-1-statie-inteligenta-de-curatare-automata-ipath-laser-navigation-wi-fi-5500pa-negru-4202087.html",
-"magazin": "evomag.ro",
-"id": "6fsoBKm0Z8U5",
-"brand": "Eufy",
-"url_magazin": "https://www.evomag.ro/electrocasnice-aspiratoare-aspiratoare-robot/eufy-aspirator-robot-eufy-clean-x9-pro-vacuum-mop-2-in-1-statie-inteligenta-de-curatare-automata-ipath-laser-navigation-wi-fi-5500pa-negru-4202087.html",
-"pret_vechi": null
+"titlu": "Aspirator robot cu mop MOVA P70 Pro Ultra Robot Vacuum, 30.000 Pa, 5.200mAh, 160 min, MaxiReach™ Edge, statie inteligent",
+"pret": 2699.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0954/2244/7951/files/mova-p70-pro-ultra-negru-_4.jpg?v=1779885574",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fblacktech.ro%2Fproducts%2Faspirator-robot-cu-mop-mova-p70-pro-ultra-robot-vacuum-30-000-pa-5-200mah-160-min-maxireach%E2%84%A2-edge-statie-inteligenta-black%3Fvariant%3D57788899033423",
+"magazin": "blacktech.ro",
+"id": "IK-ShXpdATzx",
+"brand": "Mova",
+"url_magazin": "https://blacktech.ro/products/aspirator-robot-cu-mop-mova-p70-pro-ultra-robot-vacuum-30-000-pa-5-200mah-160-min-maxireach%E2%84%A2-edge-statie-inteligenta-black?variant=57788899033423",
+"pret_vechi": 3599.0
 },
 {
 "titlu": "Aspirator robot cu mop MOVA P70 Pro Ultra RLP54HE-WH, 30.000 Pa, Autonomie 160 minute, MaxiReach Edge, Statie inteligent",
@@ -9028,6 +9012,28 @@
 "brand": "Eufy",
 "url_magazin": "https://www.evomag.ro/electrocasnice-aspiratoare-aspiratoare-robot/eufy-aspirator-robot-eufy-e25-omni-cu-mop-sistem-20-000-pa-sistem-hydrojet-statie-all-in-one-negru-4228802.html",
 "pret_vechi": null
+},
+{
+"titlu": "Aspirator Robot cu Spalare Roborock Qrevo 2 Pro, 25.000 Pa, Statie Multifunctionala, Golire Automata, Spalare Mop 75°C,",
+"pret": 3299.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4320%2F4320063%2Froborock-qrevo-2-pro-robot-asp-6ad89454f38cb.jpg&type=auto&width=500&sign=jNTQEHkuc8lYp1L_XCEErMIWljYnk8sVf7Gy7O-ZFTo",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aspiratoare-aspiratoare-robot%2Froborock-aspirator-robot-cu-spalare-roborock-qrevo-2-pro-25.000-pa-statie-multifunctionala-golire-automata-spalare-mop-75-c-uscare-aer-cald-evitare-obstacole-flexiarm-smartplan-3.0-alexa-google-home-matter-alb-4320063.html",
+"magazin": "evomag.ro",
+"id": "_JwNuwsZMZ69",
+"brand": "Roborock",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aspiratoare-aspiratoare-robot/roborock-aspirator-robot-cu-spalare-roborock-qrevo-2-pro-25.000-pa-statie-multifunctionala-golire-automata-spalare-mop-75-c-uscare-aer-cald-evitare-obstacole-flexiarm-smartplan-3.0-alexa-google-home-matter-alb-4320063.html",
+"pret_vechi": null
+},
+{
+"titlu": "Aspirator robot cu mop MOVA P70 Pro Ultra RLP54HE-BK, 30.000 Pa, Autonomie 160 minute, MaxiReach Edge, Statie inteligent",
+"pret": 3399.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4300%2F4300368%2Frlp54he-bk-6a213a32424bf.png&type=auto&width=500&sign=u-IxsWECl6WI_X9F-_QrkzIsZfGr4zzeCNIr7V5QtyI",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aspiratoare-aspiratoare-robot%2Fmova-aspirator-robot-cu-mop-mova-p70-pro-ultra-rlp54he-bk-30.000-pa-autonomie-160-minute-maxireach-edge-statie-inteligenta-5200-mah-negru-4300368.html",
+"magazin": "evomag.ro",
+"id": "LX7lfhZ4XS1p",
+"brand": "Mova",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aspiratoare-aspiratoare-robot/mova-aspirator-robot-cu-mop-mova-p70-pro-ultra-rlp54he-bk-30.000-pa-autonomie-160-minute-maxireach-edge-statie-inteligenta-5200-mah-negru-4300368.html",
+"pret_vechi": null
 }
 ],
 "magazine": [
@@ -9043,7 +9049,7 @@
 "titlu": "Aspiratoare robot sub 1.000 lei",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-17",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 8964,
@@ -9076,7 +9082,7 @@
 },
 {
 "titlu": "Aspirator robot AENO RC3S 3000mAh",
-"pret": 740.81,
+"pret": 739.92,
 "imagine": "http://www.itarena.ro/images/products/2022-10-05/original/378212_jpg.webp",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Faspirator%2Faspirator_robot_aeno_rc3s_3000mah.html",
 "magazin": "itarena.ro",
@@ -9121,7 +9127,7 @@
 "titlu": "Aspiratoare verticale fără fir",
 "nota": null,
 "in_text": "\\bfără fir\\b",
-"actualizat": "2026-12-18",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 8964,
@@ -9205,17 +9211,6 @@
 "id": "8vAj-oDS9vC-",
 "brand": "Samus",
 "url_magazin": "https://www.dwyn.ro/aspiratoare/samus/254431-aspirator-vertical-fara-fir-2-in-1-samus-hurricane-max-pro-gri-rosu/",
-"pret_vechi": null
-},
-{
-"titlu": "Samus Aspirator vertical fara fir 2 in 1 Samus Hurricane 2, 600 W, Negru-Rosu",
-"pret": 689.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/408472/full/samus-aspirator-vertical-fara-fir-2-in-1-samus-hurricane-2-600-w-negru-rosu-1305406.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faspiratoare%2Fsamus%2F408472-aspirator-vertical-fara-fir-2-in-1-samus-hurricane-2-600-w-negru-rosu%2F",
-"magazin": "dwyn.ro",
-"id": "zIUbpq_BVlJ2",
-"brand": "Samus",
-"url_magazin": "https://www.dwyn.ro/aspiratoare/samus/408472-aspirator-vertical-fara-fir-2-in-1-samus-hurricane-2-600-w-negru-rosu/",
 "pret_vechi": null
 },
 {
@@ -9307,19 +9302,8 @@
 "pret_vechi": 1899.0
 },
 {
-"titlu": "Makita Aspirator Makita DVC750LZX3, fara fir, uscat/umed, 18V, 7.5L praf, 4.5L lichide, 50W",
-"pret": 1261.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202503142150/294679/full/makita-makita-cordless-vacuum-cleaner-dvc750lzx3-18-v-727141.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faspiratoare%2Fmakita%2F294679-aspirator-makita-dvc750lzx3-fara-fir-uscat-umed-18v-7-5l-praf-4-5l-lichide-50w%2F",
-"magazin": "dwyn.ro",
-"id": "6Y3uPMrBsuSp",
-"brand": "Makita",
-"url_magazin": "https://www.dwyn.ro/aspiratoare/makita/294679-aspirator-makita-dvc750lzx3-fara-fir-uscat-umed-18v-7-5l-praf-4-5l-lichide-50w/",
-"pret_vechi": null
-},
-{
 "titlu": "Karcher Aspirator vertical Kärcher VC 6 ourFamily Duo fara fir, Acumulatori Li-Ion, 800 ml, 250 W, autonomie 50 minute",
-"pret": 1367.99,
+"pret": 1371.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202503142150/275733/full/karcher-aspirator-vertical-k-rcher-vc-6-ourfamily-duo-fara-fir-acumulatori-li-ion-800-ml-250-w-autonomie-50-minute-632779.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faspiratoare%2Fkarcher%2F275733-aspirator-vertical-k-rcher-vc-6-ourfamily-duo-fara-fir-acumulatori-li-ion-800-ml-250-w-autonomie-50-minute%2F",
 "magazin": "dwyn.ro",
@@ -9330,7 +9314,7 @@
 },
 {
 "titlu": "SHARK Aspirator fara fir Detect Pro Shark, 21.6v, 240 w, autonomie pana la 60 de min, negru/alb",
-"pret": 1453.99,
+"pret": 1461.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202404261115/229889/full/shark-vacuum-cleaner-detect-pro-iw1611eu-shark-459537.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faspiratoare%2Fshark%2F229889-aspirator-fara-fir-detect-pro-shark-21-6v-240-w-autonomie-pana-la-60-de-min-negru-alb%2F",
 "magazin": "dwyn.ro",
@@ -9351,6 +9335,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Xiaomi Aspirator vertical fara fir Xiaomi Mijia Vacuum Cleaner 4 Pro, 280 AW, 27000 Pa, autonomie pana la 90 min, Gri",
+"pret": 1500.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/511027/full/xiaomi-aspirator-vertical-fara-fir-xiaomi-mijia-vacuum-cleaner-4-pro-280-aw-27000-pa-autonomie-pana-la-90-min-gri-1667044.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faspiratoare%2Fxiaomi%2F511027-aspirator-vertical-fara-fir-xiaomi-mijia-vacuum-cleaner-4-pro-280-aw-27000-pa-autonomie-pana-la-90-min-gri%2F",
+"magazin": "dwyn.ro",
+"id": "mCdNQ3w5k2Vn",
+"brand": "Xiaomi",
+"url_magazin": "https://www.dwyn.ro/aspiratoare/xiaomi/511027-aspirator-vertical-fara-fir-xiaomi-mijia-vacuum-cleaner-4-pro-280-aw-27000-pa-autonomie-pana-la-90-min-gri/",
+"pret_vechi": null
+},
+{
 "titlu": "Aspirator vertical fara fir cu mop Roidmi X30 PRO, 150 W, Autonomie 70 min (Negru/Argintiu)",
 "pret": 1562.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F3822%2F3822201%2Fx30-pro-611a3675e0257.JPG&type=auto&width=500&sign=IBjfCo_gV9pBgIKg8ECfft0uRyAJML5um29JUwa6ru8",
@@ -9363,7 +9358,7 @@
 },
 {
 "titlu": "SHARK Aspirator fara fir Shark Clean & Empty BU3521EU cu sistem de golire automata, duza pentru animale de companie, aut",
-"pret": 1625.99,
+"pret": 1634.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202503142150/271829/full/shark-shark-clean-self-empty-vacuum-cleaner-611375.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faspiratoare%2Fshark%2F271829-aspirator-fara-fir-shark-clean-empty-bu3521eu-cu-sistem-de-golire-automata-duza-pentru-animale-de-companie-autonomie-40-minute-statie-de-incarcare-240-w-alb-arginiu%2F",
 "magazin": "dwyn.ro",
@@ -9373,19 +9368,30 @@
 "pret_vechi": null
 },
 {
-"titlu": "SHARK Aspirator vertical fara fir 2in1 Shark IP1251EUT, DetectClean Pet Flexology, 380W, 21.6V, 0.7L, autonomie 70 min,",
-"pret": 1897.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202503142150/294777/full/shark-aspirator-vertical-fara-fir-2in1-shark-ip1251eut-detectclean-pet-flexology-380w-21-6v-0-7l-autonomie-70-min-duoclean-slim-led-perie-pet-pro-anti-hair-wrap-plus-tehnologii-dirt-floor-edge-detect--738799.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faspiratoare%2Fshark%2F294777-aspirator-vertical-fara-fir-2in1-shark-ip1251eut-detectclean-pet-flexology-380w-21-6v-0-7l-autonomie-70-min-duoclean-slim-led-perie-pet-pro-anti-hair-wrap-plus-tehnologii-dirt-floor-edge-detect-gri-mo%2F",
+"titlu": "Rowenta Aspirator vertical fara fir cu spalare Rowenta X-Clean 3 GZ4011E0, 500 RPM, pana la 30 min autonomie, aspirare u",
+"pret": 1650.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/501046/full/rowenta-aspirator-vertical-fara-fir-cu-spalare-rowenta-x-clean-3-gz4011e0-500-rpm-pana-la-30-min-autonomie-aspirare-umeda-si-uscata-2-moduri-design-flexibil-180-iluminare-led-functie-autocuratare-comp-1662226.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faspiratoare%2Frowenta%2F501046-aspirator-vertical-fara-fir-cu-spalare-rowenta-x-clean-3-gz4011e0-500-rpm-pana-la-30-min-autonomie-aspirare-umeda-si-uscata-2-moduri-design-flexibil-180-iluminare-led-functie-autocuratare-compatibil-c%2F",
 "magazin": "dwyn.ro",
-"id": "sRuHLpbdrvmk",
-"brand": "SHARK",
-"url_magazin": "https://www.dwyn.ro/aspiratoare/shark/294777-aspirator-vertical-fara-fir-2in1-shark-ip1251eut-detectclean-pet-flexology-380w-21-6v-0-7l-autonomie-70-min-duoclean-slim-led-perie-pet-pro-anti-hair-wrap-plus-tehnologii-dirt-floor-edge-detect-gri-mo/",
+"id": "ZXrY4nofWGTZ",
+"brand": "Rowenta",
+"url_magazin": "https://www.dwyn.ro/aspiratoare/rowenta/501046-aspirator-vertical-fara-fir-cu-spalare-rowenta-x-clean-3-gz4011e0-500-rpm-pana-la-30-min-autonomie-aspirare-umeda-si-uscata-2-moduri-design-flexibil-180-iluminare-led-functie-autocuratare-compatibil-c/",
+"pret_vechi": null
+},
+{
+"titlu": "Xiaomi Aspirator vertical umed-uscat Xiaomi Mijia Wireless Wet Dry Vacuum 5 Pro",
+"pret": 2390.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/522157/full/xiaomi-xiaomi-mijia-wireless-wet-dry-vacuum-5-pro-eu-1670029.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faspiratoare%2Fxiaomi%2F522157-aspirator-vertical-umed-uscat-xiaomi-mijia-wireless-wet-dry-vacuum-5-pro%2F",
+"magazin": "dwyn.ro",
+"id": "Nsx9nDQu-tTx",
+"brand": "Xiaomi",
+"url_magazin": "https://www.dwyn.ro/aspiratoare/xiaomi/522157-aspirator-vertical-umed-uscat-xiaomi-mijia-wireless-wet-dry-vacuum-5-pro/",
 "pret_vechi": null
 },
 {
 "titlu": "Dreame Aspirator vertical fara fir Dreame V30 Essential, 330 AW, 30 kPa, autonomie pana la 90 min, HEPA H14, 0.6 l, negr",
-"pret": 2011.99,
+"pret": 2541.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/455830/full/dreame-aspirator-vertical-fara-fir-dreame-v30-essential-330-aw-30-kpa-autonomie-pana-la-90-min-hepa-h14-0-6-l-negru-cupru-1601203.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faspiratoare%2Fdreame%2F455830-aspirator-vertical-fara-fir-dreame-v30-essential-330-aw-30-kpa-autonomie-pana-la-90-min-hepa-h14-0-6-l-negru-cupru%2F",
 "magazin": "dwyn.ro",
@@ -9408,7 +9414,7 @@
 "titlu": "Aspiratoare de mână",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-18",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 1096,
@@ -9429,63 +9435,8 @@
 ],
 "produse": [
 {
-"titlu": "UB Aspirator ALB de mana JB-168 portabil silentios aspiratie puternica cu Usb 120W Alb",
-"pret": 80.0,
-"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/aspirator_alb_de_mana_jb-168_portabil_silentios_aspiratie_puternica_cu_usb_120w_alb.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Fub-aspirator-alb-de-mana-jb-168-portabil-silentios-aspiratie-puternica-cu-usb-120w-alb",
-"magazin": "gave.ro",
-"id": "3tWUcX9Cd2bE",
-"brand": "GAVE",
-"url_magazin": "https://gave.ro/ub-aspirator-alb-de-mana-jb-168-portabil-silentios-aspiratie-puternica-cu-usb-120w-alb",
-"pret_vechi": 235.0
-},
-{
-"titlu": "Mini aspirator Q-T147 de Mana",
-"pret": 94.99,
-"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/mini_aspirator_q-t147_de_mana.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Fmini-aspirator-q-t147-de-mana",
-"magazin": "gave.ro",
-"id": "40a24c8ae",
-"brand": "GAVE",
-"url_magazin": "https://gave.ro/mini-aspirator-q-t147-de-mana",
-"pret_vechi": 199.0
-},
-{
-"titlu": "Aspirator de mana fara fir pentru indepartarea acarienilor",
-"pret": 99.0,
-"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/aspirator_de_mana_fara_fir_pentru_indepartarea_acarienilor.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Faspirator-de-mana-fara-fir-pentru-indepartarea-acarienilor",
-"magazin": "gave.ro",
-"id": "dXo5_2w_ejBX",
-"brand": "GAVE",
-"url_magazin": "https://gave.ro/aspirator-de-mana-fara-fir-pentru-indepartarea-acarienilor",
-"pret_vechi": 185.0
-},
-{
-"titlu": "Aspirator ALB de mana JB-168 portabil silentios aspiratie puternica cu Usb 120W Alb",
-"pret": 125.0,
-"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/aspirator_alb_de_mana_jb-168_portabil_silentios_aspiratie_puternica_cu_usb_120w_alb.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Faspirator-alb-de-mana-jb-168-portabil-silentios-aspiratie-puternica-cu-usb-120w-alb-1",
-"magazin": "gave.ro",
-"id": "04c432def",
-"brand": "GAVE",
-"url_magazin": "https://gave.ro/aspirator-alb-de-mana-jb-168-portabil-silentios-aspiratie-puternica-cu-usb-120w-alb-1",
-"pret_vechi": 235.0
-},
-{
-"titlu": "Aspirator de mana vertical XCQ-004",
-"pret": 129.99,
-"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/aspirator_de_mana_vertical_xcq-004.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Faspirator-de-mana-vertical-xcq-004",
-"magazin": "gave.ro",
-"id": "68e51e4ca",
-"brand": "GAVE",
-"url_magazin": "https://gave.ro/aspirator-de-mana-vertical-xcq-004",
-"pret_vechi": 280.0
-},
-{
 "titlu": "Aspirator de mana Adler AD 7059, USB C/12 V, 60 W, Autonomie 15 minute (Alb/Negru)",
-"pret": 131.99,
+"pret": 131.98,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4214%2F4214228%2Fadler-ad-7059-car-vacuum-clean-67cada765023f.jpg&type=auto&width=500&sign=6ccYsJ3vgwGzTgw9bDk8YpqpMHX1IKqDRNmLKue82es",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aspiratoare-aspiratoare-de-mana-portabile%2Fadler-aspirator-de-mana-adler-ad-7059-usb-c-12-v-60-w-autonomie-15-minute-alb-negru-4214228.html",
 "magazin": "evomag.ro",
@@ -9495,34 +9446,34 @@
 "pret_vechi": null
 },
 {
-"titlu": "Aspirator de mana Black+Decker DVD320J-QW Bagless, Autonomie 17 minute (Negru)",
-"pret": 217.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4305%2F4305840%2F6a575f517cfbd.jpg&type=auto&width=500&sign=Q5jLeEByxMSp1vXBfBD9UY6k9KeLfg_GtDTnkTLyM2U",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aspiratoare-aspiratoare-de-mana-portabile%2Fblack-decker-aspirator-de-mana-black-decker-dvd320j-qw-bagless-autonomie-17-minute-negru-4305840.html",
-"magazin": "evomag.ro",
-"id": "WxdPD3avphSV",
-"brand": "BLACK+DECKER",
-"url_magazin": "https://www.evomag.ro/electrocasnice-aspiratoare-aspiratoare-de-mana-portabile/black-decker-aspirator-de-mana-black-decker-dvd320j-qw-bagless-autonomie-17-minute-negru-4305840.html",
-"pret_vechi": 234.99
-},
-{
 "titlu": "Aspirator de mana Black+Decker DVD320BP Bagless, 12V, 16 minute (Negru)",
-"pret": 218.99,
+"pret": 208.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4305%2F4305838%2F6a575f610fe78.jpg&type=auto&width=500&sign=4rHiMKtYPwp7TiNSyPqSTY764Bu3ngZ1yjprfwxShB8",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aspiratoare-aspiratoare-de-mana-portabile%2Fblack-decker-aspirator-de-mana-black-decker-dvd320bp-bagless-12v-16-minute-negru-4305838.html",
 "magazin": "evomag.ro",
 "id": "zqHYOl0A83YM",
 "brand": "BLACK+DECKER",
 "url_magazin": "https://www.evomag.ro/electrocasnice-aspiratoare-aspiratoare-de-mana-portabile/black-decker-aspirator-de-mana-black-decker-dvd320bp-bagless-12v-16-minute-negru-4305838.html",
-"pret_vechi": 235.99
+"pret_vechi": 219.99
+},
+{
+"titlu": "Aspirator de mana Black+Decker DVD320J-QW Bagless, Autonomie 17 minute (Negru)",
+"pret": 208.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4305%2F4305840%2F6a575f517cfbd.jpg&type=auto&width=500&sign=Q5jLeEByxMSp1vXBfBD9UY6k9KeLfg_GtDTnkTLyM2U",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aspiratoare-aspiratoare-de-mana-portabile%2Fblack-decker-aspirator-de-mana-black-decker-dvd320j-qw-bagless-autonomie-17-minute-negru-4305840.html",
+"magazin": "evomag.ro",
+"id": "WxdPD3avphSV",
+"brand": "BLACK+DECKER",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aspiratoare-aspiratoare-de-mana-portabile/black-decker-aspirator-de-mana-black-decker-dvd320j-qw-bagless-autonomie-17-minute-negru-4305840.html",
+"pret_vechi": 219.99
 },
 {
 "titlu": "Aspirator de mana pentru acarieni Xiaomi Dust Mite BHR8276EU, 350 W, 12000 Pa (Alb)",
-"pret": 219.99,
+"pret": 220.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4195%2F4195074%2Fxiaomi-dust-mite-vacuum-cleane-6762c1b49f767.jpg&type=auto&width=500&sign=nOpoFaRDP0NZyLm-avq7W8sdbafBT2zCWXUHsiO3sB4",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aspiratoare-aspiratoare-de-mana-portabile%2Fxiaomi-aspirator-de-mana-pentru-acarieni-xiaomi-dust-mite-bhr8276eu-350-w-12000-pa-alb-4195074.html",
 "magazin": "evomag.ro",
-"id": "ZZArlHnHQpCT",
+"id": "06cb2607a",
 "brand": "Xiaomi",
 "url_magazin": "https://www.evomag.ro/electrocasnice-aspiratoare-aspiratoare-de-mana-portabile/xiaomi-aspirator-de-mana-pentru-acarieni-xiaomi-dust-mite-bhr8276eu-350-w-12000-pa-alb-4195074.html",
 "pret_vechi": null
@@ -9537,17 +9488,6 @@
 "brand": "Xiaomi",
 "url_magazin": "https://www.evomag.ro/electrocasnice-aspiratoare-aspiratoare-de-mana-portabile/xiaomi-aspirator-de-mana-xiaomi-mi-vacuum-cleaner-mini-putere-de-aspirare-40-w-autonomie-30-min-alb-3805164.html",
 "pret_vechi": null
-},
-{
-"titlu": "Aspirator de mana ETA ETA142590000, 14.4 V, 0.4 L, Autonomie 25 min (Alb/Negru)",
-"pret": 246.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F3820%2F3820847%2Feta-vacuum-cleaner-rotary-eta1-60ffe19c1bfd7.JPG&type=auto&width=500&sign=nKC8kMSVdWMWNdKpeRkGNXxEDAaGgt3V-0emdK2FYP8",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aspiratoare-aspiratoare-de-mana-portabile%2Feta-aspirator-de-mana-eta-eta142590000-14.4-v-0.4-l-autonomie-25-min-alb-negru-3820847.html",
-"magazin": "evomag.ro",
-"id": "-15hTB2Umhp0",
-"brand": "ETA",
-"url_magazin": "https://www.evomag.ro/electrocasnice-aspiratoare-aspiratoare-de-mana-portabile/eta-aspirator-de-mana-eta-eta142590000-14.4-v-0.4-l-autonomie-25-min-alb-negru-3820847.html",
-"pret_vechi": 347.99
 },
 {
 "titlu": "Aspirator de mana fara fir iHunt Bro Vacuum Cleaner 3-in-1, 100 W, Autonomie 25 minute, 0.25 l (Alb)",
@@ -9583,21 +9523,20 @@
 "pret_vechi": null
 },
 {
-"titlu": "Aspirator de mana fara fir 120W Andowl Q XC7",
-"pret": 815.0,
-"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/aspirator_de_mana_fara_fir_120w_andowl_q_xc7.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Faspirator-de-mana-fara-fir-120w-andowl-q-xc7",
-"magazin": "gave.ro",
-"id": "6c1132629",
-"brand": "GAVE",
-"url_magazin": "https://gave.ro/aspirator-de-mana-fara-fir-120w-andowl-q-xc7",
-"pret_vechi": 1440.0
+"titlu": "Aspirator de mana Black+Decker 18V Lithium Flexi PD1820L, Autonomie 18 minute (Argintiu)",
+"pret": 417.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4313%2F4313605%2F6a993df2d67f9.jpg&type=auto&width=500&sign=jkwftchgJjKybPHndP1D8XlHPY8Q2VVjbm9tyBBYp30",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aspiratoare-aspiratoare-verticale%2Fblack-decker-aspirator-de-mana-black-decker-18v-lithium-flexi-pd1820l-autonomie-18-minute-argintiu-4313605.html",
+"magazin": "evomag.ro",
+"id": "vjU3O5mu_RD-",
+"brand": "BLACK+DECKER",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aspiratoare-aspiratoare-verticale/black-decker-aspirator-de-mana-black-decker-18v-lithium-flexi-pd1820l-autonomie-18-minute-argintiu-4313605.html",
+"pret_vechi": null
 }
 ],
 "magazine": [
 "atomico.ro",
-"evomag.ro",
-"gave.ro"
+"evomag.ro"
 ]
 },
 {
@@ -9607,7 +9546,7 @@
 "titlu": "Aparate de aer condiționat de 9000 BTU",
 "nota": null,
 "in_text": "\\b9000\\s*BTU\\b",
-"actualizat": "2026-12-18",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 4152,
@@ -9627,17 +9566,6 @@
 }
 ],
 "produse": [
-{
-"titlu": "Daewoo Aparat aer conditionat, Daewoo DAC-09CHSDB-NW, 9000 BTU WI-Fi, Alb",
-"pret": 1246.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/252675/full/daewoo-aparat-aer-conditionat-daewoo-dac-09chsdb-nw-9000-btu-wi-fi-alb-1331728.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faparate-de-aer-conditionat%2Fdaewoo%2F252675-aparat-aer-conditionat-daewoo-dac-09chsdb-nw-9000-btu-wi-fi-alb%2F",
-"magazin": "dwyn.ro",
-"id": "3a1d2c759",
-"brand": "Daewoo",
-"url_magazin": "https://www.dwyn.ro/aparate-de-aer-conditionat/daewoo/252675-aparat-aer-conditionat-daewoo-dac-09chsdb-nw-9000-btu-wi-fi-alb/",
-"pret_vechi": null
-},
 {
 "titlu": "Daewoo Aparat Aer Conditionat, Daewoo DAC-09CHSDB-NK, 9000 BTU, negru",
 "pret": 1313.99,
@@ -9669,17 +9597,6 @@
 "id": "FrMrr6IItm8U",
 "brand": "Nobus",
 "url_magazin": "https://www.fornello.ro/incalzire/aparate-de-aer-conditionat/aparat-aer-conditionat-nobus-cs25-v3g-9000-btu-clasa-a-/a-inverter-wi-fi-inclus-model-2025-cs25-v3g.html",
-"pret_vechi": null
-},
-{
-"titlu": "HEINNER Aparat de aer conditionat Heinner HAC-HS09WH++, 9000 BTU, Inverter, Clasa A++",
-"pret": 1455.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202004201336/151350/full/heinner-aparat-de-aer-conditionat-heinner-hac-hs09wh-plus-plus-9000-btu-inverter-clasa-a-plus-plus-234100.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faparate-de-aer-conditionat%2Fheinner%2F151350-aparat-de-aer-conditionat-heinner-hac-hs09wh-plus-plus-9000-btu-inverter-clasa-a-plus-plus%2F",
-"magazin": "dwyn.ro",
-"id": "N6QbupqycCvI",
-"brand": "HEINNER",
-"url_magazin": "https://www.dwyn.ro/aparate-de-aer-conditionat/heinner/151350-aparat-de-aer-conditionat-heinner-hac-hs09wh-plus-plus-9000-btu-inverter-clasa-a-plus-plus/",
 "pret_vechi": null
 },
 {
@@ -9727,6 +9644,17 @@
 "pret_vechi": 2104.0
 },
 {
+"titlu": "Ariston Aparat de aer conditionat Ariston Kios BS 9000 BTU Wi-Fi, Clasa A++/A+, functie incalzire, 3D Air Flow, i-Feel,",
+"pret": 1868.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202508191322/320686/full/ariston-aparat-de-aer-conditionat-ariston-kios-bs-9000-btu-wi-fi-clasa-a-plus-plus-a-plus-functie-incalzire-3d-air-flow-i-feel-alb-877283.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faparate-de-aer-conditionat%2Fariston%2F320686-aparat-de-aer-conditionat-ariston-kios-bs-9000-btu-wi-fi-clasa-a-plus-plus-a-plus-functie-incalzire-3d-air-flow-i-feel-alb%2F",
+"magazin": "dwyn.ro",
+"id": "3CX1vZ-pLXRC",
+"brand": "Ariston",
+"url_magazin": "https://www.dwyn.ro/aparate-de-aer-conditionat/ariston/320686-aparat-de-aer-conditionat-ariston-kios-bs-9000-btu-wi-fi-clasa-a-plus-plus-a-plus-functie-incalzire-3d-air-flow-i-feel-alb/",
+"pret_vechi": null
+},
+{
 "titlu": "Aparat de aer conditionat Haier REVIVE+ 9000 BTU, Wi-Fi, Wi-Fi Easy Pair, I Feel, Coanda Plus, 56º Steri-Clean, 3-Level-",
 "pret": 1899.0,
 "imagine": "https://gomagcdn.ro/domains2/agroclima.ro/files/product/original/aparat-de-aer-conditionat-haier-revive-12000btu-0437262232.png",
@@ -9738,6 +9666,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Ariston Aparat de aer conditionat Ariston PRIOS 25 Wi-Fi, 9000 BTU, Clasa A++, Functie incalzire, 2D Inverter, Follow me",
+"pret": 1906.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202508191322/320668/full/ariston-aparat-de-aer-conditionat-ariston-prios-25-wi-fi-9000-btu-clasa-a-plus-plus-functie-incalzire-2d-inverter-follow-me-r32-alb-877541.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faparate-de-aer-conditionat%2Fariston%2F320668-aparat-de-aer-conditionat-ariston-prios-25-wi-fi-9000-btu-clasa-a-plus-plus-functie-incalzire-2d-inverter-follow-me-r32-alb%2F",
+"magazin": "dwyn.ro",
+"id": "Ut9iPH8yyxDD",
+"brand": "Ariston",
+"url_magazin": "https://www.dwyn.ro/aparate-de-aer-conditionat/ariston/320668-aparat-de-aer-conditionat-ariston-prios-25-wi-fi-9000-btu-clasa-a-plus-plus-functie-incalzire-2d-inverter-follow-me-r32-alb/",
+"pret_vechi": null
+},
+{
 "titlu": "Midea Aparat de aer conditionat Midea AG XTREME SAVE, Inverter, 9000 BTU (Alb)",
 "pret": 2111.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202106242018/169896/full/midea-aparat-de-aer-conditionat-midea-ag-extreme-save-2021-ag-09nxd0-i-x1-09n8d0-o-inverter-9000-btu-291059.png",
@@ -9746,17 +9685,6 @@
 "id": "TVfGLIR72O1J",
 "brand": "Midea",
 "url_magazin": "https://www.dwyn.ro/aparate-de-aer-conditionat/midea/169896-aparat-de-aer-conditionat-midea-ag-xtreme-save-inverter-9000-btu-alb/",
-"pret_vechi": null
-},
-{
-"titlu": "Midea Aer conditionat Midea Solstice, 9000 BTU, Inverter, Wi-Fi, A+++/A++, alb",
-"pret": 2298.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/459991/full/midea-aer-conditionat-midea-solstice-9000-btu-inverter-wi-fi-a-plus-plus-plus-a-plus-plus-alb-1600273.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faparate-de-aer-conditionat%2Fmidea%2F459991-aer-conditionat-midea-solstice-9000-btu-inverter-wi-fi-a-plus-plus-plus-a-plus-plus-alb%2F",
-"magazin": "dwyn.ro",
-"id": "Z4gG88JWTcr8",
-"brand": "Midea",
-"url_magazin": "https://www.dwyn.ro/aparate-de-aer-conditionat/midea/459991-aer-conditionat-midea-solstice-9000-btu-inverter-wi-fi-a-plus-plus-plus-a-plus-plus-alb/",
 "pret_vechi": null
 },
 {
@@ -9779,6 +9707,17 @@
 "id": "pnohKSHJ1ADR",
 "brand": "Haier PEARL",
 "url_magazin": "https://www.agroclima.ro/aparat-aer-conditionat-si-montaj/aparat-de-aer-conditionat-haier-pearl-premium-as25pbphra-pre-1u25yepfra-pre-9000-btu.html",
+"pret_vechi": null
+},
+{
+"titlu": "Ariston Aparat de aer conditionat Ariston NEVIS EVO 25, 9000 BTU Wi-Fi, Clasa A+++/A++, functie incalzire, 3D Air Flow,",
+"pret": 2741.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202508191322/320677/full/ariston-aparat-de-aer-conditionat-ariston-nevis-evo-25-9000-btu-wi-fi-clasa-a-plus-plus-plus-a-plus-plus-functie-incalzire-3d-air-flow-i-feel-follow-me-breeze-away-i-clean-alb-877505.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faparate-de-aer-conditionat%2Fariston%2F320677-aparat-de-aer-conditionat-ariston-nevis-evo-25-9000-btu-wi-fi-clasa-a-plus-plus-plus-a-plus-plus-functie-incalzire-3d-air-flow-i-feel-follow-me-breeze-away-i-clean-alb%2F",
+"magazin": "dwyn.ro",
+"id": "YNOyT1KUdXJg",
+"brand": "Ariston",
+"url_magazin": "https://www.dwyn.ro/aparate-de-aer-conditionat/ariston/320677-aparat-de-aer-conditionat-ariston-nevis-evo-25-9000-btu-wi-fi-clasa-a-plus-plus-plus-a-plus-plus-functie-incalzire-3d-air-flow-i-feel-follow-me-breeze-away-i-clean-alb/",
 "pret_vechi": null
 },
 {
@@ -9818,7 +9757,7 @@
 "titlu": "Aparate de aer condiționat de 12000 BTU",
 "nota": null,
 "in_text": "\\b12000\\s*BTU\\b",
-"actualizat": "2026-12-18",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 4152,
@@ -9847,6 +9786,17 @@
 "id": "bcjYWySu2iin",
 "brand": "Nobus",
 "url_magazin": "https://www.fornello.ro/incalzire/aparate-de-aer-conditionat/aparat-aer-conditionat-nobus-cs35-v3g-12000-btu-clasa-a-/a-inverter-wi-fi-inclus-model-2025-cs35-v3g.html",
+"pret_vechi": null
+},
+{
+"titlu": "HEINNER Aparat de aer conditionat Heinner Crystal PLus HAC-CRP12WH++, 12000 BTU, Clasa A++, Control inteligent al umidit",
+"pret": 1539.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/455908/full/heinner-aparat-de-aer-conditionat-heinner-crystal-plus-hac-crp12wh-plus-plus-12000-btu-clasa-a-plus-plus-control-inteligent-al-umiditatii-breeze-away-eco-plus-follow-me-autocuratare-alb-1448080.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faparate-de-aer-conditionat%2Fheinner%2F455908-aparat-de-aer-conditionat-heinner-crystal-plus-hac-crp12wh-plus-plus-12000-btu-clasa-a-plus-plus-control-inteligent-al-umiditatii-breeze-away-eco-plus-follow-me-autocuratare-alb%2F",
+"magazin": "dwyn.ro",
+"id": "-FT2-Aq9VH_m",
+"brand": "HEINNER",
+"url_magazin": "https://www.dwyn.ro/aparate-de-aer-conditionat/heinner/455908-aparat-de-aer-conditionat-heinner-crystal-plus-hac-crp12wh-plus-plus-12000-btu-clasa-a-plus-plus-control-inteligent-al-umiditatii-breeze-away-eco-plus-follow-me-autocuratare-alb/",
 "pret_vechi": null
 },
 {
@@ -9913,17 +9863,6 @@
 "id": "fwxtsJQg4CGz",
 "brand": "TESLA",
 "url_magazin": "https://infinity.ro/aparat-de-aer-conditionat-tesla-12000-btu-wifi-clasa-a-functie-incalzire-functie-turbo-flux-aer-3d-i-feel-autocu-9206290/p?utm_source=2performant",
-"pret_vechi": 2826.85
-},
-{
-"titlu": "Aparat de aer conditionat Tesla 12000 BTU WIFI, Clasa A++, R32, TT34EX82SM-1232IAW, Argintiu",
-"pret": 2356.04,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/272716801/image-ae7de71084134de5bc6c5c69abfd4fee.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Faparat-de-aer-conditionat-tesla-12000-btu-wifi-clasa-a-r32-tt34ex82sm-1232iaw-argintiu-9206089%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "U9wZGIhHMqVd",
-"brand": "TESLA",
-"url_magazin": "https://infinity.ro/aparat-de-aer-conditionat-tesla-12000-btu-wifi-clasa-a-r32-tt34ex82sm-1232iaw-argintiu-9206089/p?utm_source=2performant",
 "pret_vechi": 2826.85
 },
 {
@@ -10002,6 +9941,17 @@
 "brand": "Samsung",
 "url_magazin": "https://www.dwyn.ro/aparate-de-aer-conditionat/samsung/453430-aer-conditionat-samsung-windfree-premiere-12000-btu-inverter-wi-fi-a-plus-plus-plus-a-plus-plus-alb-essential-white/",
 "pret_vechi": null
+},
+{
+"titlu": "BOSCH Aer conditionat Bosch Climate 7000i Set 35 ES, 12000 BTU, Inverter, Wi-Fi, A+++/A+++, argintiu",
+"pret": 5094.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/455923/full/bosch-aer-conditionat-bosch-climate-7000i-set-35-es-12000-btu-inverter-wi-fi-a-plus-plus-plus-a-plus-plus-plus-argintiu-1600015.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faparate-de-aer-conditionat%2Fbosch%2F455923-aer-conditionat-bosch-climate-7000i-set-35-es-12000-btu-inverter-wi-fi-a-plus-plus-plus-a-plus-plus-plus-argintiu%2F",
+"magazin": "dwyn.ro",
+"id": "cEeY5yCmvI7I",
+"brand": "BOSCH",
+"url_magazin": "https://www.dwyn.ro/aparate-de-aer-conditionat/bosch/455923-aer-conditionat-bosch-climate-7000i-set-35-es-12000-btu-inverter-wi-fi-a-plus-plus-plus-a-plus-plus-plus-argintiu/",
+"pret_vechi": null
 }
 ],
 "magazine": [
@@ -10017,7 +9967,7 @@
 "titlu": "Aparate de aer condiționat de 18000 BTU",
 "nota": null,
 "in_text": "\\b18000\\s*BTU\\b",
-"actualizat": "2026-12-18",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 1539,
@@ -10148,14 +10098,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Electrolux Aparat de aer conditionat Electrolux EACS/I-18HEF, 18000 BTU, Clasa A++/A+++, R32, Wi-fi, Alb",
-"pret": 3030.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202503142150/297757/full/electrolux-aparat-de-aer-conditionat-electrolux-eacs-i-18hef18000-btu-class-a-plus-plus-a-plus-plus-plus-r32-wi-fi-741219.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faparate-de-aer-conditionat%2Felectrolux%2F297757-aparat-de-aer-conditionat-electrolux-eacs-i-18hef-18000-btu-clasa-a-plus-plus-a-plus-plus-plus-r32-wi-fi-alb%2F",
+"titlu": "HEINNER AER CONDITIONAT HEINNER HAC-HS18KITWIFI++, 18000 BTU WI-FI, Clasa A++, Smart, Sleep, Functie iFeel, Alb",
+"pret": 2836.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202503142150/297503/full/heinner-aer-conditionat-heinner-hac-hs18kitwifi-plus-plus-18000-btu-wi-fi-clasa-a-plus-plus-smart-sleep-functie-ifeel-alb-735335.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faparate-de-aer-conditionat%2Fheinner%2F297503-aer-conditionat-heinner-hac-hs18kitwifi-plus-plus-18000-btu-wi-fi-clasa-a-plus-plus-smart-sleep-functie-ifeel-alb%2F",
 "magazin": "dwyn.ro",
-"id": "C_pu9HOOEfG8",
-"brand": "Electrolux",
-"url_magazin": "https://www.dwyn.ro/aparate-de-aer-conditionat/electrolux/297757-aparat-de-aer-conditionat-electrolux-eacs-i-18hef-18000-btu-clasa-a-plus-plus-a-plus-plus-plus-r32-wi-fi-alb/",
+"id": "Iv-H1dFcC4Ti",
+"brand": "HEINNER",
+"url_magazin": "https://www.dwyn.ro/aparate-de-aer-conditionat/heinner/297503-aer-conditionat-heinner-hac-hs18kitwifi-plus-plus-18000-btu-wi-fi-clasa-a-plus-plus-smart-sleep-functie-ifeel-alb/",
 "pret_vechi": null
 },
 {
@@ -10205,7 +10155,7 @@
 "titlu": "Aparate de aer condiționat de 24000 BTU",
 "nota": null,
 "in_text": "\\b24000\\s*BTU\\b",
-"actualizat": "2026-12-18",
+"actualizat": "2026-12-22",
 "feeduri": [
 {
 "id": 4152,
@@ -10314,17 +10264,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Aparat de aer conditionat TCL Elite TAC-24CHSD/XA73IS, 24000 BTU, A++/A+, Inverter, Functie Incalzire, Functie ECO, I-Fe",
-"pret": 3851.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4231%2F4231068%2Faparat-de-aer-conditionat-tcl-685d0fed2d458.jpg&type=auto&width=500&sign=F82p3AVHR2MrKE4dojeaEZVhfQgpWhWjBk-xzwG2kW0",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-racire-aparate-de-aer-conditionat%2Ftcl-aparat-de-aer-conditionat-tcl-elite-tac-24chsd-xa73is-24000-btu-a-a-inverter-functie-incalzire-functie-eco-i-feel-wi-fi-alb-4231068.html",
-"magazin": "evomag.ro",
-"id": "sXeFZXgfk5s-",
-"brand": "TCL",
-"url_magazin": "https://www.evomag.ro/electrocasnice-racire-aparate-de-aer-conditionat/tcl-aparat-de-aer-conditionat-tcl-elite-tac-24chsd-xa73is-24000-btu-a-a-inverter-functie-incalzire-functie-eco-i-feel-wi-fi-alb-4231068.html",
-"pret_vechi": null
-},
-{
 "titlu": "TESLA Aparat de Aer Conditionat Tesla Ambient TT68EXC1-2432IAW, 24000 BTU, A++/A+, R32, Inverter, I Feel, Functie Antifu",
 "pret": 3867.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/425425/full/tesla-aparat-de-aer-conditionat-tesla-tt68exc1-2432iaw24000-btu-a-plus-plus-r32-wifi-alb-1371724.jpg",
@@ -10333,17 +10272,6 @@
 "id": "sUbSysmlsZ6F",
 "brand": "TESLA",
 "url_magazin": "https://www.dwyn.ro/aparate-de-aer-conditionat/tesla/425425-aparat-de-aer-conditionat-tesla-ambient-tt68exc1-2432iaw-24000-btu-a-plus-plus-a-plus-r32-inverter-i-feel-functie-antifungica-autocuratare-dezumidificator-wi-fi-alb/",
-"pret_vechi": null
-},
-{
-"titlu": "Aparat de aer conditionat TCL BreezeIN TAC-24CHSD/TPH11I, Wi-Fi, 24000 BTU, Clasa A++, Inverter, Incalzire, Fast Cooling",
-"pret": 4060.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4165%2F4165968%2Faparat-de-aer-conditionat-tcl-66742c1f86251.png&type=auto&width=500&sign=CnfJ7ZsgUQ0DdRlpkY-lbIkU_BwRsnZD5jm3l2TmHdI",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-racire-aparate-de-aer-conditionat%2Ftcl-aparat-de-aer-conditionat-tcl-breezein-tac-24chsd-tph11i-wi-fi-24000-btu-clasa-a-inverter-incalzire-fast-cooling-heating-functie-eco-i-feel-mod-sleep-timer-24h-flux-de-aer-3d-alb-4165968.html",
-"magazin": "evomag.ro",
-"id": "Q1b8mW56GgJm",
-"brand": "TCL",
-"url_magazin": "https://www.evomag.ro/electrocasnice-racire-aparate-de-aer-conditionat/tcl-aparat-de-aer-conditionat-tcl-breezein-tac-24chsd-tph11i-wi-fi-24000-btu-clasa-a-inverter-incalzire-fast-cooling-heating-functie-eco-i-feel-mod-sleep-timer-24h-flux-de-aer-3d-alb-4165968.html",
 "pret_vechi": null
 },
 {
@@ -10413,17 +10341,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Aer conditionat TCL Breeze In TAC-24CHSD/UG11V3AH, Hyperinverter, Clasa A+++/A++, Wi-Fi, 24000 BTU, Autocuratare, Autodi",
-"pret": 4599.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4231%2F4231050%2Faparat-de-aer-conditionat-tcl-685d04b0b9560.jpg&type=auto&width=500&sign=Vi3ZgWo6u58xGPLfvSFwdz0QRW3-hNuJRkzEv6L579M",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-racire-aparate-de-aer-conditionat%2Ftcl-aer-conditionat-tcl-breeze-in-tac-24chsd-ug11v3ah-hyperinverter-clasa-a-a-wi-fi-24000-btu-autocuratare-autodiagnosticare-alb-4231050.html",
-"magazin": "evomag.ro",
-"id": "Bq43zt6c8snW",
-"brand": "TCL",
-"url_magazin": "https://www.evomag.ro/electrocasnice-racire-aparate-de-aer-conditionat/tcl-aer-conditionat-tcl-breeze-in-tac-24chsd-ug11v3ah-hyperinverter-clasa-a-a-wi-fi-24000-btu-autocuratare-autodiagnosticare-alb-4231050.html",
-"pret_vechi": null
-},
-{
 "titlu": "Aparat de aer conditionat Bosch Climate 2000, 24000 BTU, Clasa A++/A+, 50 mp, Inverter, Catalizator rece, Ionizare (Alb)",
 "pret": 4745.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4164%2F4164284%2Faparat-de-aer-conditionat-bosc-666977cf6b4ee.jpg&type=auto&width=500&sign=AEA2lp3zN0tPmx1CVZLaFd6q99gBa5uhlZyN30SAO60",
@@ -10454,6 +10371,17 @@
 "id": "QIusxbix9kdz",
 "brand": "TCL",
 "url_magazin": "https://www.agroclima.ro/aparat-aer-conditionat-si-montaj/aer-conditionat-tip-caseta-tcl-24000-btu.html",
+"pret_vechi": null
+},
+{
+"titlu": "Aparat de aer conditionat Bosch Climate 6000i, 24000 BTU, Clasa A+++/A+, Ionizare, Follow Me, ECO, Turbo, I-clean (Alb)",
+"pret": 6199.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4203%2F4203744%2F7733701846-7733701812-7733-67a4d2c38d33f.png&type=auto&width=500&sign=5A06fH6V43B0B7iu7jATt6ErDovbspdDLGDZbrVSbXY",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-racire-aparate-de-aer-conditionat%2Fbosch-aparat-de-aer-conditionat-bosch-climate-6000i-24000-btu-clasa-a-a-ionizare-follow-me-eco-turbo-i-clean-alb-4203744.html",
+"magazin": "evomag.ro",
+"id": "FmMGckfY_Bvg",
+"brand": "BOSCH",
+"url_magazin": "https://www.evomag.ro/electrocasnice-racire-aparate-de-aer-conditionat/bosch-aparat-de-aer-conditionat-bosch-climate-6000i-24000-btu-clasa-a-a-ionizare-follow-me-eco-turbo-i-clean-alb-4203744.html",
 "pret_vechi": null
 }
 ],

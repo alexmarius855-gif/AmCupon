@@ -12,7 +12,7 @@
     {
       "slug": "marketplace",
       "nume": "Marketplace",
-      "magazine": 40,
+      "magazine": 41,
       "cu_promotie": 6,
       "reducere_mediana": 50,
       "reducere_max": 70,
@@ -48,7 +48,7 @@
     {
       "slug": "casa-gradina",
       "nume": "Casă & grădină",
-      "magazine": 89,
+      "magazine": 88,
       "cu_promotie": 14,
       "reducere_mediana": 20.0,
       "reducere_max": 70,
@@ -157,7 +157,7 @@
   "criteriu": "domeniu .ro",
   "international": {
     "total": 490,
-    "cu_promotie": 62,
+    "cu_promotie": 60,
     "cu_cod": 42
   },
   "retele": [

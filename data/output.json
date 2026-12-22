@@ -795,27 +795,9 @@
     "zile_ramase": 10,
     "promotii": [
       {
-        "nume": "Special January Deal - Get out of the cold and into our Sexy Pool! Original Resorts",
-        "descriere": "Book your January Getaway with Original Resorts and get up to 40% off and much more: + 15% off at the Glam shop, on premium beverages and spa treatments + 10% off spa products Terms and Conditions:\nRates or discount may vary depending on the selec",
-        "cod_cupon": "WBREAK27",
-        "landing_page": "https://originalresorts.pxf.io/c/7401119/3936011/13731",
-        "zile_ramase": 41,
-        "expira": "2027-02-01",
-        "sursa": "impact_deals_api"
-      },
-      {
         "nume": "Unlock up to $250 USD OFF with Temptation Caribbean Cruise | Original Resorts",
         "descriere": "Unlock up to $250 USD OFF with Original Resorts at Temptation Caribbean Cruise. Oceanview Stateroom $200 USD OFF Veranda Stateroom Deck 8 & 9 $200 USD OFF. Terms and Conditions:\nBooking until 31/12/2026. Terms and Conditions are published in our of",
         "cod_cupon": "NONREF",
-        "landing_page": "https://originalresorts.pxf.io/c/7401119/3936011/13731",
-        "zile_ramase": 10,
-        "expira": "2027-01-01",
-        "sursa": "impact_deals_api"
-      },
-      {
-        "nume": "Enjoy up to $250 USD OFF with Temptation Caribbean Cruise | Original Resorts",
-        "descriere": "Enjoy up to $250 USD OFF with Original Resorts at Temptation Caribbean Cruise. Oceanview Stateroom $200 USD OFF Veranda Stateroom Deck 8 & 9 $200 USD OFF. Terms and Conditions:\nBooking period: 31/12/2026. Terms and Conditions are published in our o",
-        "cod_cupon": "NONREF28",
         "landing_page": "https://originalresorts.pxf.io/c/7401119/3936011/13731",
         "zile_ramase": 10,
         "expira": "2027-01-01",
@@ -828,6 +810,24 @@
         "landing_page": "https://originalresorts.pxf.io/c/7401119/3936011/13731",
         "zile_ramase": 41,
         "expira": "2027-02-01",
+        "sursa": "impact_deals_api"
+      },
+      {
+        "nume": "Special January Deal - Get out of the cold and into our Sexy Pool! Original Resorts",
+        "descriere": "Book your January Getaway with Original Resorts and get up to 40% off and much more: + 15% off at the Glam shop, on premium beverages and spa treatments + 10% off spa products Terms and Conditions:\nRates or discount may vary depending on the selec",
+        "cod_cupon": "WBREAK27",
+        "landing_page": "https://originalresorts.pxf.io/c/7401119/3936011/13731",
+        "zile_ramase": 41,
+        "expira": "2027-02-01",
+        "sursa": "impact_deals_api"
+      },
+      {
+        "nume": "Enjoy up to $250 USD OFF with Temptation Caribbean Cruise | Original Resorts",
+        "descriere": "Enjoy up to $250 USD OFF with Original Resorts at Temptation Caribbean Cruise. Oceanview Stateroom $200 USD OFF Veranda Stateroom Deck 8 & 9 $200 USD OFF. Terms and Conditions:\nBooking period: 31/12/2026. Terms and Conditions are published in our o",
+        "cod_cupon": "NONREF28",
+        "landing_page": "https://originalresorts.pxf.io/c/7401119/3936011/13731",
+        "zile_ramase": 10,
+        "expira": "2027-01-01",
         "sursa": "impact_deals_api"
       }
     ],
@@ -853,26 +853,8 @@
     "trend": 0,
     "are_promotie": true,
     "cod_cupon": true,
-    "zile_ramase": 0,
+    "zile_ramase": 8,
     "promotii": [
-      {
-        "nume": "Nadula Brand Day & Christmas Sale – Up to $100 OFF!",
-        "descriere": "Celebrate Nadula Brand Day & Christmas with UP TO $100 OFF! Shop premium human hair wigs and extensions with code GOLD. Enjoy exclusive holiday savings from Dec 16–21, 2026 (US Time). Shop now!",
-        "cod_cupon": "GOLD",
-        "landing_page": "https://nadula.sjv.io/c/7401119/1273329/15659?u=https%3A%2F%2Fm.nadula.com",
-        "zile_ramase": 0,
-        "expira": "2026-12-22",
-        "sursa": "impact_deals_api"
-      },
-      {
-        "nume": "Nadula Brand Day & Christmas Deals – $59 Mystery Box, $79 BOGO & $119 Wigs!",
-        "descriere": "Celebrate Nadula Brand Day & Christmas with 3 exclusive deals! Grab a $59 Mystery Box, enjoy $79 BOGO, and shop All Wigs for just $119. Limited-time offers available Dec 16–21, 2026 (US Time)!",
-        "cod_cupon": "",
-        "landing_page": "https://nadula.sjv.io/c/7401119/1273329/15659?u=https%3A%2F%2Fm.nadula.com%2Factivity%2Fgolden-wednesday-brand.html",
-        "zile_ramase": 0,
-        "expira": "2026-12-22",
-        "sursa": "impact_deals_api"
-      },
       {
         "nume": "Nadula Christmas Sale – Up to $120 OFF Sitewide! Code: Xmas",
         "descriere": "Celebrate Christmas with Nadula and save up to $120! Get $15 OFF $89, $30 OFF $159, $40 OFF $199, and $120 OFF $499. Use code Xmas at checkout. Valid Dec 22–29, 2026 (US Time)!",
@@ -3488,6 +3470,41 @@
     "unique_code": "322bda0fb"
   },
   {
+    "magazin": "automobilus.ro",
+    "url": "https://automobilus.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fautomobilus.ro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/12225/medium/12225.png",
+    "categorie": "Auto & Moto",
+    "categorie_slug": "auto-moto",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": true,
+    "cod_cupon": false,
+    "zile_ramase": 9,
+    "promotii": [
+      {
+        "nume": "CADOU DE CRĂCIUN PENTRU PASIONAȚII AUTO!",
+        "descriere": "Crăciunul acesta, oferă mai mult decât un cadou! Oferă o soluție practică pentru mașina celor dragi! Mini Kit-ul Automobilus pentru restaurarea farurilor cu polimer lichid este o idee inspirată de cadou pentru orice șofer sau pasionat auto. De ce este o alegere potrivită pentru Crăciun? Un cadou practic, care poate fi folosit pentru întreținerea mașinii. O soluție accesibilă pentru farurile mate sau îngălbenite.",
+        "cod_cupon": "",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fautomobilus.ro%2Fmini-kit-restaurare-faruri-cu-polimer-lichid-automobilus-include-100ml-substanta",
+        "zile_ramase": 9,
+        "expira": "2026-12-31",
+        "incepe": "2026-12-07T18:30:00Z",
+        "sursa": "2performant_api"
+      }
+    ],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-22",
+    "scor_final": 30.0,
+    "program_id": 10862,
+    "unique_code": "ef2621c0a"
+  },
+  {
     "magazin": "ozone.ro",
     "url": "https://www.ozone.ro",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro",
@@ -3846,41 +3863,6 @@
     "scor_final": 30.0,
     "program_id": 8607,
     "unique_code": "37f55ab99"
-  },
-  {
-    "magazin": "ietraditionala.com",
-    "url": "https://www.ietraditionala.com",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ietraditionala.com",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/3951/medium/3951.png",
-    "categorie": "Fashion",
-    "categorie_slug": "fashion",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 0,
-    "promotii": [
-      {
-        "nume": "Magia Crăciunului la ieTradițională – Cadouri tradiționale pentru cei dragi!",
-        "descriere": "De Crăciun, dăruiește tradiție! Descoperă colecția specială de Crăciun de la ieTraditionala.com, cu ii, cămăși, veste și costume populare pentru femei, bărbați și copii. Alege cadouri autentice cu motive românești, potrivite pentru întreaga familie. Transport gratuit la comenzi de peste 299 lei. Produse în stoc, cu livrare în 24–72 de ore.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ietraditionala.com%2Fcraciun",
-        "zile_ramase": 0,
-        "expira": "2026-12-22",
-        "incepe": "2026-12-02T22:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-22",
-    "scor_final": 30.0,
-    "program_id": 3754,
-    "unique_code": "98cc861a7"
   },
   {
     "magazin": "linailsboutique.ro",
@@ -4356,41 +4338,6 @@
     "scor_final": 30.0,
     "program_id": 2662,
     "unique_code": "313128750"
-  },
-  {
-    "magazin": "pufrelax.com",
-    "url": "https://www.pufrelax.com",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.pufrelax.com",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/12411/medium/12411.png",
-    "categorie": "Casă & Grădină",
-    "categorie_slug": "casa-gradina",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 0,
-    "promotii": [
-      {
-        "nume": "Christmas Deals PufRelax – Reduceri de pana la 30% la fotolii puf!",
-        "descriere": "CHRISTMAS DEALS la PufRelax! Intre 3 si 22 decembrie, bucura-te de reduceri de pana la 30% la o selectie de fotolii puf pentru adulti si copii!",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.pufrelax.com%2Fcatalog%2Foferte-speciale",
-        "zile_ramase": 0,
-        "expira": "2026-12-22",
-        "incepe": "2026-12-03T22:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-22",
-    "scor_final": 30.0,
-    "program_id": 11024,
-    "unique_code": "1145db170"
   },
   {
     "magazin": "agroclima.ro",
@@ -5061,41 +5008,6 @@
     "scor_final": 30.0,
     "program_id": 10246,
     "unique_code": "f06f31c09"
-  },
-  {
-    "magazin": "automobilus.ro",
-    "url": "https://automobilus.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fautomobilus.ro",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/12225/medium/12225.png",
-    "categorie": "Auto & Moto",
-    "categorie_slug": "auto-moto",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 9,
-    "promotii": [
-      {
-        "nume": "CADOU DE CRĂCIUN PENTRU PASIONAȚII AUTO!",
-        "descriere": "Crăciunul acesta, oferă mai mult decât un cadou! Oferă o soluție practică pentru mașina celor dragi! Mini Kit-ul Automobilus pentru restaurarea farurilor cu polimer lichid este o idee inspirată de cadou pentru orice șofer sau pasionat auto. De ce este o alegere potrivită pentru Crăciun? Un cadou practic, care poate fi folosit pentru întreținerea mașinii. O soluție accesibilă pentru farurile mate sau îngălbenite.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fautomobilus.ro%2Fmini-kit-restaurare-faruri-cu-polimer-lichid-automobilus-include-100ml-substanta",
-        "zile_ramase": 9,
-        "expira": "2026-12-31",
-        "incepe": "2026-12-07T18:30:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-22",
-    "scor_final": 30.0,
-    "program_id": 10862,
-    "unique_code": "ef2621c0a"
   },
   {
     "magazin": "countryhome.ro",
@@ -16004,6 +15916,30 @@
     "unique_code": "501fc252b"
   },
   {
+    "magazin": "ietraditionala.com",
+    "url": "https://www.ietraditionala.com",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ietraditionala.com",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/3951/medium/3951.png",
+    "categorie": "Fashion",
+    "categorie_slug": "fashion",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-22",
+    "scor_final": 0.0,
+    "program_id": 3754,
+    "unique_code": "98cc861a7"
+  },
+  {
     "magazin": "cauciucuridirect.ro",
     "url": "https://www.cauciucuridirect.ro/",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.cauciucuridirect.ro%2F",
@@ -18042,6 +17978,30 @@
     "scor_final": 0.0,
     "program_id": 5625,
     "unique_code": "5e58b4e80"
+  },
+  {
+    "magazin": "pufrelax.com",
+    "url": "https://www.pufrelax.com",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.pufrelax.com",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/12411/medium/12411.png",
+    "categorie": "Casă & Grădină",
+    "categorie_slug": "casa-gradina",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-22",
+    "scor_final": 0.0,
+    "program_id": 11024,
+    "unique_code": "1145db170"
   },
   {
     "magazin": "sportmaniac.ro",
@@ -20733,8 +20693,8 @@
   },
   {
     "magazin": "aquaromania.ro",
-    "url": "https://aquaromania.ro/aquabliss-angel",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Faquaromania.ro%2Faquabliss-angel",
+    "url": "https://aquaromania.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Faquaromania.ro",
     "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14762/medium/14762.png",
     "categorie": "Casă & Grădină",
     "categorie_slug": "casa-gradina",
@@ -21114,30 +21074,6 @@
     "scor_final": 0.0,
     "program_id": 12325,
     "unique_code": "ce0e75d2c"
-  },
-  {
-    "magazin": "bagno.ro",
-    "url": "https://www.bagno.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.bagno.ro",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/9381/medium/9381.png",
-    "categorie": "Casă & Grădină",
-    "categorie_slug": "casa-gradina",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": false,
-    "cod_cupon": false,
-    "zile_ramase": 99,
-    "promotii": [],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-22",
-    "scor_final": 0.0,
-    "program_id": 3612,
-    "unique_code": "7b0460236"
   },
   {
     "magazin": "homemart.ro",
@@ -23682,5 +23618,29 @@
     "scor_final": 0.0,
     "program_id": 13437,
     "unique_code": "9e1700642"
+  },
+  {
+    "magazin": "lovesense.ro",
+    "url": "https://www.lovesense.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.lovesense.ro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14761/medium/14761.png",
+    "categorie": "Marketplace",
+    "categorie_slug": "marketplace",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-22",
+    "scor_final": 0.0,
+    "program_id": 13441,
+    "unique_code": "b4e39a302"
   }
 ]
