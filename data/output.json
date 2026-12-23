@@ -2316,6 +2316,39 @@
     "ultima_verificare": "2026-12-23"
   },
   {
+    "magazin": "vevor.com.au",
+    "url": "http://www.vevor.com.au",
+    "url_afiliat": "https://vevoreu.pxf.io/c/7401119/1905157/22821",
+    "logo_url": "https://www.google.com/s2/favicons?domain=vevor.com.au&sz=128",
+    "categorie": "Marketplace",
+    "categorie_slug": "marketplace",
+    "rank": null,
+    "scor_afiliere": 50,
+    "scor_final": 50.0,
+    "prioritate": "standard",
+    "canal_recomandat": "Content, SEO, Social",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": true,
+    "cod_cupon": false,
+    "zile_ramase": 8,
+    "promotii": [
+      {
+        "nume": "HGGALL5",
+        "descriere": "5% OFF all products on the VEVOR Australia site.",
+        "cod_cupon": "",
+        "landing_page": "https://vevoreu.pxf.io/c/7401119/1905157/22821",
+        "zile_ramase": 8,
+        "expira": "2026-12-31",
+        "sursa": "impact_deals_api"
+      }
+    ],
+    "exclusiv": false,
+    "platforma": "impact",
+    "descriere": "",
+    "ultima_verificare": "2026-12-23"
+  },
+  {
     "magazin": "eur.vevor.com",
     "url": "http://eur.vevor.com",
     "url_afiliat": "https://vevoreu.pxf.io/c/7401119/1905157/22821",
@@ -2979,6 +3012,61 @@
     "ultima_verificare": "2026-12-23"
   },
   {
+    "magazin": "noriel.ro",
+    "url": "https://noriel.ro/",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fnoriel.ro%2F",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/7926/medium/7926.png",
+    "categorie": "Copii & Familie",
+    "categorie_slug": "copii",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": true,
+    "cod_cupon": false,
+    "zile_ramase": 4,
+    "promotii": [
+      {
+        "nume": "Magia Craciunului vine cu super premii | 16.11-27.12.2026",
+        "descriere": "Magia Craciunului vine cu super premii! Doua excursii la Disneyland Paris, 4 tablete iPad si 4 console Xbox pot ajunge la tine! Cumpara produse de minimum 150 lei, inscrie-te la concurs pe noriel.ro si poti avea parte de o surpriza magica! Campanie valabila in perioada 16.11-27.12.2026.",
+        "cod_cupon": "",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fnoriel.ro%2Fblog%2Fconcurs-magia-craciunului",
+        "zile_ramase": 4,
+        "expira": "2026-12-27",
+        "incepe": "2026-11-15T23:30:00Z",
+        "sursa": "2performant_api"
+      },
+      {
+        "nume": "Catalog CRACIUN 2026 | 16.11 – 27.12.2026",
+        "descriere": "Stim, stim… Mosul are o lista lunga de cadouri anul acesta! Din fericire, Catalogul de Craciun Noriel vine cu o multime de idei pentru toate dorintele, iar preturile speciale fac pregatirile si mai usoare. Descopera toate surprizele si pregateste cele mai frumoase cadouri!",
+        "cod_cupon": "",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fnoriel.ro%2Fblog%2Fconcurs-magia-craciunului",
+        "zile_ramase": 4,
+        "expira": "2026-12-27",
+        "incepe": "2026-11-15T23:30:00Z",
+        "sursa": "2performant_api"
+      },
+      {
+        "nume": "Super Oferte - Reduceri de pana la 60% | 14–27.12.2026",
+        "descriere": "Super Oferte! Bucura-te de reduceri de pana la 60% la o multime de jucarii si jocuri. Descopera ofertele pe noriel.ro si profita acum!",
+        "cod_cupon": "",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fnoriel.ro%2Fpromotii",
+        "zile_ramase": 4,
+        "expira": "2026-12-27",
+        "incepe": "2026-12-13T23:30:00Z",
+        "sursa": "2performant_api"
+      }
+    ],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-23",
+    "scor_final": 40.0,
+    "program_id": 2615,
+    "unique_code": "bb3071a7d"
+  },
+  {
     "magazin": "carturesti.ro",
     "url": "https://carturesti.ro/",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcarturesti.ro%2F",
@@ -3057,6 +3145,41 @@
     "scor_final": 40.0,
     "program_id": 10862,
     "unique_code": "ef2621c0a"
+  },
+  {
+    "magazin": "pfarma.ro",
+    "url": "https://www.pfarma.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.pfarma.ro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11176/medium/11176.png",
+    "categorie": "Sănătate & Farmacie",
+    "categorie_slug": "sanatate",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": true,
+    "cod_cupon": false,
+    "zile_ramase": 4,
+    "promotii": [
+      {
+        "nume": "Oferat saptamanii 21-17 dec 2026",
+        "descriere": "Nu rata Oferta Săptămânii! În fiecare săptămână, te așteaptă noi produse la prețuri dintre cele mai avantajoase! Descoperă ofertele noastre săptămânale și bucură-te de prețuri speciale la produsele preferate. Intră pe și descoperă Oferta Săptămânii!",
+        "cod_cupon": "",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.pfarma.ro%2Fofertasaptamanii",
+        "zile_ramase": 4,
+        "expira": "2026-12-27",
+        "incepe": "2026-12-20T22:00:00Z",
+        "sursa": "2performant_api"
+      }
+    ],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-23",
+    "scor_final": 40.0,
+    "program_id": 10175,
+    "unique_code": "8ded2f65b"
   },
   {
     "magazin": "edituraparalela45.ro",
@@ -3147,6 +3270,76 @@
     "scor_final": 40.0,
     "program_id": 13042,
     "unique_code": "0cc892879"
+  },
+  {
+    "magazin": "asus.com",
+    "url": "https://www.asus.com/ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.asus.com%2Fro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/9043/medium/9043.jpg",
+    "categorie": "Electronice & IT",
+    "categorie_slug": "electronice",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": true,
+    "cod_cupon": false,
+    "zile_ramase": 4,
+    "promotii": [
+      {
+        "nume": "ASUS Xmas Sale",
+        "descriere": "Crăciunul vine cu surprize și oferte pe măsură la ASUS! Intră în ASUS eShop și descoperă promoția ASUS Xmas Sale, cu reduceri de până la 2.000 lei la laptopurile tale preferate. Fie că îți dorești un laptop pentru gaming, productivitate sau creativitate, acum e momentul să-ți alegi următorul upgrade la un preț special! Promoția este valabilă până pe 27 decembrie, în limita stocului.",
+        "cod_cupon": "",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fro.store.asus.com%2Fasus-xmas-eshop%3F___store%3Dro_RO",
+        "zile_ramase": 4,
+        "expira": "2026-12-27",
+        "incepe": "2026-12-09T07:00:00Z",
+        "sursa": "2performant_api"
+      }
+    ],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-23",
+    "scor_final": 40.0,
+    "program_id": 8347,
+    "unique_code": "3f2fc358a"
+  },
+  {
+    "magazin": "estel.ro",
+    "url": "https://estel.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Festel.ro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/12670/medium/12670.png",
+    "categorie": "Beauty & Îngrijire",
+    "categorie_slug": "beauty",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": true,
+    "cod_cupon": false,
+    "zile_ramase": 4,
+    "promotii": [
+      {
+        "nume": "Christmas Sale",
+        "descriere": "Sărbătorile sunt momentul perfect să-ți răsfeți părul cu produsele profesionale pe care le iubești! Am pregătit reduceri speciale de Crăciun, astfel încât să te bucuri de mai multă îngrijire, culoare și frumusețe la prețuri avantajoase. Cu cât cumperi mai mult, cu atât economisești mai mult!",
+        "cod_cupon": "",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.estel.ro%2Fro%2Fpromotions",
+        "zile_ramase": 4,
+        "expira": "2026-12-27",
+        "incepe": "2026-12-08T22:00:00Z",
+        "sursa": "2performant_api"
+      }
+    ],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-23",
+    "scor_final": 40.0,
+    "program_id": 10085,
+    "unique_code": "4ef912004"
   },
   {
     "magazin": "giftera.ro",
@@ -3252,61 +3445,6 @@
     "scor_final": 30.0,
     "program_id": 907,
     "unique_code": "a5e9e1225"
-  },
-  {
-    "magazin": "noriel.ro",
-    "url": "https://noriel.ro/",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fnoriel.ro%2F",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/7926/medium/7926.png",
-    "categorie": "Copii & Familie",
-    "categorie_slug": "copii",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 4,
-    "promotii": [
-      {
-        "nume": "Magia Craciunului vine cu super premii | 16.11-27.12.2026",
-        "descriere": "Magia Craciunului vine cu super premii! Doua excursii la Disneyland Paris, 4 tablete iPad si 4 console Xbox pot ajunge la tine! Cumpara produse de minimum 150 lei, inscrie-te la concurs pe noriel.ro si poti avea parte de o surpriza magica! Campanie valabila in perioada 16.11-27.12.2026.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fnoriel.ro%2Fblog%2Fconcurs-magia-craciunului",
-        "zile_ramase": 4,
-        "expira": "2026-12-27",
-        "incepe": "2026-11-15T23:30:00Z",
-        "sursa": "2performant_api"
-      },
-      {
-        "nume": "Catalog CRACIUN 2026 | 16.11 – 27.12.2026",
-        "descriere": "Stim, stim… Mosul are o lista lunga de cadouri anul acesta! Din fericire, Catalogul de Craciun Noriel vine cu o multime de idei pentru toate dorintele, iar preturile speciale fac pregatirile si mai usoare. Descopera toate surprizele si pregateste cele mai frumoase cadouri!",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fnoriel.ro%2Fblog%2Fconcurs-magia-craciunului",
-        "zile_ramase": 4,
-        "expira": "2026-12-27",
-        "incepe": "2026-11-15T23:30:00Z",
-        "sursa": "2performant_api"
-      },
-      {
-        "nume": "Super Oferte - Reduceri de pana la 60% | 14–27.12.2026",
-        "descriere": "Super Oferte! Bucura-te de reduceri de pana la 60% la o multime de jucarii si jocuri. Descopera ofertele pe noriel.ro si profita acum!",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fnoriel.ro%2Fpromotii",
-        "zile_ramase": 4,
-        "expira": "2026-12-27",
-        "incepe": "2026-12-13T23:30:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-23",
-    "scor_final": 30.0,
-    "program_id": 2615,
-    "unique_code": "bb3071a7d"
   },
   {
     "magazin": "librarie.net",
@@ -3652,41 +3790,6 @@
     "scor_final": 30.0,
     "program_id": 12129,
     "unique_code": "103440734"
-  },
-  {
-    "magazin": "pfarma.ro",
-    "url": "https://www.pfarma.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.pfarma.ro",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11176/medium/11176.png",
-    "categorie": "Sănătate & Farmacie",
-    "categorie_slug": "sanatate",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 4,
-    "promotii": [
-      {
-        "nume": "Oferat saptamanii 21-17 dec 2026",
-        "descriere": "Nu rata Oferta Săptămânii! În fiecare săptămână, te așteaptă noi produse la prețuri dintre cele mai avantajoase! Descoperă ofertele noastre săptămânale și bucură-te de prețuri speciale la produsele preferate. Intră pe și descoperă Oferta Săptămânii!",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.pfarma.ro%2Fofertasaptamanii",
-        "zile_ramase": 4,
-        "expira": "2026-12-27",
-        "incepe": "2026-12-20T22:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-23",
-    "scor_final": 30.0,
-    "program_id": 10175,
-    "unique_code": "8ded2f65b"
   },
   {
     "magazin": "doctorshield.ro",
@@ -4454,41 +4557,6 @@
     "unique_code": "8e4c40bdd"
   },
   {
-    "magazin": "asus.com",
-    "url": "https://www.asus.com/ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.asus.com%2Fro",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/9043/medium/9043.jpg",
-    "categorie": "Electronice & IT",
-    "categorie_slug": "electronice",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 4,
-    "promotii": [
-      {
-        "nume": "ASUS Xmas Sale",
-        "descriere": "Crăciunul vine cu surprize și oferte pe măsură la ASUS! Intră în ASUS eShop și descoperă promoția ASUS Xmas Sale, cu reduceri de până la 2.000 lei la laptopurile tale preferate. Fie că îți dorești un laptop pentru gaming, productivitate sau creativitate, acum e momentul să-ți alegi următorul upgrade la un preț special! Promoția este valabilă până pe 27 decembrie, în limita stocului.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fro.store.asus.com%2Fasus-xmas-eshop%3F___store%3Dro_RO",
-        "zile_ramase": 4,
-        "expira": "2026-12-27",
-        "incepe": "2026-12-09T07:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-23",
-    "scor_final": 30.0,
-    "program_id": 8347,
-    "unique_code": "3f2fc358a"
-  },
-  {
     "magazin": "zephyrlabs.ro",
     "url": "https://www.zephyrlabs.ro",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.zephyrlabs.ro",
@@ -4622,41 +4690,6 @@
     "scor_final": 30.0,
     "program_id": 2070,
     "unique_code": "b102aee32"
-  },
-  {
-    "magazin": "estel.ro",
-    "url": "https://estel.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Festel.ro",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/12670/medium/12670.png",
-    "categorie": "Beauty & Îngrijire",
-    "categorie_slug": "beauty",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 4,
-    "promotii": [
-      {
-        "nume": "Christmas Sale",
-        "descriere": "Sărbătorile sunt momentul perfect să-ți răsfeți părul cu produsele profesionale pe care le iubești! Am pregătit reduceri speciale de Crăciun, astfel încât să te bucuri de mai multă îngrijire, culoare și frumusețe la prețuri avantajoase. Cu cât cumperi mai mult, cu atât economisești mai mult!",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.estel.ro%2Fro%2Fpromotions",
-        "zile_ramase": 4,
-        "expira": "2026-12-27",
-        "incepe": "2026-12-08T22:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-23",
-    "scor_final": 30.0,
-    "program_id": 10085,
-    "unique_code": "4ef912004"
   },
   {
     "magazin": "adhoreca.eu",
@@ -10582,29 +10615,6 @@
     "rank": null,
     "scor_afiliere": 50,
     "scor_final": 50,
-    "prioritate": "standard",
-    "canal_recomandat": "Content, SEO, Social",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": false,
-    "cod_cupon": false,
-    "zile_ramase": 99,
-    "promotii": [],
-    "exclusiv": false,
-    "platforma": "impact",
-    "descriere": "",
-    "ultima_verificare": "2026-12-23"
-  },
-  {
-    "magazin": "vevor.com.au",
-    "url": "http://www.vevor.com.au",
-    "url_afiliat": "https://vevoreu.pxf.io/c/7401119/1905157/22821",
-    "logo_url": "https://www.google.com/s2/favicons?domain=vevor.com.au&sz=128",
-    "categorie": "Marketplace",
-    "categorie_slug": "marketplace",
-    "rank": null,
-    "scor_afiliere": 50,
-    "scor_final": 50.0,
     "prioritate": "standard",
     "canal_recomandat": "Content, SEO, Social",
     "sales_number": 0,
@@ -21083,6 +21093,30 @@
     "scor_final": 0.0,
     "program_id": 11845,
     "unique_code": "4ddf543a9"
+  },
+  {
+    "magazin": "bagno.ro",
+    "url": "https://www.bagno.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.bagno.ro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/9381/medium/9381.png",
+    "categorie": "Casă & Grădină",
+    "categorie_slug": "casa-gradina",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-23",
+    "scor_final": 0.0,
+    "program_id": 3612,
+    "unique_code": "7b0460236"
   },
   {
     "magazin": "homemart.ro",

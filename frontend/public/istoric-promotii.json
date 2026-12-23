@@ -712,8 +712,8 @@
    "magazine": 123
   },
   "2026-12-23": {
-   "promotii": 221,
-   "magazine": 123
+   "promotii": 222,
+   "magazine": 124
   }
  },
  "magazine": {
@@ -12016,6 +12016,15 @@
    }
   ],
   "vevor.com.au": [
+   {
+    "k": "hggall5|",
+    "titlu": "5% OFF all products on the VEVOR Australia site.",
+    "cod": false,
+    "prima": "2026-12-23",
+    "ultima": "2026-12-23",
+    "expira": "2026-12-31",
+    "activa": true
+   },
    {
     "k": "vvfuau10|",
     "titlu": "VEVOR AU Big Spring Refresh + extra 10% off",

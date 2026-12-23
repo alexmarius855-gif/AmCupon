@@ -1,6 +1,6 @@
 {
   "generat": "2026-12-23",
-  "total_magazine": 420,
+  "total_magazine": 421,
   "cu_promotie": 68,
   "cu_cod_real": 16,
   "doar_oferta": 52,
@@ -48,7 +48,7 @@
     {
       "slug": "casa-gradina",
       "nume": "Casă & grădină",
-      "magazine": 89,
+      "magazine": 90,
       "cu_promotie": 15,
       "reducere_mediana": 20,
       "reducere_max": 70,
@@ -73,6 +73,15 @@
       "esantion": 1
     },
     {
+      "slug": "copii",
+      "nume": "Copii & familie",
+      "magazine": 20,
+      "cu_promotie": 4,
+      "reducere_mediana": null,
+      "reducere_max": null,
+      "esantion": 1
+    },
+    {
       "slug": "auto-moto",
       "nume": "Auto & moto",
       "magazine": 26,
@@ -89,15 +98,6 @@
       "reducere_mediana": null,
       "reducere_max": null,
       "esantion": 0
-    },
-    {
-      "slug": "copii",
-      "nume": "Copii & familie",
-      "magazine": 20,
-      "cu_promotie": 4,
-      "reducere_mediana": null,
-      "reducere_max": null,
-      "esantion": 1
     },
     {
       "slug": "animale",
@@ -157,7 +157,7 @@
   "criteriu": "domeniu .ro",
   "international": {
     "total": 490,
-    "cu_promotie": 60,
+    "cu_promotie": 61,
     "cu_cod": 42
   },
   "retele": [
