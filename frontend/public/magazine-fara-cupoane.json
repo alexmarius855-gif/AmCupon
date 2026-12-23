@@ -45,6 +45,11 @@
   "destinatie": "/categorii/jewelry-accessories"
  },
  {
+  "magazin": "dacobi.ro",
+  "categorie_slug": "home-garden",
+  "destinatie": "/categorii/home-garden"
+ },
+ {
   "magazin": "endro.ro",
   "categorie_slug": "beauty",
   "destinatie": "/categorii/beauty"

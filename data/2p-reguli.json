@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-23",
 "magazine": {
 "10qaroma.ro": {
 "cupoane": "yes",
@@ -411,6 +411,11 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
+"casanewconcept.ro": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
 "case-smart.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
@@ -530,6 +535,11 @@
 "cupoane": "no",
 "google_ads": "yes",
 "cashback": "yes"
+},
+"dacobi.ro": {
+"cupoane": "no",
+"google_ads": "no",
+"cashback": "no"
 },
 "dacris.net": {
 "cupoane": "yes",
@@ -1161,11 +1171,6 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
-"kamevia.ro": {
-"cupoane": "yes",
-"google_ads": "yes",
-"cashback": "yes"
-},
 "kamin.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
@@ -1180,6 +1185,11 @@
 "cupoane": "yes",
 "google_ads": "no",
 "cashback": "yes"
+},
+"karmashop.ro": {
+"cupoane": "maybe",
+"google_ads": "yes",
+"cashback": "maybe"
 },
 "kidsly.ro": {
 "cupoane": "yes",
@@ -2358,7 +2368,7 @@
 },
 "vioricacosmetic.ro": {
 "cupoane": "yes",
-"google_ads": "yes",
+"google_ads": "no",
 "cashback": "yes"
 },
 "vivadeco.ro": {
