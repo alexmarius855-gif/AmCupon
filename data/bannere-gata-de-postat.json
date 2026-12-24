@@ -1,5 +1,31 @@
 [
   {
+    "id": 278106,
+    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/278065/original/278065.jpg",
+    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=12dbfa4da&aff_code=541547473&campaign_unique=573b44539",
+    "landing_raw": "https://www.aosom.ro/activity/noul-an-aduce-reduceri",
+    "width": 1200,
+    "height": 1200,
+    "merchant": "aosom.ro ",
+    "merchant_slug": "aosom-ro",
+    "name": "TOATE CATEGORIILE",
+    "category": "TOATE CATEGORIILE",
+    "b_type": "image"
+  },
+  {
+    "id": 278078,
+    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/278037/original/278037.png",
+    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=c10aa343c&aff_code=541547473&campaign_unique=9a6f02fef",
+    "landing_raw": "https://www.libris.ro",
+    "width": 1080,
+    "height": 1080,
+    "merchant": "libris.ro ",
+    "merchant_slug": "libris-ro",
+    "name": "Livrare 0 lei peste 75 lei. Doar până pe 28.12",
+    "category": "Livrare 0 lei peste 75 lei. Doar până pe 28.12",
+    "b_type": "image"
+  },
+  {
     "id": 278017,
     "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/277976/original/277976.png",
     "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=eee79d465&aff_code=541547473&campaign_unique=9a6f02fef",
@@ -75,32 +101,6 @@
     "merchant_slug": "libris-ro",
     "name": "Cupon ACTIV! -20% la orice* Doar azi!",
     "category": "Cupon ACTIV! -20% la orice* Doar azi!",
-    "b_type": "image"
-  },
-  {
-    "id": 277884,
-    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/277843/original/277843.jpg",
-    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=b15a208b9&aff_code=541547473&campaign_unique=573b44539",
-    "landing_raw": "https://www.aosom.ro/activity/ultima-sansa-pentru-craciun",
-    "width": 1200,
-    "height": 1200,
-    "merchant": "aosom.ro ",
-    "merchant_slug": "aosom-ro",
-    "name": "TOATE CATEGORIILE",
-    "category": "TOATE CATEGORIILE",
-    "b_type": "image"
-  },
-  {
-    "id": 277783,
-    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/277742/original/277742.jpg",
-    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=4dc05df5a&aff_code=541547473&campaign_unique=bb3071a7d",
-    "landing_raw": "https://noriel.ro/",
-    "width": 1080,
-    "height": 1080,
-    "merchant": "noriel.ro ",
-    "merchant_slug": "noriel-ro",
-    "name": "Promo ",
-    "category": "Promo ",
     "b_type": "image"
   }
 ]

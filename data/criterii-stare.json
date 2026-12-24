@@ -20,7 +20,7 @@
 "titlu": "Mașini de spălat de 7 kg",
 "nota": "Capacitatea se referă la greutatea rufelor uscate pe care le poți pune o dată în cuvă.",
 "in_text": "\\b7\\s*kg\\b",
-"actualizat": "2026-12-20",
+"actualizat": "2026-12-24",
 "feeduri": [
 {
 "id": 1096,
@@ -72,6 +72,17 @@
 "pret_vechi": 1626.99
 },
 {
+"titlu": "Masina de spalat rufe Candy ProWash 100 EY 27SE7-S, 7 kg, 1200 rpm, Clasa A, 12 programe, AI Silent Motion (Alb)",
+"pret": 1449.0,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4290%2F4290579%2Fey-27se7-s-69cb7ed0938cf.jpg&type=auto&width=500&sign=e4nUWn6T9Z7x6vFohFP_Fo7szy4rzZNaU2jkgAl0Doc",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fcandy-masina-de-spalat-rufe-candy-prowash-100-ey-27se7-s-7-kg-1200-rpm-clasa-a-12-programe-ai-silent-motion-alb-4290579.html",
+"magazin": "evomag.ro",
+"id": "wjgdbBKMf1AX",
+"brand": "Candy",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/candy-masina-de-spalat-rufe-candy-prowash-100-ey-27se7-s-7-kg-1200-rpm-clasa-a-12-programe-ai-silent-motion-alb-4290579.html",
+"pret_vechi": null
+},
+{
 "titlu": "CANDY Masina de spalat rufe slim Candy Smart CSS4 272DWB4/1-S, 7 kg, 1200 rpm, abur, Kilo Detector, clasa B",
 "pret": 1657.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/424933/full/candy-masina-de-spalat-rufe-slim-candy-smart-css4-272dwb4-1-s-7-kg-1200-rpm-abur-kilo-detector-clasa-b-1596424.jpg",
@@ -107,7 +118,7 @@
 },
 {
 "titlu": "MPM Masina de spalat rufe MPM 5712-PV-40, 7 kg, 1200 rpm, Clasa D, Alb",
-"pret": 1801.99,
+"pret": 1810.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/215411/full/mpm-masina-de-spalat-rufe-mpm-mpm-5712-pv-40-5903151032867-7-kg-1200-rpm-clasa-d-alb-1297591.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fmpm%2F215411-masina-de-spalat-rufe-mpm-5712-pv-40-7-kg-1200-rpm-clasa-d-alb%2F",
 "magazin": "dwyn.ro",
@@ -151,24 +162,13 @@
 },
 {
 "titlu": "CANDY Masina de spalat rufe CANDY BR 47SBL8-S, 7 kg, 1400 rpm, Clasa A, Slim",
-"pret": 2010.99,
+"pret": 2013.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/380054/full/candy-candy-br-47sbl8-s-washing-machine-a-front-loading-depth-48-8-cm-7-kg-white-1117016.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F380054-masina-de-spalat-rufe-candy-br-47sbl8-s-7-kg-1400-rpm-clasa-a-slim%2F",
 "magazin": "dwyn.ro",
 "id": "ZKapZVS2Hnt2",
 "brand": "CANDY",
 "url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/380054-masina-de-spalat-rufe-candy-br-47sbl8-s-7-kg-1400-rpm-clasa-a-slim/",
-"pret_vechi": null
-},
-{
-"titlu": "Masina de spalat rufe Whirlpool TDLR 7220 SS, 7 kg, 1200 RPM, Clasa E (Alb)",
-"pret": 2040.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F3822%2F3822014%2Fart9368-6114eb1b245db.JPG&type=auto&width=500&sign=MQ54dTQIm4XvgKt_LeFpkmpSOD6NQjV7sCZbxTP1U1U",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fwhirlpool-masina-de-spalat-rufe-whirlpool-tdlr-7220-ss-7-kg-1200-rpm-clasa-e-alb-3822014.html",
-"magazin": "evomag.ro",
-"id": "TEvzUMT2EWPH",
-"brand": "Whirlpool",
-"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/whirlpool-masina-de-spalat-rufe-whirlpool-tdlr-7220-ss-7-kg-1200-rpm-clasa-e-alb-3822014.html",
 "pret_vechi": null
 },
 {
@@ -195,7 +195,7 @@
 "titlu": "Mașini de spălat de 8 kg",
 "nota": "Capacitatea se referă la greutatea rufelor uscate pe care le poți pune o dată în cuvă.",
 "in_text": "\\b8\\s*kg\\b",
-"actualizat": "2026-12-20",
+"actualizat": "2026-12-24",
 "feeduri": [
 {
 "id": 1539,
@@ -257,7 +257,18 @@
 "id": "RpvJF_IMSBZJ",
 "brand": "Heinner",
 "url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/heinner-masina-de-spalat-rufe-cu-incarcare-verticala-heinner-hwm-tl8013iva-8-kg-clasa-a-1300-rpm-15-programe-alb-4226646.html",
-"pret_vechi": 1658.99
+"pret_vechi": null
+},
+{
+"titlu": "Masina de spalat rufe Candy Pro Wash 300 GD 48SB6G-S, 8 kg, 1400 rpm, Clasa A, Inverter BPM, ProActive Wash, Easy Iron,",
+"pret": 1599.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4290%2F4290377%2F69c7c2dc9a581.jpg&type=auto&width=500&sign=Lce3qyP0pyAGDM-IEIgKoxTdB4mGJbxXi1dCQwYR8AY",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fcandy-masina-de-spalat-rufe-candy-pro-wash-300-gd-48sb6g-s-8-kg-1400-rpm-clasa-a-inverter-bpm-proactive-wash-easy-iron-smart-wash-clean-shield-ai-silent-motion-gri-inchis-4290377.html",
+"magazin": "evomag.ro",
+"id": "CaNGvjETxc5t",
+"brand": "Candy",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/candy-masina-de-spalat-rufe-candy-pro-wash-300-gd-48sb6g-s-8-kg-1400-rpm-clasa-a-inverter-bpm-proactive-wash-easy-iron-smart-wash-clean-shield-ai-silent-motion-gri-inchis-4290377.html",
+"pret_vechi": 1937.99
 },
 {
 "titlu": "Beko Masina de spalat rufe slim Beko BM3WFSU38215WPBBEE, 8 kg, 1200 rpm, EnergySpin, SteamCure, clasa A",
@@ -381,17 +392,6 @@
 "brand": "BOSCH",
 "url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/bosch-masina-de-spalat-rufe-bosch-wan2426nby-8-kg-1200-rpm-ecosilence-drive-iron-assist-hygiene-plus-control-electronic-touch-program-dark-colors-speed-perfect-clasa-a-60-cm-alb-gri-4295836.html",
 "pret_vechi": null
-},
-{
-"titlu": "Masina de spalat rufe frontala Electrolux SteamCare 700 EW7F3484UE, 8 kg, 1400 rpm, Clasa A (Alb)",
-"pret": 4099.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4208%2F4208511%2Few7f3484ue-67cafcbdd11e7.png&type=auto&width=500&sign=8h5seME_AsZXCRNxYnp6LuAbjW8m_aOglmdZYYunuew",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Felectrolux-masina-de-spalat-rufe-frontala-electrolux-steamcare-700-ew7f3484ue-8-kg-1400-rpm-clasa-a-alb-4208511.html",
-"magazin": "evomag.ro",
-"id": "i2aXlzA18Vvk",
-"brand": "Electrolux",
-"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/electrolux-masina-de-spalat-rufe-frontala-electrolux-steamcare-700-ew7f3484ue-8-kg-1400-rpm-clasa-a-alb-4208511.html",
-"pret_vechi": null
 }
 ],
 "magazine": [
@@ -406,7 +406,7 @@
 "titlu": "Mașini de spălat de 9 kg",
 "nota": "Capacitatea se referă la greutatea rufelor uscate pe care le poți pune o dată în cuvă.",
 "in_text": "\\b9\\s*kg\\b",
-"actualizat": "2026-12-20",
+"actualizat": "2026-12-24",
 "feeduri": [
 {
 "id": 1539,
@@ -457,13 +457,35 @@
 },
 {
 "titlu": "CANDY Masina de spalat rufe Candy ProWash 100 EY 29B8-S, 9 kg, 1200 rpm, Inverter, Fresh Vapor, clasa A",
-"pret": 1814.99,
+"pret": 1817.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/455605/full/candy-masina-de-spalat-rufe-candy-prowash-100-ey-29b8-s-9-kg-1200-rpm-inverter-fresh-vapor-clasa-a-1596433.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F455605-masina-de-spalat-rufe-candy-prowash-100-ey-29b8-s-9-kg-1200-rpm-inverter-fresh-vapor-clasa-a%2F",
 "magazin": "dwyn.ro",
 "id": "asH62W1YI-DR",
 "brand": "CANDY",
 "url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/455605-masina-de-spalat-rufe-candy-prowash-100-ey-29b8-s-9-kg-1200-rpm-inverter-fresh-vapor-clasa-a/",
+"pret_vechi": null
+},
+{
+"titlu": "Masina de spalat rufe Candy BC449M4D8J-S, 9 kg, 1400 rpm, Clasa A, 16 programe (Alb)",
+"pret": 1953.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4290%2F4290497%2Fbc449m4d8j-s-69cabfb0d22b4.jpg&type=auto&width=500&sign=sgttBUVNn1j5CRbadRHmYswP9Bru-jwJtqPtTJfPoUs",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fcandy-masina-de-spalat-rufe-candy-bc449m4d8j-s-9-kg-1400-rpm-clasa-a-16-programe-alb-4290497.html",
+"magazin": "evomag.ro",
+"id": "JHIUq_DE1uoj",
+"brand": "Candy",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/candy-masina-de-spalat-rufe-candy-bc449m4d8j-s-9-kg-1400-rpm-clasa-a-16-programe-alb-4290497.html",
+"pret_vechi": null
+},
+{
+"titlu": "HEINNER Masina de spalat rufe Heinner HWM-M914IVKA40, 9 kg, 1400 rpm, Inverter, Steam, 14 programe, clasa A, Alb",
+"pret": 2126.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/510625/full/heinner-masina-de-spalat-rufe-heinner-hwm-m914ivka40-9-kg-1400-rpm-inverter-steam-14-programe-clasa-a-alb-1665028.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fheinner%2F510625-masina-de-spalat-rufe-heinner-hwm-m914ivka40-9-kg-1400-rpm-inverter-steam-14-programe-clasa-a-alb%2F",
+"magazin": "dwyn.ro",
+"id": "lTGuH4Znlh5W",
+"brand": "HEINNER",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/heinner/510625-masina-de-spalat-rufe-heinner-hwm-m914ivka40-9-kg-1400-rpm-inverter-steam-14-programe-clasa-a-alb/",
 "pret_vechi": null
 },
 {
@@ -478,8 +500,19 @@
 "pret_vechi": null
 },
 {
+"titlu": "HEINNER Masina de spalat rufe Heinner HWM-M914IVKBA40, 9 kg, 1400 rpm, Inverter, Steam, 14 programe, clasa A, Negru mat",
+"pret": 2190.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/510622/full/heinner-masina-de-spalat-rufe-heinner-hwm-m914ivkba40-9-kg-1400-rpm-inverter-steam-14-programe-clasa-a-negru-mat-1665040.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fheinner%2F510622-masina-de-spalat-rufe-heinner-hwm-m914ivkba40-9-kg-1400-rpm-inverter-steam-14-programe-clasa-a-negru-mat%2F",
+"magazin": "dwyn.ro",
+"id": "mdF8Zme_AZHs",
+"brand": "HEINNER",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/heinner/510622-masina-de-spalat-rufe-heinner-hwm-m914ivkba40-9-kg-1400-rpm-inverter-steam-14-programe-clasa-a-negru-mat/",
+"pret_vechi": null
+},
+{
 "titlu": "CANDY Masina de spalat rufe incorporabila Candy BC449M4D8J-S, 9 kg, 1400 rpm, clasa A, Wi-Fi, alb",
-"pret": 2210.99,
+"pret": 2213.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/439567/full/candy-masina-de-spalat-rufe-incorporabila-candy-bc449m4d8j-s-9-kg-1400-rpm-clasa-a-wi-fi-alb-1596505.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F439567-masina-de-spalat-rufe-incorporabila-candy-bc449m4d8j-s-9-kg-1400-rpm-clasa-a-wi-fi-alb%2F",
 "magazin": "dwyn.ro",
@@ -489,14 +522,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Beko Masina de spalat rufe Beko B5WFU69415MB2ES, Clasa A, 9 kg, 1400 RPM, 15 programe, XL Door, Child Lock, Manhattan Gr",
-"pret": 2325.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/383339/full/beko-masina-de-spalat-rufe-beko-b5wfu69415mb2es-clasa-a-9-kg-1400-rpm-15-programe-xl-door-child-lock-manhattan-grey-1166027.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fbeko%2F383339-masina-de-spalat-rufe-beko-b5wfu69415mb2es-clasa-a-9-kg-1400-rpm-15-programe-xl-door-child-lock-manhattan-grey%2F",
+"titlu": "HEINNER Masina de spalat rufe Heinner HWM-M9F1WHA50, 9 kg, 1400 rpm, Inverter, abur, Boost, 14 programe, clasa A, Alb",
+"pret": 2286.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/510619/full/heinner-masina-de-spalat-rufe-heinner-hwm-m9f1wha50-9-kg-1400-rpm-inverter-abur-boost-14-programe-clasa-a-alb-1665052.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fheinner%2F510619-masina-de-spalat-rufe-heinner-hwm-m9f1wha50-9-kg-1400-rpm-inverter-abur-boost-14-programe-clasa-a-alb%2F",
 "magazin": "dwyn.ro",
-"id": "HIRoYLWWScnB",
-"brand": "Beko",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/beko/383339-masina-de-spalat-rufe-beko-b5wfu69415mb2es-clasa-a-9-kg-1400-rpm-15-programe-xl-door-child-lock-manhattan-grey/",
+"id": "Bkr9oKQZwV1s",
+"brand": "HEINNER",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/heinner/510619-masina-de-spalat-rufe-heinner-hwm-m9f1wha50-9-kg-1400-rpm-inverter-abur-boost-14-programe-clasa-a-alb/",
 "pret_vechi": null
 },
 {
@@ -511,36 +544,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "LG Masina de spalat LG F4X1009NWB, A, Incarcare frontala, Capacitate de spalare 9 kg, Adancime 55 cm, 1400 rpm, Alb",
-"pret": 2777.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/380093/full/lg-lg-f4x1009nwb-washing-machine-a-front-loading-washing-capacity-9-kg-depth-55-cm-1400-rpm-white-1117355.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Flg%2F380093-masina-de-spalat-lg-f4x1009nwb-a-incarcare-frontala-capacitate-de-spalare-9-kg-adancime-55-cm-1400-rpm-alb%2F",
+"titlu": "LG Masina de spalat LG F2X50S9TWB, A, Incarcare frontala, Capacitate de spalare 9 kg, Adancime 47,5 cm, 1200 RPM, Alb",
+"pret": 2888.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/380096/full/lg-lg-f2x50s9twb-washing-machine-a-front-loading-washing-capacity-9-kg-depth-47-5-cm-1200-rpm-white-1117391.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Flg%2F380096-masina-de-spalat-lg-f2x50s9twb-a-incarcare-frontala-capacitate-de-spalare-9-kg-adancime-47-5-cm-1200-rpm-alb%2F",
 "magazin": "dwyn.ro",
-"id": "OjSJAqyElO8n",
+"id": "AEIXEJiyTZSN",
 "brand": "LG",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/lg/380093-masina-de-spalat-lg-f4x1009nwb-a-incarcare-frontala-capacitate-de-spalare-9-kg-adancime-55-cm-1400-rpm-alb/",
-"pret_vechi": null
-},
-{
-"titlu": "Whirlpool Masina de Spalat Rufe Frontala Whirlpool FFD 9489 BCV EE, Steam, 6th Sense, 9 kg, 1351rpm, Clasa A, 63 cm lati",
-"pret": 2932.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/380015/full/whirlpool-whirlpool-ffd-9489-bcv-ee-washing-machine-a-front-loading-washing-capacity-9-kg-1351-rpm-depth-63-cm-white-1116674.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fwhirlpool%2F380015-masina-de-spalat-rufe-frontala-whirlpool-ffd-9489-bcv-ee-steam-6th-sense-9-kg-1351rpm-clasa-a-63-cm-latime-alb%2F",
-"magazin": "dwyn.ro",
-"id": "vvz66D_1TiIZ",
-"brand": "Whirlpool",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/whirlpool/380015-masina-de-spalat-rufe-frontala-whirlpool-ffd-9489-bcv-ee-steam-6th-sense-9-kg-1351rpm-clasa-a-63-cm-latime-alb/",
-"pret_vechi": null
-},
-{
-"titlu": "LG Masina de spalat rufe LG F4X1009NMB, clasa A, Incarcare frontala, Capacitate de spalare 9 kg, Adancime 55 cm, 1400 RP",
-"pret": 3110.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/380102/full/lg-lg-f4x1009nmb-washing-machine-a-front-loading-washing-capacity-9-kg-depth-55-cm-1400-rpm-black-1117481.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Flg%2F380102-masina-de-spalat-rufe-lg-f4x1009nmb-clasa-a-incarcare-frontala-capacitate-de-spalare-9-kg-adancime-55-cm-1400-rpm-negru%2F",
-"magazin": "dwyn.ro",
-"id": "YoXpr4duItEL",
-"brand": "LG",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/lg/380102-masina-de-spalat-rufe-lg-f4x1009nmb-clasa-a-incarcare-frontala-capacitate-de-spalare-9-kg-adancime-55-cm-1400-rpm-negru/",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/lg/380096-masina-de-spalat-lg-f2x50s9twb-a-incarcare-frontala-capacitate-de-spalare-9-kg-adancime-47-5-cm-1200-rpm-alb/",
 "pret_vechi": null
 },
 {
@@ -10399,7 +10410,7 @@
 "titlu": "Saltele 90x200",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-20",
+"actualizat": "2026-12-24",
 "feeduri": [
 {
 "id": 6761,
@@ -10622,7 +10633,7 @@
 "titlu": "Saltele 140x200",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-20",
+"actualizat": "2026-12-24",
 "feeduri": [
 {
 "id": 6761,
@@ -10634,6 +10645,17 @@
 }
 ],
 "produse": [
+{
+"titlu": "Saltea LUX Ortopedica 140x200 - 24 cm / 140x200",
+"pret": 887.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-LUX-Ortopedica-Tamos-140_C3_97200-grosime-21-cm.jpg?v=1793264076",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-lux-ortopedica-140x200%3Fvariant%3D55651817587031",
+"magazin": "tamos.ro",
+"id": "XEgdEWo72jGy",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-lux-ortopedica-140x200?variant=55651817587031",
+"pret_vechi": 1198.0
+},
 {
 "titlu": "Saltea Super Ortopedica Ergomed, Microfibra, 18+2 cm, 140x200",
 "pret": 969.0,
@@ -10753,6 +10775,17 @@
 "url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-reversibila-bio-bambus-medical-strong-140x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
 "pret_vechi": null,
 "verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea Memory Foam 140x200 - 20 cm / 140x200",
+"pret": 1492.0,
+"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperOrtopedica-Memory-Foam-Tamos-140_C3_97200-grosime-20-cm.jpg?v=1793266061",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-memory-foam-140x200%3Fvariant%3D55651921101143",
+"magazin": "tamos.ro",
+"id": "W6jb85HWj5wH",
+"brand": "Tamos",
+"url_magazin": "https://www.tamos.ro/products/saltea-memory-foam-140x200?variant=55651921101143",
+"pret_vechi": 1940.0
 },
 {
 "titlu": "Saltea de Pat Ortopedica, Memory Fresh 15+5+1, Aloe Vera, 140x200",
@@ -24834,7 +24867,7 @@
 "titlu": "Radiatoare electrice cu ulei",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-19",
+"actualizat": "2026-12-24",
 "feeduri": [
 {
 "id": 9053,
@@ -24874,7 +24907,7 @@
 "id": "42d30a40e",
 "brand": "Teesa",
 "url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/teesa-radiator-ulei-11-elementi-2500w-teesa-tsa8049-termostat-reglabil-alb-4027627.html",
-"pret_vechi": 320.99
+"pret_vechi": null
 },
 {
 "titlu": "Radiator electric cu ulei 7 elementi, 1500W, tremostat, 3 trepte putere, protectie supraincalzire",
@@ -24912,7 +24945,7 @@
 "titlu": "Aeroterme",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-19",
+"actualizat": "2026-12-24",
 "feeduri": [
 {
 "id": 6119,
@@ -24999,17 +25032,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Aeroterma Esperanza WAIKIKI EHH004, 2000W, 2 trepte (Alb)",
-"pret": 64.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F1425%2F1425568%2F14858668711.jpg&type=auto&width=500&sign=JQf_dPgYqlBL_p6L8dmscUWC1OM4uxk4jSeclk5ETs0",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Fesperanza-aeroterma-esperanza-waikiki-ehh004-2000w-2-trepte-alb-1425568.html",
-"magazin": "evomag.ro",
-"id": "gCkiNbxzCtqx",
-"brand": "ESPERANZA",
-"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/esperanza-aeroterma-esperanza-waikiki-ehh004-2000w-2-trepte-alb-1425568.html",
-"pret_vechi": null
-},
-{
 "titlu": "Aeroterma Esperanza SAHARA EHH003, 2000W (Alb)",
 "pret": 64.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F1425%2F1425567%2F14858589441.jpg&type=auto&width=500&sign=VMEnGLxSNY-sfLGltjDw5rA10J63DVmLxXbgPVuXz-w",
@@ -25043,6 +25065,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Aeroterma Esperanza WAIKIKI EHH004, 2000W, 2 trepte (Alb)",
+"pret": 65.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F1425%2F1425568%2F14858668711.jpg&type=auto&width=500&sign=JQf_dPgYqlBL_p6L8dmscUWC1OM4uxk4jSeclk5ETs0",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Fesperanza-aeroterma-esperanza-waikiki-ehh004-2000w-2-trepte-alb-1425568.html",
+"magazin": "evomag.ro",
+"id": "gCkiNbxzCtqx",
+"brand": "ESPERANZA",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/esperanza-aeroterma-esperanza-waikiki-ehh004-2000w-2-trepte-alb-1425568.html",
+"pret_vechi": null
+},
+{
 "titlu": "Aeroterma Albatros AC-22A1, Putere maxima 2000 W, 2 Trepte de viteza, Protectie Supraincalzire (Alb)",
 "pret": 65.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F3684%2F3684146%2F1554989443Aeroterma+ceramiaca+Albatros+AC-22A1%2C+2000W%2C+2+trepte+de+putere%2C+termostat+reglabil+%28Alb%29+1.jpg&type=auto&width=500&sign=AytHe86P_PjrFBedgFC4QqVfSUcZsHKgJjLH1UPXVWU",
@@ -25063,6 +25096,28 @@
 "brand": "Ravanson",
 "url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/ravanson-aeroterma-ravanson-fh-2000rw-2000-w-2-trepte-putere-alb-4311043.html",
 "pret_vechi": null
+},
+{
+"titlu": "Aeroterma Floria ZLN6151 Alba, 2 trepte de putere, indicator luminos",
+"pret": 75.0,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/215790715/image-8007fb66ef724686ae9f854203f787fa.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Faeroterma-floria-zln6151-alba-2-trepte-de-putere-indicator-luminos-651495%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "LEJexOB46xI_",
+"brand": "OEM",
+"url_magazin": "https://infinity.ro/aeroterma-floria-zln6151-alba-2-trepte-de-putere-indicator-luminos-651495/p?utm_source=2performant",
+"pret_vechi": 134.0
+},
+{
+"titlu": "Aeroterma Floria ZLN-6172, Negru Putere 2000W, 2 nivele de incalzire+rece, Protectie supraincalzire, Termostat reglabil",
+"pret": 75.0,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/264449723/image-2547bbc8186d48ac849e55c5717693bc.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Faeroterma-floria-zln-6172-negru-putere-2000w-2-nivele-de-incalzire-rece-protectie-supraincalzire-termostat-reglabil-770637%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "U6wrB_KnmUMT",
+"brand": "Floria",
+"url_magazin": "https://infinity.ro/aeroterma-floria-zln-6172-negru-putere-2000w-2-nivele-de-incalzire-rece-protectie-supraincalzire-termostat-reglabil-770637/p?utm_source=2performant",
+"pret_vechi": 103.0
 },
 {
 "titlu": "Aeroterma Floria ZLN-6171, Alb Putere 2000W, 2 nivele de incalzire+rece, Protectie supraincalzire, Termostat reglabil",
@@ -25153,17 +25208,6 @@
 "pret_vechi": 150.0
 },
 {
-"titlu": "Aeroterma ceramica Zilan ZLN2281 Negru, ecran LCD, foarte puternica si comapacta",
-"pret": 106.0,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/215790740/image-1efbf5dc971b465f9320f7d1f0c3dccf.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Faeroterma-ceramica-zilan-zln2281-negru-ecran-lcd-foarte-puternica-si-comapacta-651500%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "N38lVobd7pSt",
-"brand": "OEM",
-"url_magazin": "https://infinity.ro/aeroterma-ceramica-zilan-zln2281-negru-ecran-lcd-foarte-puternica-si-comapacta-651500/p?utm_source=2performant",
-"pret_vechi": 188.0
-},
-{
 "titlu": "Radiator cu aeroterma si umidificator 1600 W, 4 rezistente / ZLN 1114",
 "pret": 116.51,
 "imagine": "https://bazarulonline.ro/images/detailed/2410/189299481-scaled.jpg",
@@ -25184,17 +25228,6 @@
 "brand": "",
 "url_magazin": "https://robazar.ro/aeroterma-aer-cald-electrica-2-trepte-de-incalzire-220v-240v-ro",
 "pret_vechi": null
-},
-{
-"titlu": "Aeroterma electrica ECG KT 10, 1500 W, 2 trepte de incalzire + aer rece, oscilatie 90 de grade",
-"pret": 124.69,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/1606279/image-6dddbc9b7e294c4d9c1cd123b211cc7a.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Faeroterma-electrica-ecg-kt-10-1500-w-2-trepte-de-incalzire---aer-rece-oscilatie-90-de-grade-374714%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "MvjWVn2RXVAP",
-"brand": "ECG",
-"url_magazin": "https://infinity.ro/aeroterma-electrica-ecg-kt-10-1500-w-2-trepte-de-incalzire---aer-rece-oscilatie-90-de-grade-374714/p?utm_source=2performant",
-"pret_vechi": 203.35
 }
 ],
 "magazine": [
@@ -25210,7 +25243,7 @@
 "titlu": "Convectoare electrice",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-19",
+"actualizat": "2026-12-24",
 "feeduri": [
 {
 "id": 9053,
@@ -25331,7 +25364,7 @@
 },
 {
 "titlu": "Convector electric Blaupunkt HCO301, 2000W, Alb/Negru",
-"pret": 216.99,
+"pret": 217.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4324%2F4324488%2Fhco301-6b058e5c226b0.JPG&type=auto&width=500&sign=RBrlhr5VFQ4Wm_299Foc5nI4QNSsYgZxkleBDZ2KR7A",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Fblaupunkt-convector-electric-blaupunkt-hco301-2000w-alb-negru-4324488.html",
 "magazin": "evomag.ro",
@@ -25386,7 +25419,7 @@
 },
 {
 "titlu": "Convector electric Blaupunkt, 2000W, HCO501, Alb/Negru",
-"pret": 280.99,
+"pret": 281.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4324%2F4324461%2Fblaupunkt-hco501-6b0571171c978.JPG&type=auto&width=500&sign=dAm2jGPnj2r7PGoHlbb4phUBNwZbCqwvgptx2w3DSII",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Fblaupunkt-convector-electric-blaupunkt-2000w-hco501-alb-negru-4324461.html",
 "magazin": "evomag.ro",
@@ -25419,7 +25452,7 @@
 },
 {
 "titlu": "Convector electric Rowenta CO3035F1, 2200 W (Negru)",
-"pret": 454.99,
+"pret": 455.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4122%2F4122872%2Fconvector-electric-rowenta-co3-6526c4b0dab40.JPG&type=auto&width=500&sign=cIyUJgNCRrCIMxb3BIQOss6u0Kj2pVgNSRZXk-_p2ms",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Frowenta-convector-electric-rowenta-co3035f1-2200-w-negru-4122872.html",
 "magazin": "evomag.ro",
@@ -25441,7 +25474,7 @@
 },
 {
 "titlu": "Convector electric de perete AENO AGH0012S, 500W, 12 m², LED, Wi-Fi, Senzori de inclinare si cadere, IP24 (Negru)",
-"pret": 1092.99,
+"pret": 1099.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4291%2F4291125%2F69cf520394c50.png&type=auto&width=500&sign=wRWAT4YhgrhJ9mSYsU9upRtxScLuNPpdQMC7QPjUZTg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Faeno-convector-electric-de-perete-aeno-agh0012s-500w-12-m-led-wi-fi-senzori-de-inclinare-si-cadere-ip24-negru-4291125.html",
 "magazin": "evomag.ro",
@@ -25452,7 +25485,7 @@
 },
 {
 "titlu": "Convector electric de perete AENO AGH0011S, 500W, 12 m², LED, Wi-Fi, Senzori de inclinare si cadere, IP24 (Alb)",
-"pret": 1092.99,
+"pret": 1099.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4291%2F4291126%2F69cf51f053ba1.png&type=auto&width=500&sign=EMoSqKFt2WhcoZRwQ1-gkiAwukCfyqXt0F59JTyQdS4",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Faeno-convector-electric-de-perete-aeno-agh0011s-500w-12-m-led-wi-fi-senzori-de-inclinare-si-cadere-ip24-alb-4291126.html",
 "magazin": "evomag.ro",
@@ -25475,7 +25508,7 @@
 "titlu": "Panouri radiante",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-19",
+"actualizat": "2026-12-24",
 "feeduri": [
 {
 "id": 6225,
@@ -25504,11 +25537,22 @@
 "id": "7097820fe",
 "brand": "UNIVERSAL",
 "url_magazin": "https://micul-meserias.ro/panou-radiant-cu-montaj-pe-perete-vortice-thermologika-600-1200-1800-w",
-"pret_vechi": 750.0
+"pret_vechi": 700.0
+},
+{
+"titlu": "Gossi panou radiant, alb, 465 x 900 mm",
+"pret": 728.0,
+"imagine": "https://gossi.ro/images/detailed/4904/Gossi-panou-radiant--alb--465-x-900-mm.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgossi.ro%2Fgossi-panou-radiant-alb-465-x-900-mm%2F",
+"magazin": "gossi.ro",
+"id": "d8e_SIBx2eEw",
+"brand": "Gossi",
+"url_magazin": "https://gossi.ro/gossi-panou-radiant-alb-465-x-900-mm/",
+"pret_vechi": null
 },
 {
 "titlu": "vidaXL Panou radiant, alb, 465 x 900 mm",
-"pret": 735.99,
+"pret": 732.99,
 "imagine": "https://vdxl.im/8718475859130_m_en_hd_1.jpg?t=1727787813",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.vidaxl.ro%2Fe%2FvidaXLPanouradiant%2Calb%2C465x900mm%2F8718475859130.html%3Futm_source%3D2performant%26utm_medium%3Daffiliate",
 "magazin": "vidaxl.ro",
@@ -25541,7 +25585,7 @@
 },
 {
 "titlu": "Panou radiant pentru tavan MAGNUM Sol Tip 250: 59 x 59 x 4 cm 300 W",
-"pret": 828.66,
+"pret": 828.53,
 "imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/36326.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-pentru-tavan-magnum-sol-tip-250-59-x-59-x-4-cm-240-w%3Fshare%3D55742",
 "magazin": "materialeelectrice.ro",
@@ -25559,11 +25603,11 @@
 "id": "23a088564",
 "brand": "Zobo",
 "url_magazin": "https://micul-meserias.ro/panou-radiant-infrarosu-industrial-3200w-zobo-zb-ie32-100-mc",
-"pret_vechi": 1050.0
+"pret_vechi": 950.0
 },
 {
 "titlu": "Panou radiant Sunpower 350W, IP44, TÜV, max 105°C",
-"pret": 864.34,
+"pret": 864.21,
 "imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/1427355.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-sunpower-350w-ip44-tuev-max-1050c-270857%3Fshare%3D55742",
 "magazin": "materialeelectrice.ro",
@@ -25574,7 +25618,7 @@
 },
 {
 "titlu": "Panou radiant de perete din marmura 250W 60x40 cm",
-"pret": 952.35,
+"pret": 952.2,
 "imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/45671.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-de-perete-din-marmura-magnum-marbel-650w%3Fshare%3D55742",
 "magazin": "materialeelectrice.ro",
@@ -25585,7 +25629,7 @@
 },
 {
 "titlu": "Panou radiant MAGNUM Glassheat Bathroompanel 400W 48x84x14cm alb, termostat inclus",
-"pret": 1184.58,
+"pret": 1184.41,
 "imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/36318.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-magnum-glassheat-bathroompanel-400w-48x84x14cm-alb-termostat-inclus%3Fshare%3D55742",
 "magazin": "materialeelectrice.ro",
@@ -25596,7 +25640,7 @@
 },
 {
 "titlu": "Panou radiant Sunpower 550W, IP44, TÜV, max 105°C",
-"pret": 1208.11,
+"pret": 1207.93,
 "imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/1427356.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-sunpower-550w-ip44-tuev-max-1050c-270858%3Fshare%3D55742",
 "magazin": "materialeelectrice.ro",
@@ -25607,7 +25651,7 @@
 },
 {
 "titlu": "Panou radiant pentru tavan MAGNUM Sol Tip 500: 119 x 59 x 4 cm 500 W",
-"pret": 1243.0,
+"pret": 1242.81,
 "imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/36327.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-pentru-tavan-magnum-sol-tip-500-119-x-59-x-4-cm-500-w%3Fshare%3D55742",
 "magazin": "materialeelectrice.ro",
@@ -25618,7 +25662,7 @@
 },
 {
 "titlu": "Panou radiant MAGNUM Infrarosu 1000W",
-"pret": 1301.37,
+"pret": 1301.18,
 "imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/36320.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-magnum-infrarosu-1000w%3Fshare%3D55742",
 "magazin": "materialeelectrice.ro",
@@ -25629,7 +25673,7 @@
 },
 {
 "titlu": "Panou radiant Sunpower 750W, IP44, TÜV, max 105°C",
-"pret": 1372.51,
+"pret": 1372.31,
 "imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/1427357.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-sunpower-750w-ip44-tuev-max-1050c-270859%3Fshare%3D55742",
 "magazin": "materialeelectrice.ro",
