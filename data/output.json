@@ -3181,61 +3181,6 @@
     "unique_code": "8ded2f65b"
   },
   {
-    "magazin": "brainmarket.ro",
-    "url": "https://www.brainmarket.ro/",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brainmarket.ro%2F",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14432/medium/14432.jpg",
-    "categorie": "Sănătate & Farmacie",
-    "categorie_slug": "sanatate",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 1,
-    "promotii": [
-      {
-        "nume": "Cadouri de Crăciun pe BrainMarket",
-        "descriere": "Cauți cadouri de Crăciun pentru cei dragi? Pe BrainMarket găsești seturi cadou Brainmax, ceaiuri, cosmetice naturale, difuzoare de arome și accesorii pentru relaxare, toate într-un singur loc. Multe seturi vin cu cutie cadou gratuită, iar livrarea este gratuită de la 249 lei. Alege un cadou care le face bine celor dragi.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brainmarket.ro%2Fcraciun%2F",
-        "zile_ramase": 1,
-        "expira": "2026-12-25",
-        "incepe": "2026-12-07T11:00:00Z",
-        "sursa": "2performant_api"
-      },
-      {
-        "nume": "December Deals - BrainMarket",
-        "descriere": "Descoperă reducerile lunii pe BrainMarket! În categoria Reduceri găsești produse selectate la prețuri speciale, din mai multe categorii. De la suplimente alimentare și produse Brainmax până la alimente, wellness și produse pentru rutina zilnică, ai mai multe oferte de descoperit în această perioadă. Intră în categoria Reduceri și vezi ofertele disponibile.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brainmarket.ro%2Factiune%2F",
-        "zile_ramase": 7,
-        "expira": "2026-12-31",
-        "incepe": "2026-12-14T22:00:00Z",
-        "sursa": "2performant_api"
-      },
-      {
-        "nume": "Pachete avantajoase BrainMarket",
-        "descriere": "Descoperă pachetele avantajoase de pe BrainMarket și alege combinațiile potrivite pentru rutina ta. Găsești seturi cu suplimente alimentare și produse Brainmax, inclusiv pachete pentru sport, energie, articulații, digestie și rutina zilnică. Mai multe produse într-un singur pachet, la un preț mai avantajos decât dacă le-ai cumpăra separat.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brainmarket.ro%2Fseturi-avantajoase-2%2F",
-        "zile_ramase": 7,
-        "expira": "2026-12-31",
-        "incepe": "2026-12-22T22:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-24",
-    "scor_final": 40.0,
-    "program_id": 13042,
-    "unique_code": "0cc892879"
-  },
-  {
     "magazin": "asus.com",
     "url": "https://www.asus.com/ro",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.asus.com%2Fro",
@@ -4344,6 +4289,61 @@
     "scor_final": 30.0,
     "program_id": 2662,
     "unique_code": "313128750"
+  },
+  {
+    "magazin": "brainmarket.ro",
+    "url": "https://www.brainmarket.ro/",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brainmarket.ro%2F",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14432/medium/14432.jpg",
+    "categorie": "Sănătate & Farmacie",
+    "categorie_slug": "sanatate",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": true,
+    "cod_cupon": false,
+    "zile_ramase": 1,
+    "promotii": [
+      {
+        "nume": "Cadouri de Crăciun pe BrainMarket",
+        "descriere": "Cauți cadouri de Crăciun pentru cei dragi? Pe BrainMarket găsești seturi cadou Brainmax, ceaiuri, cosmetice naturale, difuzoare de arome și accesorii pentru relaxare, toate într-un singur loc. Multe seturi vin cu cutie cadou gratuită, iar livrarea este gratuită de la 249 lei. Alege un cadou care le face bine celor dragi.",
+        "cod_cupon": "",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brainmarket.ro%2Fcraciun%2F",
+        "zile_ramase": 1,
+        "expira": "2026-12-25",
+        "incepe": "2026-12-07T11:00:00Z",
+        "sursa": "2performant_api"
+      },
+      {
+        "nume": "December Deals - BrainMarket",
+        "descriere": "Descoperă reducerile lunii pe BrainMarket! În categoria Reduceri găsești produse selectate la prețuri speciale, din mai multe categorii. De la suplimente alimentare și produse Brainmax până la alimente, wellness și produse pentru rutina zilnică, ai mai multe oferte de descoperit în această perioadă. Intră în categoria Reduceri și vezi ofertele disponibile.",
+        "cod_cupon": "",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brainmarket.ro%2Factiune%2F",
+        "zile_ramase": 7,
+        "expira": "2026-12-31",
+        "incepe": "2026-12-14T22:00:00Z",
+        "sursa": "2performant_api"
+      },
+      {
+        "nume": "Pachete avantajoase BrainMarket",
+        "descriere": "Descoperă pachetele avantajoase de pe BrainMarket și alege combinațiile potrivite pentru rutina ta. Găsești seturi cu suplimente alimentare și produse Brainmax, inclusiv pachete pentru sport, energie, articulații, digestie și rutina zilnică. Mai multe produse într-un singur pachet, la un preț mai avantajos decât dacă le-ai cumpăra separat.",
+        "cod_cupon": "",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brainmarket.ro%2Fseturi-avantajoase-2%2F",
+        "zile_ramase": 7,
+        "expira": "2026-12-31",
+        "incepe": "2026-12-22T22:00:00Z",
+        "sursa": "2performant_api"
+      }
+    ],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-24",
+    "scor_final": 30.0,
+    "program_id": 13042,
+    "unique_code": "0cc892879"
   },
   {
     "magazin": "editura-arthur.ro",
