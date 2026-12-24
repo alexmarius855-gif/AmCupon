@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-12-23",
+"actualizat": "2026-12-24",
 "magazine": {
 "10qaroma.ro": {
 "cupoane": "yes",
@@ -294,6 +294,11 @@
 "bigiottos.com": {
 "cupoane": "yes",
 "google_ads": "yes",
+"cashback": "yes"
+},
+"bijubox.ro": {
+"cupoane": "yes",
+"google_ads": "no",
 "cashback": "yes"
 },
 "bioluna.ro": {
@@ -1786,6 +1791,11 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
+"parmashop.ro": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
 "participi.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
@@ -1910,6 +1920,11 @@
 "cupoane": "maybe",
 "google_ads": "no",
 "cashback": "maybe"
+},
+"priveboutique.net": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
 },
 "produsecosmetice.ro": {
 "cupoane": "yes",
@@ -2277,11 +2292,6 @@
 "cashback": "yes"
 },
 "trotty.ro": {
-"cupoane": "yes",
-"google_ads": "yes",
-"cashback": "yes"
-},
-"twindeco.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"
