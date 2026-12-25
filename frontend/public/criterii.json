@@ -1,6 +1,6 @@
 {
 "_nota": "Generat de scripts/criterii_produse.py. Doar pagini aprobate, doar produse cu pretul confirmat pe site-ul magazinului.",
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-25",
 "criterii": [
 {
 "slug": "friteuza-aer-cald-5-6-litri",
@@ -2949,208 +2949,6 @@
 "publicat": true
 },
 {
-"slug": "saltea-90x200",
-"tema": "saltele",
-"tema_nume": "Saltele",
-"titlu": "Saltele 90x200",
-"nota": null,
-"in_text": null,
-"actualizat": "2026-12-24",
-"feeduri": [
-{
-"id": 6761,
-"magazin": "ortopedicus.com"
-},
-{
-"id": 6094,
-"magazin": "tamos.ro"
-},
-{
-"id": 9379,
-"magazin": "infinity.ro"
-},
-{
-"id": 6648,
-"magazin": "prestigehome.ro"
-}
-],
-"produse": [
-{
-"titlu": "Saltea LUX Ortopedica 90x200 - 21 cm / 90x200",
-"pret": 533.0,
-"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-LUX-Ortopedica-Tamos-90_C3_97200-grosime-21-cm.jpg?v=1793264197",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-lux-ortopedica-90x200%3Fvariant%3D55651819094359",
-"magazin": "tamos.ro",
-"id": "b_Tc9hPYk9qI",
-"brand": "Tamos",
-"url_magazin": "https://www.tamos.ro/products/saltea-lux-ortopedica-90x200?variant=55651819094359",
-"pret_vechi": 720.0,
-"verificat": "2026-12-14"
-},
-{
-"titlu": "Saltea LUX Ortopedica 90x200 - 24 cm / 90x200",
-"pret": 533.0,
-"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-LUX-Ortopedica-Tamos-90_C3_97200-grosime-21-cm.jpg?v=1793264197",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-lux-ortopedica-90x200%3Fvariant%3D55651819127127",
-"magazin": "tamos.ro",
-"id": "qVT6jbtTg1UN",
-"brand": "Tamos",
-"url_magazin": "https://www.tamos.ro/products/saltea-lux-ortopedica-90x200?variant=55651819127127",
-"pret_vechi": 848.0,
-"verificat": "2026-12-14"
-},
-{
-"titlu": "Saltea Ortopedica din Spuma 90x200 - 15 cm / 90x200",
-"pret": 712.0,
-"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/saltea-spuma-15-90x200cm.jpg?v=1793264547",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-ortopedica-din-spuma-90x200%3Fvariant%3D55651835478359",
-"magazin": "tamos.ro",
-"id": "cbG8TidoCid1",
-"brand": "Tamos",
-"url_magazin": "https://www.tamos.ro/products/saltea-ortopedica-din-spuma-90x200?variant=55651835478359",
-"pret_vechi": 926.0,
-"verificat": "2026-12-14"
-},
-{
-"titlu": "Saltea Ortopedica din Spuma 90x200 - 20 cm / 90x200",
-"pret": 712.0,
-"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/saltea-spuma-15-90x200cm.jpg?v=1793264547",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-ortopedica-din-spuma-90x200%3Fvariant%3D55651835511127",
-"magazin": "tamos.ro",
-"id": "VxjohGC6JdJ5",
-"brand": "Tamos",
-"url_magazin": "https://www.tamos.ro/products/saltea-ortopedica-din-spuma-90x200?variant=55651835511127",
-"pret_vechi": 1122.0,
-"verificat": "2026-12-14"
-},
-{
-"titlu": "Saltea SuperLux Ortopedica 90x200 - 25 cm / 90x200",
-"pret": 794.0,
-"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperLUX-Ortopedica-Tamos-90_C3_97200-grosime-21-cm.jpg?v=1793264758",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-superlux-ortopedica-90x200%3Fvariant%3D55651835183447",
-"magazin": "tamos.ro",
-"id": "LDcw92UhC1SS",
-"brand": "Tamos",
-"url_magazin": "https://www.tamos.ro/products/saltea-superlux-ortopedica-90x200?variant=55651835183447",
-"pret_vechi": 1072.0,
-"verificat": "2026-12-14"
-},
-{
-"titlu": "Saltea SuperLux Ortopedica 90x200 - 30 cm / 90x200",
-"pret": 794.0,
-"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperLUX-Ortopedica-Tamos-90_C3_97200-grosime-21-cm.jpg?v=1793264758",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-superlux-ortopedica-90x200%3Fvariant%3D55651835216215",
-"magazin": "tamos.ro",
-"id": "YDUE_cl62wqC",
-"brand": "Tamos",
-"url_magazin": "https://www.tamos.ro/products/saltea-superlux-ortopedica-90x200?variant=55651835216215",
-"pret_vechi": 1213.0,
-"verificat": "2026-12-14"
-},
-{
-"titlu": "Saltea Super Ortopedica Ergomed, Aloe Vera, Reversibila, 20+1 cm, 90x200",
-"pret": 799.0,
-"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/saltea-cu-colt-10.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-super-ortopedica-ergomed-aloe-vera-reversibila-201-cm-90x200-2%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
-"magazin": "ortopedicus.com",
-"id": "dzt8B1f4zx66",
-"brand": "",
-"url_magazin": "https://ortopedicus.com/produs/saltea-super-ortopedica-ergomed-aloe-vera-reversibila-201-cm-90x200-2/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
-"pret_vechi": null,
-"verificat": "2026-12-14"
-},
-{
-"titlu": "Saltea de Pat Super Ortopedica Aloe Vera Fit, 12 cm, 90x200",
-"pret": 919.0,
-"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/colt-mare-dezbracat-10.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-super-ortopedica-aloe-vera-fit-12-cm-90x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
-"magazin": "ortopedicus.com",
-"id": "rk9VgxYBt6Wf",
-"brand": "",
-"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-super-ortopedica-aloe-vera-fit-12-cm-90x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
-"pret_vechi": null,
-"verificat": "2026-12-14"
-},
-{
-"titlu": "Saltea de pat Ortopedica Reversibila, Bio Bambus Medical Strong, 90x200",
-"pret": 939.0,
-"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Reversibila-Bio-Bambus-Medical-Strong-1-3.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-reversibila-bio-bambus-medical-strong-90x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
-"magazin": "ortopedicus.com",
-"id": "lVXFzg2jrk7o",
-"brand": "",
-"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-reversibila-bio-bambus-medical-strong-90x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
-"pret_vechi": null,
-"verificat": "2026-12-14"
-},
-{
-"titlu": "Saltea de Pat Ortopedica, Family Hybrid, Bio Bambus, Memory HD, 12+8+2, 90x200, Fara Arcuri",
-"pret": 999.0,
-"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Family-din-colt-dezbracat-2.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-family-hybrid-bio-bambus-memory-hd-1282-90x200-fara-arcuri%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
-"magazin": "ortopedicus.com",
-"id": "UZu7OPUu-bns",
-"brand": "",
-"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-family-hybrid-bio-bambus-memory-hd-1282-90x200-fara-arcuri/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
-"pret_vechi": null,
-"verificat": "2026-12-14"
-},
-{
-"titlu": "Saltea de Pat Ortopedica, Memory Fresh 15+5+1, Aloe Vera, 90x200",
-"pret": 1099.0,
-"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-Pat-Ortopedica-Memory-Fresh-1551-Aloe-Vera-Ortopedicus-7.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-fresh-1551-aloe-vera-90x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
-"magazin": "ortopedicus.com",
-"id": "Wx071A8HUcGt",
-"brand": "",
-"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-fresh-1551-aloe-vera-90x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
-"pret_vechi": null,
-"verificat": "2026-12-14"
-},
-{
-"titlu": "Saltea de Pat Ortopedica, Bio Cocos, Bio Bambus, 15+2+6 cm, 90x200",
-"pret": 1179.0,
-"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Ortopedicus_2-075-Edit-Edit-4.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-bio-cocos-bio-bambus-1526-cm-90x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
-"magazin": "ortopedicus.com",
-"id": "Yya3uGMMAqs3",
-"brand": "",
-"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-bio-cocos-bio-bambus-1526-cm-90x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
-"pret_vechi": null,
-"verificat": "2026-12-14"
-},
-{
-"titlu": "Saltea de pat Ortopedica, Memory HD 17+5+1, Lavanda Strong, 90x200",
-"pret": 1279.0,
-"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Memory-HD-1751-Lavanda-Strong-160×200-4.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-hd-1751-lavanda-strong-90x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
-"magazin": "ortopedicus.com",
-"id": "GABcYxgXXnHG",
-"brand": "",
-"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-hd-1751-lavanda-strong-90x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
-"pret_vechi": null,
-"verificat": "2026-12-14"
-},
-{
-"titlu": "Saltea de pat Ortopedica Memory 20+3+3, Ioni de Argint, Top Line, fara arcuri, 90x200",
-"pret": 1429.0,
-"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/1-24.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-2034-ioni-de-argint-top-line-fara-arcuri-90x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
-"magazin": "ortopedicus.com",
-"id": "RtAGqvmoqwn5",
-"brand": "",
-"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-2034-ioni-de-argint-top-line-fara-arcuri-90x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
-"pret_vechi": null,
-"verificat": "2026-12-14"
-}
-],
-"magazine": [
-"ortopedicus.com",
-"tamos.ro"
-],
-"publicat": true
-},
-{
 "slug": "saltea-140x200",
 "tema": "saltele",
 "tema_nume": "Saltele",
@@ -3170,30 +2968,6 @@
 ],
 "produse": [
 {
-"titlu": "Saltea Super Ortopedica Ergomed, Microfibra, 18+2 cm, 140x200",
-"pret": 969.0,
-"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/colt-mare-dezbracat-2-1-3.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-super-ortopedica-ergomed-microfibra-182-cm-140x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
-"magazin": "ortopedicus.com",
-"id": "4fnYCwf4f2r7",
-"brand": "",
-"url_magazin": "https://ortopedicus.com/produs/saltea-super-ortopedica-ergomed-microfibra-182-cm-140x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
-"pret_vechi": null,
-"verificat": "2026-12-14"
-},
-{
-"titlu": "Saltea Ortopedica din Spuma 140x200 - 15 cm / 140x200",
-"pret": 981.0,
-"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/saltea-spuma-15-140x200cm.jpg?v=1793264569",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-ortopedica-din-spuma-140x200%3Fvariant%3D55651835904343",
-"magazin": "tamos.ro",
-"id": "3u_q0-lLlR0B",
-"brand": "Tamos",
-"url_magazin": "https://www.tamos.ro/products/saltea-ortopedica-din-spuma-140x200?variant=55651835904343",
-"pret_vechi": 1276.0,
-"verificat": "2026-12-14"
-},
-{
 "titlu": "Saltea Ortopedica din Spuma 140x200 - 20 cm / 140x200",
 "pret": 981.0,
 "imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/saltea-spuma-15-140x200cm.jpg?v=1793264569",
@@ -3204,18 +2978,6 @@
 "url_magazin": "https://www.tamos.ro/products/saltea-ortopedica-din-spuma-140x200?variant=55651835937111",
 "pret_vechi": 1558.0,
 "verificat": "2026-12-16"
-},
-{
-"titlu": "Saltea SuperLux Ortopedica 140x200 - 25 cm / 140x200",
-"pret": 989.0,
-"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperLUX-Ortopedica-Tamos-140_C3_97200-grosime-25-cm.jpg?v=1793264115",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-superlux-ortopedica-140x200%3Fvariant%3D55651818570071",
-"magazin": "tamos.ro",
-"id": "mifcAdR17GX1",
-"brand": "Tamos",
-"url_magazin": "https://www.tamos.ro/products/saltea-superlux-ortopedica-140x200?variant=55651818570071",
-"pret_vechi": 1336.0,
-"verificat": "2026-12-14"
 },
 {
 "titlu": "Saltea SuperLux Ortopedica 140x200 - 30 cm / 140x200",
@@ -3240,18 +3002,6 @@
 "url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-super-ortopedica-aloe-vera-fit-12-cm-140x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
 "pret_vechi": null,
 "verificat": "2026-12-16"
-},
-{
-"titlu": "Saltea Memory Ergomed, Microfibra, 15+3+2 cm,140x200",
-"pret": 1249.0,
-"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/colt-mare-dezbracat-2-5.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-memory-ergomed-microfibra-1532-cm140x200-4%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
-"magazin": "ortopedicus.com",
-"id": "A1hXPevF61kf",
-"brand": "",
-"url_magazin": "https://ortopedicus.com/produs/saltea-memory-ergomed-microfibra-1532-cm140x200-4/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
-"pret_vechi": null,
-"verificat": "2026-12-14"
 },
 {
 "titlu": "Saltea Super Ortopedica Ergomed, Aloe Vera, Reversibila, 20+1 cm, 140x200",

@@ -1,10 +1,10 @@
 {
-  "generat": "2026-12-24",
+  "generat": "2026-12-25",
   "total_magazine": 422,
-  "cu_promotie": 68,
+  "cu_promotie": 66,
   "cu_cod_real": 17,
-  "doar_oferta": 51,
-  "procent_cu_promotie": 16.1,
+  "doar_oferta": 49,
+  "procent_cu_promotie": 15.6,
   "procent_cu_cod": 4.0,
   "reducere_mediana_generala": 25.0,
   "magazine_cu_procent_declarat": 38,
@@ -13,7 +13,7 @@
       "slug": "carti-educatie",
       "nume": "Cărți & educație",
       "magazine": 21,
-      "cu_promotie": 6,
+      "cu_promotie": 5,
       "reducere_mediana": 52.5,
       "reducere_max": 90,
       "esantion": 4
@@ -112,7 +112,7 @@
       "slug": "cadouri-flori",
       "nume": "Cadouri & flori",
       "magazine": 11,
-      "cu_promotie": 1,
+      "cu_promotie": 0,
       "reducere_mediana": null,
       "reducere_max": null,
       "esantion": 0
@@ -157,7 +157,7 @@
   "criteriu": "domeniu .ro",
   "international": {
     "total": 490,
-    "cu_promotie": 60,
+    "cu_promotie": 61,
     "cu_cod": 41
   },
   "retele": [

@@ -1,18 +1,6 @@
 {
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-25",
 "criterii": [
-{
-"slug": "masina-de-spalat-6-kg",
-"tema": "masini-de-spalat",
-"tema_nume": "Mașini de spălat",
-"titlu": "Mașini de spălat de 6 kg",
-"nota": "Capacitatea se referă la greutatea rufelor uscate pe care le poți pune o dată în cuvă.",
-"in_text": "\\b6\\s*kg\\b",
-"actualizat": "2026-12-14",
-"feeduri": [],
-"produse": [],
-"magazine": []
-},
 {
 "slug": "masina-de-spalat-7-kg",
 "tema": "masini-de-spalat",
@@ -6139,18 +6127,6 @@
 ]
 },
 {
-"slug": "laptop-sub-3000-lei",
-"tema": "laptopuri",
-"tema_nume": "Laptopuri",
-"titlu": "Laptopuri sub 3.000 lei",
-"nota": null,
-"in_text": null,
-"actualizat": "2026-12-14",
-"feeduri": [],
-"produse": [],
-"magazine": []
-},
-{
 "slug": "telefon-256-gb",
 "tema": "telefoane",
 "tema_nume": "Telefoane",
@@ -6257,18 +6233,6 @@
 "magazine": [
 "dwyn.ro"
 ]
-},
-{
-"slug": "telefon-128-gb",
-"tema": "telefoane",
-"tema_nume": "Telefoane",
-"titlu": "Telefoane cu 128 GB",
-"nota": null,
-"in_text": null,
-"actualizat": "2026-12-14",
-"feeduri": [],
-"produse": [],
-"magazine": []
 },
 {
 "slug": "telefon-5g",
@@ -8830,18 +8794,6 @@
 "dwyn.ro",
 "evomag.ro"
 ]
-},
-{
-"slug": "tableta-sub-1000-lei",
-"tema": "tablete",
-"tema_nume": "Tablete",
-"titlu": "Tablete sub 1.000 lei",
-"nota": null,
-"in_text": null,
-"actualizat": "2026-12-14",
-"feeduri": [],
-"produse": [],
-"magazine": []
 },
 {
 "slug": "aspirator-robot-cu-mop",
@@ -25646,7 +25598,7 @@
 "titlu": "Hrană uscată pentru câini",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-20",
+"actualizat": "2026-12-25",
 "feeduri": [
 {
 "id": 4943,
@@ -25803,7 +25755,7 @@
 "titlu": "Hrană uscată pentru pisici",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-20",
+"actualizat": "2026-12-25",
 "feeduri": [
 {
 "id": 4943,
@@ -25828,7 +25780,7 @@
 },
 {
 "titlu": "EUKANUBA Cat Hairball Control Adult All Breeds Chicken & Liver Hrana uscata pentru pisici adulte, impotriva formarii ghe",
-"pret": 55.06,
+"pret": 55.46,
 "imagine": "https://fera.ro/images/thumbnails/405/512/detailed/170/8710255123004_1.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ffera.ro%2Feukanuba-cat-hairball-control-adult-all-breeds-chicken-and-liver-hrana-uscata-pentru-pisici-adulte-impotriva-formarii-ghemelor-de-blana-2-kg.html",
 "magazin": "fera.ro",
@@ -25926,25 +25878,25 @@
 "pret_vechi": null
 },
 {
-"titlu": "HAPPY CAT Sterilised Hrana uscata pentru pisici adulte sterilizate, cu carne de vita 4 kg",
-"pret": 100.22,
-"imagine": "https://fera.ro/images/thumbnails/405/512/detailed/134/4001967140545.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ffera.ro%2Fhappy-cat-sterilised-hrana-uscata-pentru-pisici-adulte-sterilizate-cu-carne-de-vita-4-kg.html",
-"magazin": "fera.ro",
-"id": "ODiLPLxw-rBF",
-"brand": "HAPPY CAT",
-"url_magazin": "https://fera.ro/happy-cat-sterilised-hrana-uscata-pentru-pisici-adulte-sterilizate-cu-carne-de-vita-4-kg.html",
-"pret_vechi": null
-},
-{
 "titlu": "HAPPY CAT Minkas Hrana uscata pentru pisici, pentru controlul ghemelor de par, 4 kg",
-"pret": 100.99,
+"pret": 99.99,
 "imagine": "https://fera.ro/images/thumbnails/405/512/detailed/134/4001967074338.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ffera.ro%2Fhappy-cat-minkas-hrana-uscata-pentru-pisici-pentru-controlul-ghemelor-de-par-4-kg.html",
 "magazin": "fera.ro",
 "id": "DUYZk4q2nfg8",
 "brand": "HAPPY CAT",
 "url_magazin": "https://fera.ro/happy-cat-minkas-hrana-uscata-pentru-pisici-pentru-controlul-ghemelor-de-par-4-kg.html",
+"pret_vechi": null
+},
+{
+"titlu": "HAPPY CAT Sterilised Hrana uscata pentru pisici adulte sterilizate, cu carne de vita 4 kg",
+"pret": 100.51,
+"imagine": "https://fera.ro/images/thumbnails/405/512/detailed/134/4001967140545.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ffera.ro%2Fhappy-cat-sterilised-hrana-uscata-pentru-pisici-adulte-sterilizate-cu-carne-de-vita-4-kg.html",
+"magazin": "fera.ro",
+"id": "ODiLPLxw-rBF",
+"brand": "HAPPY CAT",
+"url_magazin": "https://fera.ro/happy-cat-sterilised-hrana-uscata-pentru-pisici-adulte-sterilizate-cu-carne-de-vita-4-kg.html",
 "pret_vechi": null
 },
 {
@@ -25960,7 +25912,7 @@
 },
 {
 "titlu": "HAPPY CAT Hrana uscata pentru pisici adulte Perfect Mix, peste & pui & miel, 4 kg",
-"pret": 103.64,
+"pret": 103.65,
 "imagine": "https://fera.ro/images/thumbnails/405/512/detailed/134/4001967074314.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ffera.ro%2Fhappy-cat-hrana-uscata-pentru-pisici-adulte-perfect-mix-peste-and-pui-and-miel-4-kg.html",
 "magazin": "fera.ro",
@@ -25971,7 +25923,7 @@
 },
 {
 "titlu": "HAPPY CAT Sterilised hrana uscata pentru pisici sterilizate, cu somon atlantic 4 kg",
-"pret": 132.99,
+"pret": 131.99,
 "imagine": "https://fera.ro/images/thumbnails/405/512/detailed/134/4001967140620.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ffera.ro%2Fhappy-cat-sterilised-hrana-uscata-pentru-pisici-sterilizate-cu-somon-atlantic-4-kg.html",
 "magazin": "fera.ro",
@@ -25982,7 +25934,7 @@
 },
 {
 "titlu": "HAPPY CAT Sensitive Light hrana uscata pentru pisici adulte cu sistem digestiv sensibil 4 kg",
-"pret": 136.99,
+"pret": 135.99,
 "imagine": "https://fera.ro/images/thumbnails/405/512/detailed/134/4001967141023.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ffera.ro%2Fhappy-cat-sensitive-light-hrana-uscata-pentru-pisici-adulte-cu-sistem-digestiv-sensibil-4-kg.html",
 "magazin": "fera.ro",
@@ -26004,7 +25956,7 @@
 "titlu": "Inele din argint",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-20",
+"actualizat": "2026-12-25",
 "feeduri": [
 {
 "id": 5672,
@@ -26128,7 +26080,7 @@
 "titlu": "Cercei din argint",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-20",
+"actualizat": "2026-12-25",
 "feeduri": [
 {
 "id": 5672,
@@ -26141,15 +26093,15 @@
 ],
 "produse": [
 {
-"titlu": "Cercei argint 925, JW1560, model perla, placati cu rodiu",
-"pret": 52.9,
-"imagine": "https://c.cdnmp.net/475442581/p/l/9/cercei-argint-925-jw1560-model-perla-placati-cu-rodiu~100008019.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.picadili.ro%2Fcumpara%2Fcercei-argint-925-jw1560-model-perla-placati-cu-rodiu-9224",
+"titlu": "Cercei argint 925, JW822, model inima, placati cu rodiu",
+"pret": 54.9,
+"imagine": "https://c.cdnmp.net/475442581/p/l/5/cercei-argint-925-jw822-model-inima-placati-cu-rodiu~28845.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.picadili.ro%2Fcumpara%2Fcercei-argint-925-jw822-model-inima-placati-cu-rodiu-6758",
 "magazin": "picadili.ro",
-"id": "g7YJUd1sXOHE",
-"brand": "ZHUHAI",
-"url_magazin": "https://www.picadili.ro/cumpara/cercei-argint-925-jw1560-model-perla-placati-cu-rodiu-9224",
-"pret_vechi": 55.92
+"id": "8Er0ru4-HdE7",
+"brand": "HAIFENG",
+"url_magazin": "https://www.picadili.ro/cumpara/cercei-argint-925-jw822-model-inima-placati-cu-rodiu-6758",
+"pret_vechi": 154.0
 },
 {
 "titlu": "Cercei argint 925, JW1695, model coronita, placati cu aur",
@@ -26161,6 +26113,39 @@
 "brand": "ZHUHAI",
 "url_magazin": "https://www.picadili.ro/cumpara/cercei-argint-925-jw1695-model-coronita-placati-cu-aur-10503",
 "pret_vechi": 109.0
+},
+{
+"titlu": "Cercei argint 925, JW735, model trifoi, placati cu rodiu",
+"pret": 62.9,
+"imagine": "https://c.cdnmp.net/475442581/p/l/7/cercei-argint-925-jw735-model-trifoi-placati-cu-rodiu~28657.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.picadili.ro%2Fcumpara%2Fcercei-argint-925-jw735-model-trifoi-placati-cu-rodiu-6666",
+"magazin": "picadili.ro",
+"id": "gy5Y6LSHYtSj",
+"brand": "HAIFENG",
+"url_magazin": "https://www.picadili.ro/cumpara/cercei-argint-925-jw735-model-trifoi-placati-cu-rodiu-6666",
+"pret_vechi": 66.09
+},
+{
+"titlu": "Cercei argint 925, JW794, model inima, placati cu rodiu",
+"pret": 64.9,
+"imagine": "https://c.cdnmp.net/475442581/p/l/5/cercei-argint-925-jw794-model-inima-placati-cu-rodiu~28775.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.picadili.ro%2Fcumpara%2Fcercei-argint-925-jw794-model-inima-placati-cu-rodiu-6725",
+"magazin": "picadili.ro",
+"id": "r06UBlFDCXkU",
+"brand": "HAIFENG",
+"url_magazin": "https://www.picadili.ro/cumpara/cercei-argint-925-jw794-model-inima-placati-cu-rodiu-6725",
+"pret_vechi": 66.09
+},
+{
+"titlu": "Cercei argint 925, JW858, model fluture alb, placati cu rodiu",
+"pret": 64.9,
+"imagine": "https://c.cdnmp.net/475442581/p/l/7/cercei-argint-925-jw858-model-fluture-alb-placati-cu-rodiu~28917.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.picadili.ro%2Fcumpara%2Fcercei-argint-925-jw858-model-fluture-alb-placati-cu-rodiu-6794",
+"magazin": "picadili.ro",
+"id": "NvdZRRn1T-2L",
+"brand": "HAIFENG",
+"url_magazin": "https://www.picadili.ro/cumpara/cercei-argint-925-jw858-model-fluture-alb-placati-cu-rodiu-6794",
+"pret_vechi": 70.16
 },
 {
 "titlu": "Cercei argint 925, JW688, model elegant, placati cu rodiu",
@@ -26196,37 +26181,26 @@
 "pret_vechi": 100.66
 },
 {
-"titlu": "Cercei argint 925, JW1720, model inima, placati cu aur",
-"pret": 69.0,
-"imagine": "https://c.cdnmp.net/475442581/p/l/3/cercei-argint-925-jw1720-model-inima-placati-cu-aur~100076053.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.picadili.ro%2Fcumpara%2Fcercei-argint-925-jw1720-model-inima-placati-cu-aur-10479",
-"magazin": "picadili.ro",
-"id": "_qF6kBfUKOj1",
-"brand": "ZHUHAI",
-"url_magazin": "https://www.picadili.ro/cumpara/cercei-argint-925-jw1720-model-inima-placati-cu-aur-10479",
-"pret_vechi": 109.0
+"titlu": "Cercei Perlati – Picaturi Mov de Visare - Argint 925",
+"pret": 125.0,
+"imagine": "https://cdn7.avanticart.ro/chicbijoux.ro/pictures/products/1500/cercei-perlati-picaturi-mov-de-visare-tija-argint-925-103820.jpeg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcercei-perlati-picaturi-mov-de-visare-tija-argint-925.html",
+"magazin": "chicbijoux.ro",
+"id": "rRWt2j8bExpJ",
+"brand": "Chic Bijoux",
+"url_magazin": "https://chicbijoux.ro/cercei-perlati-picaturi-mov-de-visare-tija-argint-925.html",
+"pret_vechi": null
 },
 {
-"titlu": "Cercei argint 925, JW752, model bufnita, placati cu rodiu",
-"pret": 69.0,
-"imagine": "https://c.cdnmp.net/475442581/p/l/1/cercei-argint-925-jw752-model-bufnita-placati-cu-rodiu~28691.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.picadili.ro%2Fcumpara%2Fcercei-argint-925-jw752-model-bufnita-placati-cu-rodiu-6683",
-"magazin": "picadili.ro",
-"id": "UmCaakgfwdru",
-"brand": "HAIFENG",
-"url_magazin": "https://www.picadili.ro/cumpara/cercei-argint-925-jw752-model-bufnita-placati-cu-rodiu-6683",
-"pret_vechi": 89.0
-},
-{
-"titlu": "Cercei rotunzi argint 925, JW907, model fluture, placati cu rodiu",
-"pret": 69.0,
-"imagine": "https://c.cdnmp.net/475442581/p/l/7/cercei-rotunzi-argint-925-jw907-model-fluture-placati-cu-rodiu~100275507.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.picadili.ro%2Fcumpara%2Fcercei-rotunzi-argint-925-jw907-model-fluture-placati-cu-rodiu-6863",
-"magazin": "picadili.ro",
-"id": "-oSwrwmylEwW",
-"brand": "AMANDA",
-"url_magazin": "https://www.picadili.ro/cumpara/cercei-rotunzi-argint-925-jw907-model-fluture-placati-cu-rodiu-6863",
-"pret_vechi": 89.0
+"titlu": "Cercei Perlati – Picaturi Negre de Mister - Argint 925",
+"pret": 125.0,
+"imagine": "https://cdn7.avanticart.ro/chicbijoux.ro/pictures/products/1500/cercei-perlati-picaturi-negre-de-mister-argint-925-103829.jpeg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcercei-perlati-picaturi-negre-de-mister-argint-925.html",
+"magazin": "chicbijoux.ro",
+"id": "AUDhsM3YAiib",
+"brand": "Chic Bijoux",
+"url_magazin": "https://chicbijoux.ro/cercei-perlati-picaturi-negre-de-mister-argint-925.html",
+"pret_vechi": null
 },
 {
 "titlu": "Cercei Perlati – Picaturi Albe de Eleganta - Argint 925",
@@ -26237,28 +26211,6 @@
 "id": "nqVWZttNM8M7",
 "brand": "Chic Bijoux",
 "url_magazin": "https://chicbijoux.ro/cercei-perlati-picaturi-albe-de-eleganta-argint-925.html",
-"pret_vechi": null
-},
-{
-"titlu": "Cercei Perlati – Picaturi Roz de Gingasie - Argint 925",
-"pret": 125.0,
-"imagine": "https://cdn7.avanticart.ro/chicbijoux.ro/pictures/products/1500/cercei-perlati-picaturi-roz-de-gingasie-tija-argint-925-103811.jpeg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcercei-perlati-picaturi-roz-de-gingasie-tija-argint-925.html",
-"magazin": "chicbijoux.ro",
-"id": "oP1DfMfM-a6Y",
-"brand": "Chic Bijoux",
-"url_magazin": "https://chicbijoux.ro/cercei-perlati-picaturi-roz-de-gingasie-tija-argint-925.html",
-"pret_vechi": null
-},
-{
-"titlu": "Cercei Perlati – Picaturi Mov de Visare - Argint 925",
-"pret": 125.0,
-"imagine": "https://cdn7.avanticart.ro/chicbijoux.ro/pictures/products/1500/cercei-perlati-picaturi-mov-de-visare-tija-argint-925-103820.jpeg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcercei-perlati-picaturi-mov-de-visare-tija-argint-925.html",
-"magazin": "chicbijoux.ro",
-"id": "rRWt2j8bExpJ",
-"brand": "Chic Bijoux",
-"url_magazin": "https://chicbijoux.ro/cercei-perlati-picaturi-mov-de-visare-tija-argint-925.html",
 "pret_vechi": null
 },
 {
@@ -26284,6 +26236,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Cercei contur inima si trifoi in interior - Argint 925 - inchidere surub",
+"pret": 149.0,
+"imagine": "https://cdn13.avanticart.ro/chicbijoux.ro/pictures/products/1500/cercei-contur-inima-si-trifoi-in-interior-argint-925-inchidere-surub-127155.jpeg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcercei-contur-inima-si-trifoi-in-interior-argint-925-inchidere-surub.html",
+"magazin": "chicbijoux.ro",
+"id": "dxGVvEpyNupg",
+"brand": "Chic Bijoux",
+"url_magazin": "https://chicbijoux.ro/cercei-contur-inima-si-trifoi-in-interior-argint-925-inchidere-surub.html",
+"pret_vechi": null
+},
+{
 "titlu": "Cercei copacul vietii si radacini - model cu decupaje elegante - Argint 925 - inchidere surub",
 "pret": 149.0,
 "imagine": "https://cdn13.avanticart.ro/chicbijoux.ro/pictures/products/1500/cercei-copacul-vietii-si-radacini-model-cu-decupaje-elegante-argint-925-inchidere-surub-127110.jpeg",
@@ -26304,17 +26267,6 @@
 "brand": "Chic Bijoux",
 "url_magazin": "https://chicbijoux.ro/cercei-fluturasi-model-cu-decupaje-elegante-argint-925-inchidere-surub.html",
 "pret_vechi": null
-},
-{
-"titlu": "Cercei elefant - model decupat - Argint 925 - inchidere surub",
-"pret": 149.0,
-"imagine": "https://cdn13.avanticart.ro/chicbijoux.ro/pictures/products/1500/cercei-elefant-model-decupat-argint-925-inchidere-surub-127095.jpeg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcercei-elefant-model-decupat-argint-925-inchidere-surub.html",
-"magazin": "chicbijoux.ro",
-"id": "KxILBgqisiIx",
-"brand": "Chic Bijoux",
-"url_magazin": "https://chicbijoux.ro/cercei-elefant-model-decupat-argint-925-inchidere-surub.html",
-"pret_vechi": null
 }
 ],
 "magazine": [
@@ -26329,7 +26281,7 @@
 "titlu": "Coliere din argint",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-20",
+"actualizat": "2026-12-25",
 "feeduri": [
 {
 "id": 5171,
@@ -26345,6 +26297,17 @@
 }
 ],
 "produse": [
+{
+"titlu": "Colier din argint 925 EN00027194 - Engross",
+"pret": 52.07,
+"imagine": "https://bazarulonline.ro/images/detailed/2912/en00027194.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fcolier-din-argint-925-en00027194-engross",
+"magazin": "bazarulonline.ro",
+"id": "IZLqCuIVvzJY",
+"brand": "",
+"url_magazin": "https://bazarulonline.ro/colier-din-argint-925-en00027194-engross",
+"pret_vechi": null
+},
 {
 "titlu": "Colier din argint 925 NE3564121 - Engross",
 "pret": 58.68,
@@ -26368,6 +26331,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Colier din argint 925 EN00662192 - Engross",
+"pret": 62.81,
+"imagine": "https://bazarulonline.ro/images/detailed/2912/en00662192.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fcolier-din-argint-925-en00662192-engross",
+"magazin": "bazarulonline.ro",
+"id": "alsQB_RXiS4z",
+"brand": "",
+"url_magazin": "https://bazarulonline.ro/colier-din-argint-925-en00662192-engross",
+"pret_vechi": null
+},
+{
 "titlu": "Colier din argint 925 S24N2199 - Engross",
 "pret": 68.6,
 "imagine": "https://bazarulonline.ro/images/detailed/2912/s24n2199.jpg",
@@ -26376,28 +26350,6 @@
 "id": "5U-InA8RiCor",
 "brand": "",
 "url_magazin": "https://bazarulonline.ro/colier-din-argint-925-s24n2199-engross",
-"pret_vechi": null
-},
-{
-"titlu": "Colier din argint 925 C1N9256 - Engross",
-"pret": 70.25,
-"imagine": "https://bazarulonline.ro/images/detailed/2912/c1n9256.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fcolier-din-argint-925-c1n9256-engross",
-"magazin": "bazarulonline.ro",
-"id": "wgl92HejaSU1",
-"brand": "",
-"url_magazin": "https://bazarulonline.ro/colier-din-argint-925-c1n9256-engross",
-"pret_vechi": null
-},
-{
-"titlu": "Colier din argint 925 C1N12241 - Engross",
-"pret": 71.9,
-"imagine": "https://bazarulonline.ro/images/detailed/2912/c1n12241.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fcolier-din-argint-925-c1n12241-engross",
-"magazin": "bazarulonline.ro",
-"id": "9NTOh03_Ja2v",
-"brand": "",
-"url_magazin": "https://bazarulonline.ro/colier-din-argint-925-c1n12241-engross",
 "pret_vechi": null
 },
 {
@@ -26423,14 +26375,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Colier din argint 925 C1N8271 - Engross",
-"pret": 77.69,
-"imagine": "https://bazarulonline.ro/images/detailed/2912/c1n8271.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fcolier-din-argint-925-c1n8271-engross",
+"titlu": "Colier din argint 925 EN0077326 - Engross",
+"pret": 74.38,
+"imagine": "https://bazarulonline.ro/images/detailed/2912/en0077326.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fcolier-din-argint-925-en0077326-engross",
 "magazin": "bazarulonline.ro",
-"id": "32ePG6pZQzOn",
+"id": "lxxol_J-c8Ty",
 "brand": "",
-"url_magazin": "https://bazarulonline.ro/colier-din-argint-925-c1n8271-engross",
+"url_magazin": "https://bazarulonline.ro/colier-din-argint-925-en0077326-engross",
 "pret_vechi": null
 },
 {
@@ -26511,26 +26463,26 @@
 "pret_vechi": 369.0
 },
 {
-"titlu": "Colier cu pandantiv rotund mic din argint 925 cu piatră creată în laborator care își schimbă culoarea, lanț inclus",
+"titlu": "Colier Yin & Yang - Pandantiv cu Simbol Punct si Virgula & Sirag de Perle - Argint 925",
 "pret": 349.0,
-"imagine": "https://cdn.shopify.com/s/files/1/1029/7249/0058/files/PTP100_g1.webp?v=1796823433",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.craftmystic.ro%2Fproducts%2Fcolier-cu-pandantiv-rotund-mic-din-argint-925-cu-piatra-creata-in%3Fvariant%3D64807115096394",
-"magazin": "craftmystic.ro",
-"id": "Pr8fDiJCq9pk",
-"brand": "CraftMystic",
-"url_magazin": "https://www.craftmystic.ro/products/colier-cu-pandantiv-rotund-mic-din-argint-925-cu-piatra-creata-in?variant=64807115096394",
-"pret_vechi": 459.0
+"imagine": "https://cdn13.avanticart.ro/chicbijoux.ro/pictures/products/1500/colier-yin-yang-pandantiv-cu-simbol-punct-si-virgula-sirag-de-perle-argint-925-106779.jpeg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcolier-yin-yang-pandantiv-cu-simbol-punct-si-virgula-sirag-de-perle-argint-925.html",
+"magazin": "chicbijoux.ro",
+"id": "AtfiWsDohimK",
+"brand": "Chic Bijoux",
+"url_magazin": "https://chicbijoux.ro/colier-yin-yang-pandantiv-cu-simbol-punct-si-virgula-sirag-de-perle-argint-925.html",
+"pret_vechi": 399.0
 },
 {
-"titlu": "Colier cu pandantiv lacrimă din argint 925 cu piatră creată în laborator care își schimbă culoarea, lanț inclus",
+"titlu": "Colier cu pandantiv triunghi din argint 925 cu coral, lanț inclus",
 "pret": 349.0,
-"imagine": "https://cdn.shopify.com/s/files/1/1029/7249/0058/files/PTP101_g1.webp?v=1796824250",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.craftmystic.ro%2Fproducts%2Fcolier-cu-pandantiv-lacrima-din-argint-925-cu-piatra-creata-in%3Fvariant%3D64807166705994",
+"imagine": "https://cdn.shopify.com/s/files/1/1029/7249/0058/files/PTP30_1_principala.webp?v=1798014425",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.craftmystic.ro%2Fproducts%2Fcolier-cu-pandantiv-triunghi-din-argint-925-cu-coral-lant-inclus%3Fvariant%3D65383553433930",
 "magazin": "craftmystic.ro",
-"id": "J6k4Ov-_XXGU",
+"id": "nN__WHqew1C7",
 "brand": "CraftMystic",
-"url_magazin": "https://www.craftmystic.ro/products/colier-cu-pandantiv-lacrima-din-argint-925-cu-piatra-creata-in?variant=64807166705994",
-"pret_vechi": 479.0
+"url_magazin": "https://www.craftmystic.ro/products/colier-cu-pandantiv-triunghi-din-argint-925-cu-coral-lant-inclus?variant=65383553433930",
+"pret_vechi": 499.0
 },
 {
 "titlu": "Colier cu pandantiv nod celtic din argint 925 cu ametist, lanț inclus",
@@ -26541,6 +26493,17 @@
 "id": "l6VOBDOkMAZz",
 "brand": "CraftMystic",
 "url_magazin": "https://www.craftmystic.ro/products/colier-cu-pandantiv-nod-celtic-din-argint-925-cu-ametist-lant-inclus?variant=64804412293450",
+"pret_vechi": 369.0
+},
+{
+"titlu": "Colier cu pandantiv nod celtic din argint 925 cu piatra lunii curcubeu, lanț inclus",
+"pret": 349.0,
+"imagine": "https://cdn.shopify.com/s/files/1/1029/7249/0058/files/PTP135_g1.webp?v=1796821858",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.craftmystic.ro%2Fproducts%2Fcolier-cu-pandantiv-nod-celtic-din-argint-925-cu-piatra-lunii-curcubeu%3Fvariant%3D64806651265354",
+"magazin": "craftmystic.ro",
+"id": "w0voWx4cOxlR",
+"brand": "CraftMystic",
+"url_magazin": "https://www.craftmystic.ro/products/colier-cu-pandantiv-nod-celtic-din-argint-925-cu-piatra-lunii-curcubeu?variant=64806651265354",
 "pret_vechi": 369.0
 },
 {
@@ -26577,25 +26540,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Colier Inima Gravata cu Aripi - Sirag de Perle Rice - Argint 925",
-"pret": 391.0,
-"imagine": "https://cdn13.avanticart.ro/chicbijoux.ro/pictures/products/1500/colier-inima-gravata-cu-aripi-sirag-de-perle-rice-argint-925-106527.jpeg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcolier-inima-gravata-cu-aripi-sirag-de-perle-rice-argint-925.html",
+"titlu": "Colier Impletirea elegantei - Doua Siraguri de Perle & Lant Fin - Argint 925",
+"pret": 432.0,
+"imagine": "https://cdn13.avanticart.ro/chicbijoux.ro/pictures/products/1500/colier-impletirea-elegantei-doua-siraguri-de-perle-lant-fin-argint-925-106575.jpeg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcolier-impletirea-elegantei-doua-siraguri-de-perle-lant-fin-argint-925.html",
 "magazin": "chicbijoux.ro",
-"id": "7CNdsm12X2m_",
+"id": "lNSvZ00qCuos",
 "brand": "Chic Bijoux",
-"url_magazin": "https://chicbijoux.ro/colier-inima-gravata-cu-aripi-sirag-de-perle-rice-argint-925.html",
-"pret_vechi": null
-},
-{
-"titlu": "Colier Yin & Yang - Pandantiv cu Simbol Punct si Virgula & Sirag de Perle - Argint 925",
-"pret": 399.0,
-"imagine": "https://cdn13.avanticart.ro/chicbijoux.ro/pictures/products/1500/colier-yin-yang-pandantiv-cu-simbol-punct-si-virgula-sirag-de-perle-argint-925-106779.jpeg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcolier-yin-yang-pandantiv-cu-simbol-punct-si-virgula-sirag-de-perle-argint-925.html",
-"magazin": "chicbijoux.ro",
-"id": "AtfiWsDohimK",
-"brand": "Chic Bijoux",
-"url_magazin": "https://chicbijoux.ro/colier-yin-yang-pandantiv-cu-simbol-punct-si-virgula-sirag-de-perle-argint-925.html",
+"url_magazin": "https://chicbijoux.ro/colier-impletirea-elegantei-doua-siraguri-de-perle-lant-fin-argint-925.html",
 "pret_vechi": null
 },
 {
@@ -26623,7 +26575,7 @@
 "titlu": "Benzi de alergare",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-20",
+"actualizat": "2026-12-25",
 "feeduri": [
 {
 "id": 9311,
@@ -26758,7 +26710,7 @@
 "titlu": "Biciclete de fitness",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-20",
+"actualizat": "2026-12-25",
 "feeduri": [
 {
 "id": 3197,
@@ -26802,14 +26754,14 @@
 },
 {
 "titlu": "Bicicleta fitness cu centura de rezistenta",
-"pret": 612.8,
+"pret": 589.04,
 "imagine": "https://infinityro.vteximg.com.br/arquivos/ids/261261115/8719883721149_a_en_hd_1.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fbicicleta-fitness-cu-centura-de-rezistenta-504538%2Fp%3Futm_source%3D2performant",
 "magazin": "infinity.ro",
 "id": "fbn6YfFSHEEM",
 "brand": "VidaXL",
 "url_magazin": "https://infinity.ro/bicicleta-fitness-cu-centura-de-rezistenta-504538/p?utm_source=2performant",
-"pret_vechi": 618.99
+"pret_vechi": 594.99
 },
 {
 "titlu": "Bicicleta spinning Rebel Active RBA-1016, volant 4 kg",
@@ -26935,7 +26887,7 @@
 "titlu": "Gantere reglabile",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-20",
+"actualizat": "2026-12-25",
 "feeduri": [
 {
 "id": 3197,
@@ -26978,15 +26930,15 @@
 "pret_vechi": 182.9
 },
 {
-"titlu": "Set gantere reglabile 10 - 25 KG cu discuri din ciment Gorilla Sports - 15 KG",
-"pret": 184.9,
-"imagine": "https://cdn.shopify.com/s/files/1/0576/5031/5369/files/IMG_7910.png?v=1749808032",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.gorillasports.ro%2Fproducts%2Fset-gantere-reglabile-10-25-kg-cu-discuri-din-ciment%3Fvariant%3D55424652542335",
+"titlu": "Set gantere reglabile 10 - 25 KG cu discuri din ciment Gorilla Sports - 10 KG",
+"pret": 177.9,
+"imagine": "https://cdn.shopify.com/s/files/1/0576/5031/5369/products/1-2.jpg?v=1749808032",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.gorillasports.ro%2Fproducts%2Fset-gantere-reglabile-10-25-kg-cu-discuri-din-ciment%3Fvariant%3D55424652509567",
 "magazin": "gorillasports.ro",
-"id": "xzq4uBw2kT_K",
+"id": "alqFTG_BeLMK",
 "brand": "Gorilla Sports",
-"url_magazin": "https://www.gorillasports.ro/products/set-gantere-reglabile-10-25-kg-cu-discuri-din-ciment?variant=55424652542335",
-"pret_vechi": 202.9
+"url_magazin": "https://www.gorillasports.ro/products/set-gantere-reglabile-10-25-kg-cu-discuri-din-ciment?variant=55424652509567",
+"pret_vechi": null
 },
 {
 "titlu": "Set gantere reglabile 20 kg cu discuri din ciment Gorilla Sports",
@@ -26998,6 +26950,17 @@
 "brand": "Gorilla Sports",
 "url_magazin": "https://www.gorillasports.ro/products/set-gantere-reglabile-20-kg-cu-discuri-din-ciment?variant=41143721164905",
 "pret_vechi": 253.9
+},
+{
+"titlu": "Set gantere reglabile, 15 - 45 KG, Gorilla Sports - 15 KG",
+"pret": 228.9,
+"imagine": "https://cdn.shopify.com/s/files/1/0576/5031/5369/products/2-1_1.jpg?v=1749808134",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.gorillasports.ro%2Fproducts%2Fset-gantere-de-15-45-kg%3Fvariant%3D55424639926655",
+"magazin": "gorillasports.ro",
+"id": "4TzCdHjdl44I",
+"brand": "Gorilla Sports",
+"url_magazin": "https://www.gorillasports.ro/products/set-gantere-de-15-45-kg?variant=55424639926655",
+"pret_vechi": null
 },
 {
 "titlu": "Set gantere reglabile cu bara, 30 kg, 16 discuri, conector cu spuma, negru",
@@ -27112,7 +27075,7 @@
 "titlu": "Dicționare englez-român",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-20",
+"actualizat": "2026-12-25",
 "feeduri": [
 {
 "id": 1576,
@@ -27144,15 +27107,15 @@
 "pret_vechi": null
 },
 {
-"titlu": "Dan Brudascu - Dictionar roman-englez pentru economisti, manageri si oameni de afaceri",
-"pret": 15.0,
-"imagine": "https://imagini.printrecarti.ro/images/products/originals/417/dan-brudascu-dictionar-roman-englez-pentru-economisti-manageri-si-oameni-de-afaceri_416904.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F416904-dan-brudascu-dictionar-roman-englez-pentru-economisti-manageri-si-oameni-de-afaceri.html",
+"titlu": "Oxford, dictionar scolar englez-roman",
+"pret": 15.2,
+"imagine": "https://imagini.printrecarti.ro/images/products/originals/226/oxford-dictionar-scolar-englez-roman_225822.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F225822-oxford-dictionar-scolar-englez-roman.html",
 "magazin": "printrecarti.ro",
-"id": "M7KaR1-n3gAk",
-"brand": "Sedan",
-"url_magazin": "https://www.printrecarti.ro/416904-dan-brudascu-dictionar-roman-englez-pentru-economisti-manageri-si-oameni-de-afaceri.html",
-"pret_vechi": 25.0
+"id": "qvrsDvPDfTnh",
+"brand": "Oxford",
+"url_magazin": "https://www.printrecarti.ro/225822-oxford-dictionar-scolar-englez-roman.html",
+"pret_vechi": 19.0
 },
 {
 "titlu": "Irina Panovf - Dictionar englez-roman ilustrat (2 volume)",
@@ -27166,6 +27129,17 @@
 "pret_vechi": 26.0
 },
 {
+"titlu": "Constantin Tudose - Dictionar sportiv poliglot (roman-spaniol-italian-francez-rus-englez-german)",
+"pret": 17.0,
+"imagine": "https://imagini.printrecarti.ro/images/products/originals/62/constantin-tudose-dictionar-sportiv-poliglot-roman-spaniol-italian-francez-rus-englez-german_62200.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F62200-constantin-tudose-dictionar-sportiv-poliglot-roman-spaniol-italian-francez-rus-englez-german.html",
+"magazin": "printrecarti.ro",
+"id": "KT-d1nKGlQez",
+"brand": "Stadion",
+"url_magazin": "https://www.printrecarti.ro/62200-constantin-tudose-dictionar-sportiv-poliglot-roman-spaniol-italian-francez-rus-englez-german.html",
+"pret_vechi": null
+},
+{
 "titlu": "Oxford Business. Dictionar englez-roman",
 "pret": 17.4,
 "imagine": "https://imagini.printrecarti.ro/images/products/originals/346/oxford-business-dictionar-englez-roman_346241.jpg",
@@ -27177,25 +27151,14 @@
 "pret_vechi": 29.0
 },
 {
-"titlu": "Violeta Nastasescu - Dictionar economic englez-roman, roman-englez",
+"titlu": "Gyorgyos Pappas - Dictionar roman-englez-grec",
 "pret": 18.0,
-"imagine": "https://imagini.printrecarti.ro/images/products/originals/294/violeta-nastasescu-dictionar-economic-englez-roman-roman-englez_294469.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F294469-violeta-nastasescu-dictionar-economic-englez-roman-roman-englez.html",
+"imagine": "https://imagini.printrecarti.ro/images/products/originals/148/gyorgyos-pappas-dictionar-roman-englez-grec_147708.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F147708-gyorgyos-pappas-dictionar-roman-englez-grec.html",
 "magazin": "printrecarti.ro",
-"id": "3JZt4-6Ohpab",
-"brand": "Niculescu",
-"url_magazin": "https://www.printrecarti.ro/294469-violeta-nastasescu-dictionar-economic-englez-roman-roman-englez.html",
-"pret_vechi": null
-},
-{
-"titlu": "Oxford, dictionar scolar englez-roman",
-"pret": 19.0,
-"imagine": "https://imagini.printrecarti.ro/images/products/originals/226/oxford-dictionar-scolar-englez-roman_225822.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F225822-oxford-dictionar-scolar-englez-roman.html",
-"magazin": "printrecarti.ro",
-"id": "qvrsDvPDfTnh",
-"brand": "Oxford",
-"url_magazin": "https://www.printrecarti.ro/225822-oxford-dictionar-scolar-englez-roman.html",
+"id": "e_mDP_bWju6p",
+"brand": "Senaget",
+"url_magazin": "https://www.printrecarti.ro/147708-gyorgyos-pappas-dictionar-roman-englez-grec.html",
 "pret_vechi": null
 },
 {
@@ -27208,6 +27171,28 @@
 "brand": "Sedan",
 "url_magazin": "https://www.printrecarti.ro/406691-dan-brudascu-dictionar-roman-englez-pentru-juristi.html",
 "pret_vechi": 32.0
+},
+{
+"titlu": "Leon Levitchi - Dictionar englez-roman (format mare)",
+"pret": 19.5,
+"imagine": "https://imagini.printrecarti.ro/images/products/originals/190/leon-levitchi-dictionar-englez-roman-format-mare_190462.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F190462-leon-levitchi-dictionar-englez-roman-format-mare.html",
+"magazin": "printrecarti.ro",
+"id": "tu1IO0UKA9pe",
+"brand": "Teora",
+"url_magazin": "https://www.printrecarti.ro/190462-leon-levitchi-dictionar-englez-roman-format-mare.html",
+"pret_vechi": 30.0
+},
+{
+"titlu": "Dictionar ilustrat englez, german si roman",
+"pret": 19.5,
+"imagine": "https://imagini.printrecarti.ro/images/products/originals/313/dictionar-ilustrat-englez-german-si-roman_313211.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F313211-dictionar-ilustrat-englez-german-si-roman.html",
+"magazin": "printrecarti.ro",
+"id": "fxVQst1F3Gh1",
+"brand": "Kreativ",
+"url_magazin": "https://www.printrecarti.ro/313211-dictionar-ilustrat-englez-german-si-roman.html",
+"pret_vechi": 30.0
 },
 {
 "titlu": "Dictionar roman-englez, englez-roman - Emilia Neculai",
@@ -27230,28 +27215,6 @@
 "brand": "Cosmina Draghici",
 "url_magazin": "https://www.libris.ro/carte/dictionar-englez-roman-cosmina-draghici/377035?utm_source=2parale&utm_medium=feed",
 "pret_vechi": null
-},
-{
-"titlu": "Leon Levitchi - Dictionar englez-roman (format mare)",
-"pret": 21.0,
-"imagine": "https://imagini.printrecarti.ro/images/products/originals/190/leon-levitchi-dictionar-englez-roman-format-mare_190462.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F190462-leon-levitchi-dictionar-englez-roman-format-mare.html",
-"magazin": "printrecarti.ro",
-"id": "tu1IO0UKA9pe",
-"brand": "Teora",
-"url_magazin": "https://www.printrecarti.ro/190462-leon-levitchi-dictionar-englez-roman-format-mare.html",
-"pret_vechi": 30.0
-},
-{
-"titlu": "Dictionar ilustrat englez, german si roman",
-"pret": 21.0,
-"imagine": "https://imagini.printrecarti.ro/images/products/originals/313/dictionar-ilustrat-englez-german-si-roman_313211.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F313211-dictionar-ilustrat-englez-german-si-roman.html",
-"magazin": "printrecarti.ro",
-"id": "fxVQst1F3Gh1",
-"brand": "Kreativ",
-"url_magazin": "https://www.printrecarti.ro/313211-dictionar-ilustrat-englez-german-si-roman.html",
-"pret_vechi": 30.0
 },
 {
 "titlu": "Dictionar roman-englez, englez-roman - Loredana Stefan",
@@ -27410,7 +27373,7 @@
 "titlu": "Baterii externe de 10.000 mAh",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-20",
+"actualizat": "2026-12-25",
 "feeduri": [
 {
 "id": 1539,
@@ -27431,25 +27394,25 @@
 ],
 "produse": [
 {
-"titlu": "Adata Baterie externa Adata PC100-14WH, 10000mAh, Magnetic, 20W, Alb",
-"pret": 45.36,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/393163/full/adata-power-bank-usb-10000mah-white-pc100-14wh-adata-1207900.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fadata%2F393163-baterie-externa-adata-pc100-14wh-10000mah-magnetic-20w-alb%2F",
-"magazin": "dwyn.ro",
-"id": "8AK4L99Ognaf",
-"brand": "Adata",
-"url_magazin": "https://www.dwyn.ro/baterii-powerbank/adata/393163-baterie-externa-adata-pc100-14wh-10000mah-magnetic-20w-alb/",
+"titlu": "Baterie externa ADATA C100, 10000 mAh, 2 x USB, 1 x USB Type-C (Negru)",
+"pret": 49.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4235%2F4235396%2Fpower-bank-usb-10000mah-black-68763092da22e.png&type=auto&width=500&sign=yFMPGA_UBos-FJUO8etm7wgMqbrLEO3XiWVMUgbcFoE",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi%2Fadata-baterie-externa-adata-c100-10000-mah-2-x-usb-1-x-usb-type-c-negru-4235396.html",
+"magazin": "evomag.ro",
+"id": "cJ97Et3xmNgn",
+"brand": "ADATA",
+"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi/adata-baterie-externa-adata-c100-10000-mah-2-x-usb-1-x-usb-type-c-negru-4235396.html",
 "pret_vechi": null
 },
 {
-"titlu": "Adata Baterie externa Adata PC100-14BK,10000mAh, Magnetic, 20W, Negru",
-"pret": 45.36,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/393166/full/adata-power-bank-usb-10000mah-black-pc100-14bk-adata-1207903.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fadata%2F393166-baterie-externa-adata-pc100-14bk-10000mah-magnetic-20w-negru%2F",
-"magazin": "dwyn.ro",
-"id": "6XM58Ak_53Uk",
-"brand": "Adata",
-"url_magazin": "https://www.dwyn.ro/baterii-powerbank/adata/393166-baterie-externa-adata-pc100-14bk-10000mah-magnetic-20w-negru/",
+"titlu": "Baterie externa ADATA C100, 10000 mAh, 2 x USB, 1 x USB Type-C (Alb)",
+"pret": 49.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4235%2F4235397%2Fpower-bank-usb-10000mah-white-687630a04df36.png&type=auto&width=500&sign=lwqNxAElenRG0LRjpcpqb6hxHNCvRXuS_LtHfMOylVg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi%2Fadata-baterie-externa-adata-c100-10000-mah-2-x-usb-1-x-usb-type-c-alb-4235397.html",
+"magazin": "evomag.ro",
+"id": "8V_zM3cHwsuz",
+"brand": "ADATA",
+"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi/adata-baterie-externa-adata-c100-10000-mah-2-x-usb-1-x-usb-type-c-alb-4235397.html",
 "pret_vechi": null
 },
 {
@@ -27461,17 +27424,6 @@
 "id": "G1dWPGcXEg6t",
 "brand": "",
 "url_magazin": "https://bazarulonline.ro/baterie-externa-power-itrend-pb-305-5000-mah-clone",
-"pret_vechi": null
-},
-{
-"titlu": "Baterie externa RavPower RP-PB1215, 10.000 mAh, 15W, USB-C, USB-A, microUSB (Negru)",
-"pret": 57.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4284%2F4284389%2F75-02010-026-69a00ac01f9a1.png&type=auto&width=500&sign=sT9d6RSbVy2fS64Gdb8PdU7e7KPYwBy23aeU-HZ05LQ",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi%2Fravpower-baterie-externa-ravpower-rp-pb1215-10.000-mah-15w-usb-c-usb-a-microusb-negru-4284389.html",
-"magazin": "evomag.ro",
-"id": "LhCF3fcFP0sL",
-"brand": "RAVPower",
-"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi/ravpower-baterie-externa-ravpower-rp-pb1215-10.000-mah-15w-usb-c-usb-a-microusb-negru-4284389.html",
 "pret_vechi": null
 },
 {
@@ -27508,14 +27460,25 @@
 "pret_vechi": null
 },
 {
-"titlu": "XO Design Baterie Externa XO Design PB312, 10000mAh, 10W, 2 x USB-A, Neagra",
-"pret": 70.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/477673/full/xo-design-baterie-externa-xo-design-pb312-10000mah-10w-2-x-usb-a-neagra-1495939.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fxo-design%2F477673-baterie-externa-xo-design-pb312-10000mah-10w-2-x-usb-a-neagra%2F",
-"magazin": "dwyn.ro",
-"id": "TB-TsCXa2nmM",
-"brand": "XO&nbsp;Design",
-"url_magazin": "https://www.dwyn.ro/baterii-powerbank/xo-design/477673-baterie-externa-xo-design-pb312-10000mah-10w-2-x-usb-a-neagra/",
+"titlu": "Baterie externa VEGER W1087, 10000 mAh, 2x USB, 1x USB-C (Negru)",
+"pret": 65.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4235%2F4235394%2Fpower-bank-usb-10000mahl11-w1-68762cad02905.jpg&type=auto&width=500&sign=bhctMJl1a_fBQgQHiVQhtpGMo_Pq1T5ryeD3F1d5F_4",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi%2Fveger-baterie-externa-veger-w1087-10000-mah-2x-usb-1x-usb-c-negru-4235394.html",
+"magazin": "evomag.ro",
+"id": "Kd0zvRW_LM8H",
+"brand": "Veger",
+"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi/veger-baterie-externa-veger-w1087-10000-mah-2x-usb-1x-usb-c-negru-4235394.html",
+"pret_vechi": null
+},
+{
+"titlu": "Baterie externa Veger C10 W1116, 10000 mAh, Lightning, USB Type-C, Micro USB, USB-A (Negru)",
+"pret": 67.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4235%2F4235391%2Fpower-bank-usb-10000mahc10-w1-687628ef56f14.jpeg&type=auto&width=500&sign=SclO7cN61K2qkQSltbyCEoUHElyfRdH7FaH-uVNdKIo",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi%2Fveger-baterie-externa-veger-c10-w1116-10000-mah-lightning-usb-type-c-micro-usb-usb-a-negru-4235391.html",
+"magazin": "evomag.ro",
+"id": "Zjk4PTH2_KC6",
+"brand": "Veger",
+"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi/veger-baterie-externa-veger-c10-w1116-10000-mah-lightning-usb-type-c-micro-usb-usb-a-negru-4235391.html",
 "pret_vechi": null
 },
 {
@@ -27541,74 +27504,74 @@
 "pret_vechi": null
 },
 {
-"titlu": "Baterie externa portabila Joyroom JR-QP191 Mini, 10000 mAh, LED, 22.5W, 2x USB-C, 1x USB-A, Alb",
-"pret": 78.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4300%2F4300483%2F6a215e8db86a4.jpg&type=auto&width=500&sign=vyvClXaoV6x29p6zQg-ffoDlyzhr2a0I3UFNrvcpVnw",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi%2Fjoyroom-baterie-externa-portabila-joyroom-jr-qp191-mini-10000-mah-led-22.5w-2x-usb-c-1x-usb-a-alb-4300483.html",
-"magazin": "evomag.ro",
-"id": "wlViQ0znzlr9",
-"brand": "Joyroom",
-"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi/joyroom-baterie-externa-portabila-joyroom-jr-qp191-mini-10000-mah-led-22.5w-2x-usb-c-1x-usb-a-alb-4300483.html",
+"titlu": "XO Design Baterie externa XO Design PR251, 10000 mAh, 10 W, 2 x USB-A, neagra",
+"pret": 74.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/516616/full/xo-design-baterie-externa-xo-design-pr251-10000mah-10w-2-x-usb-a-neagra-1655971.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fxo-design%2F516616-baterie-externa-xo-design-pr251-10000-mah-10-w-2-x-usb-a-neagra%2F",
+"magazin": "dwyn.ro",
+"id": "IZ8T-XQ_PT5k",
+"brand": "XO&nbsp;Design",
+"url_magazin": "https://www.dwyn.ro/baterii-powerbank/xo-design/516616-baterie-externa-xo-design-pr251-10000-mah-10-w-2-x-usb-a-neagra/",
 "pret_vechi": null
 },
 {
-"titlu": "HOCO Baterie Externa HOCO J101, 10000mAh, 22.5W, QC + PD, 1 x USB-C - 2 x USB-A, Alba",
+"titlu": "Borofone Baterie externa Borofone BJ84 Smooth, 10000 mAh, 10 W, 1 x Lightning - 1 x microUSB - 1 x USB-A - 1 x USB-C, ne",
 "pret": 89.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202404261115/265077/full/hoco-baterie-externa-hoco-j101-10000mah-22-5w-qc-plus-pd-1-x-usb-c-2-x-usb-a-alba-575203.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fhoco%2F265077-baterie-externa-hoco-j101-10000mah-22-5w-qc-plus-pd-1-x-usb-c-2-x-usb-a-alba%2F",
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/516643/full/borofone-baterie-externa-borofone-bj84-smooth-10000mah-10w-1-x-lightning-1-x-microusb-1-x-usb-a-1-x-usb-c-neagra-1655998.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fborofone%2F516643-baterie-externa-borofone-bj84-smooth-10000-mah-10-w-1-x-lightning-1-x-microusb-1-x-usb-a-1-x-usb-c-neagra%2F",
 "magazin": "dwyn.ro",
-"id": "ZweltScW2aMT",
+"id": "pi4T5ljCUcXv",
+"brand": "Borofone",
+"url_magazin": "https://www.dwyn.ro/baterii-powerbank/borofone/516643-baterie-externa-borofone-bj84-smooth-10000-mah-10-w-1-x-lightning-1-x-microusb-1-x-usb-a-1-x-usb-c-neagra/",
+"pret_vechi": null
+},
+{
+"titlu": "HOCO Baterie externa HOCO J159 Essence, 10000 mAh, 22.5 W, QC + PD, 1 x USB-C - 2 x USB-A, neagra",
+"pret": 89.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/516763/full/hoco-baterie-externa-hoco-j159-essence-10000mah-22-5w-qc-plus-pd-1-x-usb-c-2-x-usb-a-neagra-1656118.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fhoco%2F516763-baterie-externa-hoco-j159-essence-10000-mah-22-5-w-qc-plus-pd-1-x-usb-c-2-x-usb-a-neagra%2F",
+"magazin": "dwyn.ro",
+"id": "mipy3Da6WzHs",
 "brand": "HOCO",
-"url_magazin": "https://www.dwyn.ro/baterii-powerbank/hoco/265077-baterie-externa-hoco-j101-10000mah-22-5w-qc-plus-pd-1-x-usb-c-2-x-usb-a-alba/",
+"url_magazin": "https://www.dwyn.ro/baterii-powerbank/hoco/516763-baterie-externa-hoco-j159-essence-10000-mah-22-5-w-qc-plus-pd-1-x-usb-c-2-x-usb-a-neagra/",
 "pret_vechi": null
 },
 {
-"titlu": "JOYROOM Baterie Externa Joyroom JR-QP191 Mini, 10000mAh, 22.5W, QC + PD, 1 x USB-A - 2 x USB-C, Alba",
+"titlu": "AceFast Baterie externa Acefast M28, 10000 mAh, 22.5 W, QC + PD, 1 x USB-A - 2 x USB-C, neagra",
 "pret": 93.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/477652/full/joyroom-baterie-externa-joyroom-jr-qp191-mini-10000mah-22-5w-qc-plus-pd-1-x-usb-a-2-x-usb-c-alba-1495918.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fjoyroom%2F477652-baterie-externa-joyroom-jr-qp191-mini-10000mah-22-5w-qc-plus-pd-1-x-usb-a-2-x-usb-c-alba%2F",
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/516889/full/acefast-baterie-externa-acefast-m28-10000mah-22-5w-qc-plus-pd-1-x-usb-a-2-x-usb-c-neagra-1656244.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Facefast%2F516889-baterie-externa-acefast-m28-10000-mah-22-5-w-qc-plus-pd-1-x-usb-a-2-x-usb-c-neagra%2F",
 "magazin": "dwyn.ro",
-"id": "jQiaKyYdkEaN",
-"brand": "JOYROOM",
-"url_magazin": "https://www.dwyn.ro/baterii-powerbank/joyroom/477652-baterie-externa-joyroom-jr-qp191-mini-10000mah-22-5w-qc-plus-pd-1-x-usb-a-2-x-usb-c-alba/",
+"id": "HtynxZywSR5t",
+"brand": "AceFast",
+"url_magazin": "https://www.dwyn.ro/baterii-powerbank/acefast/516889-baterie-externa-acefast-m28-10000-mah-22-5-w-qc-plus-pd-1-x-usb-a-2-x-usb-c-neagra/",
 "pret_vechi": null
 },
 {
-"titlu": "Baterie Externa Joyroom JR-PBF12 Pro, 10000mAh, 22.5W, QC + PD, 1 x USB-C - 2 x USB-A (Negru)",
-"pret": 93.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4307%2F4307995%2Fbaterie-externa-joyroom-jr-pbf12-1-1780580489.png&type=auto&width=500&sign=tfsWE-nAsdEj-xXpwiwm2cRGQlNftdwjyESUDw5VGSk",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi%2Fjoyroom-baterie-externa-joyroom-jr-pbf12-pro-10000mah-22.5w-qc-pd-1-x-usb-c-2-x-usb-a-negru-4307995.html",
-"magazin": "evomag.ro",
-"id": "6fRzTgqcOK8A",
-"brand": "Joyroom",
-"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi/joyroom-baterie-externa-joyroom-jr-pbf12-pro-10000mah-22.5w-qc-pd-1-x-usb-c-2-x-usb-a-negru-4307995.html",
-"pret_vechi": null
-},
-{
-"titlu": "JOYROOM Baterie Externa Joyroom JR-PBF12 Pro, 10000mAh, 22.5W, QC + PD, 1 x USB-C - 2 x USB-A, Neagra",
-"pret": 97.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/477733/full/joyroom-baterie-externa-joyroom-jr-pbf12-pro-10000mah-22-5w-qc-plus-pd-1-x-usb-c-2-x-usb-a-neagra-1495999.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fjoyroom%2F477733-baterie-externa-joyroom-jr-pbf12-pro-10000mah-22-5w-qc-plus-pd-1-x-usb-c-2-x-usb-a-neagra%2F",
-"magazin": "dwyn.ro",
-"id": "0pdbzYWnujmr",
-"brand": "JOYROOM",
-"url_magazin": "https://www.dwyn.ro/baterii-powerbank/joyroom/477733-baterie-externa-joyroom-jr-pbf12-pro-10000mah-22-5w-qc-plus-pd-1-x-usb-c-2-x-usb-a-neagra/",
-"pret_vechi": null
-},
-{
-"titlu": "Acumulator extern Baseus EnerFill FC51 Bipow2 Pro, Digital Display, 10.000 mAh, 22.5W, USB-C, USB-A (Alb)",
+"titlu": "HOCO Baterie externa HOCO Q3 Pro, 10000 mAh, 22.5 W, QC + PD, 1 x USB-A - 1 x USB-C, neagra",
 "pret": 99.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4289%2F4289335%2Facumulator-extern-baseus-enerf-69bd07955e1c1.jpg&type=auto&width=500&sign=WWFA6cPT_PKZvBkAmfk9KE5DFvlG2-Tpe8AQB_slSXQ",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi%2Fbaseus-acumulator-extern-baseus-enerfill-fc51-bipow2-pro-digital-display-10.000-mah-22.5w-usb-c-usb-a-alb-4289335.html",
-"magazin": "evomag.ro",
-"id": "hwvP_tHKh4t1",
-"brand": "BASEUS",
-"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi/baseus-acumulator-extern-baseus-enerfill-fc51-bipow2-pro-digital-display-10.000-mah-22.5w-usb-c-usb-a-alb-4289335.html",
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/516769/full/hoco-baterie-externa-hoco-q3-pro-10000mah-22-5w-qc-plus-pd-1-x-usb-a-1-x-usb-c-neagra-1656124.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fhoco%2F516769-baterie-externa-hoco-q3-pro-10000-mah-22-5-w-qc-plus-pd-1-x-usb-a-1-x-usb-c-neagra%2F",
+"magazin": "dwyn.ro",
+"id": "YneHkqyBqDVg",
+"brand": "HOCO",
+"url_magazin": "https://www.dwyn.ro/baterii-powerbank/hoco/516769-baterie-externa-hoco-q3-pro-10000-mah-22-5-w-qc-plus-pd-1-x-usb-a-1-x-usb-c-neagra/",
+"pret_vechi": null
+},
+{
+"titlu": "HOCO Baterie externa HOCO J136, 10000 mAh, 22.5 W, QC + PD, 1 x USB-C - 2 x USB-A, neagra",
+"pret": 99.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/516823/full/hoco-baterie-externa-hoco-j136-10000mah-22-5w-qc-plus-pd-1-x-usb-c-2-x-usb-a-neagra-1656178.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fhoco%2F516823-baterie-externa-hoco-j136-10000-mah-22-5-w-qc-plus-pd-1-x-usb-c-2-x-usb-a-neagra%2F",
+"magazin": "dwyn.ro",
+"id": "ajgrtU4UGr7q",
+"brand": "HOCO",
+"url_magazin": "https://www.dwyn.ro/baterii-powerbank/hoco/516823-baterie-externa-hoco-j136-10000-mah-22-5-w-qc-plus-pd-1-x-usb-c-2-x-usb-a-neagra/",
 "pret_vechi": null
 },
 {
 "titlu": "Powerbank 10000 mAh Powerbank 10000 mAh",
-"pret": 100.89,
+"pret": 100.9,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/473888/Powerbank-10000-mAh-0.jpg?v=638962827705070000",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fmo6770-85-powerbank-10000-mah%2Fp%3FskuId%3D225442",
 "magazin": "dacris.net",
@@ -27618,30 +27581,30 @@
 "pret_vechi": null
 },
 {
-"titlu": "D-Link Baterie externa D-Link DPP-101 10000 mAh, 18W, Alb",
-"pret": 109.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/393196/full/d-link-baterie-externa-d-link-dpp-101-10000-mah-18w-alb-1216325.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fd-link%2F393196-baterie-externa-d-link-dpp-101-10000-mah-18w-alb%2F",
+"titlu": "BASEUS Baterie externa Baseus EnerFill FC11, 10000 mAh, 22.5 W, QC + PD, 1 x Lightning - 1 x USB-A - 2 x USB-C, bej",
+"pret": 101.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/516703/full/baseus-baterie-externa-baseus-enerfill-fc11-10000mah-22-5w-qc-plus-pd-1-x-lightning-1-x-usb-a-2-x-usb-c-bej-e0027r05-1656058.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fbaseus%2F516703-baterie-externa-baseus-enerfill-fc11-10000-mah-22-5-w-qc-plus-pd-1-x-lightning-1-x-usb-a-2-x-usb-c-bej%2F",
 "magazin": "dwyn.ro",
-"id": "oQTKGPRbSa8F",
-"brand": "D-Link",
-"url_magazin": "https://www.dwyn.ro/baterii-powerbank/d-link/393196-baterie-externa-d-link-dpp-101-10000-mah-18w-alb/",
+"id": "fwP99O3sHAmw",
+"brand": "BASEUS",
+"url_magazin": "https://www.dwyn.ro/baterii-powerbank/baseus/516703-baterie-externa-baseus-enerfill-fc11-10000-mah-22-5-w-qc-plus-pd-1-x-lightning-1-x-usb-a-2-x-usb-c-bej/",
 "pret_vechi": null
 },
 {
-"titlu": "Anker Baterie Externa Anker Zolo A110DH11, 10000mAh, 22.5W, QC + PD, 1 x USB-A - 2 x USB-C, Neagra A110DH11",
-"pret": 111.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/477658/full/anker-baterie-externa-anker-zolo-10000mah-22-5w-qc-plus-pd-1-x-usb-a-2-x-usb-c-neagra-a110dh11-1495924.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fanker%2F477658-baterie-externa-anker-zolo-a110dh11-10000mah-22-5w-qc-plus-pd-1-x-usb-a-2-x-usb-c-neagra-a110dh11%2F",
+"titlu": "BASEUS Baterie externa Baseus EnerFill FP51 Bipow 2 Pro, 10000 mAh, 30 W, QC + PD, 1 x USB-A - 2 x USB-C, neagra",
+"pret": 114.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/516874/full/baseus-baterie-externa-baseus-enerfill-fp51-bipow-2-pro-10000mah-30w-qc-plus-pd-1-x-usb-a-2-x-usb-c-neagra-e0031500-1656229.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fbaterii-powerbank%2Fbaseus%2F516874-baterie-externa-baseus-enerfill-fp51-bipow-2-pro-10000-mah-30-w-qc-plus-pd-1-x-usb-a-2-x-usb-c-neagra%2F",
 "magazin": "dwyn.ro",
-"id": "eDbUfhdVoxNV",
-"brand": "Anker",
-"url_magazin": "https://www.dwyn.ro/baterii-powerbank/anker/477658-baterie-externa-anker-zolo-a110dh11-10000mah-22-5w-qc-plus-pd-1-x-usb-a-2-x-usb-c-neagra-a110dh11/",
+"id": "-aUloqR3iuAP",
+"brand": "BASEUS",
+"url_magazin": "https://www.dwyn.ro/baterii-powerbank/baseus/516874-baterie-externa-baseus-enerfill-fp51-bipow-2-pro-10000-mah-30-w-qc-plus-pd-1-x-usb-a-2-x-usb-c-neagra/",
 "pret_vechi": null
 },
 {
 "titlu": "Powerbank wireless 10000 mAh Powerbank wireless 10000 mAh",
-"pret": 160.19,
+"pret": 160.2,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/716169/Powerbank-wireless-10000-mAh-0.jpg?v=638962828489930000",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fmo6844-13-powerbank-wireless-10000-mah%2Fp%3FskuId%3D225484",
 "magazin": "dacris.net",
