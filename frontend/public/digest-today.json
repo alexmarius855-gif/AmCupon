@@ -1,7 +1,7 @@
 {
-  "data": "2026-12-24",
-  "data_afisata": "24 decembrie 2026",
-  "titlu": "Radarul AmCupon — 24 decembrie 2026",
+  "data": "2026-12-25",
+  "data_afisata": "25 decembrie 2026",
+  "titlu": "Radarul AmCupon — 25 decembrie 2026",
   "intro": "Selecția de azi e făcută automat din ofertele active, după reducere, cod și termen. Primele sunt Dhgate și Laavooextensions, dar mai jos ai toată selecția. Ofertele vin de la magazine prin rețeaua de afiliere; nu le încercăm în coș, așa că citește condițiile înainte să comanzi. Cele care expiră curând sunt marcate.",
   "picks": [
     {
@@ -10,12 +10,12 @@
       "nume_afisat": "Dhgate",
       "categorie": "Fashion",
       "categorie_slug": "fashion",
-      "logo_url": "https://www.google.com/s2/favicons?domain=dhgate.com&sz=128",
+      "logo_url": "https://www.dhgate.com/favicon.ico",
       "titlu": "DH2026DECSAVE6",
       "descriere": "Save $6 on orders over $50 using coupon DH2026DECSAVE6 at DHgate.",
       "cod": "DH2026DECSAVE6",
       "url": "https://amcupon.ro/cod-reducere/dhgate.com",
-      "zile_ramase": 7,
+      "zile_ramase": 6,
       "take": "Bun de prins dacă oricum voiai să-ți reîmprospătezi garderoba."
     },
     {
@@ -29,8 +29,8 @@
       "descriere": "Christmas Sale 16% off!",
       "cod": "CS16",
       "url": "https://amcupon.ro/cod-reducere/laavooextensions.com",
-      "zile_ramase": 4,
-      "take": "Grăbește-te: expiră în 4 zile. Ofertă activă — bună dacă te încadrezi în categorie."
+      "zile_ramase": 3,
+      "take": "Grăbește-te: expiră în 3 zile. Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
       "scor": 100,
@@ -43,7 +43,7 @@
       "descriere": "$20 off over $300 order value, undiscounted products, logged-in users only, can be used once.",
       "cod": "TVC26Q4A$20",
       "url": "https://amcupon.ro/cod-reducere/tvcmall.com",
-      "zile_ramase": 7,
+      "zile_ramase": 6,
       "take": "Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
@@ -57,7 +57,7 @@
       "descriere": "Use code NEWBC20 to enjoy 20% OFF for new customers",
       "cod": "NEWBC20",
       "url": "https://amcupon.ro/cod-reducere/billionconnect.net",
-      "zile_ramase": 7,
+      "zile_ramase": 6,
       "take": "Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
@@ -71,21 +71,21 @@
       "descriere": "Până la -30% la produse selectate sau -70lei peste 699lei!",
       "cod": "GIFT70",
       "url": "https://amcupon.ro/cod-reducere/aosom.ro",
-      "zile_ramase": 3,
-      "take": "Grăbește-te: expiră în 3 zile. Ofertă activă — bună dacă te încadrezi în categorie."
+      "zile_ramase": 2,
+      "take": "Grăbește-te: expiră în 2 zile. Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
       "scor": 100,
-      "magazin": "klaiyihair.com",
-      "nume_afisat": "Klaiyihair",
-      "categorie": "Beauty & Îngrijire",
-      "categorie_slug": "beauty",
-      "logo_url": "https://www.google.com/s2/favicons?domain=klaiyihair.com&sz=128",
-      "titlu": "Klaiyi Christmas Sale 2026",
-      "descriere": "19% OFF Sitewide Code: XMAS19 $35 OFF Orders Over $159 Code: XMAS35 $55 OFF Orders Over $239 Code: XMAS55",
-      "cod": "XMAS19",
-      "url": "https://amcupon.ro/cod-reducere/klaiyihair.com",
-      "zile_ramase": 6,
+      "magazin": "original-group.com",
+      "nume_afisat": "Original Group",
+      "categorie": "Călătorii",
+      "categorie_slug": "calatorii",
+      "logo_url": "https://www.google.com/s2/favicons?domain=original-group.com&sz=128",
+      "titlu": "Unlock up to $250 USD OFF with Temptation Caribbean Cruise | Original Resorts",
+      "descriere": "Unlock up to $250 USD OFF with Original Resorts at Temptation Caribbean Cruise. Oceanview Stateroom $200 USD OFF Veranda Stateroom Deck 8 & 9 $200 USD OFF. Terms and Conditions:\nBooking until 31/12/2026. Terms and Conditions are published in our of",
+      "cod": "NONREF",
+      "url": "https://amcupon.ro/cod-reducere/original-group.com",
+      "zile_ramase": 7,
       "take": "Ofertă activă — bună dacă te încadrezi în categorie."
     }
   ],

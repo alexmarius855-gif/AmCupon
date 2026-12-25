@@ -2,6 +2,18 @@
 "actualizat": "2026-12-25",
 "criterii": [
 {
+"slug": "masina-de-spalat-6-kg",
+"tema": "masini-de-spalat",
+"tema_nume": "Mașini de spălat",
+"titlu": "Mașini de spălat de 6 kg",
+"nota": "Capacitatea se referă la greutatea rufelor uscate pe care le poți pune o dată în cuvă.",
+"in_text": "\\b6\\s*kg\\b",
+"actualizat": "2026-12-25",
+"feeduri": [],
+"produse": [],
+"magazine": []
+},
+{
 "slug": "masina-de-spalat-7-kg",
 "tema": "masini-de-spalat",
 "tema_nume": "Mașini de spălat",
@@ -588,7 +600,7 @@
 "titlu": "Mașini de spălat de 10 kg",
 "nota": "Capacitatea se referă la greutatea rufelor uscate pe care le poți pune o dată în cuvă.",
 "in_text": "\\b10\\s*kg\\b",
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-25",
 "feeduri": [
 {
 "id": 1096,
@@ -617,6 +629,17 @@
 "id": "Tx5g_tTfbd1E",
 "brand": "Albatros",
 "url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/albatros/463669-masina-de-spalat-rufe-semiautomata-albatros-wms10-4-spalare-10-kg-stoarcere-6-5-kg-500w-200w-alb-verde/",
+"pret_vechi": null
+},
+{
+"titlu": "Samus Masina de spalat rufe Samus WSNDI-10146, 10 kg, 15 programe, 1400 rot/min, clas energetic A, Alb",
+"pret": 1593.0,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/408457/full/samus-masina-de-spalat-rufe-samus-wsndi-10146-10-kg-15-programe-1400-rot-min-clas-energetic-a-alb-1305415.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fsamus%2F408457-masina-de-spalat-rufe-samus-wsndi-10146-10-kg-15-programe-1400-rot-min-clas-energetic-a-alb%2F",
+"magazin": "dwyn.ro",
+"id": "bcA_-eBM68Xn",
+"brand": "Samus",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/samus/408457-masina-de-spalat-rufe-samus-wsndi-10146-10-kg-15-programe-1400-rot-min-clas-energetic-a-alb/",
 "pret_vechi": null
 },
 {
@@ -653,17 +676,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "HAIER Masina de spalat rufe Haier HW100-BP14929A-S I-Pro Series 1, 10 kg, 1400 rpm, clasa A, Inverter, abur, alb",
-"pret": 2135.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/412603/full/haier-masina-de-spalat-rufe-haier-hw100-bp14929a-s-i-pro-series-1-10-kg-1400-rpm-clasa-a-inverter-abur-alb-1596706.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fhaier%2F412603-masina-de-spalat-rufe-haier-hw100-bp14929a-s-i-pro-series-1-10-kg-1400-rpm-clasa-a-inverter-abur-alb%2F",
-"magazin": "dwyn.ro",
-"id": "1iuu-OMFb3sB",
-"brand": "HAIER",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/haier/412603-masina-de-spalat-rufe-haier-hw100-bp14929a-s-i-pro-series-1-10-kg-1400-rpm-clasa-a-inverter-abur-alb/",
-"pret_vechi": null
-},
-{
 "titlu": "Masina de spalat rufe Candy Ultra Hygiene HES 1410TWME/1-S, 10 kg, 1400 rpm, Clasa A (Alb)",
 "pret": 2213.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4078%2F4078507%2Fmasina-de-spalat-rufe-candy-ul-63eb92d3629e9.JPG&type=auto&width=500&sign=-2LdfAPpesHpnzPX6hg0j-swTbGTRJtR3kSOZqAOIxc",
@@ -672,6 +684,28 @@
 "id": "TE0x9FVEXS6k",
 "brand": "Candy",
 "url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/candy-masina-de-spalat-rufe-candy-ultra-hygiene-hes-1410twme-1-s-10-kg-1400-rpm-clasa-a-alb-4078507.html",
+"pret_vechi": null
+},
+{
+"titlu": "HEINNER Masina de spalat rufe Heinner HWM-M1014IVKA30, 10 kg, 1400 rpm, Inverter, Steam, 14 programe, clasa A, Alb",
+"pret": 2238.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/510631/full/heinner-masina-de-spalat-rufe-heinner-hwm-m1014ivka30-10-kg-1400-rpm-inverter-steam-14-programe-clasa-a-alb-1664992.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fheinner%2F510631-masina-de-spalat-rufe-heinner-hwm-m1014ivka30-10-kg-1400-rpm-inverter-steam-14-programe-clasa-a-alb%2F",
+"magazin": "dwyn.ro",
+"id": "pqcR2KVYMTzM",
+"brand": "HEINNER",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/heinner/510631-masina-de-spalat-rufe-heinner-hwm-m1014ivka30-10-kg-1400-rpm-inverter-steam-14-programe-clasa-a-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "HEINNER Masina de spalat rufe Heinner HWM-M1014IVKSA30, 10 kg, 1400 rpm, Inverter, Steam, 14 programe, clasa A, Argintiu",
+"pret": 2366.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/510628/full/heinner-masina-de-spalat-rufe-heinner-hwm-m1014ivksa30-10-kg-1400-rpm-inverter-steam-14-programe-clasa-a-argintiu-inchis-1665013.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fheinner%2F510628-masina-de-spalat-rufe-heinner-hwm-m1014ivksa30-10-kg-1400-rpm-inverter-steam-14-programe-clasa-a-argintiu-inchis%2F",
+"magazin": "dwyn.ro",
+"id": "h8Rgp7J0i0L3",
+"brand": "HEINNER",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/heinner/510628-masina-de-spalat-rufe-heinner-hwm-m1014ivksa30-10-kg-1400-rpm-inverter-steam-14-programe-clasa-a-argintiu-inchis/",
 "pret_vechi": null
 },
 {
@@ -742,7 +776,7 @@
 "titlu": "Mașini de spălat cu uscător",
 "nota": null,
 "in_text": "\\buscător\\b",
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-25",
 "feeduri": [
 {
 "id": 1096,
@@ -818,6 +852,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "HEINNER Masina de spalat rufe cu uscator Heinner HWDM-H9614A10, 9/6 kg, 1400 rpm, Inverter, Allergy Steam, 15 programe,",
+"pret": 2158.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/510616/full/heinner-masina-de-spalat-rufe-cu-uscator-heinner-hwdm-h9614a10-9-6-kg-1400-rpm-inverter-allergy-steam-15-programe-clasa-a-alb-1664980.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fheinner%2F510616-masina-de-spalat-rufe-cu-uscator-heinner-hwdm-h9614a10-9-6-kg-1400-rpm-inverter-allergy-steam-15-programe-clasa-a-alb%2F",
+"magazin": "dwyn.ro",
+"id": "pV_DLGivf6HI",
+"brand": "HEINNER",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/heinner/510616-masina-de-spalat-rufe-cu-uscator-heinner-hwdm-h9614a10-9-6-kg-1400-rpm-inverter-allergy-steam-15-programe-clasa-a-alb/",
+"pret_vechi": null
+},
+{
 "titlu": "Masina de spalat rufe cu uscator HEINNER HWDM-M1014IVKB, 10 kg spalare, 7 kg uscare, 1400 RPM, Clasa B, 15 programe (Alb",
 "pret": 2175.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4235%2F4235706%2Foverlay_76c68ea4e72c77c5fb371087d601db70.jpg&type=auto&width=500&sign=ikRf8_TFxBy8OaEHssY2Lo8aKrhgaXYKQMZkdf3uoRg",
@@ -863,7 +908,7 @@
 },
 {
 "titlu": "CANDY Masina de spalat rufe cu uscator CANDY CSO486TWMB6/1-S, 8 kg, 1400 rpm, Clasa A, Wi-Fi, Alb",
-"pret": 2233.99,
+"pret": 2228.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/399793/full/candy-candy-cso486twmb6-1-s-washing-machine-a-inverter-front-loading-8kg-depth-54-cm-white-1238914.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F399793-masina-de-spalat-rufe-cu-uscator-candy-cso486twmb6-1-s-8-kg-1400-rpm-clasa-a-wi-fi-alb%2F",
 "magazin": "dwyn.ro",
@@ -874,7 +919,7 @@
 },
 {
 "titlu": "Beko Masina de spalat rufe cu uscator Beko BMM5DFO5741WPB, 7 kg spalare, 5 kg uscare, 1400 rpm, Clasa A spalare, Alb",
-"pret": 2561.99,
+"pret": 2562.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/380081/full/beko-beko-bmm5dfo5741wpb-washing-machine-with-dryer-free-standing-front-loading-washing-7-kg-drying-5-kg-white-1117205.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fbeko%2F380081-masina-de-spalat-rufe-cu-uscator-beko-bmm5dfo5741wpb-7-kg-spalare-5-kg-uscare-1400-rpm-clasa-a-spalare-alb%2F",
 "magazin": "dwyn.ro",
@@ -895,14 +940,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Beko Masina de spalat rufe cu uscator Beko BM5DFT49442WB, SteamCure, 9/6 kg, 1400rpm, alb",
-"pret": 3323.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/383417/full/beko-masina-de-spalat-rufe-cu-uscator-beko-bm5dft49442wb-steamcure-9-6-kg-1400rpm-alb-1167350.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fbeko%2F383417-masina-de-spalat-rufe-cu-uscator-beko-bm5dft49442wb-steamcure-9-6-kg-1400rpm-alb%2F",
+"titlu": "Xiaomi Masina de spalat rufe cu uscator Xiaomi Mijia, incarcare frontala, spalare 8 kg",
+"pret": 3270.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/521995/full/xiaomi-xiaomi-mijia-front-load-washer-dryer-8kg-1668598.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fxiaomi%2F521995-masina-de-spalat-rufe-cu-uscator-xiaomi-mijia-incarcare-frontala-spalare-8-kg%2F",
 "magazin": "dwyn.ro",
-"id": "ecIUfHHYFylN",
-"brand": "Beko",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/beko/383417-masina-de-spalat-rufe-cu-uscator-beko-bm5dft49442wb-steamcure-9-6-kg-1400rpm-alb/",
+"id": "lAqUAWWn7rkz",
+"brand": "Xiaomi",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/xiaomi/521995-masina-de-spalat-rufe-cu-uscator-xiaomi-mijia-incarcare-frontala-spalare-8-kg/",
 "pret_vechi": null
 },
 {
@@ -914,17 +959,6 @@
 "id": "Ao9y6vG32lSb",
 "brand": "Beko",
 "url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/beko/398707-masina-de-spalat-rufe-cu-uscator-beko-bm5dft49442pb-clasa-d-steamcure-9-6-kg-1400-rpm-negru/",
-"pret_vechi": null
-},
-{
-"titlu": "Beko Masina de spalat rufe cu uscator Beko B7DFT68442MES, Clasa D, SteamCure, 8/5 kg, 1400rpm, HomeWhiz, Gri",
-"pret": 3632.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/371060/full/beko-masina-de-spalat-rufe-cu-uscator-beko-b7dft68442mes-clasa-d-steamcure-8-5-kg-1400rpm-homewhiz-gri-1057436.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fbeko%2F371060-masina-de-spalat-rufe-cu-uscator-beko-b7dft68442mes-clasa-d-steamcure-8-5-kg-1400rpm-homewhiz-gri%2F",
-"magazin": "dwyn.ro",
-"id": "SOitcRyfE91m",
-"brand": "Beko",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/beko/371060-masina-de-spalat-rufe-cu-uscator-beko-b7dft68442mes-clasa-d-steamcure-8-5-kg-1400rpm-homewhiz-gri/",
 "pret_vechi": null
 }
 ],
@@ -940,7 +974,7 @@
 "titlu": "Mașini de spălat slim",
 "nota": null,
 "in_text": "\\bslim\\b",
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-25",
 "feeduri": [
 {
 "id": 1539,
@@ -957,6 +991,17 @@
 ],
 "produse": [
 {
+"titlu": "Masina de spalat rufe Slim Heinner HWM-M6010SMD++, 6 kg, 1000 rpm, Clasa D, Dislay digital, Blocare acces copii, Alb",
+"pret": 1099.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4131%2F4131402%2F656ee7af680d2.jpg&type=auto&width=500&sign=GcKCtkvKfAOjzKMl5J4nsJEktyPHfYGdM_abw_LWBkA",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fheinner-masina-de-spalat-rufe-slim-heinner-hwm-m6010smd-6-kg-1000-rpm-clasa-d-dislay-digital-blocare-acces-copii-alb-4131402.html",
+"magazin": "evomag.ro",
+"id": "8UwVBE562wfh",
+"brand": "Heinner",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/heinner-masina-de-spalat-rufe-slim-heinner-hwm-m6010smd-6-kg-1000-rpm-clasa-d-dislay-digital-blocare-acces-copii-alb-4131402.html",
+"pret_vechi": 1199.99
+},
+{
 "titlu": "Masina de spalat rufe Albatros AWM1265, 6 Kg, 15 programe, 1200 rotatii, Clasa energetica E, Model slim (Alb)",
 "pret": 1110.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4316%2F4316684%2F6ab26f6892dde.jpg&type=auto&width=500&sign=tnOrurDf3ImWOL3RlvB-AU3YVci4k3DDQodQWnFeI-g",
@@ -966,17 +1011,6 @@
 "brand": "Albatros",
 "url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/albatros-masina-de-spalat-rufe-albatros-awm1265-6-kg-15-programe-1200-rotatii-clasa-energetica-e-model-slim-alb-4316684.html",
 "pret_vechi": null
-},
-{
-"titlu": "Masina de spalat rufe Slim Heinner HWM-M6010SMD++, 6 kg, 1000 rpm, Clasa D, Dislay digital, Blocare acces copii, Alb",
-"pret": 1140.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4131%2F4131402%2F656ee7af680d2.jpg&type=auto&width=500&sign=GcKCtkvKfAOjzKMl5J4nsJEktyPHfYGdM_abw_LWBkA",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fheinner-masina-de-spalat-rufe-slim-heinner-hwm-m6010smd-6-kg-1000-rpm-clasa-d-dislay-digital-blocare-acces-copii-alb-4131402.html",
-"magazin": "evomag.ro",
-"id": "8UwVBE562wfh",
-"brand": "Heinner",
-"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/heinner-masina-de-spalat-rufe-slim-heinner-hwm-m6010smd-6-kg-1000-rpm-clasa-d-dislay-digital-blocare-acces-copii-alb-4131402.html",
-"pret_vechi": 1199.99
 },
 {
 "titlu": "Masina de spalat rufe Slim Heinner HWM-M7012SMD++, 7 kg, 1200 rpm, Clasa D, Dislay digital, Blocare acces copii, Alb",
@@ -1024,6 +1058,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Masina de spalat rufe Slim Candy EY 27SB7G-S, ProActive Wash, Fresh Vapor, Tambur delicat, Antibacterian, Clean Shield,",
+"pret": 1653.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4290%2F4290366%2F69c7c2d706172.jpg&type=auto&width=500&sign=B02wY0LM2g_PWBHFBnODiG40VcskT_Ug_Vm5PTdgYIA",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fcandy-masina-de-spalat-rufe-slim-candy-ey-27sb7g-s-proactive-wash-fresh-vapor-tambur-delicat-antibacterian-clean-shield-ai-silent-start-intarziat-7-kg-1200-rpm-clasa-a-gri-inchis-4290366.html",
+"magazin": "evomag.ro",
+"id": "3ViZLzjx6_SH",
+"brand": "Candy",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/candy-masina-de-spalat-rufe-slim-candy-ey-27sb7g-s-proactive-wash-fresh-vapor-tambur-delicat-antibacterian-clean-shield-ai-silent-start-intarziat-7-kg-1200-rpm-clasa-a-gri-inchis-4290366.html",
+"pret_vechi": null
+},
+{
 "titlu": "CANDY Masina de spalat rufe slim Candy Smart CSS4 272DWB4/1-S, 7 kg, 1200 rpm, abur, Kilo Detector, clasa B",
 "pret": 1657.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/424933/full/candy-masina-de-spalat-rufe-slim-candy-smart-css4-272dwb4-1-s-7-kg-1200-rpm-abur-kilo-detector-clasa-b-1596424.jpg",
@@ -1032,17 +1077,6 @@
 "id": "Z2G0nJjTT-eW",
 "brand": "CANDY",
 "url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/424933-masina-de-spalat-rufe-slim-candy-smart-css4-272dwb4-1-s-7-kg-1200-rpm-abur-kilo-detector-clasa-b/",
-"pret_vechi": null
-},
-{
-"titlu": "Masina de spalat rufe Slim Candy EY 27SB7G-S, ProActive Wash, Fresh Vapor, Tambur delicat, Antibacterian, Clean Shield,",
-"pret": 1699.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4290%2F4290366%2F69c7c2d706172.jpg&type=auto&width=500&sign=B02wY0LM2g_PWBHFBnODiG40VcskT_Ug_Vm5PTdgYIA",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fcandy-masina-de-spalat-rufe-slim-candy-ey-27sb7g-s-proactive-wash-fresh-vapor-tambur-delicat-antibacterian-clean-shield-ai-silent-start-intarziat-7-kg-1200-rpm-clasa-a-gri-inchis-4290366.html",
-"magazin": "evomag.ro",
-"id": "3ViZLzjx6_SH",
-"brand": "Candy",
-"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/candy-masina-de-spalat-rufe-slim-candy-ey-27sb7g-s-proactive-wash-fresh-vapor-tambur-delicat-antibacterian-clean-shield-ai-silent-start-intarziat-7-kg-1200-rpm-clasa-a-gri-inchis-4290366.html",
 "pret_vechi": null
 },
 {
@@ -1149,16 +1183,7 @@
 "nota": null,
 "in_text": null,
 "actualizat": "2026-12-21",
-"feeduri": [
-{
-"id": 1539,
-"magazin": "dwyn.ro"
-},
-{
-"id": 1096,
-"magazin": "evomag.ro"
-}
-],
+"feeduri": [],
 "produse": [
 {
 "titlu": "CANDY Masina de spalat rufe slim Candy ProWash 300 GD 38SB6-S, 8 kg, 1300 rpm, Inverter, abur, clasa A",
@@ -1183,7 +1208,7 @@
 "titlu": "Mașini de spălat vase de 45 cm",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-25",
 "feeduri": [
 {
 "id": 1539,
@@ -1277,6 +1302,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "hansa Masina de spalat vase incorporabila Hansa ZIM466ELH, 10 seturi, 6 programe, Clasa D, 45 cm",
+"pret": 1890.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/373241/full/hansa-masina-de-spalat-vase-incorporabila-hansa-zim466elh-10-seturi-6-programe-clasa-d-45-cm-1062893.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-vase%2Fhansa%2F373241-masina-de-spalat-vase-incorporabila-hansa-zim466elh-10-seturi-6-programe-clasa-d-45-cm%2F",
+"magazin": "dwyn.ro",
+"id": "TUd4CMteHHcm",
+"brand": "hansa",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-vase/hansa/373241-masina-de-spalat-vase-incorporabila-hansa-zim466elh-10-seturi-6-programe-clasa-d-45-cm/",
+"pret_vechi": null
+},
+{
 "titlu": "Masina de spalat vase incorporabila Hansa ZIM435H, 9 seturi, 5 programe, Clasa E, HalfLoad, Pornire programabila, 45 cm",
 "pret": 2079.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4221%2F4221387%2F6822f353988cd.jpg&type=auto&width=500&sign=iW93pFEoG0JAoo5I5CZZNpDjSW_QHu3NCQwtbi5bYM4",
@@ -1288,17 +1324,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "INDESIT Masina de spalat vase incorporabila DSIO3T224CEID, 10 seturi, 9 programe, A++, 45cm, Alb",
-"pret": 2266.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/438628/full/indesit-dishwasher-dsio3t224ceid-1430347.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-vase%2Findesit%2F438628-masina-de-spalat-vase-incorporabila-dsio3t224ceid-10-seturi-9-programe-a-plus-plus-45cm-alb%2F",
-"magazin": "dwyn.ro",
-"id": "hpu5B8qY5tOA",
-"brand": "INDESIT",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-vase/indesit/438628-masina-de-spalat-vase-incorporabila-dsio3t224ceid-10-seturi-9-programe-a-plus-plus-45cm-alb/",
-"pret_vechi": null
-},
-{
 "titlu": "Masina de spalat vase incorporabila Bosch SPV2IKX10E, 9 seturi, 5 programe, Clasa F, Home Connect, 45 cm",
 "pret": 2299.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F3813%2F3813914%2Fmasina-de-spalat-vase-incorpor-607e716d76389.JPG&type=auto&width=500&sign=OADkQOVJ5JANEqoEnzgUOtZlDzqV4iAaCDTFSjzHMpo",
@@ -1307,17 +1332,6 @@
 "id": "gYx_-Ek-Ri0O",
 "brand": "BOSCH",
 "url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-vase/bosch-masina-de-spalat-vase-incorporabila-bosch-spv2ikx10e-9-seturi-5-programe-clasa-f-home-connect-45-cm-3813914.html",
-"pret_vechi": null
-},
-{
-"titlu": "Beko Masina de spalat vase semi-incorporabila Beko DVS05024S, 10 seturi, 5 programe, 45 cm, Argintiu",
-"pret": 2438.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202305231058/203102/full/beko-masina-de-spalat-vase-beko-dvs05024s-10-seturi-5-programe-argintiu-423188.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-vase%2Fbeko%2F203102-masina-de-spalat-vase-semi-incorporabila-beko-dvs05024s-10-seturi-5-programe-45-cm-argintiu%2F",
-"magazin": "dwyn.ro",
-"id": "BcagmEU2tse2",
-"brand": "Beko",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-vase/beko/203102-masina-de-spalat-vase-semi-incorporabila-beko-dvs05024s-10-seturi-5-programe-45-cm-argintiu/",
 "pret_vechi": null
 }
 ],
@@ -6127,6 +6141,18 @@
 ]
 },
 {
+"slug": "laptop-sub-3000-lei",
+"tema": "laptopuri",
+"tema_nume": "Laptopuri",
+"titlu": "Laptopuri sub 3.000 lei",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-25",
+"feeduri": [],
+"produse": [],
+"magazine": []
+},
+{
 "slug": "telefon-256-gb",
 "tema": "telefoane",
 "tema_nume": "Telefoane",
@@ -6233,6 +6259,18 @@
 "magazine": [
 "dwyn.ro"
 ]
+},
+{
+"slug": "telefon-128-gb",
+"tema": "telefoane",
+"tema_nume": "Telefoane",
+"titlu": "Telefoane cu 128 GB",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-25",
+"feeduri": [],
+"produse": [],
+"magazine": []
 },
 {
 "slug": "telefon-5g",
@@ -8794,6 +8832,18 @@
 "dwyn.ro",
 "evomag.ro"
 ]
+},
+{
+"slug": "tableta-sub-1000-lei",
+"tema": "tablete",
+"tema_nume": "Tablete",
+"titlu": "Tablete sub 1.000 lei",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-25",
+"feeduri": [],
+"produse": [],
+"magazine": []
 },
 {
 "slug": "aspirator-robot-cu-mop",
@@ -27853,7 +27903,7 @@
 "titlu": "SSD de 1 TB",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-20",
+"actualizat": "2026-12-25",
 "feeduri": [
 {
 "id": 1096,
@@ -27874,19 +27924,30 @@
 ],
 "produse": [
 {
-"titlu": "SSD intern Kingston NV3, 1TB, PCI Express 4.0 NVMe M.2",
-"pret": 961.06,
-"imagine": "http://1cctv.ro/116198/ssd-intern-kingston-nv3-1tb-pci-express-40-nvme-m2.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fssd%2F37722-ssd-intern-kingston-nv3-1tb-pci-express-40-nvme-m2.html%3Futm_source%3D2performant",
+"titlu": "SSD Goodram CX400 1TB 2.5\"",
+"pret": 538.76,
+"imagine": "http://www.itarena.ro/images/products/2021-12-13/original/344356_jpg.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fsolid_state_drive_ssd%2Fssd_goodram_cx400_1tb_25.html",
+"magazin": "itarena.ro",
+"id": "aUFNEbQRE5tW",
+"brand": "Goodram",
+"url_magazin": "https://www.itarena.ro/solid_state_drive_ssd/ssd_goodram_cx400_1tb_25.html",
+"pret_vechi": null
+},
+{
+"titlu": "SSD intern Kingston NV3, 1 TB, PCI Express 4.0 x4, NVMe, M.2",
+"pret": 964.2,
+"imagine": "http://1cctv.ro/116198/ssd-intern-kingston-nv3-1-tb-pci-express-40-x4-nvme-m2.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fssd%2F37722-ssd-intern-kingston-nv3-1-tb-pci-express-40-x4-nvme-m2.html%3Futm_source%3D2performant",
 "magazin": "1cctv.ro",
 "id": "RIQrm4g1Uyfj",
 "brand": "KINGSTON",
-"url_magazin": "https://1cctv.ro/ro/ssd/37722-ssd-intern-kingston-nv3-1tb-pci-express-40-nvme-m2.html?utm_source=2performant",
+"url_magazin": "https://1cctv.ro/ro/ssd/37722-ssd-intern-kingston-nv3-1-tb-pci-express-40-x4-nvme-m2.html?utm_source=2performant",
 "pret_vechi": null
 },
 {
 "titlu": "SSD Samsung 990 EVO 1TB PCI Express 4.0",
-"pret": 1030.5,
+"pret": 1030.54,
 "imagine": "http://1cctv.ro/167641/ssd-samsung-990-evo-1tb-pci-express-40.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fssd%2F43135-ssd-samsung-990-evo-1tb-pci-express-40.html%3Futm_source%3D2performant",
 "magazin": "1cctv.ro",
@@ -27897,7 +27958,7 @@
 },
 {
 "titlu": "SSD extern Kingston XS1000R, 1 TB, USB 3.2 Gen 2, Rosu",
-"pret": 1205.34,
+"pret": 1209.28,
 "imagine": "http://1cctv.ro/116201/ssd-extern-kingston-xs1000r-1-tb-usb-32-gen-2-rosu.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fhdd-extern%2F37725-ssd-extern-kingston-xs1000r-1-tb-usb-32-gen-2-rosu.html%3Futm_source%3D2performant",
 "magazin": "1cctv.ro",
@@ -27908,7 +27969,7 @@
 },
 {
 "titlu": "SSD Samsung 9100 PRO 1TB NVMe PCIe 5.0",
-"pret": 1474.07,
+"pret": 1474.12,
 "imagine": "http://1cctv.ro/164611/ssd-samsung-9100-pro-1tb-nvme-pcie-50.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fssd%2F41275-ssd-samsung-9100-pro-1tb-nvme-pcie-50.html%3Futm_source%3D2performant",
 "magazin": "1cctv.ro",
@@ -27927,55 +27988,10 @@
 "brand": "Western Digital",
 "url_magazin": "https://www.itarena.ro/solid_state_drive_ssd/ssd_extern_western_digital_my_passport_ssd_1tb_usb_32_gold.html",
 "pret_vechi": null
-},
-{
-"titlu": "SSD Extern Western Digital My Passport 1TB, USB 3.2 Gen2 Type-C (Auriu)",
-"pret": 1730.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F3815%2F3815503%2Fssd-extern-western-digital-my-609e666a8b7ac.png&type=auto&width=500&sign=1oGNnL2IS5_BcLhHjBuLeLiKK0yv22m4LsmzQ_3uYgo",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fcomponente-pc-gaming-solid-state-drive-ssd%2Fwestern-digital-ssd-extern-western-digital-my-passport-1tb-usb-3.2-gen2-type-c-auriu-3815503.html",
-"magazin": "evomag.ro",
-"id": "psbt-3qnmrKt",
-"brand": "Western Digital",
-"url_magazin": "https://www.evomag.ro/componente-pc-gaming-solid-state-drive-ssd/western-digital-ssd-extern-western-digital-my-passport-1tb-usb-3.2-gen2-type-c-auriu-3815503.html",
-"pret_vechi": null
-},
-{
-"titlu": "SSD Lexar TouchLock LSL280X001T-RNSNG, 1TB, AES 128 biti",
-"pret": 1774.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4326%2F4326229%2Flsl280x001t-rnsng-6b16a5a8f05c4.png&type=auto&width=500&sign=m6bN1FnYq4YvI4i0pw5MW6NPfpDtmwUGDIXDKEsrVRQ",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ffoto-video-diverse-foto%2Flexar-ssd-lexar-touchlock-lsl280x001t-rnsng-1tb-aes-128-biti-4326229.html",
-"magazin": "evomag.ro",
-"id": "udiAXeV3FJh3",
-"brand": "Lexar",
-"url_magazin": "https://www.evomag.ro/foto-video-diverse-foto/lexar-ssd-lexar-touchlock-lsl280x001t-rnsng-1tb-aes-128-biti-4326229.html",
-"pret_vechi": null
-},
-{
-"titlu": "SSD Portabil SAMSUNG P9 MU-PJ1T0G/WW, 1TB, USB4 Gen 3x2",
-"pret": 1784.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4326%2F4326384%2Fmu-pj1t0gww-6b17bbb8e2585.png&type=auto&width=500&sign=MbURFAo2wo2KfFp-off_0gOSC2xUip8JcOo00V_t_uI",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fcomponente-pc-gaming-solid-state-drive-ssd%2Fsamsung-ssd-portabil-samsung-p9-mu-pj1t0g-ww-1tb-usb4-gen-3x2-4326384.html",
-"magazin": "evomag.ro",
-"id": "O1VeSrn1orUT",
-"brand": "Samsung",
-"url_magazin": "https://www.evomag.ro/componente-pc-gaming-solid-state-drive-ssd/samsung-ssd-portabil-samsung-p9-mu-pj1t0g-ww-1tb-usb4-gen-3x2-4326384.html",
-"pret_vechi": null
-},
-{
-"titlu": "SSD extern Lexar Muse Ultra Slim LSL460M001T-RNCNG, 1TB, USB-C",
-"pret": 1785.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4326%2F4326233%2Flsl460m001t-rncng-6b16b00a39caf.jpg&type=auto&width=500&sign=bpcnL2L3x-Pi34WwAV43HSVg53u0ASVS8ksue3JZGcQ",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fcomponente-pc-gaming-solid-state-drive-ssd%2Flexar-ssd-extern-lexar-muse-ultra-slim-lsl460m001t-rncng-1tb-usb-c-4326233.html",
-"magazin": "evomag.ro",
-"id": "1h_a_atlFQmS",
-"brand": "Lexar",
-"url_magazin": "https://www.evomag.ro/componente-pc-gaming-solid-state-drive-ssd/lexar-ssd-extern-lexar-muse-ultra-slim-lsl460m001t-rncng-1tb-usb-c-4326233.html",
-"pret_vechi": null
 }
 ],
 "magazine": [
 "1cctv.ro",
-"evomag.ro",
 "itarena.ro"
 ]
 },
@@ -27986,7 +28002,7 @@
 "titlu": "Plăci video NVIDIA RTX",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-20",
+"actualizat": "2026-12-25",
 "feeduri": [
 {
 "id": 1096,
@@ -28029,6 +28045,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "CORSAIR Waterblock placa video Corsair Hydro X Series XG7 RGB, pentru GeForce RTX 2070 Founders Edition, cupru nichelat,",
+"pret": 1318.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/507736/full/corsair-water-block-pentru-placa-video-hydro-x-series-xg7-rgb-20-series-2070-fe-1629811.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcooling-video%2Fcorsair%2F507736-waterblock-placa-video-corsair-hydro-x-series-xg7-rgb-pentru-geforce-rtx-2070-founders-edition-cupru-nichelat-negru%2F",
+"magazin": "dwyn.ro",
+"id": "6wQMq3eJXGOC",
+"brand": "CORSAIR",
+"url_magazin": "https://www.dwyn.ro/cooling-video/corsair/507736-waterblock-placa-video-corsair-hydro-x-series-xg7-rgb-pentru-geforce-rtx-2070-founders-edition-cupru-nichelat-negru/",
+"pret_vechi": null
+},
+{
 "titlu": "Placa video ASUS GeForce RTX 3060 DUAL OC V2 12GB GDDR6 192-bit",
 "pret": 1533.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F3817%2F3817073%2Fplaca-video-asus-geforce-rtx-3-60bf4d34411d9.jpg&type=auto&width=500&sign=Mj-Z_9xLU60lJ1la--W758FzH9axEZIvsLGL5lEvJok",
@@ -28041,7 +28068,7 @@
 },
 {
 "titlu": "Placa video ASUS GeForce RTX 3050 DUAL OC 6GB GDDR6 96-bit",
-"pret": 1699.99,
+"pret": 1599.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4143%2F4143553%2Fplaca-video-asus-geforce-rtx-3-65d5f22018713.JPG&type=auto&width=500&sign=7qmj-pPckhmRBekgEGlNGbG80NIuDSvZ6r2O5dKC2Kg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fcomponente-pc-gaming-placi-video%2Fasus-placa-video-asus-geforce-rtx-3050-dual-oc-6gb-gddr6-96-bit-4143553.html",
 "magazin": "evomag.ro",
@@ -28063,7 +28090,7 @@
 },
 {
 "titlu": "Placa video MSI GeForce RTX 3050 VENTUS 2X E OC 6GB GDDR6 96-bit",
-"pret": 1922.99,
+"pret": 1830.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4194%2F4194876%2Fplaca-video-msi-geforce-rtx-30-67628977535a7.jpg&type=auto&width=500&sign=WkWjFGHf--VG1PBZGHJlDyaoXvs2PPBHf3xjeb5RSQ0",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fcomponente-pc-gaming-placi-video%2Fmsi-placa-video-msi-geforce-rtx-3050-ventus-2x-e-oc-6gb-gddr6-96-bit-4194876.html",
 "magazin": "evomag.ro",
@@ -28073,69 +28100,47 @@
 "pret_vechi": null
 },
 {
-"titlu": "Placa video GIGABYTE GeForce RTX 5050 D6 8GB GDDR6 128-bit DLSS 4.0",
+"titlu": "Placa video GIGABYTE RTX 5050 WINDFORCE OC 8GB GDDR6 128-bit",
 "pret": 2399.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4250%2F4250271%2Fgeforce-rtx-5050-d6-8g-gddr6-68dbd369619a7.jpg&type=auto&width=500&sign=Sejpu1WaGETiMgUE9imJh67u2VbFdbEK7kmpcCQqmrg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fcomponente-pc-gaming-placi-video%2Fgigabyte-placa-video-gigabyte-geforce-rtx-5050-d6-8gb-gddr6-128-bit-dlss-4.0-4250271.html",
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4261%2F4261156%2Fplaca-video-gigabyte-rtx-5050-691b1b3a99066.jpg&type=auto&width=500&sign=nA2dQW93Zi3wgC44s0XUYVA7fb97qPIqdCbOdw4O3Ps",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fcomponente-pc-gaming-placi-video%2Fgigabyte-placa-video-gigabyte-rtx-5050-windforce-oc-8gb-gddr6-128-bit-4261156.html",
 "magazin": "evomag.ro",
-"id": "w5rNYR4MDukx",
+"id": "1Du1EsBtbCbt",
 "brand": "GIGABYTE",
-"url_magazin": "https://www.evomag.ro/componente-pc-gaming-placi-video/gigabyte-placa-video-gigabyte-geforce-rtx-5050-d6-8gb-gddr6-128-bit-dlss-4.0-4250271.html",
+"url_magazin": "https://www.evomag.ro/componente-pc-gaming-placi-video/gigabyte-placa-video-gigabyte-rtx-5050-windforce-oc-8gb-gddr6-128-bit-4261156.html",
 "pret_vechi": null
 },
 {
-"titlu": "Placa video PALIT GeForce RTX 5060 Ti INFINITY 3 16GB 128-Bit GDDR7 DLSS 4.0",
-"pret": 2518.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4219%2F4219824%2Fplaca-video-palit-geforce-rtx-6819e2a4b63d6.png&type=auto&width=500&sign=JWYjkeU8IunG9hnkbHElvJ54cv5z3cRzJqmH3rXzlbw",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fcomponente-pc-gaming-placi-video%2Fpalit-placa-video-palit-geforce-rtx-5060-ti-infinity-3-16gb-128-bit-gddr7-dlss-4.0-4219824.html",
+"titlu": "Placa video MSI RTX 5050 SHADOW 2X OC 8GB GDDR6 128-bit",
+"pret": 2399.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4238%2F4238372%2Fmsi-geforce-rtx-5050-8g-shadow-688a122415319.png&type=auto&width=500&sign=Y78FMrbX_w6ncYHOQ71U0cboVjmcJJwuOXxv9CsuAvg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fcomponente-pc-gaming-placi-video%2Fmsi-placa-video-msi-rtx-5050-shadow-2x-oc-8gb-gddr6-128-bit-4238372.html",
 "magazin": "evomag.ro",
-"id": "6lIgja8R0YEB",
-"brand": "Palit",
-"url_magazin": "https://www.evomag.ro/componente-pc-gaming-placi-video/palit-placa-video-palit-geforce-rtx-5060-ti-infinity-3-16gb-128-bit-gddr7-dlss-4.0-4219824.html",
-"pret_vechi": null
-},
-{
-"titlu": "Gigabyte Placa video GIGABYTE GeForce RTX 3060 GAMING OC Rev 2.0 LHR 12GB GDDR6 192-bit",
-"pret": 3138.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202106242018/170746/full/gigabyte-placa-video-gigabyte-geforce-rtx-3060-gaming-oc-rev-2-0-lhr-12gb-gddr6-192-bit-299936.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fplaci-video%2Fgigabyte%2F170746-placa-video-gigabyte-geforce-rtx-3060-gaming-oc-rev-2-0-lhr-12gb-gddr6-192-bit%2F",
-"magazin": "dwyn.ro",
-"id": "b6-sEAZmWyy4",
-"brand": "Gigabyte",
-"url_magazin": "https://www.dwyn.ro/placi-video/gigabyte/170746-placa-video-gigabyte-geforce-rtx-3060-gaming-oc-rev-2-0-lhr-12gb-gddr6-192-bit/",
-"pret_vechi": null
-},
-{
-"titlu": "MSI Placa video MSI GeForce RTX 5060, 8G INSPIRE 2X OC, GDDR7",
-"pret": 3154.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/377150/full/msi-placa-video-msi-geforce-rtx-5060-8g-inspire-2x-oc-gddr7-1146335.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fplaci-video%2Fmsi%2F377150-placa-video-msi-geforce-rtx-5060-8g-inspire-2x-oc-gddr7%2F",
-"magazin": "dwyn.ro",
-"id": "SSp1cx9oRKBw",
+"id": "tLHuhelokPRK",
 "brand": "MSI",
-"url_magazin": "https://www.dwyn.ro/placi-video/msi/377150-placa-video-msi-geforce-rtx-5060-8g-inspire-2x-oc-gddr7/",
-"pret_vechi": null
-},
-{
-"titlu": "Gigabyte Placa video Gigabyte GeForce RTX 5060 GAMING OC V2, 8GB GDDR7, 128-bit",
-"pret": 3899.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/481231/full/gigabyte-placa-video-gigabyte-geforce-rtx-5060-gaming-oc-v2-8gb-gddr7-128-bit-1652026.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fplaci-video%2Fgigabyte%2F481231-placa-video-gigabyte-geforce-rtx-5060-gaming-oc-v2-8gb-gddr7-128-bit%2F",
-"magazin": "dwyn.ro",
-"id": "jsinZ7aF-g8a",
-"brand": "Gigabyte",
-"url_magazin": "https://www.dwyn.ro/placi-video/gigabyte/481231-placa-video-gigabyte-geforce-rtx-5060-gaming-oc-v2-8gb-gddr7-128-bit/",
+"url_magazin": "https://www.evomag.ro/componente-pc-gaming-placi-video/msi-placa-video-msi-rtx-5050-shadow-2x-oc-8gb-gddr6-128-bit-4238372.html",
 "pret_vechi": null
 },
 {
 "titlu": "Gigabyte Placa video Gigabyte GeForce RTX 5060 WINDFORCE MAX OC V2, 8GB GDDR7, 128-bit",
-"pret": 3911.99,
+"pret": 3718.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/507973/full/gigabyte-geforce-rtx-5060-windforce-max-oc-v2-8gb-gddr7-128-bit-pcie-5-0-2-x-hdmi-2-x-dp-negru-1630963.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fplaci-video%2Fgigabyte%2F507973-placa-video-gigabyte-geforce-rtx-5060-windforce-max-oc-v2-8gb-gddr7-128-bit%2F",
 "magazin": "dwyn.ro",
 "id": "ec3Ri7UEni8L",
 "brand": "Gigabyte",
 "url_magazin": "https://www.dwyn.ro/placi-video/gigabyte/507973-placa-video-gigabyte-geforce-rtx-5060-windforce-max-oc-v2-8gb-gddr7-128-bit/",
+"pret_vechi": null
+},
+{
+"titlu": "Gigabyte Placa video Gigabyte GeForce RTX 5060 GAMING OC V2, 8GB GDDR7, 128-bit",
+"pret": 3777.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/481231/full/gigabyte-placa-video-gigabyte-geforce-rtx-5060-gaming-oc-v2-8gb-gddr7-128-bit-1652026.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fplaci-video%2Fgigabyte%2F481231-placa-video-gigabyte-geforce-rtx-5060-gaming-oc-v2-8gb-gddr7-128-bit%2F",
+"magazin": "dwyn.ro",
+"id": "jsinZ7aF-g8a",
+"brand": "Gigabyte",
+"url_magazin": "https://www.dwyn.ro/placi-video/gigabyte/481231-placa-video-gigabyte-geforce-rtx-5060-gaming-oc-v2-8gb-gddr7-128-bit/",
 "pret_vechi": null
 },
 {
@@ -28151,7 +28156,7 @@
 },
 {
 "titlu": "PNY Placa video PNY GeForce RTX 5060 Ti EPIC-X RGB OC Triple Fan, 16GB GDDR7, 128-bit",
-"pret": 5624.99,
+"pret": 5602.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/508033/full/pny-geforce-rtx-5060-ti-16gb-epic-x-rgb-oc-triple-fan-gddr7-128-bit-negru-1631239.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fplaci-video%2Fpny%2F508033-placa-video-pny-geforce-rtx-5060-ti-epic-x-rgb-oc-triple-fan-16gb-gddr7-128-bit%2F",
 "magazin": "dwyn.ro",
@@ -28161,19 +28166,30 @@
 "pret_vechi": null
 },
 {
-"titlu": "MSI Placa Video MSI GeForce RTX 5070 SHADOW 3X OC, 12G, GDDR7 192 bit, PCIE 5.0, 3x DP 1x HDMI",
-"pret": 6378.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202503142150/281475/full/msi-placa-video-msi-geforce-rtx-5070-shadow-3x-oc-12g-gddr7-192-bit-pcie-5-0-3x-dp-1x-hdmi-662893.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fplaci-video%2Fmsi%2F281475-placa-video-msi-geforce-rtx-5070-shadow-3x-oc-12g-gddr7-192-bit-pcie-5-0-3x-dp-1x-hdmi%2F",
+"titlu": "INNO3D Placa video INNO3D NVIDIA GeForce RTX 5060 Ti TWIN X2 OC, 16 GB GDDR7, 128-bit DLSS 4.0, Alb",
+"pret": 5764.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202508191322/363707/full/inno3d-placa-video-inno3d-nvidia-geforce-rtx-5060-ti-twin-x2-oc-16-gb-gddr7-128-bit-dlss-4-0-alb-1021955.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fplaci-video%2Finno3d%2F363707-placa-video-inno3d-nvidia-geforce-rtx-5060-ti-twin-x2-oc-16-gb-gddr7-128-bit-dlss-4-0-alb%2F",
 "magazin": "dwyn.ro",
-"id": "5ev_Ndl5XL-r",
-"brand": "MSI",
-"url_magazin": "https://www.dwyn.ro/placi-video/msi/281475-placa-video-msi-geforce-rtx-5070-shadow-3x-oc-12g-gddr7-192-bit-pcie-5-0-3x-dp-1x-hdmi/",
+"id": "a9YAroo2Zlkd",
+"brand": "INNO3D",
+"url_magazin": "https://www.dwyn.ro/placi-video/inno3d/363707-placa-video-inno3d-nvidia-geforce-rtx-5060-ti-twin-x2-oc-16-gb-gddr7-128-bit-dlss-4-0-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "Gigabyte Placa video Gigabyte GeForce RTX 5060 Ti WINDFORCE MAX OC, 16GB GDDR7, 128-bit, boost 2587 MHz, Negru",
+"pret": 5965.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/508000/full/gigabyte-placa-video-gigabyte-geforce-rtx-5060-ti-windforce-max-oc-16g-16-gb-128-bit-gddr7-1631086.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fplaci-video%2Fgigabyte%2F508000-placa-video-gigabyte-geforce-rtx-5060-ti-windforce-max-oc-16gb-gddr7-128-bit-boost-2587-mhz-negru%2F",
+"magazin": "dwyn.ro",
+"id": "XrFz8lT0Vugo",
+"brand": "Gigabyte",
+"url_magazin": "https://www.dwyn.ro/placi-video/gigabyte/508000-placa-video-gigabyte-geforce-rtx-5060-ti-windforce-max-oc-16gb-gddr7-128-bit-boost-2587-mhz-negru/",
 "pret_vechi": null
 },
 {
 "titlu": "Gigabyte Placa video Gigabyte AORUS GeForce RTX 5070 INFINITY, 12 GB GDDR7, 192-bit, PCIe 5.0",
-"pret": 6899.99,
+"pret": 6636.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/456244/full/gigabyte-placa-video-gigabyte-aorus-geforce-rtx-5070-infinity-12-gb-gddr7-192-bit-pcie-5-0-1651960.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fplaci-video%2Fgigabyte%2F456244-placa-video-gigabyte-aorus-geforce-rtx-5070-infinity-12-gb-gddr7-192-bit-pcie-5-0%2F",
 "magazin": "dwyn.ro",
@@ -28195,7 +28211,7 @@
 "titlu": "Drone cu cameră",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-20",
+"actualizat": "2026-12-25",
 "feeduri": [
 {
 "id": 6119,
@@ -28234,6 +28250,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Drona SKY97 Cu Camera FullHD cu Mentinere Altitudine si Brate Pliabile",
+"pret": 278.1,
+"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/drona_sky97_cu_camera_fullhd_cu_mentinere_altitudine_si_brate_pliabile.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Fdrona-sky97-cu-camera-fullhd-cu-mentinere-altitudine-si-brate-pliabile",
+"magazin": "gave.ro",
+"id": "9_EJHLWjEZRb",
+"brand": "GAVE",
+"url_magazin": "https://gave.ro/drona-sky97-cu-camera-fullhd-cu-mentinere-altitudine-si-brate-pliabile",
+"pret_vechi": 560.0
+},
+{
 "titlu": "Drona Andowl Sky 97 Cu Camera FullHD Mentinere Altitudine Brate Pliabile",
 "pret": 299.0,
 "imagine": "https://gave.ro/image/catalog/CATEGORII_OK/drona_andowl_sky_97_cu_camera_fullhd_mentinere_altitudine_brate_pliabile.jpg",
@@ -28254,17 +28281,6 @@
 "brand": "",
 "url_magazin": "https://bazarulonline.ro/lampa-solara-engros-tip-camera-de-supraveghere-q-ty032-clone",
 "pret_vechi": null
-},
-{
-"titlu": "Drona SKY97 Cu Camera FullHD cu Mentinere Altitudine si Brate Pliabile",
-"pret": 309.0,
-"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/drona_sky97_cu_camera_fullhd_cu_mentinere_altitudine_si_brate_pliabile.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Fdrona-sky97-cu-camera-fullhd-cu-mentinere-altitudine-si-brate-pliabile",
-"magazin": "gave.ro",
-"id": "9_EJHLWjEZRb",
-"brand": "GAVE",
-"url_magazin": "https://gave.ro/drona-sky97-cu-camera-fullhd-cu-mentinere-altitudine-si-brate-pliabile",
-"pret_vechi": 560.0
 },
 {
 "titlu": "Drona pliabila cu camera incorporata si lumini, decolare si aterizare automata, 54x8x37cm, negru",
@@ -28335,7 +28351,7 @@
 "titlu": "Camere de supraveghere Wi-Fi",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-20",
+"actualizat": "2026-12-25",
 "feeduri": [
 {
 "id": 6119,
@@ -28364,6 +28380,17 @@
 "id": "UWT8bRvmR0T_",
 "brand": "",
 "url_magazin": "https://bazarulonline.ro/camer-supraveghere-wifi-interior-4mp-engros-pan-tilt-360-baby-monitor-detectie-ai-viziune-nocturn-audio-bidirecional-alarm-control-vocal",
+"pret_vechi": null
+},
+{
+"titlu": "UB Camera de supraveghere 1920x1080p cu 8 LED Wifi 2MP zoom digital 4X",
+"pret": 60.15,
+"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/camera_de_supraveghere_1920x1080p_cu_8_led_wifi_2mp_zoom_digital_4x.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Fub-camera-de-supraveghere-1920x1080p-cu-8-led-wifi-2mp-zoom-digital-4x",
+"magazin": "gave.ro",
+"id": "hrlBjh8sFUO5",
+"brand": "GAVE",
+"url_magazin": "https://gave.ro/ub-camera-de-supraveghere-1920x1080p-cu-8-led-wifi-2mp-zoom-digital-4x",
 "pret_vechi": null
 },
 {
@@ -28411,15 +28438,15 @@
 "pret_vechi": 165.0
 },
 {
-"titlu": "UB Camera de supraveghere 1920x1080p cu 8 LED Wifi 2MP zoom digital 4X",
-"pret": 75.19,
-"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/camera_de_supraveghere_1920x1080p_cu_8_led_wifi_2mp_zoom_digital_4x.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Fub-camera-de-supraveghere-1920x1080p-cu-8-led-wifi-2mp-zoom-digital-4x",
+"titlu": "Camera supraveghere panoramica WiFi 360 Tip Bec Night Vision Detectare Miscare",
+"pret": 71.1,
+"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/Screenshot%202026-03-10%20at%2012.55.47.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Fcamera-supraveghere-panoramica-wifi-360-tip-bec-night-vision-detectare-miscare",
 "magazin": "gave.ro",
-"id": "hrlBjh8sFUO5",
+"id": "fRqwmPoku5b1",
 "brand": "GAVE",
-"url_magazin": "https://gave.ro/ub-camera-de-supraveghere-1920x1080p-cu-8-led-wifi-2mp-zoom-digital-4x",
-"pret_vechi": 205.0
+"url_magazin": "https://gave.ro/camera-supraveghere-panoramica-wifi-360-tip-bec-night-vision-detectare-miscare",
+"pret_vechi": 165.0
 },
 {
 "titlu": "Cameră de Supraveghere WiFi Smart Triplă Engros, Tip Bec E27, 3 Lentile, Vizualizare Panoramică 360°, Ecran Triplu, Nigh",
@@ -28433,28 +28460,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Camera supraveghere WiFi 8177HJ tip bec cu soclu E27 vedere nocturna",
-"pret": 78.09,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/271124281/image-3eab14dc39754bf8b44f91ff9975f200.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fcamera-supraveghere-wifi-8177hj-tip-bec-cu-soclu-e27-vedere-nocturna-9073149%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "zblFHi9M2XVY",
-"brand": "MIKI",
-"url_magazin": "https://infinity.ro/camera-supraveghere-wifi-8177hj-tip-bec-cu-soclu-e27-vedere-nocturna-9073149/p?utm_source=2performant",
-"pret_vechi": 181.5
-},
-{
-"titlu": "Camera supraveghere panoramica WiFi 360 Tip Bec Night Vision Detectare Miscare",
-"pret": 79.0,
-"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/Screenshot%202026-03-10%20at%2012.55.47.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Fcamera-supraveghere-panoramica-wifi-360-tip-bec-night-vision-detectare-miscare",
-"magazin": "gave.ro",
-"id": "fRqwmPoku5b1",
-"brand": "GAVE",
-"url_magazin": "https://gave.ro/camera-supraveghere-panoramica-wifi-360-tip-bec-night-vision-detectare-miscare",
-"pret_vechi": 165.0
-},
-{
 "titlu": "Cameră de Supraveghere WiFi Tip Bec E27 Engros, Lentilă Dublă, 1080P, Monitorizare Duală, Urmărire Automată, Control PTZ",
 "pret": 92.82,
 "imagine": "https://bazarulonline.ro/images/detailed/10638/1080p_Dual-Sensor_Security_Camera_Bundle.jpg",
@@ -28464,6 +28469,17 @@
 "brand": "",
 "url_magazin": "https://bazarulonline.ro/camer-de-supraveghere-wifi-tip-bec-e27-engros-lentil-dubl-1080p-monitorizare-dual-urmrire-automat-control-ptz-vedere-nocturn",
 "pret_vechi": null
+},
+{
+"titlu": "Camera De Supraveghere Full Color cu 28 LEDURI Smart si Wifi",
+"pret": 98.99,
+"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/camera_de_supraveghere_full_color_cu_28_leduri_smart_si_wifi.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Fcamera-de-supraveghere-full-color-cu-28-leduri-smart-si-wifi",
+"magazin": "gave.ro",
+"id": "QUxYSXj2OShu",
+"brand": "GAVE",
+"url_magazin": "https://gave.ro/camera-de-supraveghere-full-color-cu-28-leduri-smart-si-wifi",
+"pret_vechi": 249.0
 },
 {
 "titlu": "Camera de Supraveghere WiFi, Dubla, Model JT-8292, 1080p Full HD, Baby Monitor, cu Senzor de Miscare",
@@ -28499,17 +28515,6 @@
 "pret_vechi": 225.0
 },
 {
-"titlu": "Camera De Supraveghere Full Color cu 28 LEDURI Smart si Wifi",
-"pret": 109.99,
-"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/camera_de_supraveghere_full_color_cu_28_leduri_smart_si_wifi.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Fcamera-de-supraveghere-full-color-cu-28-leduri-smart-si-wifi",
-"magazin": "gave.ro",
-"id": "QUxYSXj2OShu",
-"brand": "GAVE",
-"url_magazin": "https://gave.ro/camera-de-supraveghere-full-color-cu-28-leduri-smart-si-wifi",
-"pret_vechi": 249.0
-},
-{
 "titlu": "Cameră de Supraveghere WiFi Smart Engros, 3MP HD, PTZ, Audio Bidirecțional, Detectare Mișcare, Vedere Nocturnă, IP66, Ex",
 "pret": 113.4,
 "imagine": "https://bazarulonline.ro/images/detailed/10670/WiFi_Smart_Camera_Product_Display.jpg",
@@ -28543,6 +28548,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Camera de supraveghere WIFI, ICSEE PRO, 2MP",
+"pret": 129.0,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/275230130/0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fcamera-de-supraveghere-wifi-icsee-pro-2mp-9382146%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "jh9dZHK39q_C",
+"brand": "BESEDER",
+"url_magazin": "https://infinity.ro/camera-de-supraveghere-wifi-icsee-pro-2mp-9382146/p?utm_source=2performant",
+"pret_vechi": null
+},
+{
 "titlu": "Camera de supraveghere Clip Sonic X95PC, Wifi",
 "pret": 136.49,
 "imagine": "https://infinityro.vteximg.com.br/arquivos/ids/268737764/image-41578ef89bdc4d76bba1e56702028d44.jpg",
@@ -28554,19 +28570,8 @@
 "pret_vechi": 188.99
 },
 {
-"titlu": "Camera supraveghere wifi cu 5 antene",
-"pret": 152.91,
-"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/271106046/image-2b25b4d928994def968c96b7dc74695e.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fcamera-supraveghere-wifi-cu-5-antene-9071252%2Fp%3Futm_source%3D2performant",
-"magazin": "infinity.ro",
-"id": "gD7_OBuqo2N-",
-"brand": "MANDU",
-"url_magazin": "https://infinity.ro/camera-supraveghere-wifi-cu-5-antene-9071252/p?utm_source=2performant",
-"pret_vechi": 328.9
-},
-{
 "titlu": "Camera de supraveghere WiFi 1080P Smart Home IR 30m senzor miscare Night Vision ALBA ROTUNDA",
-"pret": 155.0,
+"pret": 139.5,
 "imagine": "https://gave.ro/image/catalog/CATEGORII_OK/Screenshot%202026-03-10%20at%2012.46.07.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Fcamera-de-supraveghere-wifi-1080p-smart-home-ir-30m-senzor-miscare-night-vision-alba-rotunda",
 "magazin": "gave.ro",
@@ -28576,8 +28581,19 @@
 "pret_vechi": 309.0
 },
 {
+"titlu": "UB Camera Supraveghere WiFi BT Ultra HD 4 Lentile Unghi Larg Zoom 8X Night Vision Autotracking Audio Bidirectional",
+"pret": 141.76,
+"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/Screenshot%202026-04-07%20at%2010.52.42.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Fub-camera-supraveghere-wifi-bt-ultra-hd-4-lentile-unghi-larg-zoom-8x-night-vision-autotracking-audio-bidirectional",
+"magazin": "gave.ro",
+"id": "kCbWlWMVepaJ",
+"brand": "GAVE",
+"url_magazin": "https://gave.ro/ub-camera-supraveghere-wifi-bt-ultra-hd-4-lentile-unghi-larg-zoom-8x-night-vision-autotracking-audio-bidirectional",
+"pret_vechi": null
+},
+{
 "titlu": "Camera de supraveghere Andowl Q S805 smart bulb PTZ WIFI 2.4G 1080P tip bec E27 cu senzor de miscare",
-"pret": 159.99,
+"pret": 143.99,
 "imagine": "https://gave.ro/image/catalog/CATEGORII_OK/camera_de_supraveghere_andowl_q_s805_smart_bulb_ptz_wifi_2.4g_1080p_tip_bec_e27_cu_senzor_de_miscare.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Fcamera-de-supraveghere-andowl-q-s805-smart-bulb-ptz-wifi-2-4g-1080p-tip-bec-e27-cu-senzor-de-miscare",
 "magazin": "gave.ro",
@@ -28587,14 +28603,14 @@
 "pret_vechi": 255.0
 },
 {
-"titlu": "UB Camera Supraveghere WiFi BT Ultra HD 4 Lentile Unghi Larg Zoom 8X Night Vision Autotracking Audio Bidirectional",
-"pret": 177.2,
-"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/Screenshot%202026-04-07%20at%2010.52.42.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Fub-camera-supraveghere-wifi-bt-ultra-hd-4-lentile-unghi-larg-zoom-8x-night-vision-autotracking-audio-bidirectional",
-"magazin": "gave.ro",
-"id": "kCbWlWMVepaJ",
-"brand": "GAVE",
-"url_magazin": "https://gave.ro/ub-camera-supraveghere-wifi-bt-ultra-hd-4-lentile-unghi-larg-zoom-8x-night-vision-autotracking-audio-bidirectional",
+"titlu": "Camera supraveghere video WIFI Ezviz CS-H3C-R100-1K3WKFL Senzor:1/2.7\" Progressive Scan CMOSRezolutie 3MP,2304 × 1296 Le",
+"pret": 172.89,
+"imagine": "http://1cctv.ro/110943/camera-supraveghere-video-wifi-ezviz-cs-h3c-r100-1k3wkfl-senzor1-27-progressive-scan-cmosrezolutie-3mp2304-x-1296-lentila4m.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fcamere-ip-hikvision%2F34861-camera-supraveghere-video-wifi-ezviz-cs-h3c-r100-1k3wkfl-senzor1-27-progressive-scan-cmosrezolutie-3mp2304-x-1296-lentila4m.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "qZ-nLzclhbM9",
+"brand": "EZVIZ",
+"url_magazin": "https://1cctv.ro/ro/camere-ip-hikvision/34861-camera-supraveghere-video-wifi-ezviz-cs-h3c-r100-1k3wkfl-senzor1-27-progressive-scan-cmosrezolutie-3mp2304-x-1296-lentila4m.html?utm_source=2performant",
 "pret_vechi": null
 },
 {

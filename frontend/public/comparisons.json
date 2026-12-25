@@ -92,19 +92,14 @@
       "partener": true
     },
     "stats2": {
-      "promotii_active": 1,
+      "promotii_active": 0,
       "coduri": "—",
       "logo": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11380/medium/11380.png",
       "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcarturesti.ro%2F",
       "partener": true
     },
     "promo1": [],
-    "promo2": [
-      {
-        "nume": "Târgul Cărtureștilor",
-        "cod_cupon": ""
-      }
-    ],
+    "promo2": [],
     "faq": [
       {
         "q": "Care este mai bun, Libris sau Carturesti?",
@@ -116,7 +111,7 @@
       },
       {
         "q": "Are Carturesti coduri de reducere active?",
-        "a": "Da, Carturesti are 1 ofertă activă pe AmCupon.ro în decembrie 2026. Ofertele se actualizează automat de trei ori pe zi."
+        "a": "Momentan nu, Carturesti are 0 oferte active pe AmCupon.ro în decembrie 2026. Ofertele se actualizează automat de trei ori pe zi."
       },
       {
         "q": "Unde găsesc cupoane pentru Libris și Carturesti?",

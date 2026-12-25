@@ -1,13 +1,5 @@
 [
  {
-  "magazin": "giftera.ro",
-  "nume": "Giftera",
-  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14646/medium/14646.png",
-  "categorie": "Cadouri & Flori",
-  "are_cod": false,
-  "oferta": "Cadouri de Craciun Giftera.ro – seturi cu lantisor si mesaj pentru cei"
- },
- {
   "magazin": "femieko.ro",
   "nume": "Femieko",
   "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/10996/medium/10996.png",
@@ -94,5 +86,13 @@
   "categorie": "Marketplace",
   "are_cod": false,
   "oferta": "Ofertă de Crăciun: -33% la invitații digitale și -50% la albumul QR"
+ },
+ {
+  "magazin": "videt.ro",
+  "nume": "Videt",
+  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/9884/medium/9884.png",
+  "categorie": "Fashion",
+  "are_cod": true,
+  "oferta": "Cadoul perfect: Ochelari de soare cu până la -40%"
  }
 ]
