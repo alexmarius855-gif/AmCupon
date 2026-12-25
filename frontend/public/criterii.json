@@ -9,7 +9,7 @@
 "titlu": "Friteuze cu aer cald de 5-6 litri",
 "nota": "Pentru 3-4 persoane, alege în jur de 4-6 litri.",
 "in_text": "\\b4-6 litri\\b",
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-25",
 "feeduri": [
 {
 "id": 6119,
@@ -127,7 +127,7 @@
 "titlu": "Friteuze cu aer cald de 8 litri sau mai mari",
 "nota": "Pentru 5 persoane sau două feluri deodată, caută 8-10 litri, de obicei în două coșuri.",
 "in_text": "\\b8-10 litri\\b",
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-25",
 "feeduri": [
 {
 "id": 6407,
@@ -208,7 +208,7 @@
 "titlu": "Friteuze cu aer cald sub 300 lei",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-25",
 "feeduri": [
 {
 "id": 1539,
@@ -1656,6 +1656,87 @@
 "url_magazin": "https://www.dacris.net/da15260_edb6_spl-aw-da15260-wuxga-c5-210h-16-512-3050-wp/p?skuId=258454",
 "pret_vechi": null,
 "verificat": "2026-12-17"
+}
+],
+"magazine": [
+"dacris.net"
+],
+"publicat": true
+},
+{
+"slug": "laptop-intel-core-i7",
+"tema": "laptopuri",
+"tema_nume": "Laptopuri",
+"titlu": "Laptopuri cu Intel Core i7",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-25",
+"feeduri": [
+{
+"id": 8937,
+"magazin": "dacris.net"
+}
+],
+"produse": [
+{
+"titlu": "Laptop Dell Pro 15 Essential 15.6`, Core i7-1355U, 16GB RAM, 512GB SSD, Ubuntu DL PV15250 FHD i7-1355U 16 512 UBU",
+"pret": 5073.05,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1046246/fdabee39dc3178f65bf5667a49f8d9ce.png?v=639021381782870000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fpv15250_rplu_002_m_ubu-dl-pv15250-fhd-i7-1355u-16-512-ubu%2Fp%3FskuId%3D243120",
+"magazin": "dacris.net",
+"id": "_HtkHNXFCf35",
+"brand": "Dell",
+"url_magazin": "https://www.dacris.net/pv15250_rplu_002_m_ubu-dl-pv15250-fhd-i7-1355u-16-512-ubu/p?skuId=243120",
+"pret_vechi": null,
+"verificat": "2026-12-25"
+},
+{
+"titlu": "Laptop Dell Pro 15 Essential 15.6`, Core i7-1355U, 16GB RAM, 1TB SSD, Windows 11 Pro DL PV15250 FHD i7-1355U 16 1 W11P",
+"pret": 6943.81,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1061125/4d2d22e47d9ba089f506a224a7cb83d0.jpeg.jpg?v=639125890573900000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fpv15250_rplu_008_p8l-dl-pv15250-fhd-i7-1355u-16-1-w11p%2Fp%3FskuId%3D246172",
+"magazin": "dacris.net",
+"id": "lMeaKNMASwju",
+"brand": "Dell",
+"url_magazin": "https://www.dacris.net/pv15250_rplu_008_p8l-dl-pv15250-fhd-i7-1355u-16-1-w11p/p?skuId=246172",
+"pret_vechi": null,
+"verificat": "2026-12-25"
+},
+{
+"titlu": "Laptop gaming Acer Predator Helios Neo 16, Core i7-14650HX, 16GB RAM, 512GB SSD, RTX 5060, Free DOS PHN16 WUXGA I7-14650",
+"pret": 10916.4,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1113806/d53bc8f3aac234a233a2770f6838f7b6.png.png?v=639283142087970000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fnh-u64ex-00b-phn16-wuxga-i7-14650hx-16-512gb-5060-dos%2Fp%3FskuId%3D258315",
+"magazin": "dacris.net",
+"id": "ySbR3TX9klPs",
+"brand": "Acer",
+"url_magazin": "https://www.dacris.net/nh-u64ex-00b-phn16-wuxga-i7-14650hx-16-512gb-5060-dos/p?skuId=258315",
+"pret_vechi": null,
+"verificat": "2026-12-25"
+},
+{
+"titlu": "Laptop gaming ASUS TUF Gaming 16`, Core i7-14650HX, 16GB RAM, 512GB SSD, RTX 5070, Free DOS AS 16 I7-14650HX 16 512 5070",
+"pret": 12612.75,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116237/0894cae72613dfa46274fd97437fef89.png.png?v=639319462195630000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Ffx610jp-tu003-as-16-i7-14650hx-16-512-5070-wuxga-dos%2Fp%3FskuId%3D259082",
+"magazin": "dacris.net",
+"id": "jx2NCV4WxSvm",
+"brand": "ASUS",
+"url_magazin": "https://www.dacris.net/fx610jp-tu003-as-16-i7-14650hx-16-512-5070-wuxga-dos/p?skuId=259082",
+"pret_vechi": null,
+"verificat": "2026-12-25"
+},
+{
+"titlu": "Laptop gaming ASUS ROG Strix G16 16`, Core i7-14650HX, 16GB RAM, 512GB SSD, RTX 5070, Free DOS AS 16 I7-14650HX 16 512 5",
+"pret": 13968.39,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116238/1b9143777b4f55dcfcf414d4ea313284.png.png?v=639319462355770000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fg615jpr-ts279-as-16-i7-14650hx-16-512-5070-dos%2Fp%3FskuId%3D259083",
+"magazin": "dacris.net",
+"id": "LCOsgq2rwXA-",
+"brand": "ASUS",
+"url_magazin": "https://www.dacris.net/g615jpr-ts279-as-16-i7-14650hx-16-512-5070-dos/p?skuId=259083",
+"pret_vechi": null,
+"verificat": "2026-12-25"
 }
 ],
 "magazine": [

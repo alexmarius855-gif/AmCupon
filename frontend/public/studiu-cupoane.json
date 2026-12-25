@@ -1,10 +1,10 @@
 {
   "generat": "2026-12-25",
-  "total_magazine": 422,
+  "total_magazine": 420,
   "cu_promotie": 66,
   "cu_cod_real": 17,
   "doar_oferta": 49,
-  "procent_cu_promotie": 15.6,
+  "procent_cu_promotie": 15.7,
   "procent_cu_cod": 4.0,
   "reducere_mediana_generala": 25.0,
   "magazine_cu_procent_declarat": 38,
@@ -57,7 +57,7 @@
     {
       "slug": "beauty",
       "nume": "Beauty & îngrijire",
-      "magazine": 49,
+      "magazine": 48,
       "cu_promotie": 6,
       "reducere_mediana": 15,
       "reducere_max": 70,
@@ -129,7 +129,7 @@
     {
       "slug": "bijuterii",
       "nume": "Bijuterii & ceasuri",
-      "magazine": 12,
+      "magazine": 11,
       "cu_promotie": 0,
       "reducere_mediana": null,
       "reducere_max": null,
@@ -157,8 +157,8 @@
   "criteriu": "domeniu .ro",
   "international": {
     "total": 490,
-    "cu_promotie": 61,
-    "cu_cod": 41
+    "cu_promotie": 62,
+    "cu_cod": 42
   },
   "retele": [
     "2Performant",

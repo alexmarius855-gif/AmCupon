@@ -720,8 +720,8 @@
    "magazine": 123
   },
   "2026-12-25": {
-   "promotii": 215,
-   "magazine": 122
+   "promotii": 214,
+   "magazine": 123
   }
  },
  "magazine": {
@@ -2045,7 +2045,7 @@
     "prima": "2026-12-14",
     "ultima": "2026-12-25",
     "expira": "2026-12-25",
-    "activa": true
+    "activa": false
    },
    {
     "k": "blackfridayseprelungestepebrainmarket|",
@@ -6846,7 +6846,7 @@
     "prima": "2026-12-04",
     "ultima": "2026-12-25",
     "expira": "2026-12-25",
-    "activa": true
+    "activa": false
    },
    {
     "k": "13x6lacefrontalashblondewig28179|",
@@ -12316,6 +12316,15 @@
    }
   ],
   "wiskiiactive.com": [
+   {
+    "k": "endofyearsaleupto30offsitewide|end20,end25,end30",
+    "titlu": "END OF YEAR SALE | Up to 30% OFF Sitewide",
+    "cod": true,
+    "prima": "2026-12-25",
+    "ultima": "2026-12-25",
+    "expira": "2027-01-01",
+    "activa": true
+   },
    {
     "k": "wiskiiclubweek20off|wiskii20",
     "titlu": "WISKII CLUB WEEK 20% OFF",
