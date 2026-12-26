@@ -547,7 +547,7 @@
 "titlu": "Televizoare de 55 inch",
 "nota": null,
 "in_text": "\\b55\\s*(inch|\\\")",
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-26",
 "feeduri": [
 {
 "id": 235,
@@ -676,7 +676,7 @@
 "titlu": "Televizoare de 65 inch",
 "nota": null,
 "in_text": "\\b65\\s*(inch|\\\")",
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-26",
 "feeduri": [
 {
 "id": 235,
@@ -801,7 +801,7 @@
 "titlu": "Televizoare de 75 inch",
 "nota": null,
 "in_text": "\\b75\\s*(inch|\\\")",
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-26",
 "feeduri": [
 {
 "id": 235,
@@ -930,7 +930,7 @@
 "titlu": "Televizoare OLED",
 "nota": null,
 "in_text": "\\bOLED\\b",
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-26",
 "feeduri": [
 {
 "id": 1539,
@@ -1023,7 +1023,7 @@
 "titlu": "Espressoare automate",
 "nota": null,
 "in_text": "\\bautomat\\w*\\b",
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-26",
 "feeduri": [
 {
 "id": 9053,
@@ -1056,18 +1056,6 @@
 "verificat": "2026-12-18"
 },
 {
-"titlu": "Espressor automat Krups Picto Arabica EA811010, 1450W, 15 bari, 1.7L, rasnita 3 nivele, Negru",
-"pret": 1499.0,
-"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-automat-krups-picto-arabica-ea811010-1450w-15-bari-1-7l-rasnita-3-nivele-negru-475190.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-automat-krups-picto-arabica-ea811010-1450w-15-bari-1-7l-rasnita-3-nivele-negru.html",
-"magazin": "brico.ro",
-"id": "c1GgFw14FmDY",
-"brand": "Krups",
-"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-krups-picto-arabica-ea811010-1450w-15-bari-1-7l-rasnita-3-nivele-negru.html",
-"pret_vechi": null,
-"verificat": "2026-12-18"
-},
-{
 "titlu": "Espressor automat Philips Series 1200 series EP1223/00 boabe Alb",
 "pret": 1569.61,
 "imagine": "http://www.itarena.ro/images/products/2025-05-21/original/490452_ep122300.webp",
@@ -1090,6 +1078,18 @@
 "url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-beko-caffeexperto-ceg7302b-2l-1350w-19-bar-negru-argintiu.html",
 "pret_vechi": 2267.0,
 "verificat": "2026-12-19"
+},
+{
+"titlu": "Espressor automat Philips Series 2300 EP2333/40 automat boabe Alb",
+"pret": 1879.55,
+"imagine": "http://www.itarena.ro/images/products/2026-11-03/original/536253_jpg.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fexpressor_cafea%2Fespressor_automat_philips_series_2300_ep233340_automat_boabe_alb.html",
+"magazin": "itarena.ro",
+"id": "auW7rTdy1gZ0",
+"brand": "Philips",
+"url_magazin": "https://www.itarena.ro/expressor_cafea/espressor_automat_philips_series_2300_ep233340_automat_boabe_alb.html",
+"pret_vechi": null,
+"verificat": "2026-12-26"
 },
 {
 "titlu": "Espressor automat Krups Sensation EA910B10, 1450W, 15 bari, 5 retete, ecran tactil, rezervor cafea 260g, duza de abur, S",
@@ -1162,6 +1162,18 @@
 "url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-krups-intuition-experience-ea877a10-presiune-15-bari-peste-20-de-retete-milk-advanced-technology.html",
 "pret_vechi": null,
 "verificat": "2026-12-21"
+},
+{
+"titlu": "Espressor automat Saeco GranAroma SM6580/10 automat boabe Gri",
+"pret": 3442.45,
+"imagine": "http://www.itarena.ro/images/products/2026-11-03/original/536261_jpg.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fexpressor_cafea%2Fespressor_automat_saeco_granaroma_sm658010_automat_boabe_gri.html",
+"magazin": "itarena.ro",
+"id": "2jjVZamFcQ9j",
+"brand": "Philips",
+"url_magazin": "https://www.itarena.ro/expressor_cafea/espressor_automat_saeco_granaroma_sm658010_automat_boabe_gri.html",
+"pret_vechi": null,
+"verificat": "2026-12-26"
 }
 ],
 "magazine": [
@@ -1177,7 +1189,7 @@
 "titlu": "Espressoare cu capsule",
 "nota": null,
 "in_text": "\\bcapsule\\b",
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-26",
 "feeduri": [
 {
 "id": 9053,
@@ -1307,7 +1319,7 @@
 "titlu": "Laptopuri cu 16 GB RAM",
 "nota": null,
 "in_text": "\\b16 GB\\b",
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-26",
 "feeduri": [
 {
 "id": 8937,
@@ -1428,7 +1440,7 @@
 "titlu": "Laptopuri cu 32 GB RAM",
 "nota": null,
 "in_text": "\\b32 GB\\b",
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-26",
 "feeduri": [
 {
 "id": 8937,
@@ -1477,18 +1489,6 @@
 "verificat": "2026-12-17"
 },
 {
-"titlu": "Laptop Dell Pro 14, Core Ultra 7 255U, 32GB RAM, 512GB SSD, Ubuntu DL PC14250 FHD+ U7-255U 32 512 UBU",
-"pret": 11021.83,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1114119/780c9550ef5eb9bf9f0bddf36f8dafd5.png.png?v=639290946774970000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fbto108_pc14250_emea_ubu-dl-pc14250-fhd--u7-255u-32-512-ubu%2Fp%3FskuId%3D258451",
-"magazin": "dacris.net",
-"id": "zNBFuHyTKUfZ",
-"brand": "Dell",
-"url_magazin": "https://www.dacris.net/bto108_pc14250_emea_ubu-dl-pc14250-fhd--u7-255u-32-512-ubu/p?skuId=258451",
-"pret_vechi": null,
-"verificat": "2026-12-22"
-},
-{
 "titlu": "Laptop Lenovo ThinkPad E16 Gen 4 16`, Ryzen AI 7 345, 32GB RAM, 1TB SSD, Free DOS E16 G4 R7-345 WUXGA 32 1Ts 3YO DOS",
 "pret": 11241.37,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/1090879/7bb7ff8ed4ca4ff912884c87a2059aab.png.png?v=639235610322200000",
@@ -1535,6 +1535,18 @@
 "url_magazin": "https://www.dacris.net/da15260_edb3_spl-aw-da15260-wuxga-c5-210h-32-1-4050-w11p/p?skuId=258540",
 "pret_vechi": null,
 "verificat": "2026-12-17"
+},
+{
+"titlu": "Laptop ASUS ExpertBook B3 16`, Core Ultra 7 356H, 32GB RAM, 1TB SSD, Windows 11 Pro AS 16 U7-356H 32 1TB WQXGA W11P",
+"pret": 12996.25,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116231/fddc9ce19f9ead9dedf200850b3dd918.png.png?v=639319458655400000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fb3605caa-pl0033x-as-16-u7-356h-32-1tb-wqxga-w11p%2Fp%3FskuId%3D259077",
+"magazin": "dacris.net",
+"id": "NR9F9qDuK5SW",
+"brand": "ASUS",
+"url_magazin": "https://www.dacris.net/b3605caa-pl0033x-as-16-u7-356h-32-1tb-wqxga-w11p/p?skuId=259077",
+"pret_vechi": null,
+"verificat": "2026-12-26"
 }
 ],
 "magazine": [
@@ -1549,7 +1561,7 @@
 "titlu": "Laptopuri de gaming",
 "nota": null,
 "in_text": "\\bgaming\\b",
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-26",
 "feeduri": [
 {
 "id": 5717,
@@ -1561,6 +1573,18 @@
 }
 ],
 "produse": [
+{
+"titlu": "Laptop gaming Acer Nitro V 16, Core 5 205H, 16GB RAM, 512GB SSD, RTX 3050, Free DOS ANV16 WUXGA CORE5 205H 16 512GB 3050",
+"pret": 5116.63,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1113532/49ee033c014888d60a78c3fcef1f8db3.png.png?v=639277957953170000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fnh-u8pex-00e-anv16-wuxga-core5-205h-16-512gb-3050-dos%2Fp%3FskuId%3D258209",
+"magazin": "dacris.net",
+"id": "XwYGIDo3MnD0",
+"brand": "Acer",
+"url_magazin": "https://www.dacris.net/nh-u8pex-00e-anv16-wuxga-core5-205h-16-512gb-3050-dos/p?skuId=258209",
+"pret_vechi": null,
+"verificat": "2026-12-26"
+},
 {
 "titlu": "Laptop gaming ASUS TUF Gaming F17 17.3`, Core 5 210H, 16GB RAM, 512GB SSD, RTX 3050, Free DOS AS 17.3 I5-210H 16 512 305",
 "pret": 6855.98,
@@ -1610,6 +1634,18 @@
 "verificat": "2026-12-17"
 },
 {
+"titlu": "Laptop gaming HP Victus 15.6`, Core 7 230H, 16GB RAM, 512GB SSD, RTX 3050, Free DOS HP VIC 15.6 C7-230H 16 512 3050-6 DO",
+"pret": 7769.74,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1090840/d84ca29c618964f3f9c99304ababd26a.png.png?v=639233889306200000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fe61fyea-hp-vic-15-6-c7-230h-16-512-3050-6-dos%2Fp%3FskuId%3D252617",
+"magazin": "dacris.net",
+"id": "E0JvzcLfnptl",
+"brand": "HP",
+"url_magazin": "https://www.dacris.net/e61fyea-hp-vic-15-6-c7-230h-16-512-3050-6-dos/p?skuId=252617",
+"pret_vechi": null,
+"verificat": "2026-12-26"
+},
+{
 "titlu": "Laptop gaming MSI Cyborg 15 15.6`, Core i5-13420H, 16GB RAM, 512GB SSD, RTX 5050, C13WEO-684XROY, Free DOS Cyborg 15 FHD",
 "pret": 8076.57,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/1113607/overlay_0324ce6b2be0f60823c4b5d5b7d63526.png.png?v=639280541309500000",
@@ -1630,30 +1666,6 @@
 "id": "xQC6ASZXiOel",
 "brand": "ASUS",
 "url_magazin": "https://www.dacris.net/fx610jh-tu122-as-16-i5-14450hx-16-512-5050-wuxga-dos/p?skuId=253155",
-"pret_vechi": null,
-"verificat": "2026-12-17"
-},
-{
-"titlu": "Laptop gaming GIGABYTE A16 16`, Ryzen 7 260, 16GB RAM, 1TB SSD, RTX 5060 GB A16 3VHK3EE894SD 16` Ryzen 7 RTX 5060",
-"pret": 8591.29,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1044127/overlay_d674bdc2c49d2c30dbe48c8c81f5bbda.jpg?v=638993725144970000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F3vhk3ee894sd-gb-a16-3vhk3ee894sd-16--ryzen-7-rtx-5060%2Fp%3FskuId%3D242450",
-"magazin": "dacris.net",
-"id": "Qm6NEiUlBx9m",
-"brand": "Gigabyte",
-"url_magazin": "https://www.dacris.net/3vhk3ee894sd-gb-a16-3vhk3ee894sd-16--ryzen-7-rtx-5060/p?skuId=242450",
-"pret_vechi": null,
-"verificat": "2026-12-17"
-},
-{
-"titlu": "Laptop gaming Dell Alienware 15.3`, Core 5 210H, 16GB RAM, 512GB SSD, RTX 3050, Windows 11 Pro AW DA15260 WUXGA C5-210H",
-"pret": 8823.32,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1114121/eec5f2f09b60c079e40090075e1113fc.png.png?v=639290948025700000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fda15260_edb6_spl-aw-da15260-wuxga-c5-210h-16-512-3050-wp%2Fp%3FskuId%3D258454",
-"magazin": "dacris.net",
-"id": "_M94sM64SkhB",
-"brand": "Dell",
-"url_magazin": "https://www.dacris.net/da15260_edb6_spl-aw-da15260-wuxga-c5-210h-16-512-3050-wp/p?skuId=258454",
 "pret_vechi": null,
 "verificat": "2026-12-17"
 }

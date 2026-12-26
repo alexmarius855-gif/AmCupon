@@ -260,15 +260,6 @@
   ],
   "sursa": "data-template"
  },
- "robud.com": {
-  "titlu": "Despre codurile de reducere Robud",
-  "paragrafe": [
-   "Pe Robud descoperi produse variate din toate categoriile, cu o ofertă care se înnoiește frecvent de-a lungul anului.",
-   "Robud are în acest moment 1 ofertă activă, cum este „CS15-Christmas Sale-15%OFF”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
-   "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Robud, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
-  ],
-  "sursa": "data-template"
- },
  "crownandchamparesorts.com": {
   "titlu": "Despre codurile de reducere Crownandchamparesorts",
   "paragrafe": [
@@ -710,15 +701,6 @@
   ],
   "sursa": "data-template"
  },
- "estel.ro": {
-  "titlu": "Despre codurile de reducere Estel",
-  "paragrafe": [
-   "Estel este un magazin online din categoria cosmetice și produse de îngrijire, unde găsești o gamă variată de produse la prețuri competitive.",
-   "Estel are în acest moment 1 ofertă activă, cum este „Christmas Sale”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
-   "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Estel, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
-  ],
-  "sursa": "data-template"
- },
  "otter.ro": {
   "titlu": "Despre codurile de reducere Otter",
   "paragrafe": [
@@ -842,15 +824,6 @@
    "Manukashop se numără printre magazinele de farmacie, suplimente și sănătate apreciate în România pentru raportul bun dintre calitate și preț.",
    "Chiar acum, Manukashop are 2 oferte active pe AmCupon.ro, printre care „Transport gratuit la orice comanda!”. Lista se actualizează automat de mai multe ori pe zi, direct din rețelele de afiliere.",
    "Folosirea unui cod Manukashop este simplă: îl copiezi de pe AmCupon.ro, îl aplici în coș la câmpul „Cod promoțional”, iar reducerea se scade automat. Serviciul este 100% gratuit pentru tine."
-  ],
-  "sursa": "data-template"
- },
- "moftcollection.ro": {
-  "titlu": "Despre codurile de reducere Moftcollection",
-  "paragrafe": [
-   "Pe Moftcollection descoperi electronice, IT și gadgeturi, cu o ofertă care se înnoiește frecvent de-a lungul anului.",
-   "Momentan găsești 1 ofertă activă pentru Moftcollection, inclusiv „Livrare Gratuita la comenzi de peste 200 lei”. Pe AmCupon.ro actualizăm aceste reduceri de mai multe ori pe zi.",
-   "Ca să economisești, copiază codul Moftcollection de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
   ],
   "sursa": "data-template"
  },
@@ -995,6 +968,15 @@
    "Davopro se numără printre magazinele de casă, mobilier și grădină apreciate în România pentru raportul bun dintre calitate și preț.",
    "Davopro are în acest moment 4 oferte active, cum este „Articole copii - Discount-uri de pana la 50% la folii autocolante,…”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
    "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Davopro, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
+  ],
+  "sursa": "data-template"
+ },
+ "estel.ro": {
+  "titlu": "Despre codurile de reducere Estel",
+  "paragrafe": [
+   "Estel este un magazin online din categoria cosmetice și produse de îngrijire, unde găsești o gamă variată de produse la prețuri competitive.",
+   "Estel are în acest moment 1 ofertă activă, cum este „Christmas Sale”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
+   "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Estel, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
   ],
   "sursa": "data-template"
  },
@@ -2372,6 +2354,15 @@
    "Swiss Belhotel se numără printre magazinele de călătorii, bilete și cazare apreciate în România pentru raportul bun dintre calitate și preț.",
    "Codurile Swiss Belhotel apar și dispar după campaniile magazinului. Pe AmCupon.ro preluăm automat ofertele de călătorii, bilete și cazare și le publicăm aici de îndată ce apar.",
    "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Swiss Belhotel, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
+  ],
+  "sursa": "data-template"
+ },
+ "robud.com": {
+  "titlu": "Despre codurile de reducere Robud",
+  "paragrafe": [
+   "Pe Robud descoperi produse variate din toate categoriile, cu o ofertă care se înnoiește frecvent de-a lungul anului.",
+   "Codurile Robud apar și dispar după campaniile magazinului. Pe AmCupon.ro preluăm automat ofertele de produse variate din toate categoriile și le publicăm aici de îndată ce apar.",
+   "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Robud, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
   ],
   "sursa": "data-template"
  },
@@ -8168,6 +8159,15 @@
    "Dacă te interesează cosmetice și produse de îngrijire, Hairify este o opțiune solidă pentru cumpărăturile tale online.",
    "Hairify are în acest moment 1 ofertă activă, cum este „15% Discount la fibrele de păr din cheratină pentru păr rar și chelie”. Lista se reîmprospătează automat pe AmCupon.ro, de mai multe ori pe zi.",
    "Codurile de pe AmCupon.ro sunt gratuite. Copiezi codul Hairify, îl introduci la „Voucher” în coș și prețul scade înainte de plată."
+  ],
+  "sursa": "data-template"
+ },
+ "moftcollection.ro": {
+  "titlu": "Despre codurile de reducere Moftcollection",
+  "paragrafe": [
+   "Pe Moftcollection descoperi produse variate, cu o ofertă care se înnoiește frecvent de-a lungul anului.",
+   "Momentan găsești 1 ofertă activă pentru Moftcollection, inclusiv „Livrare Gratuita la comenzi de peste 200 lei”. Pe AmCupon.ro actualizăm aceste reduceri de mai multe ori pe zi.",
+   "Ca să economisești, copiază codul Moftcollection de aici, adaugă produsele în coș și introdu-l la finalizarea comenzii. Nu plătești nimic în plus — AmCupon.ro este gratuit."
   ],
   "sursa": "data-template"
  },

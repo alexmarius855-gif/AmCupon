@@ -21,8 +21,8 @@
     {
       "slug": "marketplace",
       "nume": "Marketplace",
-      "magazine": 41,
-      "cu_promotie": 6,
+      "magazine": 42,
+      "cu_promotie": 7,
       "reducere_mediana": 50,
       "reducere_max": 70,
       "esantion": 3
@@ -66,8 +66,8 @@
     {
       "slug": "electronice",
       "nume": "Electronice & IT",
-      "magazine": 32,
-      "cu_promotie": 6,
+      "magazine": 31,
+      "cu_promotie": 5,
       "reducere_mediana": null,
       "reducere_max": null,
       "esantion": 1
@@ -157,8 +157,8 @@
   "criteriu": "domeniu .ro",
   "international": {
     "total": 489,
-    "cu_promotie": 62,
-    "cu_cod": 42
+    "cu_promotie": 61,
+    "cu_cod": 41
   },
   "retele": [
     "2Performant",

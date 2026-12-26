@@ -724,8 +724,8 @@
    "magazine": 123
   },
   "2026-12-26": {
-   "promotii": 215,
-   "magazine": 124
+   "promotii": 214,
+   "magazine": 123
   }
  },
  "magazine": {
@@ -10791,7 +10791,7 @@
     "prima": "2026-12-14",
     "ultima": "2026-12-26",
     "expira": "2026-12-26",
-    "activa": true
+    "activa": false
    },
    {
     "k": "cy15save15onthecybermondaysale|cy15",

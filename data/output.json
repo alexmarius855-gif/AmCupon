@@ -1271,39 +1271,6 @@
     "ultima_verificare": "2026-12-26"
   },
   {
-    "magazin": "robud.com",
-    "url": "https://www.robud.com",
-    "url_afiliat": "https://robud.sjv.io/c/7401119/4005294/56863",
-    "logo_url": "https://www.google.com/s2/favicons?domain=robud.com&sz=128",
-    "categorie": "Marketplace",
-    "categorie_slug": "marketplace",
-    "rank": null,
-    "scor_afiliere": 50,
-    "scor_final": 60.0,
-    "prioritate": "standard",
-    "canal_recomandat": "Content, SEO, Social",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": true,
-    "zile_ramase": 0,
-    "promotii": [
-      {
-        "nume": "CS15-Christmas Sale-15%OFF",
-        "descriere": "CS15 -Save 15% on the Christmas Sale with code CS15.",
-        "cod_cupon": "CS15",
-        "landing_page": "https://robud.sjv.io/c/7401119/4005294/56863?u=https%3A%2F%2Fwww.robud.com%2F",
-        "zile_ramase": 0,
-        "expira": "2026-12-26",
-        "sursa": "impact_deals_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "impact",
-    "descriere": "",
-    "ultima_verificare": "2026-12-26"
-  },
-  {
     "magazin": "crownandchamparesorts.com",
     "url": "http://www.crownandchamparesorts.com/",
     "url_afiliat": "https://crownchamparesorts.pxf.io/c/7401119/3817225/24504",
@@ -3285,41 +3252,6 @@
     "unique_code": "3f2fc358a"
   },
   {
-    "magazin": "estel.ro",
-    "url": "https://estel.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Festel.ro",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/12670/medium/12670.png",
-    "categorie": "Beauty & Îngrijire",
-    "categorie_slug": "beauty",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 1,
-    "promotii": [
-      {
-        "nume": "Christmas Sale",
-        "descriere": "Sărbătorile sunt momentul perfect să-ți răsfeți părul cu produsele profesionale pe care le iubești! Am pregătit reduceri speciale de Crăciun, astfel încât să te bucuri de mai multă îngrijire, culoare și frumusețe la prețuri avantajoase. Cu cât cumperi mai mult, cu atât economisești mai mult!",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.estel.ro%2Fro%2Fpromotions",
-        "zile_ramase": 1,
-        "expira": "2026-12-27",
-        "incepe": "2026-12-08T22:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-26",
-    "scor_final": 40.0,
-    "program_id": 10085,
-    "unique_code": "4ef912004"
-  },
-  {
     "magazin": "otter.ro",
     "url": "https://www.otter.ro/",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.otter.ro%2F",
@@ -3848,41 +3780,6 @@
     "scor_final": 30.0,
     "program_id": 7990,
     "unique_code": "9659b7651"
-  },
-  {
-    "magazin": "moftcollection.ro",
-    "url": "https://www.moftcollection.ro/",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.moftcollection.ro%2F",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/13200/medium/13200.png",
-    "categorie": "Electronice & IT",
-    "categorie_slug": "electronice",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 5,
-    "promotii": [
-      {
-        "nume": "Livrare Gratuita la comenzi de peste 200 lei",
-        "descriere": "E timpul pentru un upgrade! Comanda accesoriile tale preferate de pe Moft Collection si, daca depasesti pragul de 200 lei, noi iti platim transportul! Nu uita: la fiecare comanda primesti setul complet de protectie (folie de sticla + protectie camera) CADOU. Transport Gratuit (>200 lei) Cadouri incluse la orice comanda Huse, curele si accesorii de top. Comanda acum si economiseste!",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fmoftcollection.ro%2F",
-        "zile_ramase": 5,
-        "expira": "2026-12-31",
-        "incepe": "2026-05-04T21:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-26",
-    "scor_final": 30.0,
-    "program_id": 9495,
-    "unique_code": "affcc3193"
   },
   {
     "magazin": "labelshop.ro",
@@ -4633,6 +4530,41 @@
     "scor_final": 30.0,
     "program_id": 2070,
     "unique_code": "b102aee32"
+  },
+  {
+    "magazin": "estel.ro",
+    "url": "https://estel.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Festel.ro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/12670/medium/12670.png",
+    "categorie": "Beauty & Îngrijire",
+    "categorie_slug": "beauty",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": true,
+    "cod_cupon": false,
+    "zile_ramase": 1,
+    "promotii": [
+      {
+        "nume": "Christmas Sale",
+        "descriere": "Sărbătorile sunt momentul perfect să-ți răsfeți părul cu produsele profesionale pe care le iubești! Am pregătit reduceri speciale de Crăciun, astfel încât să te bucuri de mai multă îngrijire, culoare și frumusețe la prețuri avantajoase. Cu cât cumperi mai mult, cu atât economisești mai mult!",
+        "cod_cupon": "",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.estel.ro%2Fro%2Fpromotions",
+        "zile_ramase": 1,
+        "expira": "2026-12-27",
+        "incepe": "2026-12-08T22:00:00Z",
+        "sursa": "2performant_api"
+      }
+    ],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-26",
+    "scor_final": 30.0,
+    "program_id": 10085,
+    "unique_code": "4ef912004"
   },
   {
     "magazin": "adhoreca.eu",
@@ -8427,6 +8359,29 @@
     "exclusiv": false,
     "platforma": "impact",
     "program_name": "Swiss Belhotel International",
+    "ultima_verificare": "2026-12-26"
+  },
+  {
+    "magazin": "robud.com",
+    "url": "https://www.robud.com",
+    "url_afiliat": "https://robud.sjv.io/c/7401119/4005294/56863",
+    "logo_url": "https://www.google.com/s2/favicons?domain=robud.com&sz=128",
+    "categorie": "Marketplace",
+    "categorie_slug": "marketplace",
+    "rank": null,
+    "scor_afiliere": 50,
+    "scor_final": 60.0,
+    "prioritate": "standard",
+    "canal_recomandat": "Content, SEO, Social",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "impact",
+    "descriere": "",
     "ultima_verificare": "2026-12-26"
   },
   {
