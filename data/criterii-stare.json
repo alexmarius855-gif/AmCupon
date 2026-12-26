@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-12-25",
+"actualizat": "2026-12-26",
 "criterii": [
 {
 "slug": "masina-de-spalat-6-kg",
@@ -2824,7 +2824,7 @@
 "titlu": "Televizoare de 43 inch",
 "nota": null,
 "in_text": "\\b43\\s*(inch|\\\")",
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-26",
 "feeduri": [
 {
 "id": 235,
@@ -2845,8 +2845,19 @@
 ],
 "produse": [
 {
+"titlu": "Televizor LED SmartTech 109 cm (43inch) 43FN01V3, Full HD, CI+",
+"pret": 1055.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4328%2F4328054%2Ftelevizor-led-smarttech-109-cm-6b2b85abafc1c.JPG&type=auto&width=500&sign=2cm4kxHGSqZyDwBK5wZTmBeueLnLe2SHljiuAPDerl0",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsmarttech-televizor-led-smarttech-109-cm-43-43fn01v3-full-hd-ci-4328054.html",
+"magazin": "evomag.ro",
+"id": "EwlDQN3E1wBJ",
+"brand": "Smarttech",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/smarttech-televizor-led-smarttech-109-cm-43-43fn01v3-full-hd-ci-4328054.html",
+"pret_vechi": null
+},
+{
 "titlu": "Televizor LED Dahua 109 cm (43inch) LTV43-SD200, Full HD, Smart TV, WiFi, CI",
-"pret": 1109.99,
+"pret": 1115.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4321%2F4321856%2Fdhi-ltv43-sd200-6ae9af18287da.JPG&type=auto&width=500&sign=rK31pmTvbNfzbWjKHxWMDir03TbopOdfI3aFBAlmxZU",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fdahua-televizor-led-dahua-109-cm-43-ltv43-sd200-full-hd-smart-tv-wifi-ci-4321856.html",
 "magazin": "evomag.ro",
@@ -2878,17 +2889,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor QLED TCL 109 cm (43inch) 43P71K, Ultra HD 4K, Smart TV, WiFi, CI",
-"pret": 1249.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4299%2F4299994%2Ftelevizor-qled-tcl-109-cm-43-6a1ec4152879b.JPG&type=auto&width=500&sign=oZ6K-U8EiJckGmum0N9FAqZFuJ4bqJiTp8pjpTfvHrs",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Ftcl-televizor-qled-tcl-109-cm-43-43p71k-ultra-hd-4k-smart-tv-wifi-ci-4299994.html",
-"magazin": "evomag.ro",
-"id": "fDZKxIHD6qnz",
-"brand": "TCL",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/tcl-televizor-qled-tcl-109-cm-43-43p71k-ultra-hd-4k-smart-tv-wifi-ci-4299994.html",
-"pret_vechi": null
-},
-{
 "titlu": "Televizor LED Allview 109 cm (43inch) 43iPlay6300-U, Ultra HD 4K, Smart TV, WiFi, CI+",
 "pret": 1257.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4278%2F4278778%2F43iplay6300-u-6981e8d954d8b.JPG&type=auto&width=500&sign=6FPvpUJbIP7ZQ8RoJJWmbXPbaOS-dMi2EQ5WJ_T5IKY",
@@ -2897,17 +2897,6 @@
 "id": "Y2d8lTRkfZhE",
 "brand": "Allview",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/allview-televizor-led-allview-109-cm-43-43iplay6300-u-ultra-hd-4k-smart-tv-wifi-ci-4278778.html",
-"pret_vechi": null
-},
-{
-"titlu": "Televizor LED Krüger&Matz 109 cm (43inch) KM0243FHD-V3, Full HD, Smart TV, WiFi, CI+",
-"pret": 1266.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4277%2F4277108%2Ftv-full-hd-43-inch-108cm-smart-6978a56e89910.JPG&type=auto&width=500&sign=AYi_tv5XNlBg9hpQaRtuzNjFOGIC_-xdPIbzUYvh9HM",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fkruger-matz-televizor-led-kr-ger-matz-109-cm-43-km0243fhd-v3-full-hd-smart-tv-wifi-ci-4277108.html",
-"magazin": "evomag.ro",
-"id": "XUfv5Ryq3Ex7",
-"brand": "Kruger&Matz",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/kruger-matz-televizor-led-kr-ger-matz-109-cm-43-km0243fhd-v3-full-hd-smart-tv-wifi-ci-4277108.html",
 "pret_vechi": null
 },
 {
@@ -2931,6 +2920,17 @@
 "brand": "LG",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/lg-televizor-led-lg-109-cm-43-43nu85cb6la-ultra-hd-4k-smart-tv-wifi-ci-4318415.html",
 "pret_vechi": 1499.99
+},
+{
+"titlu": "Televizor QLED TCL 109 cm (43inch) 43P71K, Ultra HD 4K, Smart TV, WiFi, CI",
+"pret": 1299.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4299%2F4299994%2Ftelevizor-qled-tcl-109-cm-43-6a1ec4152879b.JPG&type=auto&width=500&sign=oZ6K-U8EiJckGmum0N9FAqZFuJ4bqJiTp8pjpTfvHrs",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Ftcl-televizor-qled-tcl-109-cm-43-43p71k-ultra-hd-4k-smart-tv-wifi-ci-4299994.html",
+"magazin": "evomag.ro",
+"id": "fDZKxIHD6qnz",
+"brand": "TCL",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/tcl-televizor-qled-tcl-109-cm-43-43p71k-ultra-hd-4k-smart-tv-wifi-ci-4299994.html",
+"pret_vechi": 1399.99
 },
 {
 "titlu": "Televizor QLED Coocaa 109 cm (43inch) 43CGQH40Z, Full HD, Smart TV, WiFi, CI",
@@ -3023,6 +3023,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Televizor smart LG - 43QNED81B3C, 43\", QNED, MiniLED, 4K, negru",
+"pret": 1958.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_43qned81b3c_43_qned_miniled_4k_cheren_1791866780_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-43qned81b3c-43-qned-miniled-4k-negru%2F",
+"magazin": "ozone.ro",
+"id": "8p-_1oqkCLu1",
+"brand": "LG",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-43qned81b3c-43-qned-miniled-4k-negru/",
+"pret_vechi": null
+},
+{
 "titlu": "Samsung Televizor LED Smart TV, SAMSUNG LH43BEFHLGUXEN, 43 inch, 4k, 3840 x 2160 pixeli, WiFi, USB, HDMI, Negru",
 "pret": 1980.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/369653/full/samsung-televizor-led-smart-tv-samsung-lh43befhlguxen-43-inch-4k-3840-x-2160-pixeli-wifi-usb-hdmi-negru-1058516.png",
@@ -3034,25 +3045,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor smart TCL - 43P7L, 43'', 4K Ultra HD, Premium QLED, ONKYO 2.0 Hi-Fi System, Google TV, negru",
+"titlu": "Televizor smart Philips - 43PQS8501/12, 43\", 4K, QLED, Pixel Precise, Ambilight, Dolby Atmos 20W, negru",
 "pret": 2011.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tcl_p7l_43p7l_43_qled_4k_cheren_1780296724_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fsmart-televizor-tcl-p7l-43p7l-43-qled-4k-negru%2F",
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_43pqs8501_12_43_4k_qled_ambilight_cheren_1796800256_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-philips-43pqs8501-12-43-4k-qled-ambilight-negru%2F",
 "magazin": "ozone.ro",
-"id": "6YtHEfUft5lb",
-"brand": "TCL",
-"url_magazin": "https://www.ozone.ro/product/smart-televizor-tcl-p7l-43p7l-43-qled-4k-negru/",
-"pret_vechi": null
-},
-{
-"titlu": "Televizor smart LG - 43QNED81B3C, 43\", QNED, MiniLED, 4K, negru",
-"pret": 2064.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_43qned81b3c_43_qned_miniled_4k_cheren_1791866780_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-43qned81b3c-43-qned-miniled-4k-negru%2F",
-"magazin": "ozone.ro",
-"id": "8p-_1oqkCLu1",
-"brand": "LG",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-43qned81b3c-43-qned-miniled-4k-negru/",
+"id": "KKQrX-kseoDN",
+"brand": "Philips",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-philips-43pqs8501-12-43-4k-qled-ambilight-negru/",
 "pret_vechi": null
 },
 {
@@ -3066,17 +3066,6 @@
 "url_magazin": "https://www.dacris.net/43hl7590u-d-led-tv-43--horizon-4k-gtv-43hl7590u-d/p?skuId=228420",
 "pret_vechi": null,
 "verificat": "2026-12-16"
-},
-{
-"titlu": "Televizor smart Philips - 43PQS8501/12, 43\", 4K, QLED, Pixel Precise, Ambilight, Dolby Atmos 20W, negru",
-"pret": 2117.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_43pqs8501_12_43_4k_qled_ambilight_cheren_1796800256_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-philips-43pqs8501-12-43-4k-qled-ambilight-negru%2F",
-"magazin": "ozone.ro",
-"id": "KKQrX-kseoDN",
-"brand": "Philips",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-philips-43pqs8501-12-43-4k-qled-ambilight-negru/",
-"pret_vechi": null
 },
 {
 "titlu": "Televizor QLED Horizon 43HQ8560U/D 43 inch 4K UHD TiVo QLED TV 43` HORIZON 4K-SMART 43HQ8560U/D",
@@ -3101,6 +3090,17 @@
 "url_magazin": "https://www.dacris.net/43hq8590u-d-qled-tv-43--horizon-4k-gtv-43hq8590u-d/p?skuId=228395",
 "pret_vechi": null,
 "verificat": "2026-12-16"
+},
+{
+"titlu": "Televizor smart TCL - 43P7L, 43'', 4K Ultra HD, Premium QLED, ONKYO 2.0 Hi-Fi System, Google TV, negru",
+"pret": 2467.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tcl_p7l_43p7l_43_qled_4k_cheren_1780296724_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fsmart-televizor-tcl-p7l-43p7l-43-qled-4k-negru%2F",
+"magazin": "ozone.ro",
+"id": "6YtHEfUft5lb",
+"brand": "TCL",
+"url_magazin": "https://www.ozone.ro/product/smart-televizor-tcl-p7l-43p7l-43-qled-4k-negru/",
+"pret_vechi": null
 },
 {
 "titlu": "Televizor QLED TCL 43QLED780L 43 inch (108 cm) 4K Google TV QLED TV 4K 43''(108 cm) TCL 43QLED780L",
@@ -3129,7 +3129,7 @@
 "titlu": "Televizoare de 50 inch",
 "nota": null,
 "in_text": "\\b50\\s*(inch|\\\")",
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-26",
 "feeduri": [
 {
 "id": 235,
@@ -3151,7 +3151,7 @@
 "produse": [
 {
 "titlu": "Televizor QLED TCL 127 cm (50inch) 50S5L, Full HD, Smart TV, WiFi, Clasa F (Model 2026)",
-"pret": 1349.99,
+"pret": 1399.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4305%2F4305566%2F6a5624cfcc46c.jpg&type=auto&width=500&sign=gRIGMIWHOA1x0GWpt7w8sx86BkH1eEZ8qJ0FyFH0s34",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Ftcl-televizor-qled-tcl-127-cm-50-50s5l-full-hd-smart-tv-wifi-clasa-f-model-2026-4305566.html",
 "magazin": "evomag.ro",
@@ -3159,6 +3159,17 @@
 "brand": "TCL",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/tcl-televizor-qled-tcl-127-cm-50-50s5l-full-hd-smart-tv-wifi-clasa-f-model-2026-4305566.html",
 "pret_vechi": 1739.99
+},
+{
+"titlu": "Televizor LED TCL 127 cm (50inch) 50P6K, Ultra HD 4K, Smart TV, WiFi, CI+",
+"pret": 1399.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4295%2F4295542%2Fled-tv-4k-50126cm-tcl-50p6-69fade477aefc.JPG&type=auto&width=500&sign=eBkGTNB0d7XfTiu23oe1vBTCAzButk_mzDgf1casSEM",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Ftcl-televizor-led-tcl-127-cm-50-50p6k-ultra-hd-4k-smart-tv-wifi-ci-4295542.html",
+"magazin": "evomag.ro",
+"id": "u8EZC0po3oUE",
+"brand": "TCL",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/tcl-televizor-led-tcl-127-cm-50-50p6k-ultra-hd-4k-smart-tv-wifi-ci-4295542.html",
+"pret_vechi": null
 },
 {
 "titlu": "Televizor smart METZ - 50MUF7000Z, 50'', 4K Ultra HD, DirectLED, HDR10, Dolby Audio-Vision, Google TV, negru",
@@ -3172,17 +3183,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor smart Hisense - 50A7Q, 50\", 4K UltraHD, QLED, 400cd/m, HDR 10+, Dolby Vision-Atmos 2x10W+20W built Subwoofer,",
-"pret": 1586.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_hisense_50a7q_50_4k_ultrahd_qled_400cd_m_hdr_10_dolby_vision_atmos_2x10w_20w_built_s_1791963639_7.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-hisense-50a7q-50-qled-4k-quantum-dot-negru%2F",
-"magazin": "ozone.ro",
-"id": "pUprelJtum4E",
-"brand": "Hisense",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-hisense-50a7q-50-qled-4k-quantum-dot-negru/",
-"pret_vechi": null
-},
-{
 "titlu": "Televizor MiniLED Samsung 127 cm (50inch) UE50M1EHAUXXH, Ultra HD 4K, Smart TV, WiFi, CI+",
 "pret": 1599.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4322%2F4322522%2Ftelevizor-miniled-samsung-127-6af15dc68e6ee.JPG&type=auto&width=500&sign=7dYWlJh8NNLgYM5lxqX0XhBgEAen-S57jTvs-gE1qk4",
@@ -3191,7 +3191,7 @@
 "id": "zimq2Z5VhsU9",
 "brand": "Samsung",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-miniled-samsung-127-cm-50-ue50m1ehauxxh-ultra-hd-4k-smart-tv-wifi-ci-4322522.html",
-"pret_vechi": null
+"pret_vechi": 1699.99
 },
 {
 "titlu": "Televizor LED LG 127 cm (50inch) 50NU85CB6LA, Ultra HD 4K, Smart TV, WiFi, CI",
@@ -3224,28 +3224,28 @@
 "id": "g09M9qACgCy6",
 "brand": "Samsung",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-led-samsung-127-cm-50-ue50u7022f-ultra-hd-4k-smart-tv-wifi-ci-4260443.html",
-"pret_vechi": null
-},
-{
-"titlu": "Televizor QLED CHiQ 127 cm (50inch) U50QM10V, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 1660.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4320%2F4320730%2Ftelewizor-50-cali-qled-u50qm10-6ae05920b6b82.JPG&type=auto&width=500&sign=RuwYs7et5dLCc-MT3avajEyixTf_tFh6i_8AHaTIk0Q",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fchiq-televizor-qled-chiq-127-cm-50-u50qm10v-ultra-hd-4k-smart-tv-wifi-ci-4320730.html",
-"magazin": "evomag.ro",
-"id": "01_4fwuesIgK",
-"brand": "CHiQ",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/chiq-televizor-qled-chiq-127-cm-50-u50qm10v-ultra-hd-4k-smart-tv-wifi-ci-4320730.html",
-"pret_vechi": null
+"pret_vechi": 1699.99
 },
 {
 "titlu": "Televizor QNED LG 127 cm (50inch) 50QNED82A3B, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 1699.99,
+"pret": 1649.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4312%2F4312225%2Ftelevizor-qned-lg-127-cm-50-6a90292071c7c.JPG&type=auto&width=500&sign=vIoSF9jFMXCKd_r3vWXwdewfGC4LvfvkN2fP0-_6uHE",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Flg-televizor-qned-lg-127-cm-50-50qned82a3b-ultra-hd-4k-smart-tv-wifi-ci-4312225.html",
 "magazin": "evomag.ro",
 "id": "caU9YQqFlAZi",
 "brand": "LG",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/lg-televizor-qned-lg-127-cm-50-50qned82a3b-ultra-hd-4k-smart-tv-wifi-ci-4312225.html",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor QLED CHiQ 127 cm (50inch) U50QM10V, Ultra HD 4K, Smart TV, WiFi, CI+",
+"pret": 1661.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4320%2F4320730%2Ftelewizor-50-cali-qled-u50qm10-6ae05920b6b82.JPG&type=auto&width=500&sign=RuwYs7et5dLCc-MT3avajEyixTf_tFh6i_8AHaTIk0Q",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fchiq-televizor-qled-chiq-127-cm-50-u50qm10v-ultra-hd-4k-smart-tv-wifi-ci-4320730.html",
+"magazin": "evomag.ro",
+"id": "01_4fwuesIgK",
+"brand": "CHiQ",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/chiq-televizor-qled-chiq-127-cm-50-u50qm10v-ultra-hd-4k-smart-tv-wifi-ci-4320730.html",
 "pret_vechi": null
 },
 {
@@ -3270,17 +3270,6 @@
 "url_magazin": "https://www.dacris.net/50s5l-qled-tv-fhd-50---127cm--tcl-50s5l/p?skuId=251762",
 "pret_vechi": null,
 "verificat": "2026-12-16"
-},
-{
-"titlu": "Televizor LED Samsung 127 cm (50inch) UE50U8072HUXXH, ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 1767.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4313%2F4313213%2Ftelevizor-led-samsung-127-cm-6a96c05375fa8.JPG&type=auto&width=500&sign=i1q05_EgChwveAvDAP2Cs-utKzts8e3ktXIOfn092TQ",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsamsung-televizor-led-samsung-127-cm-50-ue50u8072huxxh-ultra-hd-4k-smart-tv-wifi-ci-4313213.html",
-"magazin": "evomag.ro",
-"id": "Kj-97IcUfd1J",
-"brand": "Samsung",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-led-samsung-127-cm-50-ue50u8072huxxh-ultra-hd-4k-smart-tv-wifi-ci-4313213.html",
-"pret_vechi": 1999.99
 },
 {
 "titlu": "Televizor smart Hisense - 50E7S PRO, 50\", QLED, 4K, Native 144Hz, AMD FreeSync Premium Pro, HDR10+ Adaptive, Dolby Visio",
@@ -3352,7 +3341,7 @@
 },
 {
 "titlu": "Televizor smart LG - 50QNED81B3C, 50\", 4K, QNED Mini LED, 20W 2.0 AI Sound Pro, Alpha 7 AI Processor, negru",
-"pret": 2117.99,
+"pret": 2064.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_50qned81b3c_50_qned_mini_led_4k_cheren_1787746691_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-50qned81b3c-50-qned-mini-led-4k-negru%2F",
 "magazin": "ozone.ro",
@@ -3418,6 +3407,17 @@
 "url_magazin": "https://www.dacris.net/50qled780l-qled-tv-4k-50---126-cm--tcl-50qled780l/p?skuId=252853",
 "pret_vechi": null,
 "verificat": "2026-12-16"
+},
+{
+"titlu": "Televizor smart Sony - BRAVIA 2 II K50S25M2, 50'', 4K X-Reality PRO, LCD Direct LED, Motionflow XR 200, Google TV, negru",
+"pret": 3072.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_sony_bravia_2_ii_k50s25m2_50_4k_lcd_dled_4k_x_reality_pro_motionflow_xr_200_google_t_1781851963_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-sony-bravia-2-ii-k50s25m2-50-dled-4k-negru%2F",
+"magazin": "ozone.ro",
+"id": "wRKzsPtE0VAp",
+"brand": "Sony",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-sony-bravia-2-ii-k50s25m2-50-dled-4k-negru/",
+"pret_vechi": null
 }
 ],
 "magazine": [
@@ -13110,7 +13110,7 @@
 "titlu": "Scaune de gaming",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-26",
 "feeduri": [
 {
 "id": 1328,
@@ -13177,28 +13177,6 @@
 "verificat": "2026-12-16"
 },
 {
-"titlu": "DIABLO CHAIRS Scaun Gaming Diablo Chairs Gaming Pouffe, Negru",
-"pret": 497.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202508191322/333299/full/diablo-chairs-scaun-gaming-diablo-chairs-gaming-pouffe-negru-965174.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fscaune-gaming%2Fdiablo-chairs%2F333299-scaun-gaming-diablo-chairs-gaming-pouffe-negru%2F",
-"magazin": "dwyn.ro",
-"id": "TQ7TGqBTvq-W",
-"brand": "DIABLO&nbsp;CHAIRS",
-"url_magazin": "https://www.dwyn.ro/scaune-gaming/diablo-chairs/333299-scaun-gaming-diablo-chairs-gaming-pouffe-negru/",
-"pret_vechi": null
-},
-{
-"titlu": "Kruger&Matz Scaun Gaming Kruger&Matz Warrior GX-150, reglabil, Roz/Alb",
-"pret": 502.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/407392/full/kruger-matz-scaun-gaming-kruger-matz-warrior-gx-150-reglabil-roz-alb-1290013.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fscaune-gaming%2Fkruger-matz%2F407392-scaun-gaming-kruger-matz-warrior-gx-150-reglabil-roz-alb%2F",
-"magazin": "dwyn.ro",
-"id": "bMP2xSqapDH2",
-"brand": "Kruger&Matz",
-"url_magazin": "https://www.dwyn.ro/scaune-gaming/kruger-matz/407392-scaun-gaming-kruger-matz-warrior-gx-150-reglabil-roz-alb/",
-"pret_vechi": null
-},
-{
 "titlu": "Scaun gaming OFF 309 rosu",
 "pret": 548.13,
 "imagine": "https://www.scauneonline.ro/image/cache/catalog/OFF309/scaun-birou-off-309-rosu1-1000x1000.jpg",
@@ -13210,14 +13188,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Scaun gaming Huzaro - Force 2.5 RGB Carbon MESH, negru",
-"pret": 557.24,
-"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_stol_huzaro_force_2_5_rgb_carbon_mesh_cheren_1721394565_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fscaun-gaming-huzaro-force-2-5-rgb-carbon-mesh-negru%2F",
-"magazin": "ozone.ro",
-"id": "K9muMm8jfzPf",
-"brand": "Huzaro",
-"url_magazin": "https://www.ozone.ro/product/scaun-gaming-huzaro-force-2-5-rgb-carbon-mesh-negru/",
+"titlu": "Redragon Scaun gaming Redragon Spider King, reglabil, Negru/Rosu",
+"pret": 574.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/407371/full/redragon-scaun-gaming-redragon-spider-king-reglabil-negru-rosu-1290091.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fscaune-gaming%2Fredragon%2F407371-scaun-gaming-redragon-spider-king-reglabil-negru-rosu%2F",
+"magazin": "dwyn.ro",
+"id": "JW6pFR_Pea0l",
+"brand": "Redragon",
+"url_magazin": "https://www.dwyn.ro/scaune-gaming/redragon/407371-scaun-gaming-redragon-spider-king-reglabil-negru-rosu/",
 "pret_vechi": null
 },
 {
@@ -13267,16 +13245,15 @@
 "pret_vechi": null
 },
 {
-"titlu": "Scaun Gaming Clasic din Piele, Cilindru Clasa 4, Negru",
-"pret": 749.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/scaun-birou-gaming-jocuri-copii-inclinare-premium-piele.jpg?v=1775205982",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fscaun-gaming-clasic-din-piele-spatar-reglabil-cilindru-clasa-4-cadru-metalic-spuma-cu-densitate-mare-optional-cu-suport-pentru-picioare-ergonomic-si-confortabil-pentru-birou-sau-gaming-negru%3Fvariant%3D56288944554368",
-"magazin": "timebox.ro",
-"id": "cIIacEfXqsh7",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/scaun-gaming-clasic-din-piele-spatar-reglabil-cilindru-clasa-4-cadru-metalic-spuma-cu-densitate-mare-optional-cu-suport-pentru-picioare-ergonomic-si-confortabil-pentru-birou-sau-gaming-negru?variant=56288944554368",
-"pret_vechi": 2199.9,
-"verificat": "2026-12-16"
+"titlu": "Scaun gaming Fury – Shinai S4, negru",
+"pret": 716.39,
+"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_stol_fury_shinai_s4_cheren_1792089372_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fscaun-gaming-fury-shinai-s4-negru%2F",
+"magazin": "ozone.ro",
+"id": "EOk9ZWe15h8d",
+"brand": "Fury",
+"url_magazin": "https://www.ozone.ro/product/scaun-gaming-fury-shinai-s4-negru/",
+"pret_vechi": null
 },
 {
 "titlu": "Scaun Gaming Ergonomic, 360°, Galben",
@@ -13291,15 +13268,16 @@
 "verificat": "2026-12-16"
 },
 {
-"titlu": "White Shark Scaun Gaming White Shark KINGS THRONE, Negru/Rosu - SBX00006",
-"pret": 759.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202004201336/106488/full/white-shark-scaun-gaming-white-shark-kings-throne-negru-rosu-sbx00006-230603.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fscaune-gaming%2Fwhite-shark%2F106488-scaun-gaming-white-shark-kings-throne-negru-rosu-sbx00006%2F",
-"magazin": "dwyn.ro",
-"id": "_v__CIY9tacc",
-"brand": "White&nbsp;Shark",
-"url_magazin": "https://www.dwyn.ro/scaune-gaming/white-shark/106488-scaun-gaming-white-shark-kings-throne-negru-rosu-sbx00006/",
-"pret_vechi": null
+"titlu": "Scaun Gaming Clasic din Piele, Cilindru Clasa 4, Negru",
+"pret": 749.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/scaun-birou-gaming-jocuri-copii-inclinare-premium-piele.jpg?v=1775205982",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fscaun-gaming-clasic-din-piele-spatar-reglabil-cilindru-clasa-4-cadru-metalic-spuma-cu-densitate-mare-optional-cu-suport-pentru-picioare-ergonomic-si-confortabil-pentru-birou-sau-gaming-negru%3Fvariant%3D56288944554368",
+"magazin": "timebox.ro",
+"id": "cIIacEfXqsh7",
+"brand": "Timebox",
+"url_magazin": "https://timebox.ro/products/scaun-gaming-clasic-din-piele-spatar-reglabil-cilindru-clasa-4-cadru-metalic-spuma-cu-densitate-mare-optional-cu-suport-pentru-picioare-ergonomic-si-confortabil-pentru-birou-sau-gaming-negru?variant=56288944554368",
+"pret_vechi": 2199.9,
+"verificat": "2026-12-16"
 },
 {
 "titlu": "Scaun de gaming Arozzi - Mezzo V2 Fabric, alb",
@@ -13314,24 +13292,13 @@
 },
 {
 "titlu": "Next Level Racing Scaun gaming Next Level Racing GT-Lite Junior Foldable Cockpit, greutate maxima suportata 80kg, Negru",
-"pret": 841.99,
+"pret": 839.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/436288/full/next-level-racing-next-level-racing-gt-lite-junior-foldable-cockpit-1398994.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Faccesorii-console%2Fnext-level-racing%2F436288-scaun-gaming-next-level-racing-gt-lite-junior-foldable-cockpit-greutate-maxima-suportata-80kg-negru%2F",
 "magazin": "dwyn.ro",
 "id": "w1BBKChkHvyv",
 "brand": "Next&nbsp;Level&nbsp;Racing",
 "url_magazin": "https://www.dwyn.ro/accesorii-console/next-level-racing/436288-scaun-gaming-next-level-racing-gt-lite-junior-foldable-cockpit-greutate-maxima-suportata-80kg-negru/",
-"pret_vechi": null
-},
-{
-"titlu": "Redragon Scaun gaming Redragon Spider King, reglabil, Negru/Rosu",
-"pret": 861.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/407371/full/redragon-scaun-gaming-redragon-spider-king-reglabil-negru-rosu-1290091.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fscaune-gaming%2Fredragon%2F407371-scaun-gaming-redragon-spider-king-reglabil-negru-rosu%2F",
-"magazin": "dwyn.ro",
-"id": "JW6pFR_Pea0l",
-"brand": "Redragon",
-"url_magazin": "https://www.dwyn.ro/scaune-gaming/redragon/407371-scaun-gaming-redragon-spider-king-reglabil-negru-rosu/",
 "pret_vechi": null
 },
 {
@@ -13379,16 +13346,15 @@
 "pret_vechi": null
 },
 {
-"titlu": "Scaun Gaming Ergonomic Reclinabil cu Plasa Respirabila, Cilindru Clasa 4, Negru",
-"pret": 989.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/Scaun-birou-ergonomic-premium-plasa-mesh-gs-577-ne.jpg?v=1777822727",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fscaun-gaming-ergonomic-reclinabil-cu-plasa-respirabila-suport-lombar-sezut-reglabil-pe-adancime-brate-3d-si-optional-suport-pentru-picioare-cilindru-clasa-4-ideal-pentru-gaming-sau-birou-negru%3Fvariant%3D56288967262592",
-"magazin": "timebox.ro",
-"id": "Gx5Ut638Dgxz",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/scaun-gaming-ergonomic-reclinabil-cu-plasa-respirabila-suport-lombar-sezut-reglabil-pe-adancime-brate-3d-si-optional-suport-pentru-picioare-cilindru-clasa-4-ideal-pentru-gaming-sau-birou-negru?variant=56288967262592",
-"pret_vechi": 2049.99,
-"verificat": "2026-12-16"
+"titlu": "Genesis Scaun gaming Genesis Nitro 660, material textil, cotiere 2D, perne memory foam, 150 kg, negru",
+"pret": 994.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/511060/full/genesis-scaun-gaming-genesis-nitro-660-material-textil-cotiere-2d-perne-memory-foam-150-kg-negru-1671088.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fscaune-gaming%2Fgenesis%2F511060-scaun-gaming-genesis-nitro-660-material-textil-cotiere-2d-perne-memory-foam-150-kg-negru%2F",
+"magazin": "dwyn.ro",
+"id": "0d9j8fy403HW",
+"brand": "Genesis",
+"url_magazin": "https://www.dwyn.ro/scaune-gaming/genesis/511060-scaun-gaming-genesis-nitro-660-material-textil-cotiere-2d-perne-memory-foam-150-kg-negru/",
+"pret_vechi": null
 },
 {
 "titlu": "Scaun gaming Roxpower - T-Rox GC75, roșu",
@@ -13399,6 +13365,39 @@
 "id": "10nDuyU_59MO",
 "brand": "Roxpower",
 "url_magazin": "https://www.ozone.ro/product/scaun-gaming-roxpower-t-rox-gc75-ro-u/",
+"pret_vechi": null
+},
+{
+"titlu": "Scaun gaming Roxpower - T-Rox GC75, albastru",
+"pret": 1065.41,
+"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_stol_roxpower_t_rox_gc75_sin_1669274903_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fscaun-gaming-roxpower-t-rox-gc75-albastru%2F",
+"magazin": "ozone.ro",
+"id": "IW0M6TObyVXt",
+"brand": "Roxpower",
+"url_magazin": "https://www.ozone.ro/product/scaun-gaming-roxpower-t-rox-gc75-albastru/",
+"pret_vechi": null
+},
+{
+"titlu": "Onex Scaun Gaming ONEX STC Alcantara L, Max 125 kg, Cadru metalic, PVC, Negru/Rosu",
+"pret": 1239.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/380129/full/onex-onex-stc-alcantara-l-series-gaming-chair-black-red-1117853.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fscaune-gaming%2Fonex%2F380129-scaun-gaming-onex-stc-alcantara-l-max-125-kg-cadru-metalic-pvc-negru-rosu%2F",
+"magazin": "dwyn.ro",
+"id": "n7ogzkOX2ha0",
+"brand": "Onex",
+"url_magazin": "https://www.dwyn.ro/scaune-gaming/onex/380129-scaun-gaming-onex-stc-alcantara-l-max-125-kg-cadru-metalic-pvc-negru-rosu/",
+"pret_vechi": null
+},
+{
+"titlu": "Canyon Scaun Gaming Canyon Ventra MOCH01, spatar reglabil, suporta 136 Kg, Negru",
+"pret": 1442.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202503142150/286507/full/canyon-scaun-gaming-canyon-ventra-moch01-negru-714591.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fscaune-gaming%2Fcanyon%2F286507-scaun-gaming-canyon-ventra-moch01-spatar-reglabil-suporta-136-kg-negru%2F",
+"magazin": "dwyn.ro",
+"id": "dq8dymtIPwsf",
+"brand": "Canyon",
+"url_magazin": "https://www.dwyn.ro/scaune-gaming/canyon/286507-scaun-gaming-canyon-ventra-moch01-spatar-reglabil-suporta-136-kg-negru/",
 "pret_vechi": null
 }
 ],
@@ -13416,7 +13415,7 @@
 "titlu": "Scaune de birou ergonomice",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-26",
 "feeduri": [
 {
 "id": 7871,
@@ -13445,19 +13444,8 @@
 "id": "NVRmRtyJJW-_",
 "brand": "Timebox",
 "url_magazin": "https://timebox.ro/products/scaun-de-birou-ergonomic-cu-spatar-din-plasa-mesh-respirabila-sezut-tapitat-cu-burete-moale-cotiere-pentru-sustinere-baza-metalica-stabila-cu-5-roti-pivotante-maxim-100-kg-60x44x83-93-cm-negru?variant=60460797297024",
-"pret_vechi": 309.99,
+"pret_vechi": 269.99,
 "verificat": "2026-12-16"
-},
-{
-"titlu": "SCAUN DE BIROU ergonomic cu spătar din plasă permeabilă la aer, negru",
-"pret": 409.0,
-"imagine": "https://media.xxxlutz.com/i/xxxlutz/NCvc9A2XF_dVBexd49trR4Ag.jpg?$feedGoogleProduct$",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.xxxlutz.ro%2Fp%2Fcostway-scaun-de-birou-ergonomic-cu-spatar-din-plasa-permeabila-la-aer-negru-800002092539",
-"magazin": "xxxlutz.ro",
-"id": "-uYZG0E9VkGw",
-"brand": "COSTWAY",
-"url_magazin": "https://www.xxxlutz.ro/p/costway-scaun-de-birou-ergonomic-cu-spatar-din-plasa-permeabila-la-aer-negru-800002092539",
-"pret_vechi": null
 },
 {
 "titlu": "Scaun de birou ergonomic pentru sala de sedinte, pivotant, capitonat, inaltime reglabila si rabatabil, negru",
@@ -13468,7 +13456,7 @@
 "id": "BlCMTdxN-QMI",
 "brand": "Timebox",
 "url_magazin": "https://timebox.ro/products/songmics-scaun-de-birou-ergonomic-pentru-sala-de-sedinte-pivotant-capitonat-inaltime-reglabila-si-rabatabil-negru?variant=59946881679744",
-"pret_vechi": 519.99,
+"pret_vechi": 599.99,
 "verificat": "2026-12-16"
 },
 {
@@ -13560,7 +13548,7 @@
 "id": "FRBGn9ozF3bi",
 "brand": "Beliani",
 "url_magazin": "https://www.xxxlutz.ro/p/beliani-scaun-de-birou-ergonomic-piele-ecologica-gri-deschis-serene-800001831089",
-"pret_vechi": 860.0
+"pret_vechi": null
 },
 {
 "titlu": "Scaun de birou ergonomic, inaltime reglabila, 60x60x(80-90) cm, roz pastel",
@@ -13571,7 +13559,7 @@
 "id": "NqVlErx_VE9t",
 "brand": "Timebox",
 "url_magazin": "https://timebox.ro/products/songmics-scaun-de-birou-ergonomic-inaltime-reglabila-60x60x80-90-cm-roz-pastel?variant=59946859954560",
-"pret_vechi": 909.99,
+"pret_vechi": 969.99,
 "verificat": "2026-12-16"
 },
 {
@@ -13583,7 +13571,7 @@
 "id": "uQOYZeKVaWGC",
 "brand": "Timebox",
 "url_magazin": "https://timebox.ro/products/songmics-scaun-de-birou-ergonomic-rotativ-360-reglabil-pe-inaltime-112-122-cm-tapiterie-din-piele-ecologica-negru?variant=60189732110720",
-"pret_vechi": 919.99,
+"pret_vechi": 969.99,
 "verificat": "2026-12-16"
 },
 {
@@ -13595,18 +13583,6 @@
 "id": "ZbqQUuPrfBQ-",
 "brand": "",
 "url_magazin": "https://www.scauneonline.ro/scaun-birou-ergonomic-negru-mesh-brate-reglabile-syyt-9518",
-"pret_vechi": null,
-"verificat": "2026-12-16"
-},
-{
-"titlu": "Scaun de birou ergonomic negru AXIS",
-"pret": 990.0,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1114469/2519_axis_fabric-black_01.jpg.jpg?v=639292866166570000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F2519-jnf-scaun-de-birou-ergonomic-negru-axis%2Fp%3FskuId%3D255792",
-"magazin": "dacris.net",
-"id": "777ioFAU3miX",
-"brand": "Jan Nowak",
-"url_magazin": "https://www.dacris.net/2519-jnf-scaun-de-birou-ergonomic-negru-axis/p?skuId=255792",
 "pret_vechi": null,
 "verificat": "2026-12-16"
 },
@@ -13635,18 +13611,6 @@
 "verificat": "2026-12-16"
 },
 {
-"titlu": "Scaun de birou ergonomic cu plasa negru AXIS",
-"pret": 990.0,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1117666/2515_axis_mesh-black_01_1_1.jpg.jpg?v=639325098739930000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F2515-jnf-scaun-de-birou-ergonomic-cu-plasa-negru-axis%2Fp%3FskuId%3D255789",
-"magazin": "dacris.net",
-"id": "cdEs-QKfQq23",
-"brand": "Jan Nowak",
-"url_magazin": "https://www.dacris.net/2515-jnf-scaun-de-birou-ergonomic-cu-plasa-negru-axis/p?skuId=255789",
-"pret_vechi": null,
-"verificat": "2026-12-16"
-},
-{
 "titlu": "Scaun de birou ergonomic cu plasa gri inchis AXIS",
 "pret": 990.0,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116856/2516_axis_mesh-dark-grey_01.jpg.jpg?v=639324859917530000",
@@ -13655,6 +13619,30 @@
 "id": "ECJGwxZ-q6Vr",
 "brand": "Jan Nowak",
 "url_magazin": "https://www.dacris.net/2516-jnf-scaun-de-birou-ergonomic-cu-plasa-gri-inchis-axis/p?skuId=255788",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun de birou ergonomic negru AXIS",
+"pret": 990.0,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1114469/2519_axis_fabric-black_01.jpg.jpg?v=639292866166570000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F2519-jnf-scaun-de-birou-ergonomic-negru-axis%2Fp%3FskuId%3D255792",
+"magazin": "dacris.net",
+"id": "777ioFAU3miX",
+"brand": "Jan Nowak",
+"url_magazin": "https://www.dacris.net/2519-jnf-scaun-de-birou-ergonomic-negru-axis/p?skuId=255792",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun de birou ergonomic cu plasa negru AXIS",
+"pret": 990.0,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1117666/2515_axis_mesh-black_01_1_1.jpg.jpg?v=639325098739930000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F2515-jnf-scaun-de-birou-ergonomic-cu-plasa-negru-axis%2Fp%3FskuId%3D255789",
+"magazin": "dacris.net",
+"id": "cdEs-QKfQq23",
+"brand": "Jan Nowak",
+"url_magazin": "https://www.dacris.net/2515-jnf-scaun-de-birou-ergonomic-cu-plasa-negru-axis/p?skuId=255789",
 "pret_vechi": null,
 "verificat": "2026-12-16"
 },
@@ -13717,6 +13705,17 @@
 "url_magazin": "https://www.dacris.net/2528-jnf-scaun-de-birou-ergonomic-rotativ-bej-deschis--vector/p?skuId=255800",
 "pret_vechi": null,
 "verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun Birou Ergonomic Timebox, Reclinabil, Negru",
+"pret": 1399.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/scaun-birou-ergonomic-timebox-reclinabil-negru-GS-859-NE-1.jpg?v=1793371924",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fscaun-birou-ergonomic-timebox-reclinabil-suport-picioare-negru%3Fvariant%3D57144313938304",
+"magazin": "timebox.ro",
+"id": "QBaYvrTyRGy0",
+"brand": "Timebox",
+"url_magazin": "https://timebox.ro/products/scaun-birou-ergonomic-timebox-reclinabil-suport-picioare-negru?variant=57144313938304",
+"pret_vechi": null
 }
 ],
 "magazine": [
@@ -13733,7 +13732,7 @@
 "titlu": "Căști True Wireless",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-26",
 "feeduri": [
 {
 "id": 233,
@@ -13823,14 +13822,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Casti True Wireless In-Ear Samsung ITFIT Buds T10 ITFITT10WE, Bluetooth 5.2, IP44, USB-C (Alb/Non-Eu)",
-"pret": 101.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4253%2F4253895%2Foverlay_587c6c2152ee2ed1d8a96a6545827103.jpeg&type=auto&width=500&sign=GUJNy07ovzCmmKdOlFKsXCkaFaNWU2m8qqoj5ddj93c",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-casti-bluetooth-wireless-airpods-si-audio%2Fsamsung-casti-true-wireless-in-ear-samsung-itfit-buds-t10-itfitt10we-bluetooth-5.2-ip44-usb-c-alb-non-eu-4253895.html",
+"titlu": "Casti True Wireless In-Ear Baseus Bass EP10, Bluetooth, Microfon, ANC (Negru)",
+"pret": 97.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4328%2F4328181%2F6953156212930-6b2cdaa1c7304.jpg&type=auto&width=500&sign=hg4sE50h1lFAm0P1vqPjEVMtj-VLHgd7xwKl0wpjnWU",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-casti-bluetooth-wireless-airpods-si-audio%2Fbaseus-casti-true-wireless-in-ear-baseus-bass-ep10-bluetooth-microfon-anc-negru-4328181.html",
 "magazin": "evomag.ro",
-"id": "6IkTixtLzazT",
-"brand": "Samsung",
-"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-casti-bluetooth-wireless-airpods-si-audio/samsung-casti-true-wireless-in-ear-samsung-itfit-buds-t10-itfitt10we-bluetooth-5.2-ip44-usb-c-alb-non-eu-4253895.html",
+"id": "C80bEmIrQPo2",
+"brand": "BASEUS",
+"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-casti-bluetooth-wireless-airpods-si-audio/baseus-casti-true-wireless-in-ear-baseus-bass-ep10-bluetooth-microfon-anc-negru-4328181.html",
 "pret_vechi": null
 }
 ],
@@ -13845,7 +13844,7 @@
 "titlu": "Căști cu anulare a zgomotului",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-26",
 "feeduri": [
 {
 "id": 1096,
@@ -13877,6 +13876,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Casti True Wireless In-Ear Baseus Bass EP10, Bluetooth, Microfon, ANC (Negru)",
+"pret": 97.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4328%2F4328181%2F6953156212930-6b2cdaa1c7304.jpg&type=auto&width=500&sign=hg4sE50h1lFAm0P1vqPjEVMtj-VLHgd7xwKl0wpjnWU",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-casti-bluetooth-wireless-airpods-si-audio%2Fbaseus-casti-true-wireless-in-ear-baseus-bass-ep10-bluetooth-microfon-anc-negru-4328181.html",
+"magazin": "evomag.ro",
+"id": "C80bEmIrQPo2",
+"brand": "BASEUS",
+"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-casti-bluetooth-wireless-airpods-si-audio/baseus-casti-true-wireless-in-ear-baseus-bass-ep10-bluetooth-microfon-anc-negru-4328181.html",
+"pret_vechi": null
+},
+{
 "titlu": "Casti Stereo Wireless Dudao X22 Max, Bluetooth, A2DP, ANC, Negru",
 "pret": 100.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4319%2F4319660%2Fhandsfree-bluetooth-dudao-x22-6ad5afaa718fe.JPG&type=auto&width=500&sign=B782_91pIYEjGej8ofuj0IlEyNqyMjLMGhGoNnvIZnU",
@@ -13888,17 +13898,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Casti True Wireless BWOO BO-BW53, Bluetooth, ANC, MultiPoint, Negru",
-"pret": 100.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4323%2F4323229%2Fhandsfree-bluetooth-bwoo-bo-bw-6afaa43907c97.JPG&type=auto&width=500&sign=Ffzkl3PFQrCSl0zhcjiTSR8ybLOtEbrsTohmZYPrN-s",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-casti-bluetooth-wireless-airpods-si-audio%2Fbwoo-casti-true-wireless-bwoo-bo-bw53-bluetooth-anc-multipoint-negru-4323229.html",
-"magazin": "evomag.ro",
-"id": "pPTrgYCMx3e7",
-"brand": "BWOO",
-"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-casti-bluetooth-wireless-airpods-si-audio/bwoo-casti-true-wireless-bwoo-bo-bw53-bluetooth-anc-multipoint-negru-4323229.html",
-"pret_vechi": null
-},
-{
 "titlu": "Casti True Wireless BWOO BO-BW53, Bluetooth, ANC, MultiPoint, Alb",
 "pret": 100.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4323%2F4323230%2Fhandsfree-bluetooth-bwoo-bo-bw-6afaa51c2ac0a.JPG&type=auto&width=500&sign=OlMD_0l_CGGAAP4c-pbK1B01GrNmA1ELY5kAluUkuyo",
@@ -13907,6 +13906,17 @@
 "id": "eX0gYxOZltkW",
 "brand": "BWOO",
 "url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-casti-bluetooth-wireless-airpods-si-audio/bwoo-casti-true-wireless-bwoo-bo-bw53-bluetooth-anc-multipoint-alb-4323230.html",
+"pret_vechi": null
+},
+{
+"titlu": "Casti True Wireless BWOO BO-BW53, Bluetooth, ANC, MultiPoint, Negru",
+"pret": 100.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4323%2F4323229%2Fhandsfree-bluetooth-bwoo-bo-bw-6afaa43907c97.JPG&type=auto&width=500&sign=Ffzkl3PFQrCSl0zhcjiTSR8ybLOtEbrsTohmZYPrN-s",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-casti-bluetooth-wireless-airpods-si-audio%2Fbwoo-casti-true-wireless-bwoo-bo-bw53-bluetooth-anc-multipoint-negru-4323229.html",
+"magazin": "evomag.ro",
+"id": "pPTrgYCMx3e7",
+"brand": "BWOO",
+"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-casti-bluetooth-wireless-airpods-si-audio/bwoo-casti-true-wireless-bwoo-bo-bw53-bluetooth-anc-multipoint-negru-4323229.html",
 "pret_vechi": null
 },
 {
@@ -13929,29 +13939,18 @@
 "id": "YLJTwCo7KpVV",
 "brand": "PowerLocus",
 "url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-casti-bluetooth-wireless-airpods-si-audio/powerlocus-casti-true-wireless-powerlocus-fit-bluetooth-anc-negru-4310531.html",
-"pret_vechi": 132.99
-},
-{
-"titlu": "Casti True Wireless In-Ear Xiaomi Redmi Buds 8 Lite BHR08OLGL, Bluetooth, ANC, Microfon, Smart Tap Control, IP54 (Alb)",
-"pret": 130.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4271%2F4271407%2Fhandsfree-bluetooth-xiaomi-red-695f5f402b2d1.png&type=auto&width=500&sign=l8D1tVtAKXGfTtWi-U83pYPSAsA4GK7m5kjrmM2bkLI",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-casti-bluetooth-wireless-airpods-si-audio%2Fxiaomi-casti-true-wireless-in-ear-xiaomi-redmi-buds-8-lite-bhr08olgl-bluetooth-anc-microfon-smart-tap-control-ip54-alb-4271407.html",
-"magazin": "evomag.ro",
-"id": "04ffBVjZihKU",
-"brand": "Xiaomi",
-"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-casti-bluetooth-wireless-airpods-si-audio/xiaomi-casti-true-wireless-in-ear-xiaomi-redmi-buds-8-lite-bhr08olgl-bluetooth-anc-microfon-smart-tap-control-ip54-alb-4271407.html",
-"pret_vechi": 139.99
-},
-{
-"titlu": "Casti True Wireless In-Ear Xiaomi Redmi Buds 8 Lite BHR08OJGL, Bluetooth, ANC, Microfon, Smart Tap Control, IP54 (Albast",
-"pret": 131.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4277%2F4277221%2Fbhr08ojgl-6979b62071042.jpg&type=auto&width=500&sign=3UkQ-wfw8PX1k7dyrl1MGMk9iIAJm5IJbKu14nlifR8",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-casti-bluetooth-wireless-airpods-si-audio%2Fxiaomi-casti-true-wireless-in-ear-xiaomi-redmi-buds-8-lite-bhr08ojgl-bluetooth-anc-microfon-smart-tap-control-ip54-albastru-4277221.html",
-"magazin": "evomag.ro",
-"id": "baORFzn0ypHp",
-"brand": "Xiaomi",
-"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-casti-bluetooth-wireless-airpods-si-audio/xiaomi-casti-true-wireless-in-ear-xiaomi-redmi-buds-8-lite-bhr08ojgl-bluetooth-anc-microfon-smart-tap-control-ip54-albastru-4277221.html",
 "pret_vechi": null
+},
+{
+"titlu": "Casti True Wireless In-Ear Baseus Bass BP1 Pro In-Ear, Noise Cancelling, Adaptive Active EQ, LDAC Hi-Res Sound, IP55, Bl",
+"pret": 129.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4274%2F4274377%2Fcasti-true-wireless-baseus-bass-bp1-pro-adapative-_17250_1_17684761799844.jpg&type=auto&width=500&sign=dkxi7stIG9CYEOrwgxKDZc7J_U6D2Np_7TjXu2K9jn4",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-casti-bluetooth-wireless-airpods-si-audio%2Fbaseus-casti-true-wireless-in-ear-baseus-bass-bp1-pro-in-ear-noise-cancelling-adaptive-active-eq-ldac-hi-res-sound-ip55-bluetooth-6.0-albastru-4274377.html",
+"magazin": "evomag.ro",
+"id": "dqaHHo-9X6x3",
+"brand": "BASEUS",
+"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-casti-bluetooth-wireless-airpods-si-audio/baseus-casti-true-wireless-in-ear-baseus-bass-bp1-pro-in-ear-noise-cancelling-adaptive-active-eq-ldac-hi-res-sound-ip55-bluetooth-6.0-albastru-4274377.html",
+"pret_vechi": 159.99
 },
 {
 "titlu": "BASEUS Casti Over-Ear Baseus Bass MH1 Adaptive Active Noise Cancelling, SuperBass 2.0, LDAC Hi-Res, Bluetooth 6.0, Auton",
@@ -13965,30 +13964,8 @@
 "pret_vechi": null
 },
 {
-"titlu": "Jabra Casti Jabra, 4999-829-269, cu anulare zgomot, 1.2m, USB, Negru",
-"pret": 258.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202508191322/333782/full/jabra-casti-jabra-4999-829-269-cu-anulare-zgomot-1-2m-usb-negru-941681.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcasti%2Fjabra%2F333782-casti-jabra-4999-829-269-cu-anulare-zgomot-1-2m-usb-negru%2F",
-"magazin": "dwyn.ro",
-"id": "LP6Y5Ky-kZ1P",
-"brand": "Jabra",
-"url_magazin": "https://www.dwyn.ro/casti/jabra/333782-casti-jabra-4999-829-269-cu-anulare-zgomot-1-2m-usb-negru/",
-"pret_vechi": null
-},
-{
-"titlu": "Huawei Casti In-Ear Huawei FreeBuds SE 4 ANC, True Wireless, Bluetooth, Microfon, Autonomie 50 ore, IP54, Negru",
-"pret": 277.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/378131/full/huawei-huawei-freebuds-se-4-anc-black-fuji-t010-1096613.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcasti%2Fhuawei%2F378131-casti-in-ear-huawei-freebuds-se-4-anc-true-wireless-bluetooth-microfon-autonomie-50-ore-ip54-negru%2F",
-"magazin": "dwyn.ro",
-"id": "ty_lHRUbxiNk",
-"brand": "Huawei",
-"url_magazin": "https://www.dwyn.ro/casti/huawei/378131-casti-in-ear-huawei-freebuds-se-4-anc-true-wireless-bluetooth-microfon-autonomie-50-ore-ip54-negru/",
-"pret_vechi": null
-},
-{
 "titlu": "JBL Casti JBL Live Pro+ TWS True Wireless, Bluetooth, Anulare Activa a Zgomotului, Control Tactil, Asistent Vocal, Bej",
-"pret": 334.99,
+"pret": 331.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202508191322/195268/full/jbl-casti-jbl-live-pro-plus-tws-true-wireless-bluetooth-anulare-activa-a-zgomotului-control-tactil-asistent-vocal-bej-747640.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcasti%2Fjbl%2F195268-casti-jbl-live-pro-plus-tws-true-wireless-bluetooth-anulare-activa-a-zgomotului-control-tactil-asistent-vocal-bej%2F",
 "magazin": "dwyn.ro",
@@ -13999,7 +13976,7 @@
 },
 {
 "titlu": "JBL Casti In-Ear JBL Tune Buds 2, JBLTBUDS2BLK, True Wireless, Bluetooth, ANC, Autonomie 48 ore, IP54, Multi-point, Negr",
-"pret": 394.99,
+"pret": 395.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/435139/full/jbl-casti-in-ear-jbl-tune-buds-2-jbltbuds2blk-true-wireless-bluetooth-anc-autonomie-48-ore-ip54-multi-point-negru-1400527.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcasti%2Fjbl%2F435139-casti-in-ear-jbl-tune-buds-2-jbltbuds2blk-true-wireless-bluetooth-anc-autonomie-48-ore-ip54-multi-point-negru%2F",
 "magazin": "dwyn.ro",
@@ -14040,6 +14017,28 @@
 "brand": "JBL",
 "url_magazin": "https://www.dwyn.ro/casti/jbl/391234-casti-in-ear-jbl-tune-buds-2-true-wireless-bluetooth-anc-autonomie-48-ore-ip54-multi-point-turcoaz/",
 "pret_vechi": null
+},
+{
+"titlu": "JBL Casti In-Ear JBL Tune Flex 2, True Wireless, Bluetooth, ANC, Autonomie 48 ore, IP54, Spatial Sound, Multi-point, Neg",
+"pret": 401.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/391354/full/jbl-asti-in-ear-jbl-tune-flex-2-true-wireless-bluetooth-anc-autonomie-48-ore-ip54-spatial-sound-multi-point-negru-ghost-1215605.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcasti%2Fjbl%2F391354-casti-in-ear-jbl-tune-flex-2-true-wireless-bluetooth-anc-autonomie-48-ore-ip54-spatial-sound-multi-point-negru-ghost%2F",
+"magazin": "dwyn.ro",
+"id": "gTGofZSlfv6n",
+"brand": "JBL",
+"url_magazin": "https://www.dwyn.ro/casti/jbl/391354-casti-in-ear-jbl-tune-flex-2-true-wireless-bluetooth-anc-autonomie-48-ore-ip54-spatial-sound-multi-point-negru-ghost/",
+"pret_vechi": null
+},
+{
+"titlu": "JBL Casti In-Ear JBL Tune Beam 2, True Wireless, Bluetooth, ANC, Autonomie 48 ore, IP54, Spatial Sound, Multi-point, Tur",
+"pret": 459.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/391276/full/jbl-casti-in-ear-jbl-tune-beam-2-true-wireless-bluetooth-anc-autonomie-48-ore-ip54-spatial-sound-multi-point-turcoaz-1210102.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcasti%2Fjbl%2F391276-casti-in-ear-jbl-tune-beam-2-true-wireless-bluetooth-anc-autonomie-48-ore-ip54-spatial-sound-multi-point-turcoaz%2F",
+"magazin": "dwyn.ro",
+"id": "s6u6CGBW__f7",
+"brand": "JBL",
+"url_magazin": "https://www.dwyn.ro/casti/jbl/391276-casti-in-ear-jbl-tune-beam-2-true-wireless-bluetooth-anc-autonomie-48-ore-ip54-spatial-sound-multi-point-turcoaz/",
+"pret_vechi": null
 }
 ],
 "magazine": [
@@ -14054,7 +14053,7 @@
 "titlu": "Căști de gaming",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-26",
 "feeduri": [
 {
 "id": 1096,
@@ -14086,28 +14085,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Trust Casti Gaming Over-Ear Trust GXT 415SM Zirox Superman Edition, Difuzoare 50 mm, Jack 3.5 mm, Albastru/Rosu",
-"pret": 84.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/481504/full/trust-casti-gaming-over-ear-trust-gxt-415sm-zirox-superman-edition-difuzoare-50-mm-jack-3-5-mm-albastru-rosu-1600894.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcasti%2Ftrust%2F481504-casti-gaming-over-ear-trust-gxt-415sm-zirox-superman-edition-difuzoare-50-mm-jack-3-5-mm-albastru-rosu%2F",
-"magazin": "dwyn.ro",
-"id": "53Z0DXgTiNY2",
-"brand": "Trust",
-"url_magazin": "https://www.dwyn.ro/casti/trust/481504-casti-gaming-over-ear-trust-gxt-415sm-zirox-superman-edition-difuzoare-50-mm-jack-3-5-mm-albastru-rosu/",
-"pret_vechi": null
-},
-{
-"titlu": "Căști gaming cu fir Trust GXT 415 Zirox negre Casti Trust GXT 415 Zirox, negru",
-"pret": 91.15,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/701225/Casti-Trust-GXT-415-Zirox-negru-0.jpg?v=638962379075170000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Ftr-24990-casti-trust-gxt-415-zirox--negru%2Fp%3FskuId%3D221734",
-"magazin": "dacris.net",
-"id": "2wWRX-wqxJLn",
-"brand": "Trust",
-"url_magazin": "https://www.dacris.net/tr-24990-casti-trust-gxt-415-zirox--negru/p?skuId=221734",
-"pret_vechi": null
-},
-{
 "titlu": "Casti Gaming White Shark GH-2444 PEACOCK-2, Cu fir, Jack 3.5mm (Alb)",
 "pret": 91.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4323%2F4323042%2Fcasti-gaming-white-shark-gh-24-6af5804ca9f13.JPG&type=auto&width=500&sign=rgbiNOhGODudB_e7E4ToFmY-wwPz7Nzy5jiuRJH8y9E",
@@ -14127,7 +14104,7 @@
 "id": "3awTooGaBt3X",
 "brand": "Marvo",
 "url_magazin": "https://www.evomag.ro/componente-pc-gaming-casti-microfoane/marvo-casti-gaming-marvo-hg8928-microfon-negru-rosu-3677215.html",
-"pret_vechi": 100.99
+"pret_vechi": null
 },
 {
 "titlu": "Casti Gaming Marvo HG8901, microfon (Negru)",
@@ -14138,7 +14115,7 @@
 "id": "9Rf3i1LPOwui",
 "brand": "Marvo",
 "url_magazin": "https://www.evomag.ro/componente-pc-gaming-casti-microfoane/marvo-casti-gaming-marvo-hg8901-microfon-negru-3771120.html",
-"pret_vechi": 123.99
+"pret_vechi": null
 },
 {
 "titlu": "Casti Gaming Marvo HG8958, Microfon, Iluminare RGB, Jack 3.5mm (Negru)",
@@ -14153,25 +14130,36 @@
 },
 {
 "titlu": "Casti Gaming Marvo HG8935, iluminare Rainbow, USB (Negru)",
-"pret": 101.99,
+"pret": 107.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F3801%2F3801389%2F0.jpg&type=auto&width=500&sign=BwCvOe2SuJXuMHV_MJnJgxJ4szvWCNtKZMhKKN0JPXM",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fcomponente-pc-gaming-casti-microfoane%2Fmarvo-casti-gaming-marvo-hg8935-iluminare-rainbow-usb-negru-3801389.html",
 "magazin": "evomag.ro",
 "id": "zKgdXtP8fTA6",
 "brand": "Marvo",
 "url_magazin": "https://www.evomag.ro/componente-pc-gaming-casti-microfoane/marvo-casti-gaming-marvo-hg8935-iluminare-rainbow-usb-negru-3801389.html",
-"pret_vechi": 107.99
+"pret_vechi": null
+},
+{
+"titlu": "MONSTER Casti gaming 3.5 mm Monster Mission 320, RGB, 1.9 m, negre",
+"pret": 112.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/520303/full/monster-casti-gaming-3-5mm-monster-mission-320-rgb-1-9m-negre-1659691.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcasti%2Fmonster%2F520303-casti-gaming-3-5-mm-monster-mission-320-rgb-1-9-m-negre%2F",
+"magazin": "dwyn.ro",
+"id": "XSSf3H8NWLTD",
+"brand": "MONSTER",
+"url_magazin": "https://www.dwyn.ro/casti/monster/520303-casti-gaming-3-5-mm-monster-mission-320-rgb-1-9-m-negre/",
+"pret_vechi": null
 },
 {
 "titlu": "Casti Gaming Marvo HG9065, Microfon, Iluminare RGB, USB (Negru)",
-"pret": 129.99,
+"pret": 128.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F3822%2F3822891%2F0.jpg&type=auto&width=500&sign=y3KvVwzoK81PsgCiOdjSqLgq7WARGyeWJ_UeDXBRQuo",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fcomponente-pc-gaming-casti-microfoane%2Fmarvo-casti-gaming-marvo-hg9065-microfon-iluminare-rgb-usb-negru-3822891.html",
 "magazin": "evomag.ro",
 "id": "4QvUqgB5GdJO",
 "brand": "Marvo",
 "url_magazin": "https://www.evomag.ro/componente-pc-gaming-casti-microfoane/marvo-casti-gaming-marvo-hg9065-microfon-iluminare-rgb-usb-negru-3822891.html",
-"pret_vechi": 147.99
+"pret_vechi": null
 },
 {
 "titlu": "Rebeltec Casti gaming Rebeltec Shark, cu fir, jack 3.5 mm, difuzoare 40 mm, microfon rabatabil, RGB, negru",
@@ -14196,36 +14184,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Căști gaming cu fir Trust GXT 416 Zirox LED negre Casti Trust LED GXT 416 Zirox ng",
-"pret": 136.49,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1008324/Casti-Trust-LED-GXT-416-Zirox-ng-0.jpg?v=638963013786570000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Ftr-25331-casti-trust-led-gxt-416-zirox-ng%2Fp%3FskuId%3D233710",
-"magazin": "dacris.net",
-"id": "6GmccqnU87Ow",
-"brand": "Trust",
-"url_magazin": "https://www.dacris.net/tr-25331-casti-trust-led-gxt-416-zirox-ng/p?skuId=233710",
-"pret_vechi": null
-},
-{
 "titlu": "Căști gaming in-ear cu fir Trust GXT 406 Pine negre Casti Trust GXT 406 Pine, negru",
-"pret": 136.83,
+"pret": 136.84,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/1064623/11009a945376b8f58a46042791d11fb8.png.png?v=639143172020170000",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Ftr-25598-casti-trust-gxt-406-pine--negru%2Fp%3FskuId%3D246653",
 "magazin": "dacris.net",
 "id": "_yLHg_bcMVCz",
 "brand": "Trust",
 "url_magazin": "https://www.dacris.net/tr-25598-casti-trust-gxt-406-pine--negru/p?skuId=246653",
-"pret_vechi": null
-},
-{
-"titlu": "Căști gaming cu fir Trust GXT 492 Carus multiplatformă albe Casti Trust multiplat. GXT492 Carus alb",
-"pret": 136.83,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1008630/Casti-Trust-multiplat-GXT492-Carus-alb-0.jpg?v=638963014811570000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Ftr-25448-casti-trust-multiplat--gxt492-carus-alb%2Fp%3FskuId%3D233756",
-"magazin": "dacris.net",
-"id": "lCo824EpTibj",
-"brand": "Trust",
-"url_magazin": "https://www.dacris.net/tr-25448-casti-trust-multiplat--gxt492-carus-alb/p?skuId=233756",
 "pret_vechi": null
 },
 {
@@ -14240,17 +14206,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Trust Casti Gaming In-Ear Trust GXT 406 Pine, interfata jack 3.5 mm, frecventa raspuns 20 Hz, 20.000 Hz, Negru",
-"pret": 146.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/481450/full/trust-casti-gaming-in-ear-trust-gxt-406-pine-interfata-jack-3-5-mm-frecventa-raspuns-20-hz-20-000-hz-negru-1600657.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcasti%2Ftrust%2F481450-casti-gaming-in-ear-trust-gxt-406-pine-interfata-jack-3-5-mm-frecventa-raspuns-20-hz-20-000-hz-negru%2F",
-"magazin": "dwyn.ro",
-"id": "RauxrNzW9Vme",
-"brand": "Trust",
-"url_magazin": "https://www.dwyn.ro/casti/trust/481450-casti-gaming-in-ear-trust-gxt-406-pine-interfata-jack-3-5-mm-frecventa-raspuns-20-hz-20-000-hz-negru/",
-"pret_vechi": null
-},
-{
 "titlu": "AceFast Casti Gaming Wireless Acefast H11, RGB, BT / Wi-FI / Wired, Alb",
 "pret": 154.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/405097/full/acefast-casti-gaming-wireless-acefast-h11-rgb-bt-wi-fi-wired-albe-1281676.jpg",
@@ -14259,17 +14214,6 @@
 "id": "lXPSzbw6y6mL",
 "brand": "AceFast",
 "url_magazin": "https://www.dwyn.ro/casti/acefast/405097-casti-gaming-wireless-acefast-h11-rgb-bt-wi-fi-wired-alb/",
-"pret_vechi": null
-},
-{
-"titlu": "White Shark Casti de gaming cu fir GH-1949 Caracal, White Shark, 2 x Jack 3.5mm, USB, Microfon, Negru",
-"pret": 163.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202106242018/167478/full/white-shark-casti-de-gaming-cu-fir-gh-1949-caracal-white-shark-2-x-jack-3-5mm-usb-microfon-negru-282888.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcasti%2Fwhite-shark%2F167478-casti-de-gaming-cu-fir-gh-1949-caracal-white-shark-2-x-jack-3-5mm-usb-microfon-negru%2F",
-"magazin": "dwyn.ro",
-"id": "gaMqqxF6p3bp",
-"brand": "White&nbsp;Shark",
-"url_magazin": "https://www.dwyn.ro/casti/white-shark/167478-casti-de-gaming-cu-fir-gh-1949-caracal-white-shark-2-x-jack-3-5mm-usb-microfon-negru/",
 "pret_vechi": null
 },
 {
@@ -14285,7 +14229,7 @@
 },
 {
 "titlu": "Căști gaming cu fir Trust GXT 490P Fayzo USB albe Casti Trust GXT 490P Fayzo cu fir, alb",
-"pret": 173.79,
+"pret": 173.8,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/803139/Casti-Trust-GXT-490P-Fayzo-cu-fir-alb-0.jpg?v=638962379197600000",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Ftr-25302-casti-trust-gxt-490p-fayzo-cu-fir--alb%2Fp%3FskuId%3D221736",
 "magazin": "dacris.net",
@@ -14296,7 +14240,7 @@
 },
 {
 "titlu": "Căști gaming cu fir Trust GXT 490P Fayzo USB mov Casti Trust GXT 490P Fayzo cu fir, mov",
-"pret": 173.79,
+"pret": 173.8,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/803141/Casti-Trust-GXT-490P-Fayzo-cu-fir-mov-0.jpg?v=638962379231300000",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Ftr-25303-casti-trust-gxt-490p-fayzo-cu-fir--mov%2Fp%3FskuId%3D221737",
 "magazin": "dacris.net",
@@ -14317,14 +14261,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Lenovo Casti Gaming cu Fir Lenovo H210, Difuzoare 50 mm, Microfon Flip-to-Mute, Jack 3.5 mm, Negru",
-"pret": 189.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/481432/full/lenovo-casti-gaming-cu-fir-lenovo-h210-difuzoare-50-mm-microfon-flip-to-mute-jack-3-5-mm-negru-1601110.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcasti%2Flenovo%2F481432-casti-gaming-cu-fir-lenovo-h210-difuzoare-50-mm-microfon-flip-to-mute-jack-3-5-mm-negru%2F",
+"titlu": "MONSTER Casti gaming wireless Monster Mission 350, BT / Wi-Fi / cu fir, negre",
+"pret": 185.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/520300/full/monster-casti-gaming-wireless-monster-mission-350-bt-wi-fi-wired-negre-1659685.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcasti%2Fmonster%2F520300-casti-gaming-wireless-monster-mission-350-bt-wi-fi-cu-fir-negre%2F",
 "magazin": "dwyn.ro",
-"id": "htl3xb2GuAmG",
-"brand": "Lenovo",
-"url_magazin": "https://www.dwyn.ro/casti/lenovo/481432-casti-gaming-cu-fir-lenovo-h210-difuzoare-50-mm-microfon-flip-to-mute-jack-3-5-mm-negru/",
+"id": "Ar6paf_Mts0z",
+"brand": "MONSTER",
+"url_magazin": "https://www.dwyn.ro/casti/monster/520300-casti-gaming-wireless-monster-mission-350-bt-wi-fi-cu-fir-negre/",
 "pret_vechi": null
 },
 {
@@ -14338,6 +14282,61 @@
 "url_magazin": "https://www.itarena.ro/casti_microfon/casti_gaming_hp_hyperx_cloud_2_stinger_core.html",
 "pret_vechi": null,
 "verificat": "2026-12-16"
+},
+{
+"titlu": "Casti Gaming Trust GXT 498 Forta Black",
+"pret": 217.42,
+"imagine": "http://www.itarena.ro/images/products/2023-10-10/original/417929_jpg.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fcasti_microfon%2Fcasti_gaming_trust_gxt_498_forta_black.html",
+"magazin": "itarena.ro",
+"id": "7a4ce4fa9",
+"brand": "Trust",
+"url_magazin": "https://www.itarena.ro/casti_microfon/casti_gaming_trust_gxt_498_forta_black.html",
+"pret_vechi": null
+},
+{
+"titlu": "Black Shark Casti gaming wireless Black Shark Buds 6 ANC, Bluetooth 6.0, 13 mm, Negru",
+"pret": 218.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/521794/full/black-shark-black-shark-buds-6-anc-wireless-earbuds-black-1666579.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcasti-audio-bluetooth%2Fblack-shark%2F521794-casti-gaming-wireless-black-shark-buds-6-anc-bluetooth-6-0-13-mm-negru%2F",
+"magazin": "dwyn.ro",
+"id": "krpDLoWMYYk9",
+"brand": "Black&nbsp;Shark",
+"url_magazin": "https://www.dwyn.ro/casti-audio-bluetooth/black-shark/521794-casti-gaming-wireless-black-shark-buds-6-anc-bluetooth-6-0-13-mm-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "HAVIT Casti wireless Havit TW927 PRO, TWS In-Ear, gaming, ENC, USB-C, negru",
+"pret": 222.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/460633/full/havit-casti-wireless-havit-tw927-pro-tws-in-ear-gaming-enc-usb-c-negru-1636606.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcasti%2Fhavit%2F460633-casti-wireless-havit-tw927-pro-tws-in-ear-gaming-enc-usb-c-negru%2F",
+"magazin": "dwyn.ro",
+"id": "ZzUmdCuQS2QX",
+"brand": "HAVIT",
+"url_magazin": "https://www.dwyn.ro/casti/havit/460633-casti-wireless-havit-tw927-pro-tws-in-ear-gaming-enc-usb-c-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Căști gaming in-ear wireless Trust GXT 409 Oxxie alb negru Casti wireless Trust GXT409 Oxxie alb/ng",
+"pret": 227.1,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1044681/095522dee6025474a32bb03fcf75e4a1.png?v=638998919812070000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Ftr-25478-casti-wireless-trust-gxt409-oxxie-alb-ng%2Fp%3FskuId%3D242619",
+"magazin": "dacris.net",
+"id": "qjzGDv2hUyQG",
+"brand": "Trust",
+"url_magazin": "https://www.dacris.net/tr-25478-casti-wireless-trust-gxt409-oxxie-alb-ng/p?skuId=242619",
+"pret_vechi": null
+},
+{
+"titlu": "Căști gaming cu fir Trust GXT 491P Fayzo USB negre Casti Trust GXT 491P Fayzo cu fir, negru",
+"pret": 237.6,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/803021/Casti-Trust-GXT-491P-Fayzo-cu-fir-negru-0.jpg?v=638962379409000000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Ftr-24901-casti-trust-gxt-491p-fayzo-cu-fir--negru%2Fp%3FskuId%3D221740",
+"magazin": "dacris.net",
+"id": "-pzqXUjsd7lv",
+"brand": "Trust",
+"url_magazin": "https://www.dacris.net/tr-24901-casti-trust-gxt-491p-fayzo-cu-fir--negru/p?skuId=221740",
+"pret_vechi": null
 }
 ],
 "magazine": [
@@ -14354,7 +14353,7 @@
 "titlu": "Boxe Bluetooth",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-26",
 "feeduri": [
 {
 "id": 1539,
@@ -14386,17 +14385,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Tellur Boxa portabila Bluetooth Tellur Callisto, 3W, Negru",
-"pret": 50.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202206212004/200440/full/tellur-boxa-portabila-bluetooth-tellur-callisto-3w-negru-381653.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fboxe-portabile%2Ftellur%2F200440-boxa-portabila-bluetooth-tellur-callisto-3w-negru%2F",
-"magazin": "dwyn.ro",
-"id": "hZtu7I4NPhWw",
-"brand": "Tellur",
-"url_magazin": "https://www.dwyn.ro/boxe-portabile/tellur/200440-boxa-portabila-bluetooth-tellur-callisto-3w-negru/",
-"pret_vechi": null
-},
-{
 "titlu": "Boxa Portabila Wireless Bluetooth Design Hoverboard Stereo",
 "pret": 59.0,
 "imagine": "https://gave.ro/image/catalog/CATEGORII_OK/Screenshot%202026-10-16%20at%2000.18.45.png",
@@ -14417,28 +14405,6 @@
 "brand": "GAVE",
 "url_magazin": "https://gave.ro/boxa-portabila-kp-561-bluetooth-led-joc-de-lumini-1200-mah-5w-usb",
 "pret_vechi": 109.0
-},
-{
-"titlu": "DEVIA Boxa Portabila Devia Sound Lite2, Bluetooth, Negru",
-"pret": 64.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/481606/full/devia-devia-boxa-portabila-sound-lite2-negru-1530559.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fboxe-portabile%2Fdevia%2F481606-boxa-portabila-devia-sound-lite2-bluetooth-negru%2F",
-"magazin": "dwyn.ro",
-"id": "8gLH4OAJuwVI",
-"brand": "DEVIA",
-"url_magazin": "https://www.dwyn.ro/boxe-portabile/devia/481606-boxa-portabila-devia-sound-lite2-bluetooth-negru/",
-"pret_vechi": null
-},
-{
-"titlu": "DEVIA Boxa Portabila Devia Sound Lite2, Bluetooth, Albastru",
-"pret": 64.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/481609/full/devia-devia-boxa-portabila-sound-lite2-blue-1530544.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fboxe-portabile%2Fdevia%2F481609-boxa-portabila-devia-sound-lite2-bluetooth-albastru%2F",
-"magazin": "dwyn.ro",
-"id": "HrFMVN_oC-ol",
-"brand": "DEVIA",
-"url_magazin": "https://www.dwyn.ro/boxe-portabile/devia/481609-boxa-portabila-devia-sound-lite2-bluetooth-albastru/",
-"pret_vechi": null
 },
 {
 "titlu": "Mini boxa portabila KMS 292 bluetooth 8W lumini RGB USB",
@@ -14474,6 +14440,50 @@
 "pret_vechi": 129.0
 },
 {
+"titlu": "Borofone Boxa portabila Bluetooth Borofone BR108 Serenjoy, 5 W, TWS, neagra",
+"pret": 69.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/515431/full/borofone-boxa-portabila-bluetooth-borofone-br108-serenjoy-5w-tws-neagra-1654789.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fboxe-portabile%2Fborofone%2F515431-boxa-portabila-bluetooth-borofone-br108-serenjoy-5-w-tws-neagra%2F",
+"magazin": "dwyn.ro",
+"id": "GxtsYmki0dk8",
+"brand": "Borofone",
+"url_magazin": "https://www.dwyn.ro/boxe-portabile/borofone/515431-boxa-portabila-bluetooth-borofone-br108-serenjoy-5-w-tws-neagra/",
+"pret_vechi": null
+},
+{
+"titlu": "Borofone Boxa portabila Bluetooth Borofone BR108 Serenjoy, 5 W, TWS, gri",
+"pret": 69.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/515434/full/borofone-boxa-portabila-bluetooth-borofone-br108-serenjoy-5w-tws-gri-1654792.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fboxe-portabile%2Fborofone%2F515434-boxa-portabila-bluetooth-borofone-br108-serenjoy-5-w-tws-gri%2F",
+"magazin": "dwyn.ro",
+"id": "18z-_MY_DN_q",
+"brand": "Borofone",
+"url_magazin": "https://www.dwyn.ro/boxe-portabile/borofone/515434-boxa-portabila-bluetooth-borofone-br108-serenjoy-5-w-tws-gri/",
+"pret_vechi": null
+},
+{
+"titlu": "Borofone Boxa portabila Bluetooth Borofone BR106 Felicitous, 8 W, TWS, RGB, neagra",
+"pret": 69.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/515440/full/borofone-boxa-portabila-bluetooth-borofone-br106-felicitous-8w-tws-rgb-neagra-1654798.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fboxe-portabile%2Fborofone%2F515440-boxa-portabila-bluetooth-borofone-br106-felicitous-8-w-tws-rgb-neagra%2F",
+"magazin": "dwyn.ro",
+"id": "YMsHqxEpPiwu",
+"brand": "Borofone",
+"url_magazin": "https://www.dwyn.ro/boxe-portabile/borofone/515440-boxa-portabila-bluetooth-borofone-br106-felicitous-8-w-tws-rgb-neagra/",
+"pret_vechi": null
+},
+{
+"titlu": "HOCO Boxa portabila Bluetooth HOCO HC46, 7 W, TWS, neagra",
+"pret": 69.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/515458/full/hoco-boxa-portabila-bluetooth-hoco-hc46-7w-tws-neagra-1654816.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fboxe-portabile%2Fhoco%2F515458-boxa-portabila-bluetooth-hoco-hc46-7-w-tws-neagra%2F",
+"magazin": "dwyn.ro",
+"id": "wyaAW4a6UXEE",
+"brand": "HOCO",
+"url_magazin": "https://www.dwyn.ro/boxe-portabile/hoco/515458-boxa-portabila-bluetooth-hoco-hc46-7-w-tws-neagra/",
+"pret_vechi": null
+},
+{
 "titlu": "Boxă Portabilă Bluetooth Elworld MS-3534BT cu Lumini LED RGB și Mâner de Transport",
 "pret": 74.99,
 "imagine": "https://bazarulonline.ro/images/detailed/10699/res_9fda9aa4283ad6dcd78cdb3c23f04213.avif",
@@ -14493,17 +14503,6 @@
 "id": "pcXcodG0PjLq",
 "brand": "GAVE",
 "url_magazin": "https://gave.ro/ub-boxa-wireless-pentru-karaoke-cu-microfon-si-iluminare-led-rgb-portabila-ys-110",
-"pret_vechi": null
-},
-{
-"titlu": "Boxa portabila Bluetooth 165259 Manhattan 6 moduri de iluminare",
-"pret": 81.8,
-"imagine": "https://bazarulonline.ro/images/detailed/5737/boxa-portabila-bluetooth-165259-manhattan-6-moduri-de-iluminare.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Frobazar.ro%2Fboxa-portabila-bluetooth-165259-manhattan-6-moduri-de-iluminare",
-"magazin": "robazar.ro",
-"id": "-ESh6aKyY8H_",
-"brand": "",
-"url_magazin": "https://robazar.ro/boxa-portabila-bluetooth-165259-manhattan-6-moduri-de-iluminare",
 "pret_vechi": null
 },
 {
@@ -14529,28 +14528,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Boxa bluetooth portabila cu clip pentru atasare 3W negru Sweex",
-"pret": 86.73,
-"imagine": "https://bazarulonline.ro/images/detailed/5508/boxa-bluetooth-portabila-cu-clip-pentru-atasare-3w-negru-sweex.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Frobazar.ro%2Fboxa-bluetooth-portabila-cu-clip-pentru-atasare-3w-negru-sweex",
-"magazin": "robazar.ro",
-"id": "xQNZY6RZS2oI",
-"brand": "",
-"url_magazin": "https://robazar.ro/boxa-bluetooth-portabila-cu-clip-pentru-atasare-3w-negru-sweex",
-"pret_vechi": null
-},
-{
-"titlu": "Boxa bluetooth portabila cu clip pentru atasare 3W roz Sweex",
-"pret": 87.71,
-"imagine": "https://bazarulonline.ro/images/detailed/5508/boxa-bluetooth-portabila-cu-clip-pentru-atasare-3w-roz-sweex.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Frobazar.ro%2Fboxa-bluetooth-portabila-cu-clip-pentru-atasare-3w-roz-sweex",
-"magazin": "robazar.ro",
-"id": "DI8Y2voHYq7e",
-"brand": "",
-"url_magazin": "https://robazar.ro/boxa-bluetooth-portabila-cu-clip-pentru-atasare-3w-roz-sweex",
-"pret_vechi": null
-},
-{
 "titlu": "UB Boxa portabila cu design meduza efecte de iluminare 7 culori bluetooth",
 "pret": 88.0,
 "imagine": "https://gave.ro/image/catalog/CATEGORII_OK/boxa_portabila_cu_design_meduza_efecte_de_iluminare_7_culori_bluetooth.png",
@@ -14562,14 +14539,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "DEVIA Boxa portabila Devia Sound Lite1, Bluetooth, Negru",
-"pret": 91.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/481612/full/devia-devia-boxa-portabila-sound-lite1-negru-1530535.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fboxe-portabile%2Fdevia%2F481612-boxa-portabila-devia-sound-lite1-bluetooth-negru%2F",
+"titlu": "AceFast Boxa portabila Bluetooth Acefast K15 Go, 8 W, TWS, RGB, rezistent la apa, neagra",
+"pret": 92.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/515470/full/acefast-boxa-portabila-bluetooth-acefast-k15-go-8w-tws-rgb-waterproof-neagra-1654828.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fboxe-portabile%2Facefast%2F515470-boxa-portabila-bluetooth-acefast-k15-go-8-w-tws-rgb-rezistent-la-apa-neagra%2F",
 "magazin": "dwyn.ro",
-"id": "EpwV0FlZ5zfq",
-"brand": "DEVIA",
-"url_magazin": "https://www.dwyn.ro/boxe-portabile/devia/481612-boxa-portabila-devia-sound-lite1-bluetooth-negru/",
+"id": "LVIhE7hsoYzm",
+"brand": "AceFast",
+"url_magazin": "https://www.dwyn.ro/boxe-portabile/acefast/515470-boxa-portabila-bluetooth-acefast-k15-go-8-w-tws-rgb-rezistent-la-apa-neagra/",
 "pret_vechi": null
 },
 {
@@ -14595,25 +14572,36 @@
 "pret_vechi": null
 },
 {
-"titlu": "Boxa portabila cu Bluetooth si difuzor stereo Rock Star rosie Sweex",
-"pret": 100.36,
-"imagine": "https://bazarulonline.ro/images/detailed/5508/boxa-portabila-cu-bluetooth-si-difuzor-stereo-rock-star-rosie-sweex.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Frobazar.ro%2Fboxa-portabila-cu-bluetooth-si-difuzor-stereo-rock-star-rosie-sweex",
-"magazin": "robazar.ro",
-"id": "ZWx4TtGqKzAs",
-"brand": "",
-"url_magazin": "https://robazar.ro/boxa-portabila-cu-bluetooth-si-difuzor-stereo-rock-star-rosie-sweex",
+"titlu": "AceFast Boxa portabila Bluetooth Acefast K15 Air, 12 W, TWS, RGB, rezistent la apa, neagra",
+"pret": 102.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/515467/full/acefast-boxa-portabila-bluetooth-acefast-k15-air-12w-tws-rgb-waterproof-neagra-1654825.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fboxe-portabile%2Facefast%2F515467-boxa-portabila-bluetooth-acefast-k15-air-12-w-tws-rgb-rezistent-la-apa-neagra%2F",
+"magazin": "dwyn.ro",
+"id": "yqJ-sCEkTJ3W",
+"brand": "AceFast",
+"url_magazin": "https://www.dwyn.ro/boxe-portabile/acefast/515467-boxa-portabila-bluetooth-acefast-k15-air-12-w-tws-rgb-rezistent-la-apa-neagra/",
 "pret_vechi": null
 },
 {
-"titlu": "Tellur Boxa portabila Bluetooth Tellur Loop, 10W, Rosu",
-"pret": 109.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202508191322/327265/full/tellur-boxa-portabila-bluetooth-tellur-loop-10w-rosu-836696.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fboxe-portabile%2Ftellur%2F327265-boxa-portabila-bluetooth-tellur-loop-10w-rosu%2F",
-"magazin": "dwyn.ro",
-"id": "AXrAH0UPtxX-",
-"brand": "Tellur",
-"url_magazin": "https://www.dwyn.ro/boxe-portabile/tellur/327265-boxa-portabila-bluetooth-tellur-loop-10w-rosu/",
+"titlu": "Boxa lemn 4 inch 5W Bluetooth V4.2 TWS OG61W OMEGA",
+"pret": 108.34,
+"imagine": "https://bazarulonline.ro/images/detailed/5775/boxa-lemn-4-inch-5w-bluetooth-v42-tws-og61w-omega.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Frobazar.ro%2Fboxa-lemn-4-inch-5w-bluetooth-v4-2-tws-og61w-omega",
+"magazin": "robazar.ro",
+"id": "G2bGQH0HWQG5",
+"brand": "Omega",
+"url_magazin": "https://robazar.ro/boxa-lemn-4-inch-5w-bluetooth-v4-2-tws-og61w-omega",
+"pret_vechi": null
+},
+{
+"titlu": "BOXA PORTABILA KTS 2268 BLUETOOTH USB MICROSD MICROFON CU FIR",
+"pret": 114.53,
+"imagine": "https://bazarulonline.ro/images/detailed/13484/design-fara-titlu-2026-12-12t210629-388-png~586690.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fradio-boxa-ht-m10-bluetooth-usb-microsd-microfon-cu-fir-clone",
+"magazin": "bazarulonline.ro",
+"id": "xtC9Mpww_JFb",
+"brand": "",
+"url_magazin": "https://bazarulonline.ro/radio-boxa-ht-m10-bluetooth-usb-microsd-microfon-cu-fir-clone",
 "pret_vechi": null
 },
 {
@@ -14628,14 +14616,25 @@
 "pret_vechi": null
 },
 {
-"titlu": "PowerLocus Set Boxa portabila PowerLocus Aero, Bluetooth cu microfon wireless, Waterproof, Albastru",
-"pret": 144.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/481588/full/powerlocus-set-boxa-portabila-powerlocus-aero-bluetooth-cu-microfon-wireless-waterproof-albastru-1519081.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fboxe-portabile%2Fpowerlocus%2F481588-set-boxa-portabila-powerlocus-aero-bluetooth-cu-microfon-wireless-waterproof-albastru%2F",
-"magazin": "dwyn.ro",
-"id": "j49e7E5ZT2PD",
-"brand": "PowerLocus",
-"url_magazin": "https://www.dwyn.ro/boxe-portabile/powerlocus/481588-set-boxa-portabila-powerlocus-aero-bluetooth-cu-microfon-wireless-waterproof-albastru/",
+"titlu": "Boxă portabilă Bluetooth Wster, cu încărcare solară, turcoaz, în formă de microbuz retro",
+"pret": 138.49,
+"imagine": "https://bazarulonline.ro/images/detailed/12880/produs~101564208.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Frobazar.ro%2Fbox-portabil-bluetooth-wster-cu-incrcare-solar-turcoaz-in-form-de-microbuz-retro",
+"magazin": "robazar.ro",
+"id": "N7FgAt8rotYC",
+"brand": "",
+"url_magazin": "https://robazar.ro/box-portabil-bluetooth-wster-cu-incrcare-solar-turcoaz-in-form-de-microbuz-retro",
+"pret_vechi": null
+},
+{
+"titlu": "Boxă portabilă Bluetooth Wster, negru, în formă de microbuz retro, cu încărcare solară",
+"pret": 138.49,
+"imagine": "https://bazarulonline.ro/images/detailed/12888/produs~103797993.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Frobazar.ro%2Fbox-portabil-bluetooth-wster-negru-in-form-de-microbuz-retro-cu-incrcare-solar",
+"magazin": "robazar.ro",
+"id": "fWr9Mehuo4Bj",
+"brand": "",
+"url_magazin": "https://robazar.ro/box-portabil-bluetooth-wster-negru-in-form-de-microbuz-retro-cu-incrcare-solar",
 "pret_vechi": null
 }
 ],
@@ -14653,7 +14652,7 @@
 "titlu": "Boxe portabile",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-26",
 "feeduri": [
 {
 "id": 1539,
@@ -14673,17 +14672,6 @@
 }
 ],
 "produse": [
-{
-"titlu": "Tellur Boxa portabila Bluetooth Tellur Callisto, 3W, Negru",
-"pret": 50.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202206212004/200440/full/tellur-boxa-portabila-bluetooth-tellur-callisto-3w-negru-381653.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fboxe-portabile%2Ftellur%2F200440-boxa-portabila-bluetooth-tellur-callisto-3w-negru%2F",
-"magazin": "dwyn.ro",
-"id": "hZtu7I4NPhWw",
-"brand": "Tellur",
-"url_magazin": "https://www.dwyn.ro/boxe-portabile/tellur/200440-boxa-portabila-bluetooth-tellur-callisto-3w-negru/",
-"pret_vechi": null
-},
 {
 "titlu": "Boxă portabilă Akai ABTS-704 Bluetooth 4.2 radio FM neagră Boxa portabila Akai ABTS-704 50 W, negru",
 "pret": 57.98,
@@ -14738,6 +14726,50 @@
 "id": "R0Ft2JXJEvdI",
 "brand": "",
 "url_magazin": "https://robazar.ro/boxa-portabila-4inch-bt-bt-1098",
+"pret_vechi": null
+},
+{
+"titlu": "Borofone Boxa portabila Bluetooth Borofone BR108 Serenjoy, 5 W, TWS, neagra",
+"pret": 69.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/515431/full/borofone-boxa-portabila-bluetooth-borofone-br108-serenjoy-5w-tws-neagra-1654789.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fboxe-portabile%2Fborofone%2F515431-boxa-portabila-bluetooth-borofone-br108-serenjoy-5-w-tws-neagra%2F",
+"magazin": "dwyn.ro",
+"id": "GxtsYmki0dk8",
+"brand": "Borofone",
+"url_magazin": "https://www.dwyn.ro/boxe-portabile/borofone/515431-boxa-portabila-bluetooth-borofone-br108-serenjoy-5-w-tws-neagra/",
+"pret_vechi": null
+},
+{
+"titlu": "Borofone Boxa portabila Bluetooth Borofone BR108 Serenjoy, 5 W, TWS, gri",
+"pret": 69.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/515434/full/borofone-boxa-portabila-bluetooth-borofone-br108-serenjoy-5w-tws-gri-1654792.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fboxe-portabile%2Fborofone%2F515434-boxa-portabila-bluetooth-borofone-br108-serenjoy-5-w-tws-gri%2F",
+"magazin": "dwyn.ro",
+"id": "18z-_MY_DN_q",
+"brand": "Borofone",
+"url_magazin": "https://www.dwyn.ro/boxe-portabile/borofone/515434-boxa-portabila-bluetooth-borofone-br108-serenjoy-5-w-tws-gri/",
+"pret_vechi": null
+},
+{
+"titlu": "Borofone Boxa portabila Bluetooth Borofone BR106 Felicitous, 8 W, TWS, RGB, neagra",
+"pret": 69.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/515440/full/borofone-boxa-portabila-bluetooth-borofone-br106-felicitous-8w-tws-rgb-neagra-1654798.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fboxe-portabile%2Fborofone%2F515440-boxa-portabila-bluetooth-borofone-br106-felicitous-8-w-tws-rgb-neagra%2F",
+"magazin": "dwyn.ro",
+"id": "YMsHqxEpPiwu",
+"brand": "Borofone",
+"url_magazin": "https://www.dwyn.ro/boxe-portabile/borofone/515440-boxa-portabila-bluetooth-borofone-br106-felicitous-8-w-tws-rgb-neagra/",
+"pret_vechi": null
+},
+{
+"titlu": "HOCO Boxa portabila Bluetooth HOCO HC46, 7 W, TWS, neagra",
+"pret": 69.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/515458/full/hoco-boxa-portabila-bluetooth-hoco-hc46-7w-tws-neagra-1654816.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fboxe-portabile%2Fhoco%2F515458-boxa-portabila-bluetooth-hoco-hc46-7-w-tws-neagra%2F",
+"magazin": "dwyn.ro",
+"id": "wyaAW4a6UXEE",
+"brand": "HOCO",
+"url_magazin": "https://www.dwyn.ro/boxe-portabile/hoco/515458-boxa-portabila-bluetooth-hoco-hc46-7-w-tws-neagra/",
 "pret_vechi": null
 },
 {
@@ -14897,47 +14929,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Boxa portabila - Mino+ - Crown, Jean-Michel Basquiat - Black | Lexon",
-"pret": 95.0,
-"imagine": "https://product-images.dc5.ro/3122584199-1.jpeg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcarturesti.ro%2Fgadget%2Fboxa-portabila-mino-crown-jean-michel-basquiat-black-3122584199",
-"magazin": "carturesti.ro",
-"id": "heHCoJ1RK4mT",
-"brand": "Lexon",
-"url_magazin": "https://carturesti.ro/gadget/boxa-portabila-mino-crown-jean-michel-basquiat-black-3122584199",
-"pret_vechi": 190.0
-},
-{
-"titlu": "Boxa portabila cu Bluetooth si difuzor stereo Rock Star rosie Sweex",
-"pret": 100.36,
-"imagine": "https://bazarulonline.ro/images/detailed/5508/boxa-portabila-cu-bluetooth-si-difuzor-stereo-rock-star-rosie-sweex.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Frobazar.ro%2Fboxa-portabila-cu-bluetooth-si-difuzor-stereo-rock-star-rosie-sweex",
-"magazin": "robazar.ro",
-"id": "ZWx4TtGqKzAs",
-"brand": "",
-"url_magazin": "https://robazar.ro/boxa-portabila-cu-bluetooth-si-difuzor-stereo-rock-star-rosie-sweex",
-"pret_vechi": null
-},
-{
-"titlu": "Tellur Boxa portabila Bluetooth Tellur Loop, 10W, Rosu",
-"pret": 109.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202508191322/327265/full/tellur-boxa-portabila-bluetooth-tellur-loop-10w-rosu-836696.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fboxe-portabile%2Ftellur%2F327265-boxa-portabila-bluetooth-tellur-loop-10w-rosu%2F",
+"titlu": "AceFast Boxa portabila Bluetooth Acefast K15 Go, 8 W, TWS, RGB, rezistent la apa, neagra",
+"pret": 92.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/515470/full/acefast-boxa-portabila-bluetooth-acefast-k15-go-8w-tws-rgb-waterproof-neagra-1654828.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fboxe-portabile%2Facefast%2F515470-boxa-portabila-bluetooth-acefast-k15-go-8-w-tws-rgb-rezistent-la-apa-neagra%2F",
 "magazin": "dwyn.ro",
-"id": "AXrAH0UPtxX-",
-"brand": "Tellur",
-"url_magazin": "https://www.dwyn.ro/boxe-portabile/tellur/327265-boxa-portabila-bluetooth-tellur-loop-10w-rosu/",
-"pret_vechi": null
-},
-{
-"titlu": "Mini boxa portabila - Cutie - Black | MOB",
-"pret": 123.0,
-"imagine": "https://product-images.dc5.ro/1375115865-1.jpeg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcarturesti.ro%2Fgadget%2Fmini-boxa-portabila-cutie-black-1375115865",
-"magazin": "carturesti.ro",
-"id": "bqviPTiDoLEI",
-"brand": "MOB",
-"url_magazin": "https://carturesti.ro/gadget/mini-boxa-portabila-cutie-black-1375115865",
+"id": "LVIhE7hsoYzm",
+"brand": "AceFast",
+"url_magazin": "https://www.dwyn.ro/boxe-portabile/acefast/515470-boxa-portabila-bluetooth-acefast-k15-go-8-w-tws-rgb-rezistent-la-apa-neagra/",
 "pret_vechi": null
 }
 ],

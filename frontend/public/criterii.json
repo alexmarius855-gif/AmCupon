@@ -1,6 +1,6 @@
 {
 "_nota": "Generat de scripts/criterii_produse.py. Doar pagini aprobate, doar produse cu pretul confirmat pe site-ul magazinului.",
-"actualizat": "2026-12-25",
+"actualizat": "2026-12-26",
 "criterii": [
 {
 "slug": "friteuza-aer-cald-5-6-litri",
@@ -337,7 +337,7 @@
 "titlu": "Televizoare de 43 inch",
 "nota": null,
 "in_text": "\\b43\\s*(inch|\\\")",
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-26",
 "feeduri": [
 {
 "id": 235,
@@ -442,7 +442,7 @@
 "titlu": "Televizoare de 50 inch",
 "nota": null,
 "in_text": "\\b50\\s*(inch|\\\")",
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-26",
 "feeduri": [
 {
 "id": 235,
@@ -3676,7 +3676,7 @@
 "titlu": "Scaune de gaming",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-26",
 "feeduri": [
 {
 "id": 1328,
@@ -3745,18 +3745,6 @@
 "verificat": "2026-12-16"
 },
 {
-"titlu": "Scaun Gaming Clasic din Piele, Cilindru Clasa 4, Negru",
-"pret": 749.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/scaun-birou-gaming-jocuri-copii-inclinare-premium-piele.jpg?v=1775205982",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fscaun-gaming-clasic-din-piele-spatar-reglabil-cilindru-clasa-4-cadru-metalic-spuma-cu-densitate-mare-optional-cu-suport-pentru-picioare-ergonomic-si-confortabil-pentru-birou-sau-gaming-negru%3Fvariant%3D56288944554368",
-"magazin": "timebox.ro",
-"id": "cIIacEfXqsh7",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/scaun-gaming-clasic-din-piele-spatar-reglabil-cilindru-clasa-4-cadru-metalic-spuma-cu-densitate-mare-optional-cu-suport-pentru-picioare-ergonomic-si-confortabil-pentru-birou-sau-gaming-negru?variant=56288944554368",
-"pret_vechi": 2199.9,
-"verificat": "2026-12-16"
-},
-{
 "titlu": "Scaun Gaming Ergonomic, 360°, Galben",
 "pret": 749.99,
 "imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/scaun-gaming-birou-piele2-premium-ieftin.jpg?v=1775208403",
@@ -3769,15 +3757,15 @@
 "verificat": "2026-12-16"
 },
 {
-"titlu": "Scaun Gaming Ergonomic Reclinabil cu Plasa Respirabila, Cilindru Clasa 4, Negru",
-"pret": 989.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/Scaun-birou-ergonomic-premium-plasa-mesh-gs-577-ne.jpg?v=1777822727",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fscaun-gaming-ergonomic-reclinabil-cu-plasa-respirabila-suport-lombar-sezut-reglabil-pe-adancime-brate-3d-si-optional-suport-pentru-picioare-cilindru-clasa-4-ideal-pentru-gaming-sau-birou-negru%3Fvariant%3D56288967262592",
+"titlu": "Scaun Gaming Clasic din Piele, Cilindru Clasa 4, Negru",
+"pret": 749.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/scaun-birou-gaming-jocuri-copii-inclinare-premium-piele.jpg?v=1775205982",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fscaun-gaming-clasic-din-piele-spatar-reglabil-cilindru-clasa-4-cadru-metalic-spuma-cu-densitate-mare-optional-cu-suport-pentru-picioare-ergonomic-si-confortabil-pentru-birou-sau-gaming-negru%3Fvariant%3D56288944554368",
 "magazin": "timebox.ro",
-"id": "Gx5Ut638Dgxz",
+"id": "cIIacEfXqsh7",
 "brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/scaun-gaming-ergonomic-reclinabil-cu-plasa-respirabila-suport-lombar-sezut-reglabil-pe-adancime-brate-3d-si-optional-suport-pentru-picioare-cilindru-clasa-4-ideal-pentru-gaming-sau-birou-negru?variant=56288967262592",
-"pret_vechi": 2049.99,
+"url_magazin": "https://timebox.ro/products/scaun-gaming-clasic-din-piele-spatar-reglabil-cilindru-clasa-4-cadru-metalic-spuma-cu-densitate-mare-optional-cu-suport-pentru-picioare-ergonomic-si-confortabil-pentru-birou-sau-gaming-negru?variant=56288944554368",
+"pret_vechi": 2199.9,
 "verificat": "2026-12-16"
 }
 ],
@@ -3794,7 +3782,7 @@
 "titlu": "Scaune de birou ergonomice",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-21",
+"actualizat": "2026-12-26",
 "feeduri": [
 {
 "id": 7871,
@@ -3823,7 +3811,7 @@
 "id": "NVRmRtyJJW-_",
 "brand": "Timebox",
 "url_magazin": "https://timebox.ro/products/scaun-de-birou-ergonomic-cu-spatar-din-plasa-mesh-respirabila-sezut-tapitat-cu-burete-moale-cotiere-pentru-sustinere-baza-metalica-stabila-cu-5-roti-pivotante-maxim-100-kg-60x44x83-93-cm-negru?variant=60460797297024",
-"pret_vechi": 309.99,
+"pret_vechi": 269.99,
 "verificat": "2026-12-16"
 },
 {
@@ -3835,7 +3823,7 @@
 "id": "BlCMTdxN-QMI",
 "brand": "Timebox",
 "url_magazin": "https://timebox.ro/products/songmics-scaun-de-birou-ergonomic-pentru-sala-de-sedinte-pivotant-capitonat-inaltime-reglabila-si-rabatabil-negru?variant=59946881679744",
-"pret_vechi": 519.99,
+"pret_vechi": 599.99,
 "verificat": "2026-12-16"
 },
 {
@@ -3883,7 +3871,7 @@
 "id": "NqVlErx_VE9t",
 "brand": "Timebox",
 "url_magazin": "https://timebox.ro/products/songmics-scaun-de-birou-ergonomic-inaltime-reglabila-60x60x80-90-cm-roz-pastel?variant=59946859954560",
-"pret_vechi": 909.99,
+"pret_vechi": 969.99,
 "verificat": "2026-12-16"
 },
 {
@@ -3895,7 +3883,7 @@
 "id": "uQOYZeKVaWGC",
 "brand": "Timebox",
 "url_magazin": "https://timebox.ro/products/songmics-scaun-de-birou-ergonomic-rotativ-360-reglabil-pe-inaltime-112-122-cm-tapiterie-din-piele-ecologica-negru?variant=60189732110720",
-"pret_vechi": 919.99,
+"pret_vechi": 969.99,
 "verificat": "2026-12-16"
 },
 {
@@ -3907,18 +3895,6 @@
 "id": "ZbqQUuPrfBQ-",
 "brand": "",
 "url_magazin": "https://www.scauneonline.ro/scaun-birou-ergonomic-negru-mesh-brate-reglabile-syyt-9518",
-"pret_vechi": null,
-"verificat": "2026-12-16"
-},
-{
-"titlu": "Scaun de birou ergonomic negru AXIS",
-"pret": 990.0,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1114469/2519_axis_fabric-black_01.jpg.jpg?v=639292866166570000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F2519-jnf-scaun-de-birou-ergonomic-negru-axis%2Fp%3FskuId%3D255792",
-"magazin": "dacris.net",
-"id": "777ioFAU3miX",
-"brand": "Jan Nowak",
-"url_magazin": "https://www.dacris.net/2519-jnf-scaun-de-birou-ergonomic-negru-axis/p?skuId=255792",
 "pret_vechi": null,
 "verificat": "2026-12-16"
 },
@@ -3947,18 +3923,6 @@
 "verificat": "2026-12-16"
 },
 {
-"titlu": "Scaun de birou ergonomic cu plasa negru AXIS",
-"pret": 990.0,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1117666/2515_axis_mesh-black_01_1_1.jpg.jpg?v=639325098739930000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F2515-jnf-scaun-de-birou-ergonomic-cu-plasa-negru-axis%2Fp%3FskuId%3D255789",
-"magazin": "dacris.net",
-"id": "cdEs-QKfQq23",
-"brand": "Jan Nowak",
-"url_magazin": "https://www.dacris.net/2515-jnf-scaun-de-birou-ergonomic-cu-plasa-negru-axis/p?skuId=255789",
-"pret_vechi": null,
-"verificat": "2026-12-16"
-},
-{
 "titlu": "Scaun de birou ergonomic cu plasa gri inchis AXIS",
 "pret": 990.0,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116856/2516_axis_mesh-dark-grey_01.jpg.jpg?v=639324859917530000",
@@ -3967,6 +3931,30 @@
 "id": "ECJGwxZ-q6Vr",
 "brand": "Jan Nowak",
 "url_magazin": "https://www.dacris.net/2516-jnf-scaun-de-birou-ergonomic-cu-plasa-gri-inchis-axis/p?skuId=255788",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun de birou ergonomic negru AXIS",
+"pret": 990.0,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1114469/2519_axis_fabric-black_01.jpg.jpg?v=639292866166570000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F2519-jnf-scaun-de-birou-ergonomic-negru-axis%2Fp%3FskuId%3D255792",
+"magazin": "dacris.net",
+"id": "777ioFAU3miX",
+"brand": "Jan Nowak",
+"url_magazin": "https://www.dacris.net/2519-jnf-scaun-de-birou-ergonomic-negru-axis/p?skuId=255792",
+"pret_vechi": null,
+"verificat": "2026-12-16"
+},
+{
+"titlu": "Scaun de birou ergonomic cu plasa negru AXIS",
+"pret": 990.0,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1117666/2515_axis_mesh-black_01_1_1.jpg.jpg?v=639325098739930000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F2515-jnf-scaun-de-birou-ergonomic-cu-plasa-negru-axis%2Fp%3FskuId%3D255789",
+"magazin": "dacris.net",
+"id": "cdEs-QKfQq23",
+"brand": "Jan Nowak",
+"url_magazin": "https://www.dacris.net/2515-jnf-scaun-de-birou-ergonomic-cu-plasa-negru-axis/p?skuId=255789",
 "pret_vechi": null,
 "verificat": "2026-12-16"
 },

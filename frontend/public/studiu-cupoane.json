@@ -1,10 +1,10 @@
 {
-  "generat": "2026-12-25",
+  "generat": "2026-12-26",
   "total_magazine": 420,
-  "cu_promotie": 66,
+  "cu_promotie": 67,
   "cu_cod_real": 17,
-  "doar_oferta": 49,
-  "procent_cu_promotie": 15.7,
+  "doar_oferta": 50,
+  "procent_cu_promotie": 16.0,
   "procent_cu_cod": 4.0,
   "reducere_mediana_generala": 25.0,
   "magazine_cu_procent_declarat": 38,
@@ -13,7 +13,7 @@
       "slug": "carti-educatie",
       "nume": "Cărți & educație",
       "magazine": 21,
-      "cu_promotie": 5,
+      "cu_promotie": 6,
       "reducere_mediana": 52.5,
       "reducere_max": 90,
       "esantion": 4
@@ -156,7 +156,7 @@
   ],
   "criteriu": "domeniu .ro",
   "international": {
-    "total": 490,
+    "total": 489,
     "cu_promotie": 62,
     "cu_cod": 42
   },

@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-12-25",
+"actualizat": "2026-12-26",
 "magazine": {
 "10qaroma.ro": {
 "cupoane": "yes",
@@ -1482,11 +1482,6 @@
 "cashback": "yes"
 },
 "mesaj-de-la-mosu.ro": {
-"cupoane": "yes",
-"google_ads": "yes",
-"cashback": "yes"
-},
-"meteoris.es": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"
