@@ -995,10 +995,6 @@
 "pret": 4852.21,
 "data": "2026-12-17"
 },
-"https://www.dacris.net/3vhk3ee894sd-gb-a16-3vhk3ee894sd-16--ryzen-7-rtx-5060/p?skuId=242450": {
-"pret": 8591.29,
-"data": "2026-12-17"
-},
 "https://www.dacris.net/3vhk3eec94sd-gb-3vhk3eec94sd-16gb-rtx-5060/p?skuId=242451": {
 "pret": 9837.28,
 "data": "2026-12-17"
@@ -1149,10 +1145,6 @@
 },
 "https://1cctv.ro/ro/monitoare/43430-monitor-gaming-lg-27g523b-baeu-27-1920-x-1080-pixeli-black-2-ani-garantie.html?utm_source=2performant": {
 "pret": 700.25,
-"data": "2026-12-18"
-},
-"https://1cctv.ro/ro/monitoare/43476-monitor-gaming-aoc-25g4zr-245-1920-x-1080-pixeli-black-red-3-ani-garantie.html?utm_source=2performant": {
-"pret": 713.03,
 "data": "2026-12-18"
 },
 "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/nobeltek-masina-de-spalat-rufe-semi-automata-nobeltek-nswm-7.3b-7-kg-spalare-3-kg-stoarecere-300w-spalare-148w-stoarcere-evacuare-apa-uzata-prin-cadere-libera-alb-rosu-4263244.html": {
@@ -1363,20 +1355,12 @@
 "pret": 731.81,
 "data": "2026-12-22"
 },
-"https://www.dacris.net/mag-275f-e20-monitor-msi-27--mag-275f-e20/p?skuId=255244": {
-"pret": 752.83,
-"data": "2026-12-22"
-},
 "https://www.dacris.net/ls27h700eauxen-monitor-samsung-27--ls27h700eauxen/p?skuId=252960": {
 "pret": 1016.4,
 "data": "2026-12-22"
 },
 "https://www.itarena.ro/monitoare/monitor_led_iiyama_gmaster_gb3261uhscpb1_315_4k_ultra_hd_144hz_06ms_black.html": {
 "citit": true,
-"data": "2026-12-22"
-},
-"https://www.dacris.net/pro-mp273u-monitor-27--msi-pro-mp273u/p?skuId=244580": {
-"pret": 1110.67,
 "data": "2026-12-22"
 },
 "https://www.dacris.net/ls27d700eauxen-monitor-samsung-27--ls27d700eauxen/p?skuId=224865": {
@@ -1434,5 +1418,21 @@
 "https://www.dacris.net/e61fyea-hp-vic-15-6-c7-230h-16-512-3050-6-dos/p?skuId=252617": {
 "pret": 7769.74,
 "data": "2026-12-26"
+},
+"https://1cctv.ro/ro/monitoare/43710-monitor-gaming-aoc-g4-24g4zre-238-1920-x-1080-pixeli-black-red-3-ani-garantie.html?utm_source=2performant": {
+"pret": 700.25,
+"data": "2026-12-27"
+},
+"https://www.brico.ro/electrocasnice-332/espressor-automat-krups-evidence-ea891c10-1450w-15-bari-rezervor-boabe-260g-rezervor-apa-2-3l-rasnita-3-nivele-alb-negru.html": {
+"pret": 2999.0,
+"data": "2026-12-27"
+},
+"https://www.dacris.net/3whk3ee894sd-gb-a16-3whk3ee894sd-ryzen-7-260-rtx-5070/p?skuId=242452": {
+"pret": 9468.12,
+"data": "2026-12-27"
+},
+"https://www.dacris.net/vg27uq1a-monitor-27--asus-vg27uq1a/p?skuId=231377": {
+"pret": 1893.54,
+"data": "2026-12-27"
 }
 }

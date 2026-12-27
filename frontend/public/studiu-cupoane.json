@@ -1,10 +1,10 @@
 {
-  "generat": "2026-12-26",
+  "generat": "2026-12-27",
   "total_magazine": 420,
-  "cu_promotie": 67,
+  "cu_promotie": 66,
   "cu_cod_real": 17,
-  "doar_oferta": 50,
-  "procent_cu_promotie": 16.0,
+  "doar_oferta": 49,
+  "procent_cu_promotie": 15.7,
   "procent_cu_cod": 4.0,
   "reducere_mediana_generala": 25.0,
   "magazine_cu_procent_declarat": 38,
@@ -49,10 +49,19 @@
       "slug": "casa-gradina",
       "nume": "Casă & grădină",
       "magazine": 90,
-      "cu_promotie": 15,
-      "reducere_mediana": 20,
+      "cu_promotie": 14,
+      "reducere_mediana": 17.5,
       "reducere_max": 70,
-      "esantion": 11
+      "esantion": 10
+    },
+    {
+      "slug": "animale",
+      "nume": "Pet shop",
+      "magazine": 15,
+      "cu_promotie": 4,
+      "reducere_mediana": 15,
+      "reducere_max": 70,
+      "esantion": 3
     },
     {
       "slug": "beauty",
@@ -67,19 +76,10 @@
       "slug": "electronice",
       "nume": "Electronice & IT",
       "magazine": 31,
-      "cu_promotie": 5,
+      "cu_promotie": 4,
       "reducere_mediana": null,
       "reducere_max": null,
       "esantion": 1
-    },
-    {
-      "slug": "animale",
-      "nume": "Pet shop",
-      "magazine": 15,
-      "cu_promotie": 3,
-      "reducere_mediana": null,
-      "reducere_max": null,
-      "esantion": 2
     },
     {
       "slug": "copii",
@@ -157,8 +157,8 @@
   "criteriu": "domeniu .ro",
   "international": {
     "total": 489,
-    "cu_promotie": 61,
-    "cu_cod": 41
+    "cu_promotie": 60,
+    "cu_cod": 40
   },
   "retele": [
     "2Performant",

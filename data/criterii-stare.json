@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-12-26",
+"actualizat": "2026-12-27",
 "criterii": [
 {
 "slug": "masina-de-spalat-6-kg",
@@ -4901,7 +4901,8 @@
 "id": "Ngf6_Lq4duQ5",
 "brand": "Krups",
 "url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-krups-evidence-ea891c10-1450w-15-bari-rezervor-boabe-260g-rezervor-apa-2-3l-rasnita-3-nivele-alb-negru.html",
-"pret_vechi": null
+"pret_vechi": null,
+"verificat": "2026-12-27"
 },
 {
 "titlu": "Espressor automat Saeco GranAroma SM6580/10 automat boabe Gri",
@@ -5935,7 +5936,7 @@
 "titlu": "Laptopuri cu AMD Ryzen 7",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-27",
 "feeduri": [
 {
 "id": 8969,
@@ -5951,6 +5952,17 @@
 }
 ],
 "produse": [
+{
+"titlu": "Laptop ASUS - Vivobook M1502NAQ, 15.6'', FHD, Ryzen 7, 16GB/512GB",
+"pret": 3444.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/l/a/laptop_asus_vivobook_m1502naq_15_6_fhd_ryzen_7_16gb_512gb_1774881794_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-asus-vivobook-m1502naq-15-6-fhd-ryzen-7-16gb-512gb%2F",
+"magazin": "ozone.ro",
+"id": "PpZdWA3Ez5le",
+"brand": "ASUS",
+"url_magazin": "https://www.ozone.ro/product/laptop-asus-vivobook-m1502naq-15-6-fhd-ryzen-7-16gb-512gb/",
+"pret_vechi": null
+},
 {
 "titlu": "Acer Laptop Acer Aspire Go 15, AMD Ryzen 7 5825U, 15.6 inch Full HD IPS, 16GB DDR4, SSD 512GB, AMD Radeon Graphics, Argi",
 "pret": 3478.99,
@@ -5994,17 +6006,6 @@
 "id": "9pzBFbmLWuQJ",
 "brand": "Lenovo",
 "url_magazin": "https://www.dwyn.ro/laptop-notebook/lenovo/505663-laptop-lenovo-ideapad-slim-3-amd-ryzen-7-155-16gb-ddr5-ssd-512gb-15-3-inch-wuxga-ips-gri/",
-"pret_vechi": null
-},
-{
-"titlu": "Asus Laptop Asus M1652XA-MB028, AMD Ryzen 7 7840HS, 16 inch WUXGA, 8GB RAM, 512GB SSD, No OS, Argintiu",
-"pret": 4606.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/486169/full/asus-laptop-asus-m1652xa-mb028-amd-ryzen-7-7840hs-16-inch-wuxga-8gb-ram-512gb-ssd-no-os-argintiu-1572982.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fasus%2F486169-laptop-asus-m1652xa-mb028-amd-ryzen-7-7840hs-16-inch-wuxga-8gb-ram-512gb-ssd-no-os-argintiu%2F",
-"magazin": "dwyn.ro",
-"id": "qA-8DaRM1wb_",
-"brand": "Asus",
-"url_magazin": "https://www.dwyn.ro/laptop-notebook/asus/486169-laptop-asus-m1652xa-mb028-amd-ryzen-7-7840hs-16-inch-wuxga-8gb-ram-512gb-ssd-no-os-argintiu/",
 "pret_vechi": null
 },
 {
@@ -6053,17 +6054,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Asus Laptop ASUS ExpertBook P1, AMD Ryzen 7 170, 15.6 inch Full HD, 16GB DDR5, SSD 512GB, Radeon 680M, No OS, Misty Grey",
-"pret": 6241.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/454471/full/asus-laptop-asus-expertbook-p1-amd-ryzen-7-170-15-6-inch-full-hd-16gb-ddr5-ssd-512gb-radeon-680m-no-os-misty-grey-1593457.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Fasus%2F454471-laptop-asus-expertbook-p1-amd-ryzen-7-170-15-6-inch-full-hd-16gb-ddr5-ssd-512gb-radeon-680m-no-os-misty-grey%2F",
-"magazin": "dwyn.ro",
-"id": "V7P6BE_y9VtG",
-"brand": "Asus",
-"url_magazin": "https://www.dwyn.ro/laptop-notebook/asus/454471-laptop-asus-expertbook-p1-amd-ryzen-7-170-15-6-inch-full-hd-16gb-ddr5-ssd-512gb-radeon-680m-no-os-misty-grey/",
-"pret_vechi": null
-},
-{
 "titlu": "Laptop gaming Gigabyte - A16 3VH, 16'', WUXGA, Ryzen 7, 165Hz, RTX 5060",
 "pret": 6319.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_gigabyte_a16_3vh_16_wuxga_ryzen_7_165hz_rtx_5060_1756296221_0.jpg",
@@ -6072,6 +6062,17 @@
 "id": "75W9ohngwFxP",
 "brand": "Gigabyte",
 "url_magazin": "https://www.ozone.ro/product/laptop-gaming-gigabyte-a16-3vh-16-wuxga-ryzen-7-165hz-rtx-5060-909592/",
+"pret_vechi": null
+},
+{
+"titlu": "Laptop gaming ASUS - TUF F16 FA607NUG-RL117, 16'', WUXGA, Ryzen 7, 144 Hz, RTX 4050, 32GB/512GB",
+"pret": 6369.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_asus_tuf_f16_fa607nug_rl117_16_wuxga_ryzen_7_144_hz_rtx_4050_1780339827_0_2.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-gaming-asus-tuf-f16-fa607nug-rl117-16-wuxga-ryzen-7-144-hz-rtx-4050-32gb-512gb%2F",
+"magazin": "ozone.ro",
+"id": "8KgEk-YLMhtj",
+"brand": "ASUS",
+"url_magazin": "https://www.ozone.ro/product/laptop-gaming-asus-tuf-f16-fa607nug-rl117-16-wuxga-ryzen-7-144-hz-rtx-4050-32gb-512gb/",
 "pret_vechi": null
 },
 {
@@ -6097,30 +6098,8 @@
 "pret_vechi": null
 },
 {
-"titlu": "Gaming laptop MSI - Cyborg A15 AI B2HWFKG, 15,6'', FHD, Ryzen 7, 144Hz, 24GB/512GB",
-"pret": 6419.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_laptop_msi_cyborg_a15_ai_b2hwfkg_15_6_fhd_ryzen_7_144hz_1764174671_0_1.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fgaming-laptop-msi-cyborg-a15-ai-b2hwfkg-15-6-fhd-ryzen-7-144hz-24gb-512gb%2F",
-"magazin": "ozone.ro",
-"id": "axtuD2j2ocre",
-"brand": "MSI",
-"url_magazin": "https://www.ozone.ro/product/gaming-laptop-msi-cyborg-a15-ai-b2hwfkg-15-6-fhd-ryzen-7-144hz-24gb-512gb/",
-"pret_vechi": null
-},
-{
-"titlu": "Laptop Lenovo - IdeaPad Slim 5, 14\", WUXGA, Ryzen 7, 32GB/512GB, albastru",
-"pret": 6529.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/l/a/laptop_lenovo_ideapad_slim_5_14_wuxga_ryzen_7_32gb_512gb_sin_1781761003_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Flaptop-lenovo-ideapad-slim-5-14-wuxga-ryzen-7-32gb-512gb-sin%2F",
-"magazin": "ozone.ro",
-"id": "DcZeO4gHCyXs",
-"brand": "Lenovo",
-"url_magazin": "https://www.ozone.ro/product/laptop-lenovo-ideapad-slim-5-14-wuxga-ryzen-7-32gb-512gb-sin/",
-"pret_vechi": null
-},
-{
 "titlu": "Lenovo Laptop gaming Lenovo LOQ 15AHP9, AMD Ryzen 7 7445HS, 15.6 inch IPS Full HD 144Hz, 16GB DDR5, SSD 1TB, RTX 4050 6G",
-"pret": 7268.99,
+"pret": 7267.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/499204/full/lenovo-laptop-gaming-lenovo-loq-15ahp9-amd-ryzen-7-7445hs-15-6-inch-ips-full-hd-144hz-16gb-ddr5-ssd-1tb-rtx-4050-6gb-gri-1610536.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Flenovo%2F499204-laptop-gaming-lenovo-loq-15ahp9-amd-ryzen-7-7445hs-15-6-inch-ips-full-hd-144hz-16gb-ddr5-ssd-1tb-rtx-4050-6gb-gri%2F",
 "magazin": "dwyn.ro",
@@ -6141,6 +6120,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Lenovo Laptop gaming Lenovo LOQ, AMD Ryzen 7 7445HS, 15.6 inch Full HD IPS 144Hz, 16GB RAM DDR5, SSD 1TB, GeForce RTX 30",
+"pret": 8223.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/454885/full/lenovo-laptop-gaming-lenovo-loq-amd-ryzen-7-7445hs-15-6-inch-full-hd-ips-144hz-16gb-ram-ddr5-ssd-1tb-geforce-rtx-3050-6gb-gri-luna-1652122.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Flenovo%2F454885-laptop-gaming-lenovo-loq-amd-ryzen-7-7445hs-15-6-inch-full-hd-ips-144hz-16gb-ram-ddr5-ssd-1tb-geforce-rtx-3050-6gb-gri-luna%2F",
+"magazin": "dwyn.ro",
+"id": "48mN7o7UN9uK",
+"brand": "Lenovo",
+"url_magazin": "https://www.dwyn.ro/laptop-notebook/lenovo/454885-laptop-gaming-lenovo-loq-amd-ryzen-7-7445hs-15-6-inch-full-hd-ips-144hz-16gb-ram-ddr5-ssd-1tb-geforce-rtx-3050-6gb-gri-luna/",
+"pret_vechi": null
+},
+{
 "titlu": "Asus Laptop ASUS ExpertBook P3 G2 PM3606CHA, procesor AMD Ryzen 7 8840HS pana la 5.1GHz, 16 inch, WUXGA, 16GB DDR5, 512G",
 "pret": 8258.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/478279/full/asus-laptop-asus-expertbook-p3-g2-pm3606cha-procesor-amd-ryzen-7-8840hs-pana-la-5-1ghz-16-inch-wuxga-16gb-ddr5-512gb-ssd-amd-radeon-780m-no-os-gri-1592104.jpg",
@@ -6152,16 +6142,27 @@
 "pret_vechi": null
 },
 {
-"titlu": "Laptop gaming GIGABYTE A16 16`, Ryzen 7 260, 16GB RAM, 1TB SSD, RTX 5060 GB A16 3VHK3EE894SD 16` Ryzen 7 RTX 5060",
-"pret": 8591.29,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1044127/overlay_d674bdc2c49d2c30dbe48c8c81f5bbda.jpg?v=638993725144970000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F3vhk3ee894sd-gb-a16-3vhk3ee894sd-16--ryzen-7-rtx-5060%2Fp%3FskuId%3D242450",
+"titlu": "Lenovo Laptop Gaming Lenovo LOQ 15AHP11, procesor AMD Ryzen 7 250, 15.3 inch, WUXGA, RAM 16GB, SSD 1TB, nVidia GeForce R",
+"pret": 9462.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/508924/full/lenovo-laptop-gaming-lenovo-loq-15ahp11-procesor-amd-ryzen-7-250-15-3-inch-wuxga-ram-16gb-ssd-1tb-nvidia-geforce-rtx-5060-8gb-no-os-verde-neon-1649362.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Flaptop-notebook%2Flenovo%2F508924-laptop-gaming-lenovo-loq-15ahp11-procesor-amd-ryzen-7-250-15-3-inch-wuxga-ram-16gb-ssd-1tb-nvidia-geforce-rtx-5060-8gb-no-os-verde-neon%2F",
+"magazin": "dwyn.ro",
+"id": "yIzjZbXBNlAi",
+"brand": "Lenovo",
+"url_magazin": "https://www.dwyn.ro/laptop-notebook/lenovo/508924-laptop-gaming-lenovo-loq-15ahp11-procesor-amd-ryzen-7-250-15-3-inch-wuxga-ram-16gb-ssd-1tb-nvidia-geforce-rtx-5060-8gb-no-os-verde-neon/",
+"pret_vechi": null
+},
+{
+"titlu": "Laptop gaming GIGABYTE A16 16`, Ryzen 7 260, 16GB RAM, 1TB SSD, RTX 5070 GB A16 3WHK3EE894SD Ryzen 7 260 RTX 5070",
+"pret": 9468.12,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1044128/overlay_bd12635a6ae6bdaa5b21f14f5d38b1e6.jpg?v=638993725145270000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F3whk3ee894sd-gb-a16-3whk3ee894sd-ryzen-7-260-rtx-5070%2Fp%3FskuId%3D242452",
 "magazin": "dacris.net",
-"id": "Qm6NEiUlBx9m",
+"id": "23SythJTHEnT",
 "brand": "Gigabyte",
-"url_magazin": "https://www.dacris.net/3vhk3ee894sd-gb-a16-3vhk3ee894sd-16--ryzen-7-rtx-5060/p?skuId=242450",
+"url_magazin": "https://www.dacris.net/3whk3ee894sd-gb-a16-3whk3ee894sd-ryzen-7-260-rtx-5070/p?skuId=242452",
 "pret_vechi": null,
-"verificat": "2026-12-17"
+"verificat": "2026-12-27"
 },
 {
 "titlu": "Laptop gaming GIGABYTE 3VHK3EEC94SD 18`, Ryzen 7 260, 16GB RAM, 1TB SSD, RTX 5060, Free DOS GB 3VHK3EEC94SD 16GB RTX 506",
@@ -6225,7 +6226,7 @@
 "titlu": "Telefoane cu 256 GB",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-27",
 "feeduri": [
 {
 "id": 1539,
@@ -6235,7 +6236,7 @@
 "produse": [
 {
 "titlu": "Xiaomi Telefon mobil Xiaomi Redmi 17 4G Dual SIM, 4GB RAM, 256GB, ecran 6.9 inch 120 Hz, camera 50 MP, 7500 mAh, Verde O",
-"pret": 1247.99,
+"pret": 1245.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/480328/full/xiaomi-telefon-mobil-xiaomi-redmi-17-4g-dual-sim-4gb-ram-256gb-ecran-6-9-inch-120-hz-camera-50-mp-7500-mah-verde-oak-green-1519153.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fxiaomi%2F480328-telefon-mobil-xiaomi-redmi-17-4g-dual-sim-4gb-ram-256gb-ecran-6-9-inch-120-hz-camera-50-mp-7500-mah-verde-oak-green%2F",
 "magazin": "dwyn.ro",
@@ -6345,7 +6346,7 @@
 "titlu": "Telefoane 5G",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-27",
 "feeduri": [
 {
 "id": 1539,
@@ -6380,6 +6381,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Myphone Telefon rugged HAMMER IRON 6 5G, 6GB RAM, 128GB, 6.56 inch IPS 120Hz, Android 15,6050mAh, negru-portocaliu",
+"pret": 1936.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/497854/full/myphone-telefon-rugged-hammer-iron-6-5g-6gb-ram-128gb-6-56-inch-ips-120hz-android-15-6050mah-negru-portocaliu-1671196.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fmyphone%2F497854-telefon-rugged-hammer-iron-6-5g-6gb-ram-128gb-6-56-inch-ips-120hz-android-15-6050mah-negru-portocaliu%2F",
+"magazin": "dwyn.ro",
+"id": "inEme7FPcC9-",
+"brand": "Myphone",
+"url_magazin": "https://www.dwyn.ro/telefoane-gsm/myphone/497854-telefon-rugged-hammer-iron-6-5g-6gb-ram-128gb-6-56-inch-ips-120hz-android-15-6050mah-negru-portocaliu/",
+"pret_vechi": null
+},
+{
 "titlu": "Xiaomi Telefon Xiaomi Redmi Note 17 Pro 5G, 6 GB RAM, 256 GB, 6.83 inch, 5G, albastru deschis",
 "pret": 2150.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/522016/full/xiaomi-xiaomi-redmi-note-17-pro-5g-sky-blue-6-83-amoled-2772x1280-2-4ghz-256gb-6gb-ram-android-wifi-bt-5g-mzb0oy2eu-1668886.jpg",
@@ -6388,17 +6400,6 @@
 "id": "qTsXZLBEWwPn",
 "brand": "Xiaomi",
 "url_magazin": "https://www.dwyn.ro/telefoane-gsm/xiaomi/522016-telefon-xiaomi-redmi-note-17-pro-5g-6-gb-ram-256-gb-6-83-inch-5g-albastru-deschis/",
-"pret_vechi": null
-},
-{
-"titlu": "Samsung Telefon mobil Samsung Galaxy A54, Dual SIM, 8GB RAM, 128GB, 5G, Negru",
-"pret": 2219.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202206212004/197297/full/samsung-telefon-mobil-samsung-galaxy-a54-dual-sim-8gb-ram-128gb-5g-black-377297.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fsamsung%2F197297-telefon-mobil-samsung-galaxy-a54-dual-sim-8gb-ram-128gb-5g-negru%2F",
-"magazin": "dwyn.ro",
-"id": "0-YsccgQ6wGL",
-"brand": "Samsung",
-"url_magazin": "https://www.dwyn.ro/telefoane-gsm/samsung/197297-telefon-mobil-samsung-galaxy-a54-dual-sim-8gb-ram-128gb-5g-negru/",
 "pret_vechi": null
 },
 {
@@ -6413,14 +6414,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Samsung Telefon Samsung Galaxy A57 5G Enterprise Edition, 8GB RAM, 128GB, Super AMOLED Plus 6.7 inch 120Hz, Awesome Gray",
-"pret": 2355.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/487303/full/samsung-telefon-samsung-galaxy-a57-5g-enterprise-edition-8gb-ram-128gb-super-amoled-plus-6-7-inch-120hz-awesome-gray-1590808.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fsamsung%2F487303-telefon-samsung-galaxy-a57-5g-enterprise-edition-8gb-ram-128gb-super-amoled-plus-6-7-inch-120hz-awesome-gray%2F",
+"titlu": "Ulefone Telefon rezistent Ulefone Armor 23 Ultra, 5G, 12GB RAM, 512GB, IPS 6.78 inch 120Hz, Night Vision 64MP, Elite Bla",
+"pret": 2285.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/459880/full/ulefone-telefon-rezistent-ulefone-armor-23-ultra-5g-12gb-ram-512gb-ips-6-78-inch-120hz-night-vision-64mp-elite-black-1590859.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fulefone%2F459880-telefon-rezistent-ulefone-armor-23-ultra-5g-12gb-ram-512gb-ips-6-78-inch-120hz-night-vision-64mp-elite-black%2F",
 "magazin": "dwyn.ro",
-"id": "6PSZcbZvG8PA",
-"brand": "Samsung",
-"url_magazin": "https://www.dwyn.ro/telefoane-gsm/samsung/487303-telefon-samsung-galaxy-a57-5g-enterprise-edition-8gb-ram-128gb-super-amoled-plus-6-7-inch-120hz-awesome-gray/",
+"id": "maVSQ1L3GprN",
+"brand": "Ulefone",
+"url_magazin": "https://www.dwyn.ro/telefoane-gsm/ulefone/459880-telefon-rezistent-ulefone-armor-23-ultra-5g-12gb-ram-512gb-ips-6-78-inch-120hz-night-vision-64mp-elite-black/",
 "pret_vechi": null
 },
 {
@@ -6432,17 +6433,6 @@
 "id": "3apkwMtibXJG",
 "brand": "Motorola",
 "url_magazin": "https://www.dwyn.ro/telefoane-gsm/motorola/325849-telefon-mobil-motorola-edge-50-fusion-6-7-inch-dual-sim-256gb-8gb-ram-5g-forest-blue/",
-"pret_vechi": null
-},
-{
-"titlu": "Xiaomi Telefon Xiaomi Redmi Note 17 Pro Max 5G, 8 GB RAM, 256 GB, 6.83 inch, 5G, verde",
-"pret": 2527.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/521998/full/xiaomi-xiaomi-redmi-note-17-pro-max-5g-green-6-83-amoled-2772x1280-2-6ghz-256gb-8gb-ram-android-wifi-bt-5g-mzb0p4neu-1668766.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fxiaomi%2F521998-telefon-xiaomi-redmi-note-17-pro-max-5g-8-gb-ram-256-gb-6-83-inch-5g-verde%2F",
-"magazin": "dwyn.ro",
-"id": "HpEd1q55lveH",
-"brand": "Xiaomi",
-"url_magazin": "https://www.dwyn.ro/telefoane-gsm/xiaomi/521998-telefon-xiaomi-redmi-note-17-pro-max-5g-8-gb-ram-256-gb-6-83-inch-5g-verde/",
 "pret_vechi": null
 }
 ],
@@ -6457,7 +6447,7 @@
 "titlu": "Telefoane Samsung",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-27",
 "feeduri": [
 {
 "id": 1539,
@@ -6470,36 +6460,25 @@
 ],
 "produse": [
 {
-"titlu": "Samsung Telefon mobil Samsung Galaxy A06, 4G Dual SIM, 4GB RAM, 64GB, ecran 6.7 inch, camera 50MP, 5000mAh, Albastru des",
-"pret": 713.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/429334/full/samsung-telefon-mobil-samsung-galaxy-a06-4g-dual-sim-4gb-ram-64gb-ecran-6-7-inch-camera-50mp-5000mah-albastru-deschis-1597162.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fsamsung%2F429334-telefon-mobil-samsung-galaxy-a06-4g-dual-sim-4gb-ram-64gb-ecran-6-7-inch-camera-50mp-5000mah-albastru-deschis%2F",
-"magazin": "dwyn.ro",
-"id": "1V-1xtCV83l6",
-"brand": "Samsung",
-"url_magazin": "https://www.dwyn.ro/telefoane-gsm/samsung/429334-telefon-mobil-samsung-galaxy-a06-4g-dual-sim-4gb-ram-64gb-ecran-6-7-inch-camera-50mp-5000mah-albastru-deschis/",
-"pret_vechi": null
-},
-{
-"titlu": "Samsung Telefon mobil Samsung Galaxy A07s, 64GB, 4GB RAM, Dual SIM, 4G, 6.7 inch 90Hz, 5000mAh, Verde",
+"titlu": "Samsung Telefon mobil Samsung Galaxy A07s, 64GB, 4GB RAM, Dual SIM, 4G, 6.7 inch 90Hz, 5000mAh, Violet deschis",
 "pret": 719.0,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/492304/full/samsung-samsung-galaxy-a07s-64gb-4gb-ram-4g-green-1558312.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fsamsung%2F492304-telefon-mobil-samsung-galaxy-a07s-64gb-4gb-ram-dual-sim-4g-6-7-inch-90hz-5000mah-verde%2F",
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/492310/full/samsung-samsung-galaxy-a07s-64gb-4gb-ram-4g-light-violet-1558315.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fsamsung%2F492310-telefon-mobil-samsung-galaxy-a07s-64gb-4gb-ram-dual-sim-4g-6-7-inch-90hz-5000mah-violet-deschis%2F",
 "magazin": "dwyn.ro",
-"id": "o_dnTaHi7ELu",
+"id": "jw2EAdz25Tsm",
 "brand": "Samsung",
-"url_magazin": "https://www.dwyn.ro/telefoane-gsm/samsung/492304-telefon-mobil-samsung-galaxy-a07s-64gb-4gb-ram-dual-sim-4g-6-7-inch-90hz-5000mah-verde/",
+"url_magazin": "https://www.dwyn.ro/telefoane-gsm/samsung/492310-telefon-mobil-samsung-galaxy-a07s-64gb-4gb-ram-dual-sim-4g-6-7-inch-90hz-5000mah-violet-deschis/",
 "pret_vechi": null
 },
 {
-"titlu": "Samsung Telefon mobil Samsung Galaxy A07s, 128GB, 4GB RAM, Dual SIM, 4G, 6.7 inch 90Hz, 5000mAh, Negru",
+"titlu": "Samsung Telefon mobil Samsung Galaxy A07s, 128GB, 4GB RAM, Dual SIM, 4G, 6.7 inch 90Hz, 5000mAh, Verde",
 "pret": 899.0,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/492292/full/samsung-samsung-galaxy-a07s-128gb-4gb-ram-4g-black-1558288.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fsamsung%2F492292-telefon-mobil-samsung-galaxy-a07s-128gb-4gb-ram-dual-sim-4g-6-7-inch-90hz-5000mah-negru%2F",
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/492295/full/samsung-samsung-galaxy-a07s-128gb-4gb-ram-4g-green-1558297.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fsamsung%2F492295-telefon-mobil-samsung-galaxy-a07s-128gb-4gb-ram-dual-sim-4g-6-7-inch-90hz-5000mah-verde%2F",
 "magazin": "dwyn.ro",
-"id": "2wIsYXScfPWy",
+"id": "X1HiHeXSEDXi",
 "brand": "Samsung",
-"url_magazin": "https://www.dwyn.ro/telefoane-gsm/samsung/492292-telefon-mobil-samsung-galaxy-a07s-128gb-4gb-ram-dual-sim-4g-6-7-inch-90hz-5000mah-negru/",
+"url_magazin": "https://www.dwyn.ro/telefoane-gsm/samsung/492295-telefon-mobil-samsung-galaxy-a07s-128gb-4gb-ram-dual-sim-4g-6-7-inch-90hz-5000mah-verde/",
 "pret_vechi": null
 },
 {
@@ -6525,14 +6504,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Samsung Telefon mobil Samsung Galaxy A54, Dual SIM, 8GB RAM, 128GB, 5G, Negru",
-"pret": 2219.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202206212004/197297/full/samsung-telefon-mobil-samsung-galaxy-a54-dual-sim-8gb-ram-128gb-5g-black-377297.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fsamsung%2F197297-telefon-mobil-samsung-galaxy-a54-dual-sim-8gb-ram-128gb-5g-negru%2F",
+"titlu": "Samsung Telefon mobil Samsung Galaxy A18, 6.7, 4GB RAM, 256GB, 4G, Dual SIM, Negru",
+"pret": 1959.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/497866/full/samsung-telefon-mobil-samsung-galaxy-a18-6-7-4gb-ram-256gb-4g-dual-sim-negru-1591990.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fsamsung%2F497866-telefon-mobil-samsung-galaxy-a18-6-7-4gb-ram-256gb-4g-dual-sim-negru%2F",
 "magazin": "dwyn.ro",
-"id": "0-YsccgQ6wGL",
+"id": "je7ajz38EHri",
 "brand": "Samsung",
-"url_magazin": "https://www.dwyn.ro/telefoane-gsm/samsung/197297-telefon-mobil-samsung-galaxy-a54-dual-sim-8gb-ram-128gb-5g-negru/",
+"url_magazin": "https://www.dwyn.ro/telefoane-gsm/samsung/497866-telefon-mobil-samsung-galaxy-a18-6-7-4gb-ram-256gb-4g-dual-sim-negru/",
 "pret_vechi": null
 },
 {
@@ -6556,6 +6535,17 @@
 "brand": "Samsung",
 "url_magazin": "https://www.dwyn.ro/telefoane-gsm/samsung/487303-telefon-samsung-galaxy-a57-5g-enterprise-edition-8gb-ram-128gb-super-amoled-plus-6-7-inch-120hz-awesome-gray/",
 "pret_vechi": null
+},
+{
+"titlu": "Samsung Telefon mobil Samsung Galaxy XCover7 Pro Enterprise Edition, Dual SIM, 6.6 inch, 8GB RAM, 256GB, 5G, Negru",
+"pret": 2716.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202508191322/331802/full/samsung-telefon-mobil-samsung-galaxy-xcover7-pro-enterprise-edition-8gb-ram-256gb-5g-negru-849206.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fsamsung%2F331802-telefon-mobil-samsung-galaxy-xcover7-pro-enterprise-edition-dual-sim-6-6-inch-8gb-ram-256gb-5g-negru%2F",
+"magazin": "dwyn.ro",
+"id": "h8FTJCHuewFT",
+"brand": "Samsung",
+"url_magazin": "https://www.dwyn.ro/telefoane-gsm/samsung/331802-telefon-mobil-samsung-galaxy-xcover7-pro-enterprise-edition-dual-sim-6-6-inch-8gb-ram-256gb-5g-negru/",
+"pret_vechi": null
 }
 ],
 "magazine": [
@@ -6569,7 +6559,7 @@
 "titlu": "Telefoane Xiaomi",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-27",
 "feeduri": [
 {
 "id": 8326,
@@ -6583,7 +6573,7 @@
 "produse": [
 {
 "titlu": "Xiaomi Telefon mobil Xiaomi Redmi A7 Pro, 4G Dual SIM, 4GB RAM, 64GB, IPS 6.9 inch 120Hz, 6000mAh, Negru",
-"pret": 724.99,
+"pret": 803.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/487297/full/xiaomi-telefon-mobil-xiaomi-redmi-a7-pro-4g-dual-sim-4gb-ram-64gb-ips-6-9-inch-120hz-6000mah-negru-1597492.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fxiaomi%2F487297-telefon-mobil-xiaomi-redmi-a7-pro-4g-dual-sim-4gb-ram-64gb-ips-6-9-inch-120hz-6000mah-negru%2F",
 "magazin": "dwyn.ro",
@@ -6593,25 +6583,25 @@
 "pret_vechi": null
 },
 {
+"titlu": "Xiaomi Telefon mobil Xiaomi POCO M7, 6GB RAM, 128GB, 4G Dual SIM, 6.9 inch 144Hz, 7000 mAh, NFC, Argintiu",
+"pret": 1049.0,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/498553/full/xiaomi-poco-m7-6gb-ram-128gb-4g-silver-1602841.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fxiaomi%2F498553-telefon-mobil-xiaomi-poco-m7-6gb-ram-128gb-4g-dual-sim-6-9-inch-144hz-7000-mah-nfc-argintiu%2F",
+"magazin": "dwyn.ro",
+"id": "H5ZoU7pj2slz",
+"brand": "Xiaomi",
+"url_magazin": "https://www.dwyn.ro/telefoane-gsm/xiaomi/498553-telefon-mobil-xiaomi-poco-m7-6gb-ram-128gb-4g-dual-sim-6-9-inch-144hz-7000-mah-nfc-argintiu/",
+"pret_vechi": null
+},
+{
 "titlu": "Xiaomi Telefon Xiaomi Redmi 17, 4 GB RAM, 128 GB, 6.9 inch, 4G, negru",
-"pret": 1041.99,
+"pret": 1074.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/521920/full/xiaomi-xiaomi-redmi-17-black-dual-sim-6-9-lcd-1600x720-2-0ghz-128gb-4gb-ram-android-16-wifi-bt-4g-mzb0pjgeu-1668487.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fxiaomi%2F521920-telefon-xiaomi-redmi-17-4-gb-ram-128-gb-6-9-inch-4g-negru%2F",
 "magazin": "dwyn.ro",
 "id": "kMPnpLoCw9jB",
 "brand": "Xiaomi",
 "url_magazin": "https://www.dwyn.ro/telefoane-gsm/xiaomi/521920-telefon-xiaomi-redmi-17-4-gb-ram-128-gb-6-9-inch-4g-negru/",
-"pret_vechi": null
-},
-{
-"titlu": "Xiaomi Telefon mobil Xiaomi POCO M7, 6GB RAM, 128GB, 4G Dual SIM, 6.9 inch 144Hz, 7000 mAh, NFC, Negru",
-"pret": 1072.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/498547/full/xiaomi-poco-m7-6gb-ram-128gb-4g-black-1602835.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fxiaomi%2F498547-telefon-mobil-xiaomi-poco-m7-6gb-ram-128gb-4g-dual-sim-6-9-inch-144hz-7000-mah-nfc-negru%2F",
-"magazin": "dwyn.ro",
-"id": "qBaXe68Nt3_P",
-"brand": "Xiaomi",
-"url_magazin": "https://www.dwyn.ro/telefoane-gsm/xiaomi/498547-telefon-mobil-xiaomi-poco-m7-6gb-ram-128gb-4g-dual-sim-6-9-inch-144hz-7000-mah-nfc-negru/",
 "pret_vechi": null
 },
 {
@@ -6649,7 +6639,7 @@
 },
 {
 "titlu": "Xiaomi Telefon Xiaomi Redmi Note 17, 4 GB RAM, 128 GB, 6.99 inch, 4G, verde-albastrui",
-"pret": 1445.99,
+"pret": 1430.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/522034/full/xiaomi-xiaomi-redmi-note-17-sky-teal-dual-sim-6-99-fhd-plus-amoled-2396x1080-2-9ghz-128gb-4gb-ram-android-wifi-bt-4g-mzb0p7xeu-1669327.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fxiaomi%2F522034-telefon-xiaomi-redmi-note-17-4-gb-ram-128-gb-6-99-inch-4g-verde-albastrui%2F",
 "magazin": "dwyn.ro",
@@ -6681,7 +6671,7 @@
 "titlu": "Telefoane iPhone",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-27",
 "feeduri": [
 {
 "id": 1539,
@@ -6745,28 +6735,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Apple Telefon mobil Apple iPhone 18 Pro, 12GB RAM, 256GB, 5G, Burgundy",
-"pret": 8128.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/479647/full/apple-telefon-mobil-apple-iphone-18-pro-12gb-ram-256gb-5g-burgundy-1505422.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fapple%2F479647-telefon-mobil-apple-iphone-18-pro-12gb-ram-256gb-5g-burgundy%2F",
-"magazin": "dwyn.ro",
-"id": "UTrX3tRI2X7n",
-"brand": "Apple",
-"url_magazin": "https://www.dwyn.ro/telefoane-gsm/apple/479647-telefon-mobil-apple-iphone-18-pro-12gb-ram-256gb-5g-burgundy/",
-"pret_vechi": null
-},
-{
-"titlu": "Apple Telefon mobil Apple iPhone 18 Pro, 12GB RAM, 512GB, 5G, Silver",
-"pret": 9533.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/479650/full/apple-telefon-mobil-apple-iphone-18-pro-12gb-ram-512gb-5g-silver-1505410.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fapple%2F479650-telefon-mobil-apple-iphone-18-pro-12gb-ram-512gb-5g-silver%2F",
-"magazin": "dwyn.ro",
-"id": "MiEupJhbnVe1",
-"brand": "Apple",
-"url_magazin": "https://www.dwyn.ro/telefoane-gsm/apple/479650-telefon-mobil-apple-iphone-18-pro-12gb-ram-512gb-5g-silver/",
-"pret_vechi": null
-},
-{
 "titlu": "Apple Telefon mobil Apple iPhone 18 Pro Max, 12GB RAM, 512GB, 5G, Silver",
 "pret": 10381.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/479683/full/apple-telefon-mobil-apple-iphone-18-pro-max-12gb-ram-512gb-5g-silver-1505287.jpg",
@@ -6775,6 +6743,28 @@
 "id": "UTsDJOHRQK_D",
 "brand": "Apple",
 "url_magazin": "https://www.dwyn.ro/telefoane-gsm/apple/479683-telefon-mobil-apple-iphone-18-pro-max-12gb-ram-512gb-5g-silver/",
+"pret_vechi": null
+},
+{
+"titlu": "Apple Telefon mobil Apple iPhone 18 Pro Max, 12GB RAM, 512GB, 5G, Burgundy",
+"pret": 10579.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/479686/full/apple-telefon-mobil-apple-iphone-18-pro-max-12gb-ram-512gb-5g-burgundy-1505275.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fapple%2F479686-telefon-mobil-apple-iphone-18-pro-max-12gb-ram-512gb-5g-burgundy%2F",
+"magazin": "dwyn.ro",
+"id": "J27Qksw5IRk7",
+"brand": "Apple",
+"url_magazin": "https://www.dwyn.ro/telefoane-gsm/apple/479686-telefon-mobil-apple-iphone-18-pro-max-12gb-ram-512gb-5g-burgundy/",
+"pret_vechi": null
+},
+{
+"titlu": "Apple Telefon mobil Apple iPhone 18 Pro, 12GB RAM, 512GB, 5G, Burgundy",
+"pret": 11694.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/479653/full/apple-telefon-mobil-apple-iphone-18-pro-12gb-ram-512gb-5g-burgundy-1505398.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelefoane-gsm%2Fapple%2F479653-telefon-mobil-apple-iphone-18-pro-12gb-ram-512gb-5g-burgundy%2F",
+"magazin": "dwyn.ro",
+"id": "TMOriNWsXwJ7",
+"brand": "Apple",
+"url_magazin": "https://www.dwyn.ro/telefoane-gsm/apple/479653-telefon-mobil-apple-iphone-18-pro-12gb-ram-512gb-5g-burgundy/",
 "pret_vechi": null
 }
 ],
@@ -6789,7 +6779,7 @@
 "titlu": "Telefoane sub 1.000 lei",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-27",
 "feeduri": [
 {
 "id": 1096,
@@ -6824,17 +6814,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Telefon Mobil Blackview Wave 10C, Procesor UNISOC T310, Ecran IPS LCD 6.88, 4GB RAM, 32GB Flash, Camera Duala 32+0.3 MP,",
-"pret": 582.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4319%2F4319243%2Ftelefon-blackview-wave-10c-blue-4g-dual-sim-6-88-hd-tft-quad-core-t310-4gb-ram-32gb-5000mah-android-16-copie-632984.png&type=auto&width=500&sign=weZbydRaa9BQGqah7t1s-90jQmMvKkJ8qdgRya9Vv0I",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-telefoane%2Fblackview-telefon-mobil-blackview-wave-10c-procesor-unisoc-t310-ecran-ips-lcd-6.88-4gb-ram-32gb-flash-camera-duala-32-0.3-mp-wi-fi-4g-dual-sim-android-negru-4319243.html",
-"magazin": "evomag.ro",
-"id": "KM-VBZNQ2bNt",
-"brand": "Blackview",
-"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-telefoane/blackview-telefon-mobil-blackview-wave-10c-procesor-unisoc-t310-ecran-ips-lcd-6.88-4gb-ram-32gb-flash-camera-duala-32-0.3-mp-wi-fi-4g-dual-sim-android-negru-4319243.html",
-"pret_vechi": null
-},
-{
 "titlu": "Telefon Mobil Motorola Moto G06, Procesor Mediatek Helio G81 Ultra Octa-Core, IPS LCD Touchscreen 6.88inch, 4GB RAM, 128",
 "pret": 899.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4274%2F4274052%2Fmotorola-g06-4256gb-ds-blue-o-68e6378f490d5.jpg&type=auto&width=500&sign=Ck4Zcw3-29rEWqggoHrHSRQdkpmwdUKm4nQGtTS80GY",
@@ -6847,7 +6826,7 @@
 },
 {
 "titlu": "Telefon Mobil FOSSiBOT F101 Pro, Procesor MediaTek MT8788, Ecran IPS touchscreen 5.45inch, 8GB RAM, 128GB Flash, Camera",
-"pret": 919.99,
+"pret": 945.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4288%2F4288747%2Ftelefon-fossibot-f101p-4g-dual-sim-5-45-inch-ips-8-core-helio-p22-4gb-ram-64gb-10600mah-nfc-ip68-android-13-orange-536338.png&type=auto&width=500&sign=bJY6G3XVoufgWQc2MjI-hYEJwZ64x1PgHWutJBBuojA",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-telefoane%2Ffossibot-telefon-mobil-fossibot-f101-pro-procesor-mediatek-mt8788-ecran-ips-touchscreen-5.45-8gb-ram-128gb-flash-camera-tripla-24-5-0.3mp-wi-fi-4g-dual-sim-android-negru-portocaliu-4288747.html",
 "magazin": "evomag.ro",
@@ -6868,7 +6847,7 @@
 "titlu": "Monitoare de 24 inch",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-27",
 "feeduri": [
 {
 "id": 8527,
@@ -6901,7 +6880,7 @@
 },
 {
 "titlu": "Dell Monitor LED Dell E2426H, 24 inch, FHD, IPS, 5 ms, 120 Hz, Negru",
-"pret": 546.99,
+"pret": 541.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/481363/full/dell-monitor-led-dell-e2426h-24-inch-fhd-ips-5-ms-120-hz-negru-1518979.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmonitoare-lcd-led%2Fdell%2F481363-monitor-led-dell-e2426h-24-inch-fhd-ips-5-ms-120-hz-negru%2F",
 "magazin": "dwyn.ro",
@@ -6935,7 +6914,7 @@
 },
 {
 "titlu": "Dell Monitor LED Dell E2426HS, 24 inch, FHD, IPS, 5 ms, 120 Hz, Negru",
-"pret": 634.99,
+"pret": 633.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/481375/full/dell-monitor-led-dell-e2426hs-24-inch-fhd-ips-5-ms-120-hz-negru-1518874.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmonitoare-lcd-led%2Fdell%2F481375-monitor-led-dell-e2426hs-24-inch-fhd-ips-5-ms-120-hz-negru%2F",
 "magazin": "dwyn.ro",
@@ -6991,17 +6970,6 @@
 "verificat": "2026-12-22"
 },
 {
-"titlu": "Asus Monitor gaming Asus Eye Care VU249CFE-M, 24inch (61cm), IPS, Full HD (1920 × 1080 pixeli), 1ms, 100Hz, 1 × HDMI 1.4",
-"pret": 1371.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/438643/full/asus-monitor-24-inch-vu249cfe-m-ips-100hz-usb-c-1414369.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmonitoare-lcd-led%2Fasus%2F438643-monitor-gaming-asus-eye-care-vu249cfe-m-24inch-61cm-ips-full-hd-1920-1080-pixeli-1ms-100hz-1-hdmi-1-4-1-usb-c-1-iesire-pentru-casti-bej-deschis%2F",
-"magazin": "dwyn.ro",
-"id": "H9oJslmx_seo",
-"brand": "Asus",
-"url_magazin": "https://www.dwyn.ro/monitoare-lcd-led/asus/438643-monitor-gaming-asus-eye-care-vu249cfe-m-24inch-61cm-ips-full-hd-1920-1080-pixeli-1ms-100hz-1-hdmi-1-4-1-usb-c-1-iesire-pentru-casti-bej-deschis/",
-"pret_vechi": null
-},
-{
 "titlu": "Monitor Dell Pro P2426HEV 24 inch IPS Full HD 120Hz USB-C cu cameră web DL MON 23.8` P2426HEV LED 1920x1080",
 "pret": 1414.11,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/1062665/05729740caae55c46988f5b8e4ea3a29.png.png?v=639137986166600000",
@@ -7012,6 +6980,17 @@
 "url_magazin": "https://www.dacris.net/p2426hev-dl-mon-23-8--p2426hev-led-1920x1080/p?skuId=246448",
 "pret_vechi": null,
 "verificat": "2026-12-17"
+},
+{
+"titlu": "Asus Monitor gaming Asus Eye Care VU249CFE-M, 24inch (61cm), IPS, Full HD (1920 × 1080 pixeli), 1ms, 100Hz, 1 × HDMI 1.4",
+"pret": 1484.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/438643/full/asus-monitor-24-inch-vu249cfe-m-ips-100hz-usb-c-1414369.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmonitoare-lcd-led%2Fasus%2F438643-monitor-gaming-asus-eye-care-vu249cfe-m-24inch-61cm-ips-full-hd-1920-1080-pixeli-1ms-100hz-1-hdmi-1-4-1-usb-c-1-iesire-pentru-casti-bej-deschis%2F",
+"magazin": "dwyn.ro",
+"id": "H9oJslmx_seo",
+"brand": "Asus",
+"url_magazin": "https://www.dwyn.ro/monitoare-lcd-led/asus/438643-monitor-gaming-asus-eye-care-vu249cfe-m-24inch-61cm-ips-full-hd-1920-1080-pixeli-1ms-100hz-1-hdmi-1-4-1-usb-c-1-iesire-pentru-casti-bej-deschis/",
+"pret_vechi": null
 },
 {
 "titlu": "Monitor ASUS PA248CRV 24 inch IPS WUXGA 75Hz MONITOR 24` ASUS PA248CRV",
@@ -7100,7 +7079,7 @@
 "titlu": "Monitoare de 27 inch",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-27",
 "feeduri": [
 {
 "id": 8527,
@@ -7334,7 +7313,7 @@
 "titlu": "Monitoare de 32 inch",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-27",
 "feeduri": [
 {
 "id": 8527,
@@ -7580,7 +7559,7 @@
 "titlu": "Monitoare de 144 Hz sau mai rapide",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-27",
 "feeduri": [
 {
 "id": 8969,
@@ -7613,7 +7592,7 @@
 },
 {
 "titlu": "Acer Monitor Acer EK251Q P6, 24.5, (62,2 cm), IPS, Full HD, 144 HZ, 1 ms, Negru",
-"pret": 468.99,
+"pret": 459.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/367499/full/acer-acer-ek251q-p6-144hz-full-hd-ips-24-5-1047656.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmonitoare-lcd-led%2Facer%2F367499-monitor-acer-ek251q-p6-24-5-62-2-cm-ips-full-hd-144-hz-1-ms-negru%2F",
 "magazin": "dwyn.ro",
@@ -7631,7 +7610,7 @@
 "id": "xttUk9OAAlnI",
 "brand": "Acer",
 "url_magazin": "https://www.ozone.ro/product/monitor-gaming-acer-ek271p0bi-27-fhd-144hz-1ms-va-freesync/",
-"pret_vechi": 491.65
+"pret_vechi": null
 },
 {
 "titlu": "Monitor gaming Gigabyte – GS25F14, 24,5'', 144Hz, 1ms, IPS, FreeSync",
@@ -7645,25 +7624,25 @@
 "pret_vechi": null
 },
 {
-"titlu": "Gigabyte Monitor gaming Gigabyte GS24F14, 23.8, 60.5 cm, IPS, FHD, 1920x1080, HDMI, DisplayPort, 144Hz, 1 ms, Negru",
-"pret": 491.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/399415/full/gigabyte-gs24f14-23-8-ips-fhd-1920x1080-hdmi-displayport-144hz-1-ms-negru-1230676.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmonitoare-lcd-led%2Fgigabyte%2F399415-monitor-gaming-gigabyte-gs24f14-23-8-60-5-cm-ips-fhd-1920x1080-hdmi-displayport-144hz-1-ms-negru%2F",
-"magazin": "dwyn.ro",
-"id": "6F3NROSJbT3J",
-"brand": "Gigabyte",
-"url_magazin": "https://www.dwyn.ro/monitoare-lcd-led/gigabyte/399415-monitor-gaming-gigabyte-gs24f14-23-8-60-5-cm-ips-fhd-1920x1080-hdmi-displayport-144hz-1-ms-negru/",
-"pret_vechi": null
-},
-{
 "titlu": "MSI Monitor Gaming MSI Pro MP251 E14L, 24.5, Full HD, IPS, 144Hz, 4ms, Negru",
-"pret": 497.99,
+"pret": 480.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/508222/full/msi-pro-mp251-e14l-24-5-ips-full-hd-d-sub-hdmi-amd-freesync-eyesergo-144hz-4ms-negru-1632322.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmonitoare-lcd-led%2Fmsi%2F508222-monitor-gaming-msi-pro-mp251-e14l-24-5-full-hd-ips-144hz-4ms-negru%2F",
 "magazin": "dwyn.ro",
 "id": "6YMGqmq1Oif8",
 "brand": "MSI",
 "url_magazin": "https://www.dwyn.ro/monitoare-lcd-led/msi/508222-monitor-gaming-msi-pro-mp251-e14l-24-5-full-hd-ips-144hz-4ms-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Gigabyte Monitor gaming Gigabyte GS24F14, 23.8, 60.5 cm, IPS, FHD, 1920x1080, HDMI, DisplayPort, 144Hz, 1 ms, Negru",
+"pret": 493.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/399415/full/gigabyte-gs24f14-23-8-ips-fhd-1920x1080-hdmi-displayport-144hz-1-ms-negru-1230676.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmonitoare-lcd-led%2Fgigabyte%2F399415-monitor-gaming-gigabyte-gs24f14-23-8-60-5-cm-ips-fhd-1920x1080-hdmi-displayport-144hz-1-ms-negru%2F",
+"magazin": "dwyn.ro",
+"id": "6F3NROSJbT3J",
+"brand": "Gigabyte",
+"url_magazin": "https://www.dwyn.ro/monitoare-lcd-led/gigabyte/399415-monitor-gaming-gigabyte-gs24f14-23-8-60-5-cm-ips-fhd-1920x1080-hdmi-displayport-144hz-1-ms-negru/",
 "pret_vechi": null
 },
 {
@@ -7690,7 +7669,7 @@
 },
 {
 "titlu": "MSI Monitor LED gaming PRO MP245PG E14, 23.8inch, 1920 × 1080 pixeli (Full HD), Plat, 1ms, 144Hz, 1 × DisplayPort 1.4, 1",
-"pret": 637.99,
+"pret": 636.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/438682/full/msi-monitor-pro-mp245pg-e14-23-8-cala-led-fhd-flat-144hz-black-1414657.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmonitoare-lcd-led%2Fmsi%2F438682-monitor-led-gaming-pro-mp245pg-e14-23-8inch-1920-1080-pixeli-full-hd-plat-1ms-144hz-1-displayport-1-4-1-hdmi-2-0-negru%2F",
 "magazin": "dwyn.ro",
@@ -7864,7 +7843,7 @@
 "titlu": "Monitoare de gaming",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-27",
 "feeduri": [
 {
 "id": 8969,
@@ -7885,17 +7864,6 @@
 ],
 "produse": [
 {
-"titlu": "Monitor Gaming Asrock CL25FFB, 24,5 FHD (1920x1080) IPS, Anti-reflexie, 144 Hz, 99 sRGB, 16:9, 1500:1, 3",
-"pret": 472.35,
-"imagine": "https://www.ozone.ro/media/catalog/product/a/s/asrock_cl25ffb_gaming_monitor_24_5_fhd_1920x1080_ips_anti_glare_144_hz_99_srgb_16_9_1500_1_3_1795160524_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fmonitor-gaming-asrock-cl25ffb-24-5-fhd-1920x1080-ips-anti-reflexie-144-hz-99-srgb-16-9-1500-1-3%2F",
-"magazin": "ozone.ro",
-"id": "rqeXQDa3vn83",
-"brand": "Asrock",
-"url_magazin": "https://www.ozone.ro/product/monitor-gaming-asrock-cl25ffb-24-5-fhd-1920x1080-ips-anti-reflexie-144-hz-99-srgb-16-9-1500-1-3/",
-"pret_vechi": null
-},
-{
 "titlu": "Monitor gaming Acer - EK271P0bi, 27'', FHD, 144Hz, 1ms, VA, FreeSync",
 "pret": 477.59,
 "imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_monitor_acer_ek271p0bi_27_fhd_144hz_1ms_va_freesync_1790844946_0.jpg",
@@ -7904,7 +7872,7 @@
 "id": "xttUk9OAAlnI",
 "brand": "Acer",
 "url_magazin": "https://www.ozone.ro/product/monitor-gaming-acer-ek271p0bi-27-fhd-144hz-1ms-va-freesync/",
-"pret_vechi": 491.65
+"pret_vechi": null
 },
 {
 "titlu": "Monitor LED Gaming Curbat 27 inch OptimX MT27Y, Full HD 1920x1020, VGA, HDMI, Slim, NoFrame, LED",
@@ -7953,6 +7921,17 @@
 "url_magazin": "https://www.dacris.net/gs24f14-gigabyte-gs24f14-computer-monitor/p?skuId=259003",
 "pret_vechi": null,
 "verificat": "2026-12-18"
+},
+{
+"titlu": "Monitor Gaming Asrock CL25FFB, 24,5 FHD (1920x1080) IPS, Anti-reflexie, 144 Hz, 99 sRGB, 16:9, 1500:1, 3",
+"pret": 525.39,
+"imagine": "https://www.ozone.ro/media/catalog/product/a/s/asrock_cl25ffb_gaming_monitor_24_5_fhd_1920x1080_ips_anti_glare_144_hz_99_srgb_16_9_1500_1_3_1795160524_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fmonitor-gaming-asrock-cl25ffb-24-5-fhd-1920x1080-ips-anti-reflexie-144-hz-99-srgb-16-9-1500-1-3%2F",
+"magazin": "ozone.ro",
+"id": "rqeXQDa3vn83",
+"brand": "Asrock",
+"url_magazin": "https://www.ozone.ro/product/monitor-gaming-asrock-cl25ffb-24-5-fhd-1920x1080-ips-anti-reflexie-144-hz-99-srgb-16-9-1500-1-3/",
+"pret_vechi": null
 },
 {
 "titlu": "Monitor gaming Acer Aopen - 27KG3S1bipx, 27'', 180Hz, 1ms, IPS, FHD",
@@ -8037,6 +8016,18 @@
 "verificat": "2026-12-22"
 },
 {
+"titlu": "Monitor Gaming AOC G4 24G4ZRE, 23.8\", 1920 x 1080 pixeli, Black-Red, 3 ani Garantie",
+"pret": 700.25,
+"imagine": "http://1cctv.ro/168656/monitor-gaming-aoc-g4-24g4zre-238-1920-x-1080-pixeli-black-red-3-ani-garantie.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43710-monitor-gaming-aoc-g4-24g4zre-238-1920-x-1080-pixeli-black-red-3-ani-garantie.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "KxyVrdh1-b6G",
+"brand": "AOC",
+"url_magazin": "https://1cctv.ro/ro/monitoare/43710-monitor-gaming-aoc-g4-24g4zre-238-1920-x-1080-pixeli-black-red-3-ani-garantie.html?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-27"
+},
+{
 "titlu": "Monitor Gaming LG 27G523B-B.AEU, 27\", 1920 x 1080 pixeli, Black, 2 ani Garantie",
 "pret": 700.25,
 "imagine": "http://1cctv.ro/168242/monitor-gaming-lg-27g523b-baeu-27-1920-x-1080-pixeli-black-2-ani-garantie.jpg",
@@ -8059,18 +8050,6 @@
 "url_magazin": "https://1cctv.ro/ro/monitoare/43421-monitor-gaming-lg-ultragear-g4-27g411b-baeu-27-1920-x-1080-pixeli-black-2-ani-garantie.html?utm_source=2performant",
 "pret_vechi": null,
 "verificat": "2026-12-22"
-},
-{
-"titlu": "Monitor Gaming AOC 25G4ZR, 24.5\", 1920 x 1080 pixeli, Black-Red, 3 ani Garantie",
-"pret": 713.03,
-"imagine": "http://1cctv.ro/168330/monitor-gaming-aoc-25g4zr-245-1920-x-1080-pixeli-black-red-3-ani-garantie.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43476-monitor-gaming-aoc-25g4zr-245-1920-x-1080-pixeli-black-red-3-ani-garantie.html%3Futm_source%3D2performant",
-"magazin": "1cctv.ro",
-"id": "tdtaq59SBlh2",
-"brand": "AOC",
-"url_magazin": "https://1cctv.ro/ro/monitoare/43476-monitor-gaming-aoc-25g4zr-245-1920-x-1080-pixeli-black-red-3-ani-garantie.html?utm_source=2performant",
-"pret_vechi": null,
-"verificat": "2026-12-18"
 },
 {
 "titlu": "Monitor gaming LG 27G523B-B 27 inch Full HD MONITOR 27` LG 27G523B-B.AEU",
@@ -8120,18 +8099,6 @@
 "verificat": "2026-12-22"
 },
 {
-"titlu": "Monitor gaming MSI MAG 275F E20 27 inch Full HD Monitor MSI 27` MAG 275F E20",
-"pret": 752.83,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1101794/8488500bc1eb564323731c558b78b221.jpeg.jpg?v=639272770945300000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fmag-275f-e20-monitor-msi-27--mag-275f-e20%2Fp%3FskuId%3D255244",
-"magazin": "dacris.net",
-"id": "DJWZKrLdqbG2",
-"brand": "MSI",
-"url_magazin": "https://www.dacris.net/mag-275f-e20-monitor-msi-27--mag-275f-e20/p?skuId=255244",
-"pret_vechi": null,
-"verificat": "2026-12-22"
-},
-{
 "titlu": "Monitor gaming AOC - CQ27G42FE, 27'', VA, QHD, 170Hz, 1ms, curbat",
 "pret": 790.75,
 "imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_monitor_aoc_cq27g42fe_27_va_qhd_170hz_1ms_curved_1796283461_0.jpg",
@@ -8151,7 +8118,7 @@
 "id": "muPSKVLXiI2j",
 "brand": "MSI",
 "url_magazin": "https://www.ozone.ro/product/monitor-de-gaming-msi-mag-276cxf-27-280hz-0-5ms-rapid-va-curved/",
-"pret_vechi": 833.15
+"pret_vechi": null
 },
 {
 "titlu": "Monitor de gaming Lenovo - LOQ 27Q-10, 27'', QHD, 180Hz, 0,5ms, IPS, HDR10",
@@ -8163,6 +8130,18 @@
 "brand": "Lenovo",
 "url_magazin": "https://www.ozone.ro/product/monitor-de-gaming-lenovo-loq-27q-10-27-qhd-180hz-0-5ms-ips-hdr10/",
 "pret_vechi": null
+},
+{
+"titlu": "Monitor gaming Philips Evnia 5000 27M2N5201P 27 inch Full HD Monitor Philips 27` 27M2N5201P/00",
+"pret": 914.95,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1113305/256b8269c00c9971c48f1c7a99451fcb.png.png?v=639277946815930000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F27m2n5201p-00-monitor-philips-27--27m2n5201p-00%2Fp%3FskuId%3D258170",
+"magazin": "dacris.net",
+"id": "vKDDNEV2fUrv",
+"brand": "Philips",
+"url_magazin": "https://www.dacris.net/27m2n5201p-00-monitor-philips-27--27m2n5201p-00/p?skuId=258170",
+"pret_vechi": null,
+"verificat": "2026-12-22"
 }
 ],
 "magazine": [
@@ -8179,7 +8158,7 @@
 "titlu": "Monitoare 4K",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-22",
+"actualizat": "2026-12-27",
 "feeduri": [
 {
 "id": 1256,
@@ -8212,6 +8191,17 @@
 "verificat": "2026-12-18"
 },
 {
+"titlu": "Samsung Monitor Samsung ViewFinity S7 S71H, 27 inch IPS, 4K UHD, 60Hz, HDR10, HDMI, DisplayPort, negru",
+"pret": 973.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/509878/full/samsung-monitor-samsung-viewfinity-s7-s71h-27-inch-ips-4k-uhd-60hz-hdr10-hdmi-displayport-negru-1671190.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmonitoare-lcd-led%2Fsamsung%2F509878-monitor-samsung-viewfinity-s7-s71h-27-inch-ips-4k-uhd-60hz-hdr10-hdmi-displayport-negru%2F",
+"magazin": "dwyn.ro",
+"id": "yQTX98uBx9wG",
+"brand": "Samsung",
+"url_magazin": "https://www.dwyn.ro/monitoare-lcd-led/samsung/509878-monitor-samsung-viewfinity-s7-s71h-27-inch-ips-4k-uhd-60hz-hdr10-hdmi-displayport-negru/",
+"pret_vechi": null
+},
+{
 "titlu": "Monitor Samsung LS27H700EAUXEN 27 inch IPS 4K UHD 60Hz Monitor Samsung 27` LS27H700EAUXEN",
 "pret": 1016.4,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/1092592/overlay_212f49d8fba42c9db07c1e4e0ec84c99.png.png?v=639247714280170000",
@@ -8220,18 +8210,6 @@
 "id": "Dm_iNmlUwMWT",
 "brand": "Samsung",
 "url_magazin": "https://www.dacris.net/ls27h700eauxen-monitor-samsung-27--ls27h700eauxen/p?skuId=252960",
-"pret_vechi": null,
-"verificat": "2026-12-22"
-},
-{
-"titlu": "Monitor MSI PRO MP273U 27 inch IPS 4K UHD 60Hz MONITOR 27` MSI PRO MP273U",
-"pret": 1110.67,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1054777/c58a4ba7cbb031d360a3fb3a9ba32538.png?v=639078406509700000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fpro-mp273u-monitor-27--msi-pro-mp273u%2Fp%3FskuId%3D244580",
-"magazin": "dacris.net",
-"id": "Mh2ea9ffS2xZ",
-"brand": "MSI",
-"url_magazin": "https://www.dacris.net/pro-mp273u-monitor-27--msi-pro-mp273u/p?skuId=244580",
 "pret_vechi": null,
 "verificat": "2026-12-22"
 },
@@ -8285,7 +8263,7 @@
 },
 {
 "titlu": "Samsung Monitor LED IPS Samsung ViewFinity S7 S71H LS32H710EAUXEN, 32 inch, 4K UHD (3840 x 2160), 60 Hz, 5 ms (GTG), HDR",
-"pret": 1291.99,
+"pret": 1294.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/509824/full/samsung-monitor-led-ips-samsung-viewfinity-s7-s71h-ls32h710eauxen-32-inch-4k-uhd-3840-x-2160-60-hz-5-ms-gtg-hdr10-hdmi-2-0-displayport-1-2-vesa-negru-1647415.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmonitoare-lcd-led%2Fsamsung%2F509824-monitor-led-ips-samsung-viewfinity-s7-s71h-ls32h710eauxen-32-inch-4k-uhd-3840-x-2160-60-hz-5-ms-gtg-hdr10-hdmi-2-0-displayport-1-2-vesa-negru%2F",
 "magazin": "dwyn.ro",
@@ -8319,7 +8297,7 @@
 },
 {
 "titlu": "VIEWSONIC Monitor LED ViewSonic VG2719U-4K, 27 inch, UHD, IPS, 4 ms, 60 Hz, USB-C, HDR, Negru",
-"pret": 1416.81,
+"pret": 1416.78,
 "imagine": "https://www.dwyn.ro/images/products/img_202606122129/483265/full/viewsonic-monitor-lcd-27-ips-vg2719u-4k-viewsonic-1523236.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmonitoare-lcd-led%2Fviewsonic%2F483265-monitor-led-viewsonic-vg2719u-4k-27-inch-uhd-ips-4-ms-60-hz-usb-c-hdr-negru%2F",
 "magazin": "dwyn.ro",
@@ -8342,7 +8320,7 @@
 },
 {
 "titlu": "Viltrox Monitor LED filmare Touchscreen, Viltrox DC-550 PRO, 5.5-inch, 4K, Negru",
-"pret": 1516.0,
+"pret": 1460.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/406927/full/viltrox-monitor-led-filmare-touchscreen-viltrox-dc-550-pro-5-5-inch-4k-1288228.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fsuport-tv-monitor%2Fviltrox%2F406927-monitor-led-filmare-touchscreen-viltrox-dc-550-pro-5-5-inch-4k-negru%2F",
 "magazin": "dwyn.ro",
@@ -8376,17 +8354,6 @@
 "verificat": "2026-12-22"
 },
 {
-"titlu": "Philips Monitor Gaming Philips Evnia 27M2N3800A/00, 27, Dual Mode 4K UHD (3840x2160) 160Hz/Full HD (1920x1080) 320Hz, Fa",
-"pret": 1609.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/454147/full/philips-monitor-gaming-philips-evnia-27m2n3800a-00-27-dual-mode-4k-uhd-3840x2160-160hz-full-hd-1920x1080-320hz-fast-ips-wled-1ms-gtg-g-sync-compatible-adaptive-sync-stark-shadow-boost-smart-crosshair--1527481.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmonitoare-lcd-led%2Fphilips%2F454147-monitor-gaming-philips-evnia-27m2n3800a-00-27-dual-mode-4k-uhd-3840x2160-160hz-full-hd-1920x1080-320hz-fast-ips-wled-1ms-gtg-g-sync-compatible-adaptive-sync-stark-shadow-boost-smart-crosshair-difuzoar%2F",
-"magazin": "dwyn.ro",
-"id": "cKNYEiP7vJMM",
-"brand": "Philips",
-"url_magazin": "https://www.dwyn.ro/monitoare-lcd-led/philips/454147-monitor-gaming-philips-evnia-27m2n3800a-00-27-dual-mode-4k-uhd-3840x2160-160hz-full-hd-1920x1080-320hz-fast-ips-wled-1ms-gtg-g-sync-compatible-adaptive-sync-stark-shadow-boost-smart-crosshair-difuzoar/",
-"pret_vechi": null
-},
-{
 "titlu": "Monitor gaming Gigabyte G27UP 27 inch IPS 4K UHD 160Hz Dual Mode FHD 320Hz GIGABYTE Gaming Monitor 27` G27UP",
 "pret": 1681.5,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/1064911/d51b91e496f3b0c6d541795938ef5218.png.png?v=639148350917470000",
@@ -8410,8 +8377,19 @@
 "pret_vechi": null
 },
 {
+"titlu": "Monitor Samsung - ViewFinity S7 S70D, 37'', 4K, VA, Anti-Glare",
+"pret": 1746.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/m/o/monitor_samsung_viewfinity_s7_s70d_37_4k_va_anti_glare_1777367582_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fmonitor-samsung-viewfinity-s7-s70d-37-4k-va-anti-glare%2F",
+"magazin": "ozone.ro",
+"id": "v3ZGbpLaxqxX",
+"brand": "Samsung",
+"url_magazin": "https://www.ozone.ro/product/monitor-samsung-viewfinity-s7-s70d-37-4k-va-anti-glare/",
+"pret_vechi": null
+},
+{
 "titlu": "Monitor LED Iiyama G-Master GB3261UHSCP-B1 31.5\" 4K Ultra HD 144Hz 0.6ms Black",
-"pret": 1813.62,
+"pret": 1810.03,
 "imagine": "http://www.itarena.ro/images/products/2026-10-12/original/532690_jpg.webp",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fmonitoare%2Fmonitor_led_iiyama_gmaster_gb3261uhscpb1_315_4k_ultra_hd_144hz_06ms_black.html",
 "magazin": "itarena.ro",
@@ -8445,6 +8423,18 @@
 "verificat": "2026-12-22"
 },
 {
+"titlu": "Monitor gaming ASUS VG27UQ1A 27 inch IPS 4K UHD 160Hz MONITOR 27` ASUS VG27UQ1A",
+"pret": 1893.54,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/991559/MONITOR-27-ASUS-VG27UQ1A-0.jpg?v=638962974030070000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fvg27uq1a-monitor-27--asus-vg27uq1a%2Fp%3FskuId%3D231377",
+"magazin": "dacris.net",
+"id": "EN15jmCOSNxG",
+"brand": "ASUS",
+"url_magazin": "https://www.dacris.net/vg27uq1a-monitor-27--asus-vg27uq1a/p?skuId=231377",
+"pret_vechi": null,
+"verificat": "2026-12-27"
+},
+{
 "titlu": "Monitor Samsung - ViewFinity S8 S80UH, 27'', 4K, IPS, negru",
 "pret": 1968.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/m/o/monitor_samsung_viewfinity_s8_s80uh_27_4k_ips_cheren_1793007943_0.jpg",
@@ -8464,17 +8454,6 @@
 "id": "XaJyGFjmGJpw",
 "brand": "Dell",
 "url_magazin": "https://www.ozone.ro/product/monitor-dell-pro-27-plus-p2725qe-27-0-4k-ips-usb-hub/",
-"pret_vechi": null
-},
-{
-"titlu": "Monitor Smart Samsung - 32CM500, 32\", 4K, VA, Anti-Glare, alb",
-"pret": 2579.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_monitor_samsung_32cm500_32_4k_va_anti_glare_byal_1753253000_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fmonitor-smart-samsung-32cm500-32-4k-va-anti-glare-alb%2F",
-"magazin": "ozone.ro",
-"id": "1_2cpcvGn5dg",
-"brand": "Samsung",
-"url_magazin": "https://www.ozone.ro/product/monitor-smart-samsung-32cm500-32-4k-va-anti-glare-alb/",
 "pret_vechi": null
 }
 ],
