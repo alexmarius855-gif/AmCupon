@@ -728,8 +728,8 @@
    "magazine": 123
   },
   "2026-12-27": {
-   "promotii": 214,
-   "magazine": 121
+   "promotii": 213,
+   "magazine": 120
   }
  },
  "magazine": {
@@ -4313,7 +4313,7 @@
     "prima": "2026-12-14",
     "ultima": "2026-12-27",
     "expira": "2026-12-27",
-    "activa": true
+    "activa": false
    },
    {
     "k": "celemaimarireduceridinandeblackfriday30peestelrocubf26|bf26",

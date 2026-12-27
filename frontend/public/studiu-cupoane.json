@@ -1,10 +1,10 @@
 {
   "generat": "2026-12-27",
   "total_magazine": 420,
-  "cu_promotie": 66,
+  "cu_promotie": 65,
   "cu_cod_real": 17,
-  "doar_oferta": 49,
-  "procent_cu_promotie": 15.7,
+  "doar_oferta": 48,
+  "procent_cu_promotie": 15.5,
   "procent_cu_cod": 4.0,
   "reducere_mediana_generala": 25.0,
   "magazine_cu_procent_declarat": 38,
@@ -67,7 +67,7 @@
       "slug": "beauty",
       "nume": "Beauty & îngrijire",
       "magazine": 48,
-      "cu_promotie": 6,
+      "cu_promotie": 5,
       "reducere_mediana": 15,
       "reducere_max": 70,
       "esantion": 5

@@ -1076,6 +1076,66 @@
     "ultima_verificare": "2026-12-27"
   },
   {
+    "magazin": "wecreat.com",
+    "url": "https://wecreat.com/",
+    "url_afiliat": "https://wecreateu.sjv.io/c/7401119/3100697/38430",
+    "logo_url": "https://www.google.com/s2/favicons?domain=wecreat.com&sz=128",
+    "categorie": "Electronice & IT",
+    "categorie_slug": "electronice",
+    "rank": null,
+    "scor_afiliere": 50,
+    "scor_final": 60.0,
+    "prioritate": "standard",
+    "canal_recomandat": "Content, SEO, Social",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": true,
+    "cod_cupon": true,
+    "zile_ramase": 4,
+    "promotii": [
+      {
+        "nume": "LumosFlex120",
+        "descriere": "120 off for lumos flex",
+        "cod_cupon": "",
+        "landing_page": "https://wecreateu.sjv.io/c/7401119/3100697/38430",
+        "zile_ramase": 4,
+        "expira": "2026-12-31",
+        "sursa": "impact_deals_api"
+      },
+      {
+        "nume": "VPRO150",
+        "descriere": "100 off for wecreat vision pro",
+        "cod_cupon": "",
+        "landing_page": "https://wecreateu.sjv.io/c/7401119/3100697/38430",
+        "zile_ramase": 155,
+        "expira": "2027-05-31",
+        "sursa": "impact_deals_api"
+      },
+      {
+        "nume": "5% off for all wecreat products!-code:WECREAT",
+        "descriere": "5% off for all wecreat products! including accessories",
+        "cod_cupon": "WECREAT",
+        "landing_page": "https://wecreateu.sjv.io/c/7401119/3100697/38430",
+        "zile_ramase": 4,
+        "expira": "2026-12-31",
+        "sursa": "impact_deals_api"
+      },
+      {
+        "nume": "lumos80",
+        "descriere": "$100 off for wecreat lumos",
+        "cod_cupon": "",
+        "landing_page": "https://wecreateu.sjv.io/c/7401119/3100697/38430",
+        "zile_ramase": 155,
+        "expira": "2027-05-31",
+        "sursa": "impact_deals_api"
+      }
+    ],
+    "exclusiv": false,
+    "platforma": "impact",
+    "descriere": "",
+    "ultima_verificare": "2026-12-27"
+  },
+  {
     "magazin": "booking.regalhotel.com",
     "url": "http://www.booking.regalhotel.com",
     "url_afiliat": "https://regalhotels.sjv.io/c/7401119/3436203/25869",
@@ -2632,66 +2692,6 @@
         "landing_page": "https://xinghanlaserhongkongcolimited.pxf.io/c/7401119/3281436/40573?u=https%3A%2F%2Fwww.xlaserlab.com%2Fproducts%2Fxlaserlab-x1-pro-laser-welder-cleaner-cutter",
         "zile_ramase": 5,
         "expira": "2027-01-01",
-        "sursa": "impact_deals_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "impact",
-    "descriere": "",
-    "ultima_verificare": "2026-12-27"
-  },
-  {
-    "magazin": "wecreat.com",
-    "url": "https://wecreat.com/",
-    "url_afiliat": "https://wecreateu.sjv.io/c/7401119/3100697/38430",
-    "logo_url": "https://www.google.com/s2/favicons?domain=wecreat.com&sz=128",
-    "categorie": "Electronice & IT",
-    "categorie_slug": "electronice",
-    "rank": null,
-    "scor_afiliere": 50,
-    "scor_final": 50.0,
-    "prioritate": "standard",
-    "canal_recomandat": "Content, SEO, Social",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": true,
-    "zile_ramase": 4,
-    "promotii": [
-      {
-        "nume": "LumosFlex120",
-        "descriere": "120 off for lumos flex",
-        "cod_cupon": "",
-        "landing_page": "https://wecreateu.sjv.io/c/7401119/3100697/38430",
-        "zile_ramase": 4,
-        "expira": "2026-12-31",
-        "sursa": "impact_deals_api"
-      },
-      {
-        "nume": "VPRO150",
-        "descriere": "100 off for wecreat vision pro",
-        "cod_cupon": "",
-        "landing_page": "https://wecreateu.sjv.io/c/7401119/3100697/38430",
-        "zile_ramase": 155,
-        "expira": "2027-05-31",
-        "sursa": "impact_deals_api"
-      },
-      {
-        "nume": "5% off for all wecreat products!-code:WECREAT",
-        "descriere": "5% off for all wecreat products! including accessories",
-        "cod_cupon": "WECREAT",
-        "landing_page": "https://wecreateu.sjv.io/c/7401119/3100697/38430",
-        "zile_ramase": 4,
-        "expira": "2026-12-31",
-        "sursa": "impact_deals_api"
-      },
-      {
-        "nume": "lumos80",
-        "descriere": "$100 off for wecreat lumos",
-        "cod_cupon": "",
-        "landing_page": "https://wecreateu.sjv.io/c/7401119/3100697/38430",
-        "zile_ramase": 155,
-        "expira": "2027-05-31",
         "sursa": "impact_deals_api"
       }
     ],
@@ -4517,41 +4517,6 @@
     "scor_final": 30.0,
     "program_id": 2070,
     "unique_code": "b102aee32"
-  },
-  {
-    "magazin": "estel.ro",
-    "url": "https://estel.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Festel.ro",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/12670/medium/12670.png",
-    "categorie": "Beauty & Îngrijire",
-    "categorie_slug": "beauty",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 0,
-    "promotii": [
-      {
-        "nume": "Christmas Sale",
-        "descriere": "Sărbătorile sunt momentul perfect să-ți răsfeți părul cu produsele profesionale pe care le iubești! Am pregătit reduceri speciale de Crăciun, astfel încât să te bucuri de mai multă îngrijire, culoare și frumusețe la prețuri avantajoase. Cu cât cumperi mai mult, cu atât economisești mai mult!",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.estel.ro%2Fro%2Fpromotions",
-        "zile_ramase": 0,
-        "expira": "2026-12-27",
-        "incepe": "2026-12-08T22:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-27",
-    "scor_final": 30.0,
-    "program_id": 10085,
-    "unique_code": "4ef912004"
   },
   {
     "magazin": "adhoreca.eu",
@@ -9272,12 +9237,12 @@
     "ultima_verificare": "2026-12-27"
   },
   {
-    "magazin": "herbagetica.ro",
-    "url": "https://www.herbagetica.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.herbagetica.ro",
-    "logo_url": "https://www.google.com/s2/favicons?domain=herbagetica.ro&sz=128",
-    "categorie": "Sănătate & Farmacie",
-    "categorie_slug": "sanatate",
+    "magazin": "nobilacasa.ro",
+    "url": "https://www.nobilacasa.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.nobilacasa.ro",
+    "logo_url": "https://www.google.com/s2/favicons?domain=nobilacasa.ro&sz=128",
+    "categorie": "Casă & Grădină",
+    "categorie_slug": "casa-gradina",
     "rank": null,
     "scor_afiliere": 55,
     "scor_final": 55,
@@ -9294,12 +9259,12 @@
     "ultima_verificare": "2026-12-27"
   },
   {
-    "magazin": "nobilacasa.ro",
-    "url": "https://www.nobilacasa.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.nobilacasa.ro",
-    "logo_url": "https://www.google.com/s2/favicons?domain=nobilacasa.ro&sz=128",
-    "categorie": "Casă & Grădină",
-    "categorie_slug": "casa-gradina",
+    "magazin": "herbagetica.ro",
+    "url": "https://www.herbagetica.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.herbagetica.ro",
+    "logo_url": "https://www.google.com/s2/favicons?domain=herbagetica.ro&sz=128",
+    "categorie": "Sănătate & Farmacie",
+    "categorie_slug": "sanatate",
     "rank": null,
     "scor_afiliere": 55,
     "scor_final": 55,
@@ -21255,6 +21220,30 @@
     "scor_final": 0.0,
     "program_id": 11814,
     "unique_code": "14f0e3fc4"
+  },
+  {
+    "magazin": "estel.ro",
+    "url": "https://estel.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Festel.ro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/12670/medium/12670.png",
+    "categorie": "Beauty & Îngrijire",
+    "categorie_slug": "beauty",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-27",
+    "scor_final": 0.0,
+    "program_id": 10085,
+    "unique_code": "4ef912004"
   },
   {
     "magazin": "longlash.ro",
