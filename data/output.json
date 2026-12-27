@@ -1351,6 +1351,39 @@
     "ultima_verificare": "2026-12-27"
   },
   {
+    "magazin": "etalbeautycollective.co.uk",
+    "url": "https://etalbeautycollective.co.uk/",
+    "url_afiliat": "https://iiaa.pxf.io/c/7401119/3965251/55404",
+    "logo_url": "https://www.google.com/s2/favicons?domain=etalbeautycollective.co.uk&sz=128",
+    "categorie": "Beauty & Îngrijire",
+    "categorie_slug": "beauty",
+    "rank": null,
+    "scor_afiliere": 50,
+    "scor_final": 60.0,
+    "prioritate": "standard",
+    "canal_recomandat": "Content, SEO, Social",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": true,
+    "cod_cupon": true,
+    "zile_ramase": 4,
+    "promotii": [
+      {
+        "nume": "Affiliate offer - free Moss Eyeliner with +£30 spend",
+        "descriere": "Customers can get a free Moss Eyeliner & Sharpener with their £30+ spend on one order. Oncer per customer.",
+        "cod_cupon": "rolling-moss",
+        "landing_page": "https://iiaa.pxf.io/c/7401119/3965251/55404?u=https%3A%2F%2Fetalbeautycollective.co.uk",
+        "zile_ramase": 4,
+        "expira": "2026-12-31",
+        "sursa": "impact_deals_api"
+      }
+    ],
+    "exclusiv": false,
+    "platforma": "impact",
+    "descriere": "",
+    "ultima_verificare": "2026-12-27"
+  },
+  {
     "magazin": "crownandchamparesorts.com",
     "url": "http://www.crownandchamparesorts.com/",
     "url_afiliat": "https://crownchamparesorts.pxf.io/c/7401119/3817225/24504",
@@ -2947,39 +2980,6 @@
         "landing_page": "https://ikier.sjv.io/c/7401119/3962536/55245?u=https%3A%2F%2Feu.ikier.com%2Fproducts%2Fikier-k1-ultra-36w",
         "zile_ramase": 35,
         "expira": "2027-01-31",
-        "sursa": "impact_deals_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "impact",
-    "descriere": "",
-    "ultima_verificare": "2026-12-27"
-  },
-  {
-    "magazin": "etalbeautycollective.co.uk",
-    "url": "https://etalbeautycollective.co.uk/",
-    "url_afiliat": "https://iiaa.pxf.io/c/7401119/3965251/55404",
-    "logo_url": "https://www.google.com/s2/favicons?domain=etalbeautycollective.co.uk&sz=128",
-    "categorie": "Beauty & Îngrijire",
-    "categorie_slug": "beauty",
-    "rank": null,
-    "scor_afiliere": 50,
-    "scor_final": 50.0,
-    "prioritate": "standard",
-    "canal_recomandat": "Content, SEO, Social",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": true,
-    "zile_ramase": 4,
-    "promotii": [
-      {
-        "nume": "Affiliate offer - free Moss Eyeliner with +£30 spend",
-        "descriere": "Customers can get a free Moss Eyeliner & Sharpener with their £30+ spend on one order. Oncer per customer.",
-        "cod_cupon": "rolling-moss",
-        "landing_page": "https://iiaa.pxf.io/c/7401119/3965251/55404?u=https%3A%2F%2Fetalbeautycollective.co.uk",
-        "zile_ramase": 4,
-        "expira": "2026-12-31",
         "sursa": "impact_deals_api"
       }
     ],

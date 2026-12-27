@@ -24,14 +24,6 @@
   "oferta": "INTICEMBER 2026"
  },
  {
-  "magazin": "moftcollection.ro",
-  "nume": "Moftcollection",
-  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/13200/medium/13200.png",
-  "categorie": "Electronice & IT",
-  "are_cod": false,
-  "oferta": "Livrare Gratuita la comenzi de peste 200 lei"
- },
- {
   "magazin": "manukashop.ro",
   "nume": "Manukashop",
   "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/8626/medium/8626.png",
@@ -86,6 +78,14 @@
   "categorie": "Marketplace",
   "are_cod": false,
   "oferta": "Ofertă de Crăciun: -33% la invitații digitale și -50% la albumul QR"
+ },
+ {
+  "magazin": "trendvic.com",
+  "nume": "Trendvic",
+  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/13145/medium/13145.png",
+  "categorie": "Beauty & Îngrijire",
+  "are_cod": true,
+  "oferta": "Set cadou de Crăciun Trendvic – 3 geluri de duș, Trandafir, Papaya și "
  },
  {
   "magazin": "videt.ro",
