@@ -1,8 +1,8 @@
 {
-  "data": "2026-12-27",
-  "data_afisata": "27 decembrie 2026",
-  "titlu": "Radarul AmCupon — 27 decembrie 2026",
-  "intro": "Selecția de azi e făcută automat din ofertele active, după reducere, cod și termen. Primele sunt Dhgate și Laavooextensions, dar mai jos ai toată selecția. Ofertele vin de la magazine prin rețeaua de afiliere; nu le încercăm în coș, așa că citește condițiile înainte să comanzi. Cele care expiră curând sunt marcate.",
+  "data": "2026-12-28",
+  "data_afisata": "28 decembrie 2026",
+  "titlu": "Radarul AmCupon — 28 decembrie 2026",
+  "intro": "Selecția de azi e făcută automat din ofertele active, după reducere, cod și termen. Primele sunt Dhgate și Tvcmall, dar mai jos ai toată selecția. Ofertele vin de la magazine prin rețeaua de afiliere; nu le încercăm în coș, așa că citește condițiile înainte să comanzi. Cele care expiră curând sunt marcate.",
   "picks": [
     {
       "scor": 100,
@@ -15,22 +15,8 @@
       "descriere": "Save $6 on orders over $50 using coupon DH2026DECSAVE6 at DHgate.",
       "cod": "DH2026DECSAVE6",
       "url": "https://amcupon.ro/cod-reducere/dhgate.com",
-      "zile_ramase": 4,
-      "take": "Grăbește-te: expiră în 4 zile. Bun de prins dacă oricum voiai să-ți reîmprospătezi garderoba."
-    },
-    {
-      "scor": 100,
-      "magazin": "laavooextensions.com",
-      "nume_afisat": "Laavooextensions",
-      "categorie": "Marketplace",
-      "categorie_slug": "marketplace",
-      "logo_url": "https://www.google.com/s2/favicons?domain=laavooextensions.com&sz=128",
-      "titlu": "Christmas Sale 16% off!",
-      "descriere": "Christmas Sale 16% off!",
-      "cod": "CS16",
-      "url": "https://amcupon.ro/cod-reducere/laavooextensions.com",
-      "zile_ramase": 1,
-      "take": "Grăbește-te: expiră în 1 zi. Ofertă activă — bună dacă te încadrezi în categorie."
+      "zile_ramase": 3,
+      "take": "Grăbește-te: expiră în 3 zile. Bun de prins dacă oricum voiai să-ți reîmprospătezi garderoba."
     },
     {
       "scor": 100,
@@ -43,8 +29,8 @@
       "descriere": "$20 off over $300 order value, undiscounted products, logged-in users only, can be used once.",
       "cod": "TVC26Q4A$20",
       "url": "https://amcupon.ro/cod-reducere/tvcmall.com",
-      "zile_ramase": 4,
-      "take": "Grăbește-te: expiră în 4 zile. Ofertă activă — bună dacă te încadrezi în categorie."
+      "zile_ramase": 3,
+      "take": "Grăbește-te: expiră în 3 zile. Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
       "scor": 100,
@@ -57,8 +43,8 @@
       "descriere": "Use code NEWBC20 to enjoy 20% OFF for new customers",
       "cod": "NEWBC20",
       "url": "https://amcupon.ro/cod-reducere/billionconnect.net",
-      "zile_ramase": 4,
-      "take": "Grăbește-te: expiră în 4 zile. Ofertă activă — bună dacă te încadrezi în categorie."
+      "zile_ramase": 3,
+      "take": "Grăbește-te: expiră în 3 zile. Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
       "scor": 100,
@@ -71,22 +57,36 @@
       "descriere": "END OF YEAR SALE | Up to 30% OFF Sitewide 20% OFF All Orders | Code: end20 25% OFF Orders $800+ | Code: end25 30% OFF Orders $1,500+ | Code: end30 Valid: Dec 26, 9:00 AM – Jan 1, 12:00 AM EST",
       "cod": "end20,end25,end30",
       "url": "https://amcupon.ro/cod-reducere/wiskiiactive.com",
-      "zile_ramase": 5,
-      "take": "Grăbește-te: expiră în 5 zile. Ofertă activă — bună dacă te încadrezi în categorie."
+      "zile_ramase": 4,
+      "take": "Grăbește-te: expiră în 4 zile. Ofertă activă — bună dacă te încadrezi în categorie."
     },
     {
       "scor": 100,
-      "magazin": "trendvic.com",
-      "nume_afisat": "Trendvic",
-      "categorie": "Beauty & Îngrijire",
-      "categorie_slug": "beauty",
-      "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/13145/medium/13145.png",
-      "titlu": "Set cadou de Crăciun Trendvic – 3 geluri de duș, Trandafir, Papaya și Aloe Vera, 3 × 1 L",
-      "descriere": "Set Cadou de Crăciun Trendvic – Trandafir, Papaya & Aloe Vera | 3 x 1L Surprinde-i pe cei dragi cu un cadou practic, elegant și plin de prospețime. Setul Cadou de Crăciun Trendvic reunește trei geluri de duș premium, cu arome atent alese pentru a oferi o experiență completă de răsfăț și îngrijire.",
-      "cod": "CADOU10",
-      "url": "https://amcupon.ro/cod-reducere/trendvic.com",
-      "zile_ramase": 4,
-      "take": "Grăbește-te: expiră în 4 zile. Ofertă activă — bună dacă te încadrezi în categorie."
+      "magazin": "femieko.ro",
+      "nume_afisat": "Femieko",
+      "categorie": "Sănătate & Farmacie",
+      "categorie_slug": "sanatate",
+      "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/10996/medium/10996.png",
+      "titlu": "Economisește până la 25% cu Abonamentul Femi.Eko – Protecție lunară fără griji",
+      "descriere": "",
+      "cod": "SUB10",
+      "url": "https://amcupon.ro/cod-reducere/femieko.ro",
+      "zile_ramase": 3,
+      "take": "Grăbește-te: expiră în 3 zile. Ofertă activă — bună dacă te încadrezi în categorie."
+    },
+    {
+      "scor": 100,
+      "magazin": "sipica.ro",
+      "nume_afisat": "Sipica",
+      "categorie": "Pet Shop",
+      "categorie_slug": "animale",
+      "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14643/medium/14643.png",
+      "titlu": "Tu ii iei o jucarie. Ea se joaca in cutie.",
+      "descriere": "’Tis the most wonderful time of the year. Pentru ca sunt cutii peste tot. Tu ii iei o jucarie. Ea se joaca in cutie. Tu ii iei un scratcher. Ea se asaza tot in cutie. Si poate ca de cadou te bucuri mai mult tu. Stim cum e. Intre 24 si 31 decembrie 2026, ai 15% reducere la toate jucariile si scratcherele de pe Sipica.ro. Si punem un Churu cadou la orice comanda, chiar daca nu folosesti codul. Ce alegi tu e treaba ta. Cutia stim deja a cui e.",
+      "cod": "LOVEBOXES",
+      "url": "https://amcupon.ro/cod-reducere/sipica.ro",
+      "zile_ramase": 3,
+      "take": "Grăbește-te: expiră în 3 zile. Ofertă activă — bună dacă te încadrezi în categorie."
     }
   ],
   "outro": "Revino mâine la Radar: selecția se reface în fiecare dimineață, din ofertele active atunci.",

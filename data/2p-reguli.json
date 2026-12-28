@@ -1101,6 +1101,11 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
+"importdirect.ro": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
 "infinitelove.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
@@ -1976,6 +1981,11 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
+"remediumfarm.ro": {
+"cupoane": "yes",
+"google_ads": "no",
+"cashback": "yes"
+},
 "republicabio.ro": {
 "cupoane": "yes",
 "google_ads": "no",
@@ -2201,11 +2211,6 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
-"talis.ro": {
-"cupoane": "yes",
-"google_ads": "yes",
-"cashback": "yes"
-},
 "tamos.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
@@ -2409,6 +2414,11 @@
 "yny.ro": {
 "cupoane": "yes",
 "google_ads": "maybe",
+"cashback": "yes"
+},
+"yves-rocher.ro": {
+"cupoane": "yes",
+"google_ads": "no",
 "cashback": "yes"
 },
 "zandra.ro": {
