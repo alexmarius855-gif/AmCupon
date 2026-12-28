@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-12-27",
+"actualizat": "2026-12-28",
 "criterii": [
 {
 "slug": "masina-de-spalat-6-kg",
@@ -16943,7 +16943,7 @@
 "titlu": "Vitamina C 1000 mg",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-23",
+"actualizat": "2026-12-28",
 "feeduri": [
 {
 "id": 6414,
@@ -16972,6 +16972,28 @@
 "id": "3u_Tl17r8vnY",
 "brand": "BIONIKA Pharmaceuticals",
 "url_magazin": "https://www.farmaciilenapofarm.ro/vitamina-c-adulti/vitamina-c-1000-mg-10-stickuri-cu-pulbere-orodispersabila-bionika",
+"pret_vechi": null
+},
+{
+"titlu": "Vitamina C 1000 mg aromă de lămâie fără zahăr, compr. efervescente, 20 compr.",
+"pret": 16.28,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/954968-134421114855351398.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fvitamina-c-1000-mg-aroma-de-lamaie-fara-zahar-compr-efervescente-20-compr%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "zDF7ydl0EXN2",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/vitamina-c-1000-mg-aroma-de-lamaie-fara-zahar-compr-efervescente-20-compr/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "APTEO Vitamina C 1000 mg 20 tablete efervescente",
+"pret": 17.01,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/952084-134420740233470964.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fapteo-vitamina-c-1000-mg-20-tablete-efervescente%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "IFYkhSu8E2Xn",
+"brand": "Apteo",
+"url_magazin": "https://liki24.ro/p/apteo-vitamina-c-1000-mg-20-tablete-efervescente/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -17019,39 +17041,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Essensey Vitamina C 1000 Mg Portocală, tablete efervescente, 20 de bucăți",
-"pret": 23.65,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/918414-134406721411723881.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fessensey-vitamina-c-1000-mg-portocala-tablete-efervescente-20-bucati%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "JZyuQ2dxCf4F",
-"brand": "Essensey",
-"url_magazin": "https://liki24.ro/p/essensey-vitamina-c-1000-mg-portocala-tablete-efervescente-20-bucati/?nlr=1",
-"pret_vechi": null
-},
-{
-"titlu": "Enervit Vitamina C 1000 mg - Supliment pentru sistemul imunitar, 20 comprimate efervescente",
-"pret": 27.92,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/929154-134412029318662165.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fenervit-vitamina-c-1000-mg-supliment-pentru-sistemul-imunitar-20-comprimate-efervescente%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "F5ZVX0oDfpkW",
-"brand": "Enervit",
-"url_magazin": "https://liki24.ro/p/enervit-vitamina-c-1000-mg-supliment-pentru-sistemul-imunitar-20-comprimate-efervescente/?nlr=1",
-"pret_vechi": null
-},
-{
-"titlu": "Auraleo Vitamina C 1000 mg, capsule, 90 de bucăți",
-"pret": 30.28,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/918819-134406784640335749.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fauraleo-vitamina-c-1000-mg-capsule-90-bucati%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "DFqL_KsvodKM",
-"brand": "",
-"url_magazin": "https://liki24.ro/p/auraleo-vitamina-c-1000-mg-capsule-90-bucati/?nlr=1",
-"pret_vechi": null
-},
-{
 "titlu": "Vitamina C Retard 1000 mg, 30 comprimate, ESI",
 "pret": 30.63,
 "imagine": "https://cdnmpro.com/848326168/p/raw/6/vitamina-c-retard-1000-mg-30-comprimate-esi~16046.jpg",
@@ -17074,28 +17063,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Alter VitAlter Supliment de Vitamina C 1000mg, 20 Tablete Efervescente",
-"pret": 31.9,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/920133-134411090325848602.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Falter-vitalter-supliment-de-vitamina-c-1000mg-20-tablete-efervescente%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "kw6s3Y96qa0H",
-"brand": "",
-"url_magazin": "https://liki24.ro/p/alter-vitalter-supliment-de-vitamina-c-1000mg-20-tablete-efervescente/?nlr=1",
-"pret_vechi": null
-},
-{
-"titlu": "Upsa Vitality Vitamina C 1000 mg - Supliment pentru apărarea imunitară, 20 comprimate efervescente",
-"pret": 41.6,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/943907-134413614495589628.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fupsa-vitality-vitamina-c-1000-mg-supliment-pentru-apararea-imunitara-20-comprimate-efervescente%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "U10MzRjb8vSg",
-"brand": "",
-"url_magazin": "https://liki24.ro/p/upsa-vitality-vitamina-c-1000-mg-supliment-pentru-apararea-imunitara-20-comprimate-efervescente/?nlr=1",
-"pret_vechi": null
-},
-{
 "titlu": "ESI Vitamina C 1000 mg cu eliberare prelungită, 30 cps",
 "pret": 45.5,
 "imagine": "https://cdn.shopify.com/s/files/1/0665/9171/9655/products/FUNDALALB--MULTICOMPLEXVITAMINACRETARD-30comprimate.jpg",
@@ -17107,58 +17074,36 @@
 "pret_vechi": null
 },
 {
-"titlu": "Essensey Vitamina C 1000 Mg Portocală, tablete efervescente, 2 x 20 de bucăți",
-"pret": 45.81,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/917603-134406583036669025.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fessensey-vitamina-c-1000-mg-portocala-tablete-efervescente-2-x-20-bucati%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "rtptMvGDmvxr",
-"brand": "Essensey",
-"url_magazin": "https://liki24.ro/p/essensey-vitamina-c-1000-mg-portocala-tablete-efervescente-2-x-20-bucati/?nlr=1",
-"pret_vechi": null
-},
-{
-"titlu": "Dompé Bioritmon - C Vitamina C 1000mg Supliment pentru Apărarea Imunitară, 10 plicuri efervescente",
-"pret": 49.28,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/930711-134412198235307659.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fdompe-bioritmon-c-vitamina-c-1000mg-supliment-pentru-apararea-imunitara-10-plicuri-efervescente%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "7sOZT0ZjrL7O",
-"brand": "",
-"url_magazin": "https://liki24.ro/p/dompe-bioritmon-c-vitamina-c-1000mg-supliment-pentru-apararea-imunitara-10-plicuri-efervescente/?nlr=1",
-"pret_vechi": null
-},
-{
-"titlu": "Nature Pharm Vitamina C 1000 mg, 3 x 30 capsule",
-"pret": 54.95,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/918838-134406787716379303.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fnature-pharm-vitamina-c-1000-mg-3-x-30-capsule%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "LfwfvLYrQsIN",
-"brand": "",
-"url_magazin": "https://liki24.ro/p/nature-pharm-vitamina-c-1000-mg-3-x-30-capsule/?nlr=1",
-"pret_vechi": null
-},
-{
-"titlu": "Bayer Redoxon vitamina C 1000 mg cu aroma de lamaie, 30 comprimate efervescente",
-"pret": 57.05,
-"imagine": "https://cdnmpro.com/848326168/p/raw/9/bayer-redoxon-vitamina-c-1000-mg-cu-aroma-de-lamaie-30-comprimate~181879.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.farmaciilenapofarm.ro%2Fimunitate-2%2Fbayer-redoxon-vitamina-c-1000-mg-cu-aroma-de-lamaie-30-comprimate-efervescente",
+"titlu": "Redoxon Vitamina C 1000 mg, aromă de portocale, 30+15 comprimate efervescente, Bayer",
+"pret": 54.38,
+"imagine": "https://cdnmpro.com/848326168/p/raw/7/redoxon-vitamina-c-1000-mg-aroma-de-portocale-30-15-comprimate~188407.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.farmaciilenapofarm.ro%2Fimunitate-2%2Fredoxon-vitamina-c-1000-mg-aroma-de-portocale-30-15-comprimate-efervescente-bayer",
 "magazin": "farmaciilenapofarm.ro",
-"id": "00vN8_CPZiUg",
+"id": "XyCdtVYruCzz",
 "brand": "Bayer",
-"url_magazin": "https://www.farmaciilenapofarm.ro/imunitate-2/bayer-redoxon-vitamina-c-1000-mg-cu-aroma-de-lamaie-30-comprimate-efervescente",
+"url_magazin": "https://www.farmaciilenapofarm.ro/imunitate-2/redoxon-vitamina-c-1000-mg-aroma-de-portocale-30-15-comprimate-efervescente-bayer",
 "pret_vechi": null
 },
 {
-"titlu": "Osavi Vitamina C cu rutina si macese, 1000 mg Vitamina C cu rutina si maces, 120 capsule vegane",
-"pret": 59.25,
-"imagine": "https://cdn.myshoptet.com/usr/www.brainmarket.ro/user/shop/orig/30163_sni--mek-obrazovky-2025-02-28-v--14-31-38.png?6aaa1b07",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brainmarket.ro%2Fosavi-vitamina-c-cu-rutina-si-macese--1000-mg-vitamina-c-cu-rutina-si-maces--120-capsule-vegane%2F",
-"magazin": "brainmarket.ro",
-"id": "ku2S0N4xvGgQ",
-"brand": "Osavi",
-"url_magazin": "https://www.brainmarket.ro/osavi-vitamina-c-cu-rutina-si-macese--1000-mg-vitamina-c-cu-rutina-si-maces--120-capsule-vegane/",
+"titlu": "Vitadiet Akavit vitamina C 1000 mg 60 capsule Pachet multiplu x 2",
+"pret": 55.67,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/952538-134420805811456375.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fvitadiet-akavit-vitamina-c-1000-mg-60-capsule-pachet-multiplu-x-2%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "Wb4GeFuHLsLE",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/vitadiet-akavit-vitamina-c-1000-mg-60-capsule-pachet-multiplu-x-2/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "Novativ Vitamina C Max 1000 mg 15 cutii a câte 10 capsule",
+"pret": 66.39,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/954764-134421090820598727.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fnovativ-vitamina-c-max-1000-mg-15-cutii-a-cate-10-capsule%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "NxJWRcH1w86M",
+"brand": "Novativ",
+"url_magazin": "https://liki24.ro/p/novativ-vitamina-c-max-1000-mg-15-cutii-a-cate-10-capsule/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -17173,17 +17118,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Osavi Liposomal Vitamin C, vitamina C lipozomală, 1000 mg, 60 capsule vegetale",
-"pret": 74.67,
-"imagine": "https://cdn.myshoptet.com/usr/www.brainmarket.ro/user/shop/orig/27692_l0209060-vitamin-c-liposomal-1000-mg-f-uk-ezgif-com-webp-to-jpg-converter.jpg?6aaa1b07",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brainmarket.ro%2Fosavi-vitamina-c-lipozomala--vitamina-c-lipozomala--1000-mg--60-capsule-vegetale%2F",
-"magazin": "brainmarket.ro",
-"id": "WcIyeZbagu_J",
-"brand": "Osavi",
-"url_magazin": "https://www.brainmarket.ro/osavi-vitamina-c-lipozomala--vitamina-c-lipozomala--1000-mg--60-capsule-vegetale/",
-"pret_vechi": null
-},
-{
 "titlu": "Solgar ESTER-C® PLUS, Vitamina C, 1000 mg, 30 comprimate",
 "pret": 109.91,
 "imagine": "https://cdn.myshoptet.com/usr/www.brainmarket.ro/user/shop/orig/29041_sni--mek-obrazovky-2024-11-07-v--9-48-08.png?6aaa1b07",
@@ -17192,6 +17126,17 @@
 "id": "sWH2tzjHaP_S",
 "brand": "Solgar",
 "url_magazin": "https://www.brainmarket.ro/solgar-ester-c-plus--vitamina-c--1000-mg--30-comprimate/",
+"pret_vechi": null
+},
+{
+"titlu": "Equilibra Vitamina C 1000mg formulă retard 90 comprimate",
+"pret": 120.81,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/951579-134415097178998146.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fequilibra-vitamina-c-1000mg-formula-retard-90-comprimate%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "XFXw1T9iBs71",
+"brand": "Equilibra",
+"url_magazin": "https://liki24.ro/p/equilibra-vitamina-c-1000mg-formula-retard-90-comprimate/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -17220,7 +17165,7 @@
 "titlu": "Magneziu în capsule",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-23",
+"actualizat": "2026-12-28",
 "feeduri": [
 {
 "id": 6414,
@@ -17240,6 +17185,17 @@
 }
 ],
 "produse": [
+{
+"titlu": "ALG Pharma Men Magneziu 30 capsule",
+"pret": 16.66,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/953796-134420970124454882.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Falg-pharma-men-magneziu-30-capsule%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "4D9fMimsbQR8",
+"brand": "ALG Pharma",
+"url_magazin": "https://liki24.ro/p/alg-pharma-men-magneziu-30-capsule/?nlr=1",
+"pret_vechi": null
+},
 {
 "titlu": "Herbagetica Magneziu Forte, 30 capsule",
 "pret": 21.15,
@@ -17263,15 +17219,48 @@
 "pret_vechi": null
 },
 {
-"titlu": "Magneziu Taurat, 30 capsule, Cosmopharm",
-"pret": 28.05,
-"imagine": "https://c.cdnmp.net/992552723/p/l/5/magneziu-taurat-30-capsule-cosmopharm~32235.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.remediumfarm.ro%2Fvitamine-si-minerale-2%2Fmagneziu-taurat-30-capsule-cosmopharm",
-"magazin": "remediumfarm.ro",
-"id": "a7fvhEKICy-W",
-"brand": "Cosmopharm",
-"url_magazin": "https://www.remediumfarm.ro/vitamine-si-minerale-2/magneziu-taurat-30-capsule-cosmopharm",
-"pret_vechi": 33.0
+"titlu": "Gym Beam magneziu chelatat 90 capsule",
+"pret": 27.54,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/953850-134420976523672904.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fgym-beam-magneziu-chelatat-90-capsule%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "DkYxxNmlVWe-",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/gym-beam-magneziu-chelatat-90-capsule/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "GymBeam Magneziu Triplu 90 capsule",
+"pret": 31.21,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/952744-134420832936023937.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fgymbeam-magneziu-triplu-90-capsule%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "YjAbr-Acc3kt",
+"brand": "GymBeam",
+"url_magazin": "https://liki24.ro/p/gymbeam-magneziu-triplu-90-capsule/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "Pureline Nutrition Magneziu + Vitamina B6 60 capsule nouă",
+"pret": 42.07,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/954686-134421081488280056.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fpureline-nutrition-magneziu-vitamina-b6-60-capsule-noua%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "8RyQKYcMNtto",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/pureline-nutrition-magneziu-vitamina-b6-60-capsule-noua/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "MedFuture Magneziu Chelat + Vitamina B6 60 capsule",
+"pret": 44.3,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/954354-134421039977298591.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fmedfuture-magneziu-chelat-vitamina-b6-60-capsule%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "Ets3ubX_g4Lt",
+"brand": "Medfuture",
+"url_magazin": "https://liki24.ro/p/medfuture-magneziu-chelat-vitamina-b6-60-capsule/?nlr=1",
+"pret_vechi": null
 },
 {
 "titlu": "Beres Magneziu Bisglicinat + Vitamina B6, 60 capsule",
@@ -17296,14 +17285,36 @@
 "pret_vechi": null
 },
 {
-"titlu": "Magneziu Lipozomal, 30 capsule vegetale, Cosmopharm",
-"pret": 68.0,
-"imagine": "https://c.cdnmp.net/992552723/p/l/6/magneziu-lipozomal-30-capsule-vegetale-cosmopharm~32236.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.remediumfarm.ro%2Fvitamine-si-minerale-2%2Fmagneziu-lipozomal-30-capsule-vegetale-cosmopharm",
-"magazin": "remediumfarm.ro",
-"id": "bsznQfo0hZZp",
-"brand": "Cosmopharm",
-"url_magazin": "https://www.remediumfarm.ro/vitamine-si-minerale-2/magneziu-lipozomal-30-capsule-vegetale-cosmopharm",
+"titlu": "InventFarm MELIMAG magneziu chelatat cu melisă 60 capsule",
+"pret": 66.9,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/953950-134420990049307282.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Finventfarm-melimag-magneziu-chelatat-cu-melisa-60-capsule%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "S6QzJp-lQjSE",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/inventfarm-melimag-magneziu-chelatat-cu-melisa-60-capsule/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "Vitaler's Magneziu + Potasiu + B6 120 capsule",
+"pret": 70.13,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/952835-134420844818208688.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fvitalers-magneziu-potasiu-b6-120-capsule%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "mfYrOuVrKD1L",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/vitalers-magneziu-potasiu-b6-120-capsule/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "Proton Labs Taurinat de Magneziu + B6 120 capsule",
+"pret": 81.77,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/953914-134420985572453894.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fproton-labs-taurinat-de-magneziu-b6-120-capsule%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "7qbXmxXvXDs7",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/proton-labs-taurinat-de-magneziu-b6-120-capsule/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -17315,17 +17326,6 @@
 "id": "GPVE-GN0Zm6e",
 "brand": "Herbagetica",
 "url_magazin": "https://www.farmaciilenapofarm.ro/magneziu-si-minerale-esentiale-2/herbagetica-magneziu-bisglicinat-pachet-2-x-60-capsule",
-"pret_vechi": null
-},
-{
-"titlu": "Magneziu Taurat, 30 capsule, Viridian",
-"pret": 95.0,
-"imagine": "https://c.cdnmp.net/992552723/p/l/7/magneziu-taurat-30-capsule-viridian~33087.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.remediumfarm.ro%2Fvitamine-si-minerale-2%2Fmagneziu-taurat-30-capsule-viridian",
-"magazin": "remediumfarm.ro",
-"id": "gs_PSnw8NS8Z",
-"brand": "Viridian",
-"url_magazin": "https://www.remediumfarm.ro/vitamine-si-minerale-2/magneziu-taurat-30-capsule-viridian",
 "pret_vechi": null
 },
 {
@@ -17351,28 +17351,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Citrat de Potasiu și Magneziu, 90 capsule veg, Viridian",
-"pret": 141.0,
-"imagine": "https://c.cdnmp.net/992552723/p/l/8/citrat-de-potasiu-si-magneziu-90-capsule-veg-viridian~33088.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.remediumfarm.ro%2Fvitamine-si-minerale-2%2Fcitrat-de-potasiu-si-magneziu-90-capsule-veg-viridian",
-"magazin": "remediumfarm.ro",
-"id": "X9w6RTEVzmnO",
-"brand": "Viridian",
-"url_magazin": "https://www.remediumfarm.ro/vitamine-si-minerale-2/citrat-de-potasiu-si-magneziu-90-capsule-veg-viridian",
-"pret_vechi": null
-},
-{
-"titlu": "4 Health Mekin Duo - Supliment de vitamina K2 și magneziu pentru oase, 30 capsule",
-"pret": 144.78,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/941551-134413364435408251.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2F4-health-mekin-duo-supliment-de-vitamina-k2-si-magneziu-pentru-oase-30-capsule%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "ySCgKCEMvIMp",
-"brand": "",
-"url_magazin": "https://liki24.ro/p/4-health-mekin-duo-supliment-de-vitamina-k2-si-magneziu-pentru-oase-30-capsule/?nlr=1",
-"pret_vechi": null
-},
-{
 "titlu": "Viridian Magneziu Bisglicinat High Potency, 120 capsule",
 "pret": 158.59,
 "imagine": "https://cdnmpro.com/848326168/p/raw/6/viridian-magneziu-bisglicinat-high-potency-120-capsule~189946.jpg",
@@ -17382,23 +17360,11 @@
 "brand": "Viridian",
 "url_magazin": "https://www.farmaciilenapofarm.ro/magneziu-si-minerale-esentiale-2/viridian-magneziu-bisglicinat-high-potency-120-capsule",
 "pret_vechi": null
-},
-{
-"titlu": "Magneziu L-treonat Magtein, 2x90 capsule, Cosmo Pharm",
-"pret": 170.0,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/952056-134419087689662863.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fmagneziu-l-treonat-magtein-2x90-capsule-cosmo-pharm%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "Xfc1VArBl_N3",
-"brand": "Cosmo Pharm",
-"url_magazin": "https://liki24.ro/p/magneziu-l-treonat-magtein-2x90-capsule-cosmo-pharm/?nlr=1",
-"pret_vechi": null
 }
 ],
 "magazine": [
 "farmaciilenapofarm.ro",
-"liki24.ro",
-"remediumfarm.ro"
+"liki24.ro"
 ]
 },
 {
@@ -17408,7 +17374,7 @@
 "titlu": "Omega 3 în capsule",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-23",
+"actualizat": "2026-12-28",
 "feeduri": [
 {
 "id": 6414,
@@ -17429,17 +17395,6 @@
 ],
 "produse": [
 {
-"titlu": "Omega 3 1000mg, 30 capsule, Remedia",
-"pret": 23.0,
-"imagine": "https://c.cdnmp.net/992552723/p/l/2/omega-3-1000mg-30-capsule-remedia~24022.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.remediumfarm.ro%2Fafectiuni-cardiovasculare%2Fomega-3-1000mg-x-30cps-remedia",
-"magazin": "remediumfarm.ro",
-"id": "8jB_va1O2cjU",
-"brand": "Laboratoarele Remedia",
-"url_magazin": "https://www.remediumfarm.ro/afectiuni-cardiovasculare/omega-3-1000mg-x-30cps-remedia",
-"pret_vechi": null
-},
-{
 "titlu": "Omega 3 1000mg 30 capsule Laboratoarele Remedia",
 "pret": 23.73,
 "imagine": "https://cdn.contentspeed.ro/pfarma.websales.ro/cs-content/cs-photos/products/original/omega-3-1000mg-x-30-caps-laboratoarele-remedia_309228_1_17615705133175.png",
@@ -17451,17 +17406,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Omega 3-6 vegetal pentru copii, 60 capsule, Hofigal",
-"pret": 26.5,
-"imagine": "https://c.cdnmp.net/992552723/p/l/7/omega-3-6-vegetal-pentru-copii-60-capsule-hofigal~933897.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.remediumfarm.ro%2Fsuplimente-copii%2Fomega-3-omega-6-veget-copii-x-60cps-hof",
-"magazin": "remediumfarm.ro",
-"id": "WHnn8vFIxqc_",
-"brand": "HOFIGAL ROMANIA",
-"url_magazin": "https://www.remediumfarm.ro/suplimente-copii/omega-3-omega-6-veget-copii-x-60cps-hof",
-"pret_vechi": null
-},
-{
 "titlu": "Omega 3 si Omega 6 Vegetal pentru copii 60 capsule moi",
 "pret": 29.49,
 "imagine": "https://cdn.contentspeed.ro/pfarma.websales.ro/cs-content/cs-photos/products/original/omega-3-si-omega-6-vegetal-pentru-copii-60-capsule_163811_1_1518005318.jpg",
@@ -17470,17 +17414,6 @@
 "id": "a86ece783",
 "brand": "Hofigal",
 "url_magazin": "https://www.pfarma.ro/mama-si-copilul/sanatate-copii/vitamine-imunitate/omega-3-si-omega-6-vegetal-pentru-copii-60-capsule-moi-a0x016801.html",
-"pret_vechi": null
-},
-{
-"titlu": "Super Omega 3-6-9 Krill oil, 30 capsule, Parapharm",
-"pret": 30.0,
-"imagine": "https://c.cdnmp.net/992552723/p/l/4/super-omega-3-6-9-krill-oil-30-capsule-parapharm~746604.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.remediumfarm.ro%2Fvitamine-si-suplimente%2Fsuper-omega-3-6-9-krill-oil-x-30cps",
-"magazin": "remediumfarm.ro",
-"id": "C9T8aaCSc8lC",
-"brand": "Parapharm",
-"url_magazin": "https://www.remediumfarm.ro/vitamine-si-suplimente/super-omega-3-6-9-krill-oil-x-30cps",
 "pret_vechi": null
 },
 {
@@ -17503,61 +17436,6 @@
 "id": "E7iKeOugHuFi",
 "brand": "Doppelherz",
 "url_magazin": "https://www.pfarma.ro/medicatie-pe-afectiuni/colesterol/doppelherz-omega-3-1400-mg-40-capsule-supx65527027.html",
-"pret_vechi": null
-},
-{
-"titlu": "Pachet XXL Omega 3-6-9, 30+10 capsule, Doppelherz",
-"pret": 38.0,
-"imagine": "https://c.cdnmp.net/992552723/p/l/5/pachet-xxl-omega-3-6-9-30-10-capsule-doppelherz~22505.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.remediumfarm.ro%2Fafectiuni-cardiovasculare%2Fpachet-xxl-omega-3-6-9-30-10-capsule-doppelherz",
-"magazin": "remediumfarm.ro",
-"id": "_IV_qo0DppZf",
-"brand": "Doppelherz",
-"url_magazin": "https://www.remediumfarm.ro/afectiuni-cardiovasculare/pachet-xxl-omega-3-6-9-30-10-capsule-doppelherz",
-"pret_vechi": null
-},
-{
-"titlu": "Omega-3 1400 mg, 40 capsule, Doppelherz",
-"pret": 38.0,
-"imagine": "https://c.cdnmp.net/992552723/p/l/9/omega-3-1400-mg-40-capsule-doppelherz~1200369.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.remediumfarm.ro%2Fafectiuni-cardiovasculare%2Fomega-3-1400mg-xxl-30-10-capsule-doppelherz",
-"magazin": "remediumfarm.ro",
-"id": "oaw8W-Q3Cg_t",
-"brand": "Doppelherz",
-"url_magazin": "https://www.remediumfarm.ro/afectiuni-cardiovasculare/omega-3-1400mg-xxl-30-10-capsule-doppelherz",
-"pret_vechi": null
-},
-{
-"titlu": "A - Z + Omega-3 System, 30 capsule, Doppelherz",
-"pret": 38.0,
-"imagine": "https://c.cdnmp.net/992552723/p/l/7/a-z-omega-3-system-30-capsule-doppelherz~3847.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.remediumfarm.ro%2Fvitamine-si-minerale-2%2Fa-z-omega-3-system-30-capsule-doppelherz",
-"magazin": "remediumfarm.ro",
-"id": "5Mpy0h9taYP0",
-"brand": "Doppelherz",
-"url_magazin": "https://www.remediumfarm.ro/vitamine-si-minerale-2/a-z-omega-3-system-30-capsule-doppelherz",
-"pret_vechi": null
-},
-{
-"titlu": "Omega 3 plus Vitaminele A+D+E+C pentru copii, 30 capsule masticabile, Doppelherz",
-"pret": 41.0,
-"imagine": "https://c.cdnmp.net/992552723/p/l/1/omega-3-plus-vitaminele-a-d-e-c-pentru-copii-30-capsule-masticabile~1674081.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.remediumfarm.ro%2Fsuplimente-copii%2Fomega-3-plus-vitaminele-a-d-e-c-pentru-copii-30-capsule-masticabile-doppelherz",
-"magazin": "remediumfarm.ro",
-"id": "TopNVzfcmT87",
-"brand": "Doppelherz",
-"url_magazin": "https://www.remediumfarm.ro/suplimente-copii/omega-3-plus-vitaminele-a-d-e-c-pentru-copii-30-capsule-masticabile-doppelherz",
-"pret_vechi": null
-},
-{
-"titlu": "Omega 3-6-9 1000mg ulei seminte de in, 60 capsule, Cosmopharm",
-"pret": 45.5,
-"imagine": "https://c.cdnmp.net/992552723/p/l/4/omega-3-6-9-1000mg-ulei-seminte-de-in-60-capsule-cosmopharm~25974.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.remediumfarm.ro%2Fafectiuni-cardiovasculare%2Fomega-3-6-9-1000mg-ulei-seminte-de-in-60-capsule-cosmopharm",
-"magazin": "remediumfarm.ro",
-"id": "OCKt-yXWUSwv",
-"brand": "Cosmopharm",
-"url_magazin": "https://www.remediumfarm.ro/afectiuni-cardiovasculare/omega-3-6-9-1000mg-ulei-seminte-de-in-60-capsule-cosmopharm",
 "pret_vechi": null
 },
 {
@@ -17594,6 +17472,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Equilibra Omega 3-6 Supliment alimentar Funcție cardiacă, 32 capsule",
+"pret": 69.1,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/944717-134413697462198702.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fequilibra-omega-3-6-supliment-alimentar-functie-cardiaca-32-capsule%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "VVrNVZkB8Yr9",
+"brand": "Equilibra",
+"url_magazin": "https://liki24.ro/p/equilibra-omega-3-6-supliment-alimentar-functie-cardiaca-32-capsule/?nlr=1",
+"pret_vechi": null
+},
+{
 "titlu": "BrainMax Omega-3 Fish Oil, 60 capsule softgel",
 "pret": 71.99,
 "imagine": "https://cdn.myshoptet.com/usr/www.brainmarket.ro/user/shop/big/31147-2_ro-nove.png?ff=1&x=1024&y=768&q=95&ts=6aaa1b07&sg=2a03b0b7",
@@ -17602,6 +17491,17 @@
 "id": "QLmJfoV0-X7Y",
 "brand": "BrainMax",
 "url_magazin": "https://www.brainmarket.ro/ulei-de-peste-brainmax-omega-3--60-capsule-moale/",
+"pret_vechi": null
+},
+{
+"titlu": "Matt Benessere - Ulei de Pește Omega 3 Acțiune Triplă, 40 capsule moi",
+"pret": 75.42,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/924515-134411565187593269.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fmatt-benessere-ulei-de-peste-omega-3-actiune-tripla-40-capsule-moi%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "d8ZkqLP8D0gX",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/matt-benessere-ulei-de-peste-omega-3-actiune-tripla-40-capsule-moi/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -17616,17 +17516,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Alter Omega 3 Supliment alimentar, 20 capsule moi 1000 mg",
-"pret": 78.5,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/934110-134412534779733449.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Falter-omega-3-supliment-alimentar-20-capsule-moi-1000-mg%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "ohbUWtT8fzFx",
-"brand": "Alter",
-"url_magazin": "https://liki24.ro/p/alter-omega-3-supliment-alimentar-20-capsule-moi-1000-mg/?nlr=1",
-"pret_vechi": null
-},
-{
 "titlu": "Omega 3 - 6 - 9 pachet economic 60 + 60 capsule gelatinoase",
 "pret": 82.29,
 "imagine": "https://cdn.contentspeed.ro/pfarma.websales.ro/cs-content/cs-photos/products/original/naturmil-omega-3---6---9-60-capsule-gelatinoase-mo_320942_1_17873055910424.png",
@@ -17635,6 +17524,17 @@
 "id": "iOS7aWGIp5RT",
 "brand": "Type Nature",
 "url_magazin": "https://www.pfarma.ro/medicatie-pe-afectiuni/colesterol/omega-3-6-9-pachet-economic-60-60-capsule-gelatinoase-supx65528918.html",
+"pret_vechi": null
+},
+{
+"titlu": "VIRILIS LABS Omega 3 FORTE acizi grași ulei de ficat de cod 60 capsule",
+"pret": 84.1,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/952532-134420805087820668.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fvirilis-labs-omega-3-forte-acizi-grasi-ulei-de-ficat-de-cod-60-capsule%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "nbzw8bY4HB5Y",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/virilis-labs-omega-3-forte-acizi-grasi-ulei-de-ficat-de-cod-60-capsule/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -17660,44 +17560,21 @@
 "pret_vechi": null
 },
 {
-"titlu": "Matt Benessere - Ulei de Pește Omega 3 Acțiune Triplă, 40 capsule moi",
-"pret": 89.66,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/924515-134411565187593269.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fmatt-benessere-ulei-de-peste-omega-3-actiune-tripla-40-capsule-moi%2F%3Fnlr%3D1",
+"titlu": "Naturando I Naturoli - Omega 3-6-9 Supliment alimentar, 50 capsule",
+"pret": 90.81,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/923895-134411485863886492.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fnaturando-i-naturoli-omega-3-6-9-supliment-alimentar-50-capsule%2F%3Fnlr%3D1",
 "magazin": "liki24.ro",
-"id": "d8ZkqLP8D0gX",
+"id": "JXabcH635HEo",
 "brand": "",
-"url_magazin": "https://liki24.ro/p/matt-benessere-ulei-de-peste-omega-3-actiune-tripla-40-capsule-moi/?nlr=1",
-"pret_vechi": null
-},
-{
-"titlu": "Ethicsport Omega 3 Advanced Formula - Supliment pentru colesterol și inimă, 90 capsule",
-"pret": 92.35,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/935284-134412666180828769.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fethicsport-omega-3-advanced-formula-supliment-pentru-colesterol-si-inima-90-capsule%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "QjMyP-flVzSh",
-"brand": "EthicSport",
-"url_magazin": "https://liki24.ro/p/ethicsport-omega-3-advanced-formula-supliment-pentru-colesterol-si-inima-90-capsule/?nlr=1",
-"pret_vechi": null
-},
-{
-"titlu": "PromoPharma Botanical Mix Ulei de ficat de cod - Supliment omega 3 revitalizant, 60 capsule moi",
-"pret": 100.17,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/924573-134411570791514416.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fpromopharma-botanical-mix-ulei-de-ficat-de-cod-supliment-omega-3-revitalizant-60-capsule-moi%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "KWbGEG9wVxwi",
-"brand": "Promopharma",
-"url_magazin": "https://liki24.ro/p/promopharma-botanical-mix-ulei-de-ficat-de-cod-supliment-omega-3-revitalizant-60-capsule-moi/?nlr=1",
+"url_magazin": "https://liki24.ro/p/naturando-i-naturoli-omega-3-6-9-supliment-alimentar-50-capsule/?nlr=1",
 "pret_vechi": null
 }
 ],
 "magazine": [
 "brainmarket.ro",
 "liki24.ro",
-"pfarma.ro",
-"remediumfarm.ro"
+"pfarma.ro"
 ]
 },
 {
@@ -17707,7 +17584,7 @@
 "titlu": "Colagen pulbere",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-23",
+"actualizat": "2026-12-28",
 "feeduri": [
 {
 "id": 6414,
@@ -17728,17 +17605,6 @@
 ],
 "produse": [
 {
-"titlu": "Aliness, Colagen bovin 5 g plus, pulbere, 158,5 g",
-"pret": 83.56,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/918538-134406739525417870.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Faliness-colagen-bovin-5-g-plus-pulbere-158-5-g%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "60ShBqRJDS6m",
-"brand": "Aliness",
-"url_magazin": "https://liki24.ro/p/aliness-colagen-bovin-5-g-plus-pulbere-158-5-g/?nlr=1",
-"pret_vechi": null
-},
-{
 "titlu": "Diet Shake cu Colagen si Aroma de Vanilie Pulbere 528g",
 "pret": 111.78,
 "imagine": "https://cdn.vegis.ro/images/products/img_202406171514/138047/full/interherb-diet-shake-cu-colagen-si-aroma-de-vanilie-pulbere-528g-339188.jpg",
@@ -17758,6 +17624,28 @@
 "id": "DlBgEWS5TbHL",
 "brand": "Secom",
 "url_magazin": "https://www.farmaciilenapofarm.ro/pulberi-si-pudre/colagen-msm-pulbere-200-g-good-routine",
+"pret_vechi": null
+},
+{
+"titlu": "SINGULARIS Superior neutral Colagen Procol Pro Pudră 185 g",
+"pret": 128.4,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/954784-134421092985276622.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fsingularis-superior-neutral-colagen-procol-pro-pudra-185-g%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "RHNf5VklBh1p",
+"brand": "Singularis",
+"url_magazin": "https://liki24.ro/p/singularis-superior-neutral-colagen-procol-pro-pudra-185-g/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "SINGULARIS Superior Colagen Procol Pro Pudră căpșuni 185 g",
+"pret": 128.42,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/952650-134420820879197512.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fsingularis-superior-colagen-procol-pro-pudra-capsuni-185-g%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "X-jfxUvSxMki",
+"brand": "Singularis",
+"url_magazin": "https://liki24.ro/p/singularis-superior-colagen-procol-pro-pudra-capsuni-185-g/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -17829,7 +17717,7 @@
 "titlu": "Creme de protecție SPF 50",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-23",
+"actualizat": "2026-12-28",
 "feeduri": [
 {
 "id": 6414,
@@ -18015,17 +17903,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Fluid nuantator cu protectie solara SPF 50+ Nuanta Medie Vitamin C Wonder Tint, 40 ml, Garnier",
-"pret": 55.59,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/908741-134340377752310314.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Ffluid-nuantator-cu-protectie-solara-spf-50-nuanta-medie-vitamin-c-wonder-tint-40-ml-garnier%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "AqP_S--v3oLX",
-"brand": "Garnier",
-"url_magazin": "https://liki24.ro/p/fluid-nuantator-cu-protectie-solara-spf-50-nuanta-medie-vitamin-c-wonder-tint-40-ml-garnier/?nlr=1",
-"pret_vechi": null
-},
-{
 "titlu": "Fluid nuantator cu protectie solara SPF 50+ Nuanta Deschisa Vitamin C Wonder Tint, 40 ml, Garnier",
 "pret": 55.59,
 "imagine": "https://liki24.ro/image/catalog/product/newupload/908428-134340331229173779.jpg",
@@ -18034,6 +17911,17 @@
 "id": "A2YOGD3nsoPF",
 "brand": "Garnier",
 "url_magazin": "https://liki24.ro/p/fluid-nuantator-cu-protectie-solara-spf-50-nuanta-deschisa-vitamin-c-wonder-tint-40-ml-garnier/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "Fluid nuantator cu protectie solara SPF 50+ Nuanta Medie Vitamin C Wonder Tint, 40 ml, Garnier",
+"pret": 55.59,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/908741-134340377752310314.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Ffluid-nuantator-cu-protectie-solara-spf-50-nuanta-medie-vitamin-c-wonder-tint-40-ml-garnier%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "AqP_S--v3oLX",
+"brand": "Garnier",
+"url_magazin": "https://liki24.ro/p/fluid-nuantator-cu-protectie-solara-spf-50-nuanta-medie-vitamin-c-wonder-tint-40-ml-garnier/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -18128,7 +18016,7 @@
 "titlu": "Seruri cu retinol",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-23",
+"actualizat": "2026-12-28",
 "feeduri": [
 {
 "id": 4165,
@@ -18193,17 +18081,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Astrid Dermocycling ser facial cu retinol",
-"pret": 31.0,
-"imagine": "https://cdn.notinoimg.com/mailing/astrid/8592297012764_01-o.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.notino.ro%2Fastrid%2Fdermocycling-ser-facial-cu-retinol%2Fp-16385023%2F",
-"magazin": "notino.ro",
-"id": "5LA0GdBg667j",
-"brand": "Astrid",
-"url_magazin": "https://www.notino.ro/astrid/dermocycling-ser-facial-cu-retinol/p-16385023/",
-"pret_vechi": null
-},
-{
 "titlu": "Ser facial cu 1% retinol + squalane, 30ml, Skincyclopedia",
 "pret": 35.0,
 "imagine": "https://backend.drmax.ro/media/catalog/product/3/8/3801017001427.jpg",
@@ -18226,17 +18103,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Ser de fata APLB Phantenol Retinol Ampoule Serum",
-"pret": 39.9,
-"imagine": "https://cdn.makeupshop.ro/imagini-makeup/produse/original/aplb-phantenol-retinol-ampoule-1-ks4jlb1w.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fmakeupshop.ro%2Fingrijire-ten%2F21249-ser-de-fata-aplb-phantenol-retinol-ampoule-serum%3Fref%3D2p%26af%3D299702",
-"magazin": "makeupshop.ro",
-"id": "dRdOQypGclNo",
-"brand": "APLB",
-"url_magazin": "https://makeupshop.ro/ingrijire-ten/21249-ser-de-fata-aplb-phantenol-retinol-ampoule-serum?ref=2p&af=299702",
-"pret_vechi": 57.0
-},
-{
 "titlu": "Ser facial APLB Exosome Retinol EX Serum",
 "pret": 39.9,
 "imagine": "https://cdn.makeupshop.ro/imagini-makeup/produse/original/aplb-exosome-retinol-1-92xlx308.jpg",
@@ -18245,6 +18111,17 @@
 "id": "3NZ1COgmlRxn",
 "brand": "APLB",
 "url_magazin": "https://makeupshop.ro/ingrijire-ten/21256-ser-facial-aplb-exosome-retinol-ex-serum?ref=2p&af=299702",
+"pret_vechi": 57.0
+},
+{
+"titlu": "Ser de fata APLB Phantenol Retinol Ampoule Serum",
+"pret": 39.9,
+"imagine": "https://cdn.makeupshop.ro/imagini-makeup/produse/original/aplb-phantenol-retinol-ampoule-1-ks4jlb1w.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fmakeupshop.ro%2Fingrijire-ten%2F21249-ser-de-fata-aplb-phantenol-retinol-ampoule-serum%3Fref%3D2p%26af%3D299702",
+"magazin": "makeupshop.ro",
+"id": "dRdOQypGclNo",
+"brand": "APLB",
+"url_magazin": "https://makeupshop.ro/ingrijire-ten/21249-ser-de-fata-aplb-phantenol-retinol-ampoule-serum?ref=2p&af=299702",
 "pret_vechi": 57.0
 },
 {
@@ -18380,36 +18257,25 @@
 "pret_vechi": null
 },
 {
-"titlu": "Ser de fața anti-aging cu retinol, Age-R EGF NAD+, 30 ml, Medicube",
-"pret": 111.69,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/909299-134344521010859063.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fser-de-fata-anti-aging-cu-retinol-age-r-egf-nad-30-ml-medicube%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "a3p0SdT8tqb5",
-"brand": "Medicube",
-"url_magazin": "https://liki24.ro/p/ser-de-fata-anti-aging-cu-retinol-age-r-egf-nad-30-ml-medicube/?nlr=1",
+"titlu": "AHAVA Safe Retinol ser pentru contur cu retinol",
+"pret": 329.0,
+"imagine": "https://cdn.notinoimg.com/mailing/ahava/697045160273_01-o.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.notino.ro%2Fahava%2Fsafe-retinol-ser-pentru-contur-cu-retinol%2Fp-16120968%2F",
+"magazin": "notino.ro",
+"id": "8rPa3nH-mXzC",
+"brand": "Ahava",
+"url_magazin": "https://www.notino.ro/ahava/safe-retinol-ser-pentru-contur-cu-retinol/p-16120968/",
 "pret_vechi": null
 },
 {
-"titlu": "Biotrade Retinol Ser anti-age 0,2%, 2x30 ml",
-"pret": 172.38,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/910211-134382634500564252.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fbiotrade-retinol-ser-anti-age-0-2-2x30-ml%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "_T4dTyliLWtc",
-"brand": "Biotrade",
-"url_magazin": "https://liki24.ro/p/biotrade-retinol-ser-anti-age-0-2-2x30-ml/?nlr=1",
-"pret_vechi": null
-},
-{
-"titlu": "FACED Ser pentru corp cu retinol 200 ml",
-"pret": 185.85,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/911417-134402520022620104.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Ffaced-ser-pentru-corp-cu-retinol-200-ml%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "5OM14R4wM3rH",
-"brand": "",
-"url_magazin": "https://liki24.ro/p/faced-ser-pentru-corp-cu-retinol-200-ml/?nlr=1",
+"titlu": "BioNike RETI LIFT ser antirid cu retinol",
+"pret": 419.0,
+"imagine": "https://cdn.notinoimg.com/mailing/bionike/8029041195317_01-o.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.notino.ro%2Fbionike%2Freti-lift-ser-antirid-cu-retinol%2Fp-16304189%2F",
+"magazin": "notino.ro",
+"id": "5408bbfbf",
+"brand": "BioNike",
+"url_magazin": "https://www.notino.ro/bionike/reti-lift-ser-antirid-cu-retinol/p-16304189/",
 "pret_vechi": null
 }
 ],
@@ -18427,7 +18293,7 @@
 "titlu": "Seruri cu vitamina C",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-23",
+"actualizat": "2026-12-28",
 "feeduri": [
 {
 "id": 6414,
@@ -18470,14 +18336,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Ser pentru fata iluminator cu 15% vitamina c+cg, 30ml, Eveline Cosmetics",
-"pret": 28.99,
-"imagine": "https://backend.drmax.ro/media/catalog/product/6/5/652413583.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.drmax.ro%2Feveline-ser-pentru-fata-iluminator-cu-15-vitamina-c-cg-30ml",
+"titlu": "Ser Anti-Age Antioxidant 10% Vitamina C Must Have, 30ml, Gerovital",
+"pret": 31.99,
+"imagine": "https://backend.drmax.ro/media/catalog/product/5/9/5943000115839_2.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.drmax.ro%2Fser-anti-age-antioxidant-10-vitamina-c-must-have-30ml-gerovital",
 "magazin": "drmax.ro",
-"id": "niiJlCUYtFEw",
-"brand": "Eveline Cosmetics",
-"url_magazin": "https://www.drmax.ro/eveline-ser-pentru-fata-iluminator-cu-15-vitamina-c-cg-30ml",
+"id": "6e6d11aab",
+"brand": "Gerovital",
+"url_magazin": "https://www.drmax.ro/ser-anti-age-antioxidant-10-vitamina-c-must-have-30ml-gerovital",
 "pret_vechi": null
 },
 {
@@ -18489,17 +18355,6 @@
 "id": "KAmhy-fY9oaO",
 "brand": "Pierre Cardin",
 "url_magazin": "https://www.drmax.ro/ser-facial-cu-vitamina-c-30ml-pierre-cardin",
-"pret_vechi": null
-},
-{
-"titlu": "Lovrén VIT C Ser cu Vitamina C Stabilizată Formula Anti-Oxidantă, 15ml",
-"pret": 35.14,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/942795-134413494032606842.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Flovren-vit-c-ser-cu-vitamina-c-stabilizata-formula-anti-oxidanta-15ml%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "joQr87dHQ3AO",
-"brand": "",
-"url_magazin": "https://liki24.ro/p/lovren-vit-c-ser-cu-vitamina-c-stabilizata-formula-anti-oxidanta-15ml/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -18580,14 +18435,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Beauty Time Kivi Ser Concentrat cu Vitamina C și Acid Hialuronic, 30ml",
-"pret": 96.97,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/943471-134413568298233267.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fbeauty-time-kivi-ser-concentrat-cu-vitamina-c-si-acid-hialuronic-30ml%2F%3Fnlr%3D1",
+"titlu": "GirlsLAB Ser pentru față cu vitamina C 15ml",
+"pret": 64.53,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/954369-134421041645289045.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fgirlslab-ser-pentru-fata-cu-vitamina-c-15ml%2F%3Fnlr%3D1",
 "magazin": "liki24.ro",
-"id": "L5zS_Q3vXOJL",
+"id": "GhEt38-Pb16C",
 "brand": "",
-"url_magazin": "https://liki24.ro/p/beauty-time-kivi-ser-concentrat-cu-vitamina-c-si-acid-hialuronic-30ml/?nlr=1",
+"url_magazin": "https://liki24.ro/p/girlslab-ser-pentru-fata-cu-vitamina-c-15ml/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -18602,39 +18457,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Ser pentru Ten cu Vitamina C Radiance Serum 30ml",
-"pret": 118.53,
-"imagine": "https://cdn.vegis.ro/images/products/img_202406171514/140673/full/synergy-therm-ser-de-fata-cu-vitamina-c-radiance-serum-30ml-309703.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fvegis.ro%2Fcosmetice-ten%2Fsynergy-therm%2F140673-ser-pentru-ten-cu-vitamina-c-radiance-serum-30ml%2F",
-"magazin": "vegis.ro",
-"id": "707239762",
-"brand": "SYNERGY&nbsp;THERM",
-"url_magazin": "https://vegis.ro/cosmetice-ten/synergy-therm/140673-ser-pentru-ten-cu-vitamina-c-radiance-serum-30ml/",
-"pret_vechi": null
-},
-{
-"titlu": "Remescar Vitamina C Ser Facial Iluminator Anti Pete, 30ml",
-"pret": 166.03,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/935042-134412640719448461.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fremescar-vitamina-c-ser-facial-iluminator-anti-pete-30ml%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "EPweUmlzr_px",
-"brand": "Remescar",
-"url_magazin": "https://liki24.ro/p/remescar-vitamina-c-ser-facial-iluminator-anti-pete-30ml/?nlr=1",
-"pret_vechi": null
-},
-{
-"titlu": "Goovi C Me Glow Ser Facial Vitamina C, 30ml",
-"pret": 177.65,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/938566-134413043504443665.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fgoovi-c-me-glow-ser-facial-vitamina-c-30ml%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "QUJjuTRpLDQO",
-"brand": "",
-"url_magazin": "https://liki24.ro/p/goovi-c-me-glow-ser-facial-vitamina-c-30ml/?nlr=1",
-"pret_vechi": null
-},
-{
 "titlu": "Ser Iluminator cu Vitamina C si Vitamina B3 Vita-C Boost Ampoule Lively 45ml",
 "pret": 184.0,
 "imagine": "https://cdn.vegis.ro/images/products/img_202406171514/149553/full/cosheal-ser-iluminator-cu-vitamina-c-si-vitamina-b3-vita-c-boost-ampoule-lively-cosheal-professional-45-ml-326589.png",
@@ -18643,6 +18465,17 @@
 "id": "NkJLzNwBEZ3q",
 "brand": "COSHEAL",
 "url_magazin": "https://vegis.ro/cosmetice-ten/cosheal/149553-ser-iluminator-cu-vitamina-c-si-vitamina-b3-vita-c-boost-ampoule-lively-45ml/",
+"pret_vechi": null
+},
+{
+"titlu": "HANSKIN Ser iluminator cu vitamina C 30 ml",
+"pret": 207.85,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/954708-134421084269718056.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fhanskin-ser-iluminator-cu-vitamina-c-30-ml%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "Xt69hYPuNHt0",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/hanskin-ser-iluminator-cu-vitamina-c-30-ml/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -18681,7 +18514,7 @@
 "titlu": "Șampoane fără sulfați",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-23",
+"actualizat": "2026-12-28",
 "feeduri": [
 {
 "id": 713,

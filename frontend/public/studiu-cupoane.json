@@ -1,30 +1,21 @@
 {
-  "generat": "2026-12-27",
-  "total_magazine": 420,
-  "cu_promotie": 65,
-  "cu_cod_real": 17,
-  "doar_oferta": 48,
-  "procent_cu_promotie": 15.5,
-  "procent_cu_cod": 4.0,
-  "reducere_mediana_generala": 25.0,
-  "magazine_cu_procent_declarat": 38,
+  "generat": "2026-12-28",
+  "total_magazine": 418,
+  "cu_promotie": 64,
+  "cu_cod_real": 18,
+  "doar_oferta": 46,
+  "procent_cu_promotie": 15.3,
+  "procent_cu_cod": 4.3,
+  "reducere_mediana_generala": 25,
+  "magazine_cu_procent_declarat": 39,
   "categorii": [
     {
       "slug": "carti-educatie",
       "nume": "Cărți & educație",
-      "magazine": 21,
-      "cu_promotie": 6,
-      "reducere_mediana": 52.5,
+      "magazine": 20,
+      "cu_promotie": 4,
+      "reducere_mediana": 90,
       "reducere_max": 90,
-      "esantion": 4
-    },
-    {
-      "slug": "marketplace",
-      "nume": "Marketplace",
-      "magazine": 42,
-      "cu_promotie": 7,
-      "reducere_mediana": 50,
-      "reducere_max": 70,
       "esantion": 3
     },
     {
@@ -37,9 +28,18 @@
       "esantion": 6
     },
     {
+      "slug": "marketplace",
+      "nume": "Marketplace",
+      "magazine": 43,
+      "cu_promotie": 8,
+      "reducere_mediana": 30.0,
+      "reducere_max": 70,
+      "esantion": 4
+    },
+    {
       "slug": "sanatate",
       "nume": "Sănătate & farmacie",
-      "magazine": 40,
+      "magazine": 39,
       "cu_promotie": 11,
       "reducere_mediana": 25,
       "reducere_max": 70,
@@ -49,10 +49,10 @@
       "slug": "casa-gradina",
       "nume": "Casă & grădină",
       "magazine": 90,
-      "cu_promotie": 14,
+      "cu_promotie": 15,
       "reducere_mediana": 17.5,
       "reducere_max": 70,
-      "esantion": 10
+      "esantion": 12
     },
     {
       "slug": "animale",
@@ -66,7 +66,7 @@
     {
       "slug": "beauty",
       "nume": "Beauty & îngrijire",
-      "magazine": 48,
+      "magazine": 47,
       "cu_promotie": 5,
       "reducere_mediana": 15,
       "reducere_max": 70,
@@ -82,19 +82,19 @@
       "esantion": 1
     },
     {
-      "slug": "copii",
-      "nume": "Copii & familie",
-      "magazine": 19,
-      "cu_promotie": 4,
-      "reducere_mediana": null,
-      "reducere_max": null,
-      "esantion": 1
-    },
-    {
       "slug": "auto-moto",
       "nume": "Auto & moto",
       "magazine": 26,
       "cu_promotie": 2,
+      "reducere_mediana": null,
+      "reducere_max": null,
+      "esantion": 0
+    },
+    {
+      "slug": "copii",
+      "nume": "Copii & familie",
+      "magazine": 19,
+      "cu_promotie": 3,
       "reducere_mediana": null,
       "reducere_max": null,
       "esantion": 0
@@ -157,7 +157,7 @@
   "criteriu": "domeniu .ro",
   "international": {
     "total": 489,
-    "cu_promotie": 60,
+    "cu_promotie": 59,
     "cu_cod": 40
   },
   "retele": [
@@ -229,7 +229,7 @@
         {
           "slug": "beauty",
           "nume": "Beauty & îngrijire",
-          "promotii": 23
+          "promotii": 20
         },
         {
           "slug": "sanatate",
