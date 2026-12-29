@@ -736,8 +736,8 @@
    "magazine": 118
   },
   "2026-12-29": {
-   "promotii": 207,
-   "magazine": 118
+   "promotii": 210,
+   "magazine": 121
   }
  },
  "magazine": {
@@ -915,6 +915,15 @@
    }
   ],
   "amazon.com": [
+   {
+    "k": "googootapeinhairextensions|",
+    "titlu": "GOOGOO tape in hair extensions",
+    "cod": false,
+    "prima": "2026-12-29",
+    "ultima": "2026-12-29",
+    "expira": "2028-02-01",
+    "activa": true
+   },
    {
     "k": "couponofclipinhairextensions|",
     "titlu": "coupon of clip in hair extensions",
@@ -7588,6 +7597,15 @@
   ],
   "libris.ro": [
    {
+    "k": "10titlurialeanului2026recomandarilelibrarului|",
+    "titlu": "10 titluri ale anului 2026 Recomandările librarului",
+    "cod": false,
+    "prima": "2026-12-29",
+    "ultima": "2026-12-29",
+    "expira": "2027-01-04",
+    "activa": true
+   },
+   {
     "k": "livrare0leipeste75leidoarpanape2812|",
     "titlu": "Livrare 0 lei peste 75 lei. Doar până pe 28.12",
     "cod": false,
@@ -10441,6 +10459,15 @@
    }
   ],
   "pezgato.com": [
+   {
+    "k": "enjoy2for1zodiacwhaleexpeditioninloscabospezgato|2x1",
+    "titlu": "Enjoy 2-for-1 Zodiac Whale Expedition in Los Cabos | Pez Gato",
+    "cod": true,
+    "prima": "2026-12-29",
+    "ultima": "2026-12-29",
+    "expira": "2027-04-01",
+    "activa": true
+   },
    {
     "k": "blackfridaysaleget30offpezgato|blackfriday",
     "titlu": "Black Friday Sale: Get 30% off | Pez Gato",

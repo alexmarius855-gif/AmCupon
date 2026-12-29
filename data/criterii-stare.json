@@ -12179,7 +12179,7 @@
 "titlu": "Mixere planetare",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 8969,
@@ -12291,17 +12291,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Mixer planetar Estia - Retro Epoque, 1000W, 12 viteze, crem",
-"pret": 624.05,
-"imagine": "https://www.ozone.ro/media/catalog/product/p/l/planetaren_mikser_estia_retro_epoque_1000w_12_stepeni_kremav_1762184723_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fmixer-planetar-estia-retro-epoque-1000w-12-viteze-crem%2F",
-"magazin": "ozone.ro",
-"id": "sNSH23TWvtZa",
-"brand": "Estia",
-"url_magazin": "https://www.ozone.ro/product/mixer-planetar-estia-retro-epoque-1000w-12-viteze-crem/",
-"pret_vechi": null
-},
-{
 "titlu": "Mixer planetar Techwood TCDR-135, 6.5L, 1300W, 6 trepte viteza + Impuls, Inox",
 "pret": 682.49,
 "imagine": "https://infinityro.vteximg.com.br/arquivos/ids/268743556/image-b340fe6586334103a40c1c0882fb4787.jpg",
@@ -12338,25 +12327,14 @@
 "verificat": "2026-12-16"
 },
 {
-"titlu": "Mixer planetar Ariete - Vintage 1588, 2400W, 5.5 l, 7 viteze, albastru",
-"pret": 876.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/p/l/planetaren_mikser_ariete_vintage_1588_2400w_5_5_l_7_skorosti_sin_1786453049_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fmixer-planetar-ariete-vintage-1588-2400w-5-5-l-7-viteze-albastru%2F",
+"titlu": "Mixer planetar Bosch - MUMS2TW01, 700W, 4 trepte, 3.8 l, alb",
+"pret": 919.85,
+"imagine": "https://www.ozone.ro/media/catalog/product/k/u/kuhnenski_robot_bosch_mums2tw01_700w_4_stepeni_3_8_l_byal_1781264684_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Frobot-de-buc-t-rie-bosch-mums2tw01-700w-4-viteze-3-8l-alb%2F",
 "magazin": "ozone.ro",
-"id": "wH7MTBgL_rPZ",
-"brand": "Ariete",
-"url_magazin": "https://www.ozone.ro/product/mixer-planetar-ariete-vintage-1588-2400w-5-5-l-7-viteze-albastru/",
-"pret_vechi": null
-},
-{
-"titlu": "Mixer planetar Ariete - Vintage 1588, 2400W, 5.5 l, 7 viteze, verde",
-"pret": 876.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/p/l/planetaren_mikser_ariete_vintage_1588_2400w_5_5_l_7_skorosti_zelen_1786453055_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fmixer-planetar-ariete-vintage-1588-2400w-5-5-l-7-viteze-verde%2F",
-"magazin": "ozone.ro",
-"id": "PH959eZKEPV8",
-"brand": "Ariete",
-"url_magazin": "https://www.ozone.ro/product/mixer-planetar-ariete-vintage-1588-2400w-5-5-l-7-viteze-verde/",
+"id": "cmwvl4tjjs7G",
+"brand": "Bosch",
+"url_magazin": "https://www.ozone.ro/product/robot-de-buc-t-rie-bosch-mums2tw01-700w-4-viteze-3-8l-alb/",
 "pret_vechi": null
 },
 {
@@ -12382,6 +12360,28 @@
 "url_magazin": "https://www.mezoni.ro/mixer-planetar-heinner-1500-w-6-viteze-argintiu-18440",
 "pret_vechi": 1409.0,
 "verificat": "2026-12-16"
+},
+{
+"titlu": "Mixer planetar KitchenAid - Artisan, 275W, 4.3 l, 10 viteze, negru mat",
+"pret": 3709.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/placeholder/default/noImg-ozone.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fmixer-planetar-kitchenaid-artisan-275w-4-3-l-10-viteze-negru-mat%2F",
+"magazin": "ozone.ro",
+"id": "7cXZLPzoPK4W",
+"brand": "KitchenAid",
+"url_magazin": "https://www.ozone.ro/product/mixer-planetar-kitchenaid-artisan-275w-4-3-l-10-viteze-negru-mat/",
+"pret_vechi": null
+},
+{
+"titlu": "Mixer planetar KitchenAid - Artisan, 275W, 4.3 l, 10 viteze, Cardamom",
+"pret": 3709.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/p/l/planetaren_mikser_kitchenaid_artisan_275w_4_3_l_10_skorosti_cardamom_1798037673_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fmixer-planetar-kitchenaid-artisan-275w-4-3-l-10-viteze-cardamom%2F",
+"magazin": "ozone.ro",
+"id": "fQEUvmGg_zpo",
+"brand": "KitchenAid",
+"url_magazin": "https://www.ozone.ro/product/mixer-planetar-kitchenaid-artisan-275w-4-3-l-10-viteze-cardamom/",
+"pret_vechi": null
 }
 ],
 "magazine": [
@@ -12397,7 +12397,7 @@
 "titlu": "Cuptoare cu microunde",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 1539,
@@ -12429,8 +12429,19 @@
 "pret_vechi": null
 },
 {
+"titlu": "HEINNER Cuptor cu microunde Heinner HMW-2060SL, 20 l, 700W, 5 trepte de putere, 8 programe de gatit automate, Control di",
+"pret": 331.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/454099/full/heinner-cuptor-cu-microunde-heinner-hmw-2060sl-20-l-700w-5-trepte-de-putere-8-programe-de-gatit-automate-control-digital-timer-timp-maxim-de-gatire-60-min-functie-decongelare-semnal-sonor-la-finalizar-1560436.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcuptor-cu-microunde%2Fheinner%2F454099-cuptor-cu-microunde-heinner-hmw-2060sl-20-l-700w-5-trepte-de-putere-8-programe-de-gatit-automate-control-digital-timer-timp-maxim-de-gatire-60-min-functie-decongelare-semnal-sonor-la-finalizarea-progr%2F",
+"magazin": "dwyn.ro",
+"id": "RfMyvoJv6tJv",
+"brand": "HEINNER",
+"url_magazin": "https://www.dwyn.ro/cuptor-cu-microunde/heinner/454099-cuptor-cu-microunde-heinner-hmw-2060sl-20-l-700w-5-trepte-de-putere-8-programe-de-gatit-automate-control-digital-timer-timp-maxim-de-gatire-60-min-functie-decongelare-semnal-sonor-la-finalizarea-progr/",
+"pret_vechi": null
+},
+{
 "titlu": "Cuptor cu microunde Toshiba MWP-MG20P(BK), 700W, 20 litri, panou mecanic, 5 trepte, grill (Negru)",
-"pret": 336.99,
+"pret": 335.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4122%2F4122066%2Fcuptor-cu-microunde-toshiba-mw-651d0f733f21e.jpg&type=auto&width=500&sign=kB_rTrGPlzo4iyLOHKOFaWrdCsGgnCxXuJqUPmpPWXY",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-cuptoare-cu-microunde%2Ftoshiba-cuptor-cu-microunde-toshiba-mwp-mg20p-bk-700w-20-litri-panou-mecanic-5-trepte-grill-negru-4122066.html",
 "magazin": "evomag.ro",
@@ -12448,17 +12459,6 @@
 "id": "ca5dTqeNZ6hZ",
 "brand": "Heinner",
 "url_magazin": "https://www.evomag.ro/electrocasnice-cuptoare-cu-microunde/heinner-cuptor-cu-microunde-heinner-hmw-md2535mbk-800-w-5-trepte-de-putere-timer-negru-4327743.html",
-"pret_vechi": null
-},
-{
-"titlu": "HEINNER Cuptor cu microunde Heinner HMW-2060SL, 20 l, 700W, 5 trepte de putere, 8 programe de gatit automate, Control di",
-"pret": 344.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/454099/full/heinner-cuptor-cu-microunde-heinner-hmw-2060sl-20-l-700w-5-trepte-de-putere-8-programe-de-gatit-automate-control-digital-timer-timp-maxim-de-gatire-60-min-functie-decongelare-semnal-sonor-la-finalizar-1560436.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcuptor-cu-microunde%2Fheinner%2F454099-cuptor-cu-microunde-heinner-hmw-2060sl-20-l-700w-5-trepte-de-putere-8-programe-de-gatit-automate-control-digital-timer-timp-maxim-de-gatire-60-min-functie-decongelare-semnal-sonor-la-finalizarea-progr%2F",
-"magazin": "dwyn.ro",
-"id": "RfMyvoJv6tJv",
-"brand": "HEINNER",
-"url_magazin": "https://www.dwyn.ro/cuptor-cu-microunde/heinner/454099-cuptor-cu-microunde-heinner-hmw-2060sl-20-l-700w-5-trepte-de-putere-8-programe-de-gatit-automate-control-digital-timer-timp-maxim-de-gatire-60-min-functie-decongelare-semnal-sonor-la-finalizarea-progr/",
 "pret_vechi": null
 },
 {
@@ -12518,7 +12518,7 @@
 },
 {
 "titlu": "Cuptor cu microunde Amica AMGF20M1GS, 20 L, 700 W, Grill, 5 trepte putere (Negru/Argintiu)",
-"pret": 451.99,
+"pret": 452.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4316%2F4316151%2Famica-amgf20m1gs-microwave-cou-6aabd7859b5ae.jpg&type=auto&width=500&sign=3CryoCwP_Xh5UfnIauCtue6r6KwQ8Kty0ew57sDE_Vw",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-cuptoare-cu-microunde%2Famica-cuptor-cu-microunde-amica-amgf20m1gs-20-l-700-w-grill-5-trepte-putere-negru-argintiu-4316151.html",
 "magazin": "evomag.ro",
@@ -12572,6 +12572,17 @@
 "pret_vechi": 588.0
 },
 {
+"titlu": "Cuptor cu microunde Toshiba MW-MM20PBK, microunde, putere w 800, capacitate l 20, numar programe 2, trepte de putere 5,",
+"pret": 470.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/cuptor-cu-microunde-toshiba-mw-mm20pbk-microunde-putere-w-800-capacitate-l-20-numar-programe-2-trepte-de-putere-5-negru-071539.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fcuptor-cu-microunde-toshiba-mw-mm20pbk-microunde-putere-w-800-capacitate-l-20-numar-programe-2-trepte-de-putere-5-negru.html",
+"magazin": "brico.ro",
+"id": "61L-6N-HiqUx",
+"brand": "Toshiba",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/cuptor-cu-microunde-toshiba-mw-mm20pbk-microunde-putere-w-800-capacitate-l-20-numar-programe-2-trepte-de-putere-5-negru.html",
+"pret_vechi": 588.0
+},
+{
 "titlu": "Cuptor cu microunde Toshiba MW-MG20PBK, microunde, putere w 800, capacitate l 20, numar programe 3, trepte de putere 6,",
 "pret": 485.0,
 "imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/cuptor-cu-microunde-toshiba-mw-mg20pbk-microunde-putere-w-800-capacitate-l-20-numar-programe-3-trepte-de-putere-6-negru-764347.webp",
@@ -12605,28 +12616,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Whirlpool Cuptor cu Microunde MWP 101 SB Blat20 L 700 W Negru, Argintiu",
-"pret": 499.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202404261115/245709/full/whirlpool-cuptor-cu-microunde-whirlpool-mwp101sb-capacitate-20-l-puterea-700-w-mwp-101-sb-500095.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcuptor-cu-microunde%2Fwhirlpool%2F245709-whirlpool-cuptor-cu-microunde-mwp-101-sb-blat20-l-700-w-negru-argintiu%2F",
-"magazin": "dwyn.ro",
-"id": "_9a6APjI41z3",
-"brand": "Whirlpool",
-"url_magazin": "https://www.dwyn.ro/cuptor-cu-microunde/whirlpool/245709-whirlpool-cuptor-cu-microunde-mwp-101-sb-blat20-l-700-w-negru-argintiu/",
-"pret_vechi": null
-},
-{
-"titlu": "Cuptor cu microunde Toshiba MM2-AM23PFWH, microunde, putere w 800, capacitate l 23, numar programe 8, trepte de putere 5",
-"pret": 514.0,
-"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/cuptor-cu-microunde-toshiba-mm2-am23pfwh-microunde-putere-w-800-capacitate-l-23-numar-programe-8-trepte-de-putere-5-alb-222289.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fcuptor-cu-microunde-toshiba-mm2-am23pfwh-microunde-putere-w-800-capacitate-l-23-numar-programe-8-trepte-de-putere-5-alb.html",
-"magazin": "brico.ro",
-"id": "bTJnDGSlUMeY",
-"brand": "Toshiba",
-"url_magazin": "https://www.brico.ro/electrocasnice-332/cuptor-cu-microunde-toshiba-mm2-am23pfwh-microunde-putere-w-800-capacitate-l-23-numar-programe-8-trepte-de-putere-5-alb.html",
-"pret_vechi": 643.0
-},
-{
 "titlu": "Cuptor cu microunde HEINNER HMW-MD25DTCMRG, 900 W, Grill 1000 W, 5 trepte putere, 8 programe, Timer (Negru)",
 "pret": 525.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4327%2F4327740%2Foverlay_c2423418883d99036700d847d0c71e40.png&type=auto&width=500&sign=djD7nqyWLduPqADiOVgAol4IxAOQkXu1aVZ_nk3zGXw",
@@ -12638,14 +12627,25 @@
 "pret_vechi": null
 },
 {
-"titlu": "Xiaomi Cuptor cu microunde Xiaomi Microwave Oven, 20 l, 700 W, 5 trepte de putere, temporizator 35 min, Alb",
-"pret": 562.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/522211/full/xiaomi-xiaomi-microwave-oven-1670209.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcuptor-cu-microunde%2Fxiaomi%2F522211-cuptor-cu-microunde-xiaomi-microwave-oven-20-l-700-w-5-trepte-de-putere-temporizator-35-min-alb%2F",
+"titlu": "Whirlpool Cuptor cu Microunde MWP 101 SB Blat20 L 700 W Negru, Argintiu",
+"pret": 526.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202404261115/245709/full/whirlpool-cuptor-cu-microunde-whirlpool-mwp101sb-capacitate-20-l-puterea-700-w-mwp-101-sb-500095.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcuptor-cu-microunde%2Fwhirlpool%2F245709-whirlpool-cuptor-cu-microunde-mwp-101-sb-blat20-l-700-w-negru-argintiu%2F",
 "magazin": "dwyn.ro",
-"id": "rR3JELemBAuD",
-"brand": "Xiaomi",
-"url_magazin": "https://www.dwyn.ro/cuptor-cu-microunde/xiaomi/522211-cuptor-cu-microunde-xiaomi-microwave-oven-20-l-700-w-5-trepte-de-putere-temporizator-35-min-alb/",
+"id": "_9a6APjI41z3",
+"brand": "Whirlpool",
+"url_magazin": "https://www.dwyn.ro/cuptor-cu-microunde/whirlpool/245709-whirlpool-cuptor-cu-microunde-mwp-101-sb-blat20-l-700-w-negru-argintiu/",
+"pret_vechi": null
+},
+{
+"titlu": "Sharp Cuptor cu microunde Sharp R242BKW, 20 l, 800 W, Digital, Negru",
+"pret": 534.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202404261115/245691/full/sharp-cuptor-cu-microunde-sharp-r242bkw-20-l-800-w-digital-negru-535253.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcuptor-cu-microunde%2Fsharp%2F245691-cuptor-cu-microunde-sharp-r242bkw-20-l-800-w-digital-negru%2F",
+"magazin": "dwyn.ro",
+"id": "prAhBqiUzBwv",
+"brand": "Sharp",
+"url_magazin": "https://www.dwyn.ro/cuptor-cu-microunde/sharp/245691-cuptor-cu-microunde-sharp-r242bkw-20-l-800-w-digital-negru/",
 "pret_vechi": null
 },
 {
@@ -12673,7 +12673,7 @@
 "titlu": "Cuptoare încorporabile",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 1539,
@@ -12689,6 +12689,17 @@
 }
 ],
 "produse": [
+{
+"titlu": "Samus Cuptor incorporabil Samus SC617EXV, 56L",
+"pret": 918.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202305231058/213635/full/samus-cuptor-incorporabil-samus-sc617exv-electric-58-l-7-functii-negru-inox-399619.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcuptor-incorporabil%2Fsamus%2F213635-cuptor-incorporabil-samus-sc617exv-56l%2F",
+"magazin": "dwyn.ro",
+"id": "P4hD7Hoyvvsh",
+"brand": "Samus",
+"url_magazin": "https://www.dwyn.ro/cuptor-incorporabil/samus/213635-cuptor-incorporabil-samus-sc617exv-56l/",
+"pret_vechi": null
+},
 {
 "titlu": "Samus Cuptor incorporabil Samus SC456GTXV, 43L",
 "pret": 1016.99,
@@ -12812,7 +12823,7 @@
 },
 {
 "titlu": "Cuptor incorporabil BOSCH HBF153BB0, Clasa A, Capacitate 66 l, Electric, 5 functii, Grill, Timer, EcoClean (Negru)",
-"pret": 1910.99,
+"pret": 1899.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4305%2F4305536%2F6a55ba423bee1.jpg&type=auto&width=500&sign=3ksBNzhOWImROirs7A6vzN6ARY9iD5OWa7SUtiaC_gI",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-cuptoare-incorporabile%2Fbosch-cuptor-incorporabil-bosch-hbf153bb0-clasa-a-capacitate-66-l-electric-5-functii-grill-timer-ecoclean-negru-4305536.html",
 "magazin": "evomag.ro",
@@ -12867,7 +12878,7 @@
 },
 {
 "titlu": "AMICA Cuptor incorporabil Amica ED47637BA+ X-TYPE STEAM, 77 l, 3600 W, SoftSteam, catalitic, negru",
-"pret": 2282.99,
+"pret": 2283.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/149924/full/amica-cuptor-incorporabil-amica-ed47637ba-plus-x-type-steam-77-l-3600-w-softsteam-catalitic-negru-1593418.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcuptor-incorporabil%2Famica%2F149924-cuptor-incorporabil-amica-ed47637ba-plus-x-type-steam-77-l-3600-w-softsteam-catalitic-negru%2F",
 "magazin": "dwyn.ro",
@@ -12886,17 +12897,6 @@
 "brand": "Beko",
 "url_magazin": "https://www.dwyn.ro/cuptor-incorporabil/beko/501721-cuptor-incorporabil-beko-bbis17300bmpsec-72-l-clasa-energetica-a-autocuratare-pirolitica-functie-automata-paine-pizza-conectivitate-wi-fi-inox/",
 "pret_vechi": null
-},
-{
-"titlu": "Beko Cuptor incorporabil BEKO BBIM11300XMPC, electric, 72L, clasa energetica A, autocuratare pirolitica, functie pizza,",
-"pret": 2336.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/478537/full/beko-cuptor-incorporabil-beko-bbim11300xmpc-electric-72l-clasa-energetica-a-autocuratare-pirolitica-functie-pizza-inox-1501891.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fcuptor-incorporabil%2Fbeko%2F478537-cuptor-incorporabil-beko-bbim11300xmpc-electric-72l-clasa-energetica-a-autocuratare-pirolitica-functie-pizza-inox%2F",
-"magazin": "dwyn.ro",
-"id": "04A9HinBn5Qm",
-"brand": "Beko",
-"url_magazin": "https://www.dwyn.ro/cuptor-incorporabil/beko/478537-cuptor-incorporabil-beko-bbim11300xmpc-electric-72l-clasa-energetica-a-autocuratare-pirolitica-functie-pizza-inox/",
-"pret_vechi": null
 }
 ],
 "magazine": [
@@ -12912,7 +12912,7 @@
 "titlu": "Plite cu inducție",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 1539,
@@ -13026,17 +13026,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Taurus Plita cu Inductie Taurus Darkfire, portabila, 1 Zona de Gatit, 30 cm, Touch Control, 2.0 kW, Negru",
-"pret": 361.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202606122129/459913/full/taurus-plita-cu-inductie-taurus-darkfire-portabila-1-zona-de-gatit-30-cm-touch-control-2-0-kw-negru-1516666.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fplite%2Ftaurus%2F459913-plita-cu-inductie-taurus-darkfire-portabila-1-zona-de-gatit-30-cm-touch-control-2-0-kw-negru%2F",
-"magazin": "dwyn.ro",
-"id": "ibsYhz4hVazo",
-"brand": "Taurus",
-"url_magazin": "https://www.dwyn.ro/plite/taurus/459913-plita-cu-inductie-taurus-darkfire-portabila-1-zona-de-gatit-30-cm-touch-control-2-0-kw-negru/",
-"pret_vechi": null
-},
-{
 "titlu": "Samus Plita incorporabila cu inductie Samus PSI-32BG7, 2 zone, 3600 W, Touch Control, 30 cm, negru",
 "pret": 387.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/492337/full/samus-plita-incorporabila-cu-inductie-samus-psi-32bg7-2-zone-3600-w-touch-control-30-cm-negru-1559209.jpg",
@@ -13049,7 +13038,7 @@
 },
 {
 "titlu": "SEVERIN Plita cu inductie Severin KP 1032, ceramica de sticla mata, 2000 W, 1 arzator, Negru",
-"pret": 411.99,
+"pret": 412.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202508191322/329036/full/severin-severin-kp-1032-hob-black-grey-countertop-28-cm-zone-induction-hob-1-zone-s-951419.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fplite%2Fseverin%2F329036-plita-cu-inductie-severin-kp-1032-ceramica-de-sticla-mata-2000-w-1-arzator-negru%2F",
 "magazin": "dwyn.ro",
@@ -13172,6 +13161,28 @@
 "pret_vechi": null
 },
 {
+"titlu": "Samus Plita incorporabila cu inductie Samus PSI-64BG11, 4 zone, 7200 W, Touch Control, 60 cm, negru",
+"pret": 745.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/492340/full/samus-plita-incorporabila-cu-inductie-samus-psi-64bg11-4-zone-7200-w-touch-control-60-cm-negru-1559212.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fplite%2Fsamus%2F492340-plita-incorporabila-cu-inductie-samus-psi-64bg11-4-zone-7200-w-touch-control-60-cm-negru%2F",
+"magazin": "dwyn.ro",
+"id": "SZqCmUlwFAxI",
+"brand": "Samus",
+"url_magazin": "https://www.dwyn.ro/plite/samus/492340-plita-incorporabila-cu-inductie-samus-psi-64bg11-4-zone-7200-w-touch-control-60-cm-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Plita incorporabila Candy CDTP644SC/E1, Inductie, 59 cm, 4 zone de gatit, Booster, 7400W (Negru)",
+"pret": 899.0,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4232%2F4232263%2F686396b4c3feb.jpg&type=auto&width=500&sign=MBreOCSZVya_ttreUYbtVUq-QhxaxBIPtDc0cxi5uzk",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-plite-incorporabile%2Fcandy-plita-incorporabila-candy-cdtp644sc-e1-inductie-59-cm-4-zone-de-gatit-booster-7400w-negru-4232263.html",
+"magazin": "evomag.ro",
+"id": "zZe_L9qYooU_",
+"brand": "Candy",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-plite-incorporabile/candy-plita-incorporabila-candy-cdtp644sc-e1-inductie-59-cm-4-zone-de-gatit-booster-7400w-negru-4232263.html",
+"pret_vechi": null
+},
+{
 "titlu": "Plita cu inductie 3500 D XL, Hendi, Negru, 220-240V/3500W, 355x400x(I)100mm",
 "pret": 944.0,
 "imagine": "https://micul-meserias.ro/image/cache/catalog/autofeed/428347770_big-1300x1300_0.jpg",
@@ -13180,19 +13191,7 @@
 "id": "qjQ-EM7camzO",
 "brand": "Hendi",
 "url_magazin": "https://micul-meserias.ro/plita-cu-inductie-3500-d-xl-hendi-negru-220240v-3500w-355x400x-i-100mm",
-"pret_vechi": 1050.0,
-"verificat": "2026-12-16"
-},
-{
-"titlu": "Plita inductie Hendi Black Line, 800w, 455x333x(h)62mm",
-"pret": 969.0,
-"imagine": "https://micul-meserias.ro/image/cache/catalog/Plita-inductie-Hendi-Black-Line",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fmicul-meserias.ro%2Fplita-inductie-hendi-black-line-800w-455x333x-h-62mm",
-"magazin": "micul-meserias.ro",
-"id": "86ed165fe",
-"brand": "Hendi",
-"url_magazin": "https://micul-meserias.ro/plita-inductie-hendi-black-line-800w-455x333x-h-62mm",
-"pret_vechi": 1150.0,
+"pret_vechi": 1100.0,
 "verificat": "2026-12-16"
 }
 ],
@@ -15878,6 +15877,42 @@
 "magazine": [
 "afisport.ro"
 ]
+},
+{
+"slug": "anvelope-iarna-205-55-r16",
+"tema": "anvelope",
+"tema_nume": "Anvelope",
+"titlu": "Anvelope de iarnă 205/55 R16",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-29",
+"feeduri": [],
+"produse": [],
+"magazine": []
+},
+{
+"slug": "anvelope-iarna-195-65-r15",
+"tema": "anvelope",
+"tema_nume": "Anvelope",
+"titlu": "Anvelope de iarnă 195/65 R15",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-29",
+"feeduri": [],
+"produse": [],
+"magazine": []
+},
+{
+"slug": "anvelope-iarna-225-45-r17",
+"tema": "anvelope",
+"tema_nume": "Anvelope",
+"titlu": "Anvelope de iarnă 225/45 R17",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-29",
+"feeduri": [],
+"produse": [],
+"magazine": []
 },
 {
 "slug": "parfum-dior-sauvage",
@@ -20910,7 +20945,7 @@
 "titlu": "Puzzle de 500 de piese",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 1528,
@@ -21176,7 +21211,7 @@
 "titlu": "Puzzle 3D",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 1528,
@@ -21208,17 +21243,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Puzzle 3D: Ciocanitoare",
-"pret": 37.0,
-"imagine": "https://www.libris.ro/img/pozeprod/48753/48752732-1-small-1.jpg?ver=1792669455",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fjoc%2Fpuzzle-3d-ciocanitoare%2F48752732",
-"magazin": "libris.ro",
-"id": "tuWWNE4LOorH",
-"brand": "-",
-"url_magazin": "https://www.libris.ro/joc/puzzle-3d-ciocanitoare/48752732",
-"pret_vechi": null
-},
-{
 "titlu": "Puzzle 3D. Sticlete european",
 "pret": 37.0,
 "imagine": "https://www.libris.ro/img/pozeprod/48753/48752746-1-small-1.jpg?ver=1792668313",
@@ -21227,6 +21251,17 @@
 "id": "YjP-ZSbuJkXa",
 "brand": "-",
 "url_magazin": "https://www.libris.ro/joc/puzzle-3d-sticlete-european/48752746",
+"pret_vechi": null
+},
+{
+"titlu": "Puzzle 3D: Ciocanitoare",
+"pret": 37.0,
+"imagine": "https://www.libris.ro/img/pozeprod/48753/48752732-1-small-1.jpg?ver=1792669455",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fjoc%2Fpuzzle-3d-ciocanitoare%2F48752732",
+"magazin": "libris.ro",
+"id": "tuWWNE4LOorH",
+"brand": "-",
+"url_magazin": "https://www.libris.ro/joc/puzzle-3d-ciocanitoare/48752732",
 "pret_vechi": null
 },
 {
@@ -21384,14 +21419,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Book Nook - Puzzle 3D 73 piese - Iris Violet | Robotime",
-"pret": 69.0,
-"imagine": "https://product-images.dc5.ro/5121371070-1.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcarturesti.ro%2Fpuzzle%2Fbook-nook-puzzle-3d-73-piese-iris-violet-5121371070",
+"titlu": "Puzzle 3D 124 piese - Crin Roz | Rowood",
+"pret": 70.0,
+"imagine": "https://product-images.dc5.ro/3932570426-0.jpeg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcarturesti.ro%2Fpuzzle%2Fpuzzle-3d-124-piese-crin-roz-3932570426",
 "magazin": "carturesti.ro",
-"id": "97dWoiZFBapt",
-"brand": "Robotime",
-"url_magazin": "https://carturesti.ro/puzzle/book-nook-puzzle-3d-73-piese-iris-violet-5121371070",
+"id": "8pGPFbbfcbLb",
+"brand": "Rowood",
+"url_magazin": "https://carturesti.ro/puzzle/puzzle-3d-124-piese-crin-roz-3932570426",
 "pret_vechi": null
 },
 {
@@ -21428,6 +21463,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Puzzle 3D 106 piese - Trandafirul Rosu | Rowood",
+"pret": 79.0,
+"imagine": "https://cdn.dc5.ro/img-prod/3210170455-1.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcarturesti.ro%2Fpuzzle%2Fpuzzle-3d-106-piese-trandafirul-rosu-3210170455",
+"magazin": "carturesti.ro",
+"id": "fgr6Y1gdskil",
+"brand": "Rowood",
+"url_magazin": "https://carturesti.ro/puzzle/puzzle-3d-106-piese-trandafirul-rosu-3210170455",
+"pret_vechi": null
+},
+{
 "titlu": "Puzzle 3D - Trandafirul Roz | Rowood",
 "pret": 79.0,
 "imagine": "https://cdn.dc5.ro/img-prod/2864036178-1.png",
@@ -21448,17 +21494,6 @@
 "brand": "Robotime",
 "url_magazin": "https://carturesti.ro/puzzle/puzzle-3d-72-piese-pink-tulip-4604165696",
 "pret_vechi": null
-},
-{
-"titlu": "Puzzle 3D - Big Ben, 220 piese | Robotime",
-"pret": 99.0,
-"imagine": "https://product-images.dc5.ro/1946127994-1.jpeg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcarturesti.ro%2Fpuzzle%2Fpuzzle-3d-big-ben-220-piese-1946127994",
-"magazin": "carturesti.ro",
-"id": "cVmzau9jZDPP",
-"brand": "Robotime",
-"url_magazin": "https://carturesti.ro/puzzle/puzzle-3d-big-ben-220-piese-1946127994",
-"pret_vechi": null
 }
 ],
 "magazine": [
@@ -21475,7 +21510,7 @@
 "titlu": "Mașini cu telecomandă",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 8740,
@@ -21573,17 +21608,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Mașină de poliție metalică la scara 1:16, telecomandă, lumini și acumulator, 32,5 cm Engros",
-"pret": 65.99,
-"imagine": "https://bazarulonline.ro/images/detailed/12735/produs~101215491.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fmain-de-poliie-metalic-la-scara-1-16-telecomand-lumini-i-acumulator-32-5-cm-engros",
-"magazin": "bazarulonline.ro",
-"id": "7u-fZ1BsaOFo",
-"brand": "",
-"url_magazin": "https://bazarulonline.ro/main-de-poliie-metalic-la-scara-1-16-telecomand-lumini-i-acumulator-32-5-cm-engros",
-"pret_vechi": null
-},
-{
 "titlu": "Mașină de curse turcoaz din plastic, telecomandă 2,4 GHz, 23x21x11 cm Engros",
 "pret": 65.99,
 "imagine": "https://bazarulonline.ro/images/detailed/12737/produs~105573753.jpg",
@@ -21592,6 +21616,17 @@
 "id": "QeIvFOuvqINE",
 "brand": "",
 "url_magazin": "https://bazarulonline.ro/main-de-curse-turcoaz-din-plastic-telecomand-2-4-ghz-23x21x11-cm-engros",
+"pret_vechi": null
+},
+{
+"titlu": "masina dinozaur cu telecomanda engros",
+"pret": 75.0,
+"imagine": "https://bazarulonline.ro/images/detailed/11469/pagina_045_produs_01.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fbazarulonline.ro%2Fmasina-dinozaur-cu-telecomanda-engros",
+"magazin": "bazarulonline.ro",
+"id": "a2YIbmCaVtkO",
+"brand": "",
+"url_magazin": "https://bazarulonline.ro/masina-dinozaur-cu-telecomanda-engros",
 "pret_vechi": null
 },
 {
@@ -21694,6 +21729,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Masina RC Van Off-Road 4WD pentru drift si viteza, Telecomanda 2.4GHz, Verde",
+"pret": 119.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/masina-rc-van-off-road-4wd-GS-745-VE-1.jpg?v=1792749275",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fmasina-rc-van-off-road-4wd-pentru-drift-si-viteza-telecomanda-2-4ghz-faruri-led-anvelope-interschimbabile-strada-off-road-set-obstacole-baterie-reincarcabila-potrivita-pentru-fete-si-baieti-verde%3Fvariant%3D56975552774528",
+"magazin": "timebox.ro",
+"id": "_xJhSKMstLpa",
+"brand": "Timebox",
+"url_magazin": "https://timebox.ro/products/masina-rc-van-off-road-4wd-pentru-drift-si-viteza-telecomanda-2-4ghz-faruri-led-anvelope-interschimbabile-strada-off-road-set-obstacole-baterie-reincarcabila-potrivita-pentru-fete-si-baieti-verde?variant=56975552774528",
+"pret_vechi": 249.99
+},
+{
 "titlu": "Masina cu telecomanda, DC Superman, Monster Truck, 1:18",
 "pret": 129.99,
 "imagine": "https://noriel.ro/media/catalog/product/n/0/n00030117_5061051301176_1_.jpg",
@@ -21725,12 +21771,35 @@
 "brand": "Maisto",
 "url_magazin": "https://noriel.ro/masina-metalica-cu-telecomanda-maisto-drifters-porsche-911-gt3-rs-1-43-galben",
 "pret_vechi": null
+},
+{
+"titlu": "Masina cu telecomanda, Monster Jam, Marvel, The Incredible Hulk 1:24, 6076629",
+"pret": 169.99,
+"imagine": "https://noriel.ro/media/catalog/product/n/0/n01026336_681147126336_1_.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fnoriel.ro%2Fmasina-cu-telecomanda-monster-jam-marvel-the-incredible-hulk-1-24-6076629",
+"magazin": "noriel.ro",
+"id": "IAk62Tan4-bh",
+"brand": "Monster Jam",
+"url_magazin": "https://noriel.ro/masina-cu-telecomanda-monster-jam-marvel-the-incredible-hulk-1-24-6076629",
+"pret_vechi": null
+},
+{
+"titlu": "Masina cu telecomanda, Revolt, Unicorn Bubble Car",
+"pret": 169.99,
+"imagine": "https://noriel.ro/media/catalog/product/s/0/s00090834_6946702908340_1_.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fnoriel.ro%2Fmasina-cu-telecomanda-revolt-unicorn-bubble-car",
+"magazin": "noriel.ro",
+"id": "UcNY06dPtRms",
+"brand": "Revolt",
+"url_magazin": "https://noriel.ro/masina-cu-telecomanda-revolt-unicorn-bubble-car",
+"pret_vechi": null
 }
 ],
 "magazine": [
 "bazarulonline.ro",
 "noriel.ro",
-"ookee.ro"
+"ookee.ro",
+"timebox.ro"
 ]
 },
 {
@@ -21740,7 +21809,7 @@
 "titlu": "Mașinuțe electrice pentru copii",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 8404,
@@ -22027,7 +22096,7 @@
 "titlu": "Jucării Montessori",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 4859,
@@ -22148,14 +22217,14 @@
 },
 {
 "titlu": "Casuta de Jucarie cu Activitati Senzoriale Montessori",
-"pret": 117.71,
+"pret": 121.39,
 "imagine": "https://gomagcdn.ro/domains/atelierulfamiliei.ro/files/product/large/casuta-de-jucarie-cu-activitati-senzoriale-montessori-530852.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.atelierulfamiliei.ro%2Fcasuta-de-jucarie-cu-activitati-senzoriale-montessori.html",
 "magazin": "atelierulfamiliei.ro",
 "id": "hgWRhBuHvk7y",
 "brand": "Hola",
 "url_magazin": "https://www.atelierulfamiliei.ro/casuta-de-jucarie-cu-activitati-senzoriale-montessori.html",
-"pret_vechi": 184.64
+"pret_vechi": 190.41
 },
 {
 "titlu": "Jucarie Montessori Turn flori si fluture, Djeco",

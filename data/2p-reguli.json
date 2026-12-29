@@ -1431,11 +1431,6 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
-"maranc.ro": {
-"cupoane": "yes",
-"google_ads": "yes",
-"cashback": "yes"
-},
 "marketgarage.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
@@ -1542,11 +1537,6 @@
 "cashback": "maybe"
 },
 "mobiro.ro": {
-"cupoane": "yes",
-"google_ads": "yes",
-"cashback": "yes"
-},
-"modastil.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"
@@ -2247,6 +2237,11 @@
 "cashback": "yes"
 },
 "threefivethree.com": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
+"timebox.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"

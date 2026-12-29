@@ -1,10 +1,10 @@
 {
   "generat": "2026-12-29",
-  "total_magazine": 419,
-  "cu_promotie": 64,
+  "total_magazine": 418,
+  "cu_promotie": 65,
   "cu_cod_real": 18,
-  "doar_oferta": 46,
-  "procent_cu_promotie": 15.3,
+  "doar_oferta": 47,
+  "procent_cu_promotie": 15.6,
   "procent_cu_cod": 4.3,
   "reducere_mediana_generala": 25,
   "magazine_cu_procent_declarat": 39,
@@ -13,7 +13,7 @@
       "slug": "carti-educatie",
       "nume": "Cărți & educație",
       "magazine": 20,
-      "cu_promotie": 4,
+      "cu_promotie": 5,
       "reducere_mediana": 90,
       "reducere_max": 90,
       "esantion": 3
@@ -21,7 +21,7 @@
     {
       "slug": "fashion",
       "nume": "Fashion",
-      "magazine": 45,
+      "magazine": 44,
       "cu_promotie": 8,
       "reducere_mediana": 30.0,
       "reducere_max": 50,
@@ -48,7 +48,7 @@
     {
       "slug": "casa-gradina",
       "nume": "Casă & grădină",
-      "magazine": 89,
+      "magazine": 88,
       "cu_promotie": 15,
       "reducere_mediana": 17.5,
       "reducere_max": 70,
@@ -75,7 +75,7 @@
     {
       "slug": "electronice",
       "nume": "Electronice & IT",
-      "magazine": 31,
+      "magazine": 32,
       "cu_promotie": 5,
       "reducere_mediana": null,
       "reducere_max": null,
@@ -157,8 +157,8 @@
   "criteriu": "domeniu .ro",
   "international": {
     "total": 489,
-    "cu_promotie": 59,
-    "cu_cod": 40
+    "cu_promotie": 61,
+    "cu_cod": 41
   },
   "retele": [
     "2Performant",
@@ -214,7 +214,7 @@
         {
           "slug": "casa-gradina",
           "nume": "Casă & grădină",
-          "promotii": 33
+          "promotii": 32
         },
         {
           "slug": "carti-educatie",
