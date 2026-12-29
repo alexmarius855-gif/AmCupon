@@ -1,10 +1,10 @@
 {
-  "generat": "2026-12-28",
-  "total_magazine": 420,
+  "generat": "2026-12-29",
+  "total_magazine": 419,
   "cu_promotie": 64,
   "cu_cod_real": 18,
   "doar_oferta": 46,
-  "procent_cu_promotie": 15.2,
+  "procent_cu_promotie": 15.3,
   "procent_cu_cod": 4.3,
   "reducere_mediana_generala": 25,
   "magazine_cu_procent_declarat": 39,
@@ -30,8 +30,8 @@
     {
       "slug": "marketplace",
       "nume": "Marketplace",
-      "magazine": 43,
-      "cu_promotie": 8,
+      "magazine": 42,
+      "cu_promotie": 7,
       "reducere_mediana": 30.0,
       "reducere_max": 70,
       "esantion": 4
@@ -76,7 +76,7 @@
       "slug": "electronice",
       "nume": "Electronice & IT",
       "magazine": 31,
-      "cu_promotie": 4,
+      "cu_promotie": 5,
       "reducere_mediana": null,
       "reducere_max": null,
       "esantion": 1

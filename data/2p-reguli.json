@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-12-28",
+"actualizat": "2026-12-29",
 "magazine": {
 "10qaroma.ro": {
 "cupoane": "yes",
@@ -1551,6 +1551,11 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
+"moftcollection.ro": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
 "mxenduro.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
@@ -2242,11 +2247,6 @@
 "cashback": "yes"
 },
 "threefivethree.com": {
-"cupoane": "yes",
-"google_ads": "yes",
-"cashback": "yes"
-},
-"timebox.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"

@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-12-28",
+"actualizat": "2026-12-29",
 "criterii": [
 {
 "slug": "masina-de-spalat-6-kg",
@@ -20,7 +20,7 @@
 "titlu": "Mașini de spălat de 7 kg",
 "nota": "Capacitatea se referă la greutatea rufelor uscate pe care le poți pune o dată în cuvă.",
 "in_text": "\\b7\\s*kg\\b",
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 1096,
@@ -118,7 +118,7 @@
 },
 {
 "titlu": "MPM Masina de spalat rufe MPM 5712-PV-40, 7 kg, 1200 rpm, Clasa D, Alb",
-"pret": 1810.99,
+"pret": 1809.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/215411/full/mpm-masina-de-spalat-rufe-mpm-mpm-5712-pv-40-5903151032867-7-kg-1200-rpm-clasa-d-alb-1297591.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fmpm%2F215411-masina-de-spalat-rufe-mpm-5712-pv-40-7-kg-1200-rpm-clasa-d-alb%2F",
 "magazin": "dwyn.ro",
@@ -195,7 +195,7 @@
 "titlu": "Mașini de spălat de 8 kg",
 "nota": "Capacitatea se referă la greutatea rufelor uscate pe care le poți pune o dată în cuvă.",
 "in_text": "\\b8\\s*kg\\b",
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 1539,
@@ -406,7 +406,7 @@
 "titlu": "Mașini de spălat de 9 kg",
 "nota": "Capacitatea se referă la greutatea rufelor uscate pe care le poți pune o dată în cuvă.",
 "in_text": "\\b9\\s*kg\\b",
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 1539,
@@ -422,17 +422,6 @@
 }
 ],
 "produse": [
-{
-"titlu": "TESLA Masina de spalat rufe Tesla WG Masina de spalat rufe Tesla WF91461T, 9kg, Clasa A1400 RPM, Inverter, 16 programe,",
-"pret": 1377.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202512311121/418486/full/tesla-masina-de-spalat-rufe-tesla-wf91461t-9kg-clasa-a1400-rpm-inverter-16-programe-delay-start-alb-1337941.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Ftesla%2F418486-masina-de-spalat-rufe-tesla-wg-masina-de-spalat-rufe-tesla-wf91461t-9kg-clasa-a1400-rpm-inverter-16-programe-delay-start-alb%2F",
-"magazin": "dwyn.ro",
-"id": "-Ah26FI0feoz",
-"brand": "TESLA",
-"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/tesla/418486-masina-de-spalat-rufe-tesla-wg-masina-de-spalat-rufe-tesla-wf91461t-9kg-clasa-a1400-rpm-inverter-16-programe-delay-start-alb/",
-"pret_vechi": null
-},
 {
 "titlu": "Masina de spalat rufe Candy Smart CS 1292DWRR4/1-S, 1200 RPM, 9 kg, 16 programe de spalare, Functia Easy Iron, Clasa B (",
 "pret": 1399.99,
@@ -464,6 +453,17 @@
 "id": "asH62W1YI-DR",
 "brand": "CANDY",
 "url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/455605-masina-de-spalat-rufe-candy-prowash-100-ey-29b8-s-9-kg-1200-rpm-inverter-fresh-vapor-clasa-a/",
+"pret_vechi": null
+},
+{
+"titlu": "CANDY Masina de spalat rufe Candy ProWash 300 GD 49B8G-S, 9 kg, 1351 rpm, Inverter, abur, clasa A, Dark Jade Silver",
+"pret": 1828.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/455611/full/candy-masina-de-spalat-rufe-candy-prowash-300-gd-49b8g-s-9-kg-1351-rpm-inverter-abur-clasa-a-dark-jade-silver-1596451.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F455611-masina-de-spalat-rufe-candy-prowash-300-gd-49b8g-s-9-kg-1351-rpm-inverter-abur-clasa-a-dark-jade-silver%2F",
+"magazin": "dwyn.ro",
+"id": "VxnFkD-tJ8kz",
+"brand": "CANDY",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/455611-masina-de-spalat-rufe-candy-prowash-300-gd-49b8g-s-9-kg-1351-rpm-inverter-abur-clasa-a-dark-jade-silver/",
 "pret_vechi": null
 },
 {
@@ -512,7 +512,7 @@
 },
 {
 "titlu": "CANDY Masina de spalat rufe incorporabila Candy BC449M4D8J-S, 9 kg, 1400 rpm, clasa A, Wi-Fi, alb",
-"pret": 2213.99,
+"pret": 2214.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/439567/full/candy-masina-de-spalat-rufe-incorporabila-candy-bc449m4d8j-s-9-kg-1400-rpm-clasa-a-wi-fi-alb-1596505.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F439567-masina-de-spalat-rufe-incorporabila-candy-bc449m4d8j-s-9-kg-1400-rpm-clasa-a-wi-fi-alb%2F",
 "magazin": "dwyn.ro",
@@ -541,6 +541,17 @@
 "id": "Y9JlR518X63s",
 "brand": "INDESIT",
 "url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/indesit/400039-masina-de-spalat-rufe-indesit-bwe-91496x-wsv-ee-9-kg-1400-rpm-clasa-a-push-go-steam-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "Masina de spalat rufe cu abur SAMSUNG WW90CGC0EDABLE, 9 kg, Clasa A, EcoBubble™, SmartThings, Wi-Fi (Negru)",
+"pret": 2478.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4328%2F4328276%2Fww90cgc0edable-6b3277deef9bc.png&type=auto&width=500&sign=LinqGTquONOId66kgjWyInqSaEgHs6hI0EfRAmIENHw",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fsamsung-masina-de-spalat-rufe-cu-abur-samsung-ww90cgc0edable-9-kg-clasa-a-ecobubble-smartthings-wi-fi-negru-4328276.html",
+"magazin": "evomag.ro",
+"id": "x5Ay9y8wscTR",
+"brand": "Samsung",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/samsung-masina-de-spalat-rufe-cu-abur-samsung-ww90cgc0edable-9-kg-clasa-a-ecobubble-smartthings-wi-fi-negru-4328276.html",
 "pret_vechi": null
 },
 {
@@ -574,17 +585,6 @@
 "id": "0uo7ZvuF0siM",
 "brand": "MIELE",
 "url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/miele-masina-de-spalat-rufe-miele-wsg-883-wcs-9-kg-1400-rpm-clasa-a-steamcare-dozare-automata-quickpowerwash-alb-4305868.html",
-"pret_vechi": null
-},
-{
-"titlu": "Masina de spalat rufe frontala MIELE WWG 660 WCS, 9 kg, 1400rpm, Clasa A (Alb)",
-"pret": 10099.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4306%2F4306331%2Fwwg660-wcs-6a5a0e62e03ad.jpg&type=auto&width=500&sign=OZSdD3iPoqZBkXAsbxaddxuMQ-ICbcfXxwRuVja3u4Q",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe%2Fmiele-masina-de-spalat-rufe-frontala-miele-wwg-660-wcs-9-kg-1400rpm-clasa-a-alb-4306331.html",
-"magazin": "evomag.ro",
-"id": "2fHUgkzC9z0u",
-"brand": "MIELE",
-"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-masini-de-spalat-rufe-si-accesorii-masini-de-spalat-rufe/miele-masina-de-spalat-rufe-frontala-miele-wwg-660-wcs-9-kg-1400rpm-clasa-a-alb-4306331.html",
 "pret_vechi": null
 }
 ],
@@ -10535,7 +10535,7 @@
 "titlu": "Saltele 90x200",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 6761,
@@ -10758,7 +10758,7 @@
 "titlu": "Saltele 140x200",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 6761,
@@ -10770,17 +10770,6 @@
 }
 ],
 "produse": [
-{
-"titlu": "Saltea LUX Ortopedica 140x200 - 24 cm / 140x200",
-"pret": 887.0,
-"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-LUX-Ortopedica-Tamos-140_C3_97200-grosime-21-cm.jpg?v=1793264076",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-lux-ortopedica-140x200%3Fvariant%3D55651817587031",
-"magazin": "tamos.ro",
-"id": "XEgdEWo72jGy",
-"brand": "Tamos",
-"url_magazin": "https://www.tamos.ro/products/saltea-lux-ortopedica-140x200?variant=55651817587031",
-"pret_vechi": 1198.0
-},
 {
 "titlu": "Saltea Super Ortopedica Ergomed, Microfibra, 18+2 cm, 140x200",
 "pret": 969.0,
@@ -10902,17 +10891,6 @@
 "verificat": "2026-12-16"
 },
 {
-"titlu": "Saltea Memory Foam 140x200 - 20 cm / 140x200",
-"pret": 1492.0,
-"imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperOrtopedica-Memory-Foam-Tamos-140_C3_97200-grosime-20-cm.jpg?v=1793266061",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.tamos.ro%2Fproducts%2Fsaltea-memory-foam-140x200%3Fvariant%3D55651921101143",
-"magazin": "tamos.ro",
-"id": "W6jb85HWj5wH",
-"brand": "Tamos",
-"url_magazin": "https://www.tamos.ro/products/saltea-memory-foam-140x200?variant=55651921101143",
-"pret_vechi": 1940.0
-},
-{
 "titlu": "Saltea de Pat Ortopedica, Memory Fresh 15+5+1, Aloe Vera, 140x200",
 "pret": 1529.0,
 "imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-Pat-Ortopedica-Memory-Fresh-1551-Aloe-Vera-Ortopedicus.jpg",
@@ -10971,7 +10949,7 @@
 "titlu": "Saltele 160x200",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 6761,
@@ -11014,28 +10992,6 @@
 "pret_vechi": 1476.0
 },
 {
-"titlu": "Saltea Super Ortopedica Ergomed, Microfibra, 18+2 cm, 160x200",
-"pret": 1179.0,
-"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/colt-mare-dezbracat-2-1.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-super-ortopedica-ergomed-micorfibra-182-cm-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
-"magazin": "ortopedicus.com",
-"id": "oMhfhN34qtCb",
-"brand": "",
-"url_magazin": "https://ortopedicus.com/produs/saltea-super-ortopedica-ergomed-micorfibra-182-cm-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
-"pret_vechi": null
-},
-{
-"titlu": "Saltea Super Ortopedica Ergomed, Aloe Vera, Reversibila, 20+1 cm, 160x200",
-"pret": 1309.0,
-"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/saltea-cu-colt.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-super-ortopedica-ergomed-aloe-vera-reversibila-201-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
-"magazin": "ortopedicus.com",
-"id": "5v0o2c1UJkkT",
-"brand": "",
-"url_magazin": "https://ortopedicus.com/produs/saltea-super-ortopedica-ergomed-aloe-vera-reversibila-201-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
-"pret_vechi": null
-},
-{
 "titlu": "Saltea Ortopedica din Spuma 160x200 - 20 cm / 160x200",
 "pret": 1328.0,
 "imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/saltea-spuma-15-160x200cm.jpg?v=1793264580",
@@ -11045,17 +11001,6 @@
 "brand": "Tamos",
 "url_magazin": "https://www.tamos.ro/products/saltea-ortopedica-din-spuma-160x200?variant=55651836068183",
 "pret_vechi": 1727.0
-},
-{
-"titlu": "Saltea Memory Ergomed, Microfibra, 15+3+2 cm,160x200",
-"pret": 1379.0,
-"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/colt-mare-dezbracat-2-2.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-memory-ergomed-microfibra-1532-cm160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
-"magazin": "ortopedicus.com",
-"id": "pbM5086WgbTX",
-"brand": "",
-"url_magazin": "https://ortopedicus.com/produs/saltea-memory-ergomed-microfibra-1532-cm160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
-"pret_vechi": null
 },
 {
 "titlu": "Saltea SuperLux Ortopedica 160x200 - 30 cm / 160x200",
@@ -11069,16 +11014,15 @@
 "pret_vechi": 1880.0
 },
 {
-"titlu": "Saltea de pat Ortopedica Reversibila, Bio Bambus Medical Strong, 160x200",
-"pret": 1529.0,
-"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Reversibila-Bio-Bambus-Medical-Strong-1.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-reversibila-bio-bambus-medical-strong-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"titlu": "Saltea de Pat Ortopedica, Memory Fresh 15+5+1, Aloe Vera, 160x200",
+"pret": 1439.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-Pat-Ortopedica-Memory-Fresh-1551-Aloe-Vera-Ortopedicus-1.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-fresh-1552-aloe-vera-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
 "magazin": "ortopedicus.com",
-"id": "U3arikCCNbw7",
+"id": "R0PWlmv0bwDI",
 "brand": "",
-"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-reversibila-bio-bambus-medical-strong-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
-"pret_vechi": null,
-"verificat": "2026-12-16"
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-fresh-1552-aloe-vera-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
 },
 {
 "titlu": "Saltea Memory Foam 160x200 - 20 cm / 160x200",
@@ -11092,6 +11036,28 @@
 "pret_vechi": 2155.0
 },
 {
+"titlu": "Saltea de Pat Ortopedica, Tencel Air Hybrid 3+12+3, Doua Fete, 160x200",
+"pret": 1689.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/m6-si-m8-colt-desfacut-mic-cu-arcuri2.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-tencel-air-hybrid-3123-doua-fete-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "QP5dE84M1uaH",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-tencel-air-hybrid-3123-doua-fete-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Family Hybrid, Bio Bambus, Memory HD, 12+8+2, 160x200, Fara Arcuri",
+"pret": 1689.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Family-din-colt-dezbracat.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-family-hybrid-bio-bambus-memory-hd-1282-160x200-fara-arcuri%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "a7Xw2tMmiPxa",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-family-hybrid-bio-bambus-memory-hd-1282-160x200-fara-arcuri/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
 "titlu": "Saltea Memory Foam 160x200 - 25 cm / 160x200",
 "pret": 2051.0,
 "imagine": "https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperOrtopedica-Memory-Foam-Tamos-160_C3_97200-grosime-20-cm.jpg?v=1793266078",
@@ -11101,6 +11067,28 @@
 "brand": "Tamos",
 "url_magazin": "https://www.tamos.ro/products/saltea-memory-foam-160x200?variant=55651921428823",
 "pret_vechi": 2667.0
+},
+{
+"titlu": "Saltea de Pat Ortopedica, Bio Cocos, Bio Bambus, 15+2+6 cm, 160x200",
+"pret": 2099.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Ortopedicus_2-075-Edit-Edit.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-bio-cocos-bio-bambus-1526-cm-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "vWz4i73NkN5m",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-bio-cocos-bio-bambus-1526-cm-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea de pat Super Ortopedica, Bio Bambus, Top Line, 26 cm, fara arcuri, 160x200",
+"pret": 2149.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-2.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-super-ortopedica-bambus-xxl-supraponderal-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "6L0Rjxj3CmNU",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-super-ortopedica-bambus-xxl-supraponderal-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
 },
 {
 "titlu": "Saltea de pat Ortopedica Memory Hd 15+6+3+1, Bio Bumbac Trio Hotel Range, fara arcuri, 160x200",
@@ -11113,6 +11101,28 @@
 "url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-hd-11631-bio-bumbac-trio-hotel-line-fara-arcuri-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
 "pret_vechi": null,
 "verificat": "2026-12-16"
+},
+{
+"titlu": "Saltea de pat Ortopedica Lavanda 4 Fit, Reversibila 2 in 1, 160 x 200 cm",
+"pret": 2149.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Lavanda-4-Fit-Reversibila-2-in-1.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-lavanda-4-fit-reversibila-2-in-1-160-x-200-cm%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "QBqNTav2pngf",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-lavanda-4-fit-reversibila-2-in-1-160-x-200-cm/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
+},
+{
+"titlu": "Saltea de pat Ortopedica, Memory HD 17+5+1, Lavanda Strong, 160x200",
+"pret": 2149.0,
+"imagine": "http://ortopedicus.com/wp-content/uploads/2026/03/Saltea-de-pat-Ortopedica-Memory-HD-1751-Lavanda-Strong-160×200.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fortopedicus.com%2Fprodus%2Fsaltea-de-pat-ortopedica-memory-hd-17-5-1-lavanda-strong-160x200%2F%3Futm_source%3DCustom%2BTemplate%2B1%26utm_medium%3Dcpc%26utm_campaign%3D2performant_feed",
+"magazin": "ortopedicus.com",
+"id": "RNdPo9orFXZx",
+"brand": "",
+"url_magazin": "https://ortopedicus.com/produs/saltea-de-pat-ortopedica-memory-hd-17-5-1-lavanda-strong-160x200/?utm_source=Custom+Template+1&utm_medium=cpc&utm_campaign=2performant_feed",
+"pret_vechi": null
 },
 {
 "titlu": "Saltea Memory Foam 160x200 - 30 cm / 160x200",
@@ -11138,7 +11148,7 @@
 "titlu": "Saltele 180x200",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 6761,
@@ -11344,7 +11354,7 @@
 "titlu": "Saltele ortopedice",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 6761,
@@ -11459,7 +11469,7 @@
 "titlu": "Frigidere No Frost",
 "nota": null,
 "in_text": "\\bNo Frost\\b",
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 1539,
@@ -11469,7 +11479,7 @@
 "produse": [
 {
 "titlu": "MPM Frigider cu doua usi MPM 216-CF-26, 197 l net, Total No Frost, H 142 cm, clasa E, Inox inchis",
-"pret": 2041.99,
+"pret": 2045.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/274439/full/mpm-fridge-with-upper-freezer-total-no-frost-mpm-216-cf-26-inox-1666945.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ffrigider%2Fmpm%2F274439-frigider-cu-doua-usi-mpm-216-cf-26-197-l-net-total-no-frost-h-142-cm-clasa-e-inox-inchis%2F",
 "magazin": "dwyn.ro",
@@ -11491,7 +11501,7 @@
 },
 {
 "titlu": "MPM Combina frigorifica incorporabila MPM 250-FFI-64, 253 l, Total No Frost, Inverter, Dual Cooling, clasa E, Alb",
-"pret": 2466.99,
+"pret": 2470.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/438886/full/mpm-fridge-freezer-mpm-250-ffi-64-1666954.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ffrigider%2Fmpm%2F438886-combina-frigorifica-incorporabila-mpm-250-ffi-64-253-l-total-no-frost-inverter-dual-cooling-clasa-e-alb%2F",
 "magazin": "dwyn.ro",
@@ -11513,7 +11523,7 @@
 },
 {
 "titlu": "CANDY Combina frigorifica incorporabila Candy CNBQT3518E Fresco 400, 251 l, Total No Frost, clasa E, alb",
-"pret": 3307.99,
+"pret": 3313.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/438880/full/candy-combina-frigorifica-incorporabila-candy-cnbqt3518e-fresco-400-251-l-total-no-frost-clasa-e-alb-1594573.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ffrigider%2Fcandy%2F438880-combina-frigorifica-incorporabila-candy-cnbqt3518e-fresco-400-251-l-total-no-frost-clasa-e-alb%2F",
 "magazin": "dwyn.ro",
@@ -11535,7 +11545,7 @@
 },
 {
 "titlu": "CANDY Combina frigorifica Candy CNCQ2T618CW Fresco 300, 355 l, Total No Frost, clasa C, Fresh 0°C, alb",
-"pret": 3517.99,
+"pret": 3523.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/440266/full/candy-combina-frigorifica-candy-cncq2t618cw-fresco-300-355-l-total-no-frost-clasa-c-fresh-0-c-alb-1594594.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ffrigider%2Fcandy%2F440266-combina-frigorifica-candy-cncq2t618cw-fresco-300-355-l-total-no-frost-clasa-c-fresh-0-c-alb%2F",
 "magazin": "dwyn.ro",
@@ -11567,7 +11577,7 @@
 "titlu": "Frigidere Side by Side",
 "nota": null,
 "in_text": "\\bSide by Side\\b",
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 1539,
@@ -11643,7 +11653,7 @@
 },
 {
 "titlu": "Xiaomi Frigider Side by Side Xiaomi Mijia 621L, No Frost, Dual Inverter, Wi-Fi, clasa E, inox",
-"pret": 5795.99,
+"pret": 5774.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/440275/full/xiaomi-frigider-side-by-side-xiaomi-mijia-621l-no-frost-dual-inverter-wi-fi-clasa-e-inox-1596289.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ffrigider%2Fxiaomi%2F440275-frigider-side-by-side-xiaomi-mijia-621l-no-frost-dual-inverter-wi-fi-clasa-e-inox%2F",
 "magazin": "dwyn.ro",
@@ -11675,7 +11685,7 @@
 "titlu": "Combine frigorifice",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 1539,
@@ -11712,17 +11722,6 @@
 "brand": "Tesla",
 "url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-aparate-frigorifice-combine-frigorifice/tesla-combina-frigorifica-tesla-rc2600me-262-l-clasa-e-iluminare-led-h-177.3-cm-alb-4169388.html",
 "pret_vechi": null
-},
-{
-"titlu": "Combina frigorifica HEINNER HCNF-HM253INVE++, 253 l, Clasa E, Compresor Inverter, Lumina LED, Usi reversibile, H 181 cm",
-"pret": 1439.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4293%2F4293374%2Foverlay_8f069183292a0f5292e35abeb388b022.png&type=auto&width=500&sign=7dx40-AQe_dcrbVRV6R3oFMF0fXJnLgW0a0Sm4wnVVQ",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-aparate-frigorifice-combine-frigorifice%2Fheinner-combina-frigorifica-heinner-hcnf-hm253inve-253-l-clasa-e-compresor-inverter-lumina-led-usi-reversibile-h-181-cm-alb-4293374.html",
-"magazin": "evomag.ro",
-"id": "8NYr6fe_bUtY",
-"brand": "Heinner",
-"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-aparate-frigorifice-combine-frigorifice/heinner-combina-frigorifica-heinner-hcnf-hm253inve-253-l-clasa-e-compresor-inverter-lumina-led-usi-reversibile-h-181-cm-alb-4293374.html",
-"pret_vechi": 3381.99
 },
 {
 "titlu": "Samus Combina frigorifica Samus SCX3391IE, Inverter, 248 l, clasa E, H 172 cm, inox",
@@ -11780,6 +11779,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "HEINNER Combina frigorifica Heinner HC-HM313INVDGWDD, 313 l, Inverter, dozator apa, clasa D, gri antracit",
+"pret": 1801.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/487552/full/heinner-combina-frigorifica-heinner-hc-hm313invdgwdd-313-l-inverter-dozator-apa-clasa-d-gri-antracit-1595053.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ffrigider%2Fheinner%2F487552-combina-frigorifica-heinner-hc-hm313invdgwdd-313-l-inverter-dozator-apa-clasa-d-gri-antracit%2F",
+"magazin": "dwyn.ro",
+"id": "KFm2AtgLurbu",
+"brand": "HEINNER",
+"url_magazin": "https://www.dwyn.ro/frigider/heinner/487552-combina-frigorifica-heinner-hc-hm313invdgwdd-313-l-inverter-dozator-apa-clasa-d-gri-antracit/",
+"pret_vechi": null
+},
+{
 "titlu": "Samus Combina frigorifica Samus SCX516NFIE, Full No Frost, Dual Inverter, 326 l, clasa E, inox",
 "pret": 1847.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/502969/full/samus-combina-frigorifica-samus-scx516nfie-full-no-frost-dual-inverter-326-l-clasa-e-inox-1607626.jpg",
@@ -11788,17 +11798,6 @@
 "id": "z5gERQz1oN48",
 "brand": "Samus",
 "url_magazin": "https://www.dwyn.ro/frigider/samus/502969-combina-frigorifica-samus-scx516nfie-full-no-frost-dual-inverter-326-l-clasa-e-inox/",
-"pret_vechi": null
-},
-{
-"titlu": "HEINNER Combina frigorifica Heinner HC-HM313INVDGWDD, 313 l, Inverter, dozator apa, clasa D, gri antracit",
-"pret": 1851.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/487552/full/heinner-combina-frigorifica-heinner-hc-hm313invdgwdd-313-l-inverter-dozator-apa-clasa-d-gri-antracit-1595053.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ffrigider%2Fheinner%2F487552-combina-frigorifica-heinner-hc-hm313invdgwdd-313-l-inverter-dozator-apa-clasa-d-gri-antracit%2F",
-"magazin": "dwyn.ro",
-"id": "KFm2AtgLurbu",
-"brand": "HEINNER",
-"url_magazin": "https://www.dwyn.ro/frigider/heinner/487552-combina-frigorifica-heinner-hc-hm313invdgwdd-313-l-inverter-dozator-apa-clasa-d-gri-antracit/",
 "pret_vechi": null
 },
 {
@@ -11814,7 +11813,7 @@
 },
 {
 "titlu": "AMICA Combina frigorifica Amica FK200.4(E), 157 l, FrostControl, control electronic, clasa E, alb",
-"pret": 1874.99,
+"pret": 1878.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/440182/full/amica-combina-frigorifica-amica-fk200-4-e-157-l-frostcontrol-control-electronic-clasa-e-alb-1593943.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ffrigider%2Famica%2F440182-combina-frigorifica-amica-fk200-4-e-157-l-frostcontrol-control-electronic-clasa-e-alb%2F",
 "magazin": "dwyn.ro",
@@ -11854,6 +11853,17 @@
 "id": "4-eLbaV7HXM7",
 "brand": "Beko",
 "url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-aparate-frigorifice-combine-frigorifice/beko-combina-frigorifica-beko-b5rcna405zxbr-355-l-no-frost-everfresh-maxstore-clasa-d-h-203.5-cm-negru-inox-4245679.html",
+"pret_vechi": null
+},
+{
+"titlu": "Combina frigorifica incorporabila Amica BK3045.4 NF(E), 244L, Clasa E (Alb)",
+"pret": 3016.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4321%2F4321779%2F6ae8917d2e44d.png&type=auto&width=500&sign=DC2r3iDxWGJAOYXG6vnImvED0uMt-Duai4INI2cl4PE",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-electrocasnice-mari-aparate-frigorifice-combine-frigorifice%2Fhansa-combina-frigorifica-incorporabila-amica-bk3045.4-nf-e-244l-clasa-e-alb-4321779.html",
+"magazin": "evomag.ro",
+"id": "_cJKSBFRKKWa",
+"brand": "Hansa",
+"url_magazin": "https://www.evomag.ro/electrocasnice-electrocasnice-mari-aparate-frigorifice-combine-frigorifice/hansa-combina-frigorifica-incorporabila-amica-bk3045.4-nf-e-244l-clasa-e-alb-4321779.html",
 "pret_vechi": null
 },
 {
@@ -11936,7 +11946,7 @@
 "titlu": "Roboți de bucătărie",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 9367,
@@ -11987,17 +11997,6 @@
 "id": "1ff6ea66a",
 "brand": "MAESTRO",
 "url_magazin": "https://www.evomag.ro/electrocasnice-roboti-mixere-blendere-roboti-bucatarie/maestro-robot-de-bucatarie-maestro-mr-560-6-viteze-4-l-500-w-otel-inoxidabil-alb-4100000.html",
-"pret_vechi": null
-},
-{
-"titlu": "Robot de bucatarie Sencor STM3630WH, 1300 W, 5.5 l, 6 viteze si Pulse (Alb)",
-"pret": 445.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4283%2F4283205%2Frobot-de-bucatarie-1300w-senco-6995a24788738.jpg&type=auto&width=500&sign=hduD6aAqceyjA21SvLcgdI3hGb93Lwagjo65icsAFWs",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-roboti-mixere-blendere-roboti-bucatarie%2Fsencor-robot-de-bucatarie-sencor-stm3630wh-1300-w-5.5-l-6-viteze-si-pulse-alb-4283205.html",
-"magazin": "evomag.ro",
-"id": "8eQ9b3qLbS9W",
-"brand": "Sencor",
-"url_magazin": "https://www.evomag.ro/electrocasnice-roboti-mixere-blendere-roboti-bucatarie/sencor-robot-de-bucatarie-sencor-stm3630wh-1300-w-5.5-l-6-viteze-si-pulse-alb-4283205.html",
 "pret_vechi": null
 },
 {
@@ -12075,6 +12074,17 @@
 "id": "LlnS9UnVFe4k",
 "brand": "Sencor",
 "url_magazin": "https://www.evomag.ro/electrocasnice-roboti-mixere-blendere-roboti-bucatarie/sencor-robot-de-bucatarie-sencor-stm3634rd-1300-w-5.5-l-6-viteze-si-pulse-rosu-4283206.html",
+"pret_vechi": null
+},
+{
+"titlu": "Robot de bucatarie Sencor STM3630WH, 1300 W, 5.5 l, 6 viteze si Pulse (Alb)",
+"pret": 518.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4283%2F4283205%2Frobot-de-bucatarie-1300w-senco-6995a24788738.jpg&type=auto&width=500&sign=hduD6aAqceyjA21SvLcgdI3hGb93Lwagjo65icsAFWs",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-roboti-mixere-blendere-roboti-bucatarie%2Fsencor-robot-de-bucatarie-sencor-stm3630wh-1300-w-5.5-l-6-viteze-si-pulse-alb-4283205.html",
+"magazin": "evomag.ro",
+"id": "8eQ9b3qLbS9W",
+"brand": "Sencor",
+"url_magazin": "https://www.evomag.ro/electrocasnice-roboti-mixere-blendere-roboti-bucatarie/sencor-robot-de-bucatarie-sencor-stm3630wh-1300-w-5.5-l-6-viteze-si-pulse-alb-4283205.html",
 "pret_vechi": null
 },
 {
@@ -13346,30 +13356,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Scaun Gaming Ergonomic, 360°, Galben",
-"pret": 749.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/scaun-gaming-birou-piele2-premium-ieftin.jpg?v=1775208403",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fscaun-gaming-ergonomic-spatar-inalt-design-sport-rotativ-360-tapiterie-pet-friendly-cadru-metalic-rezistent-suport-de-picioare-galben%3Fvariant%3D56361163030912",
-"magazin": "timebox.ro",
-"id": "PnhMhkXv-NgW",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/scaun-gaming-ergonomic-spatar-inalt-design-sport-rotativ-360-tapiterie-pet-friendly-cadru-metalic-rezistent-suport-de-picioare-galben?variant=56361163030912",
-"pret_vechi": 1699.99,
-"verificat": "2026-12-16"
-},
-{
-"titlu": "Scaun Gaming Clasic din Piele, Cilindru Clasa 4, Negru",
-"pret": 749.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/scaun-birou-gaming-jocuri-copii-inclinare-premium-piele.jpg?v=1775205982",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fscaun-gaming-clasic-din-piele-spatar-reglabil-cilindru-clasa-4-cadru-metalic-spuma-cu-densitate-mare-optional-cu-suport-pentru-picioare-ergonomic-si-confortabil-pentru-birou-sau-gaming-negru%3Fvariant%3D56288944554368",
-"magazin": "timebox.ro",
-"id": "cIIacEfXqsh7",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/scaun-gaming-clasic-din-piele-spatar-reglabil-cilindru-clasa-4-cadru-metalic-spuma-cu-densitate-mare-optional-cu-suport-pentru-picioare-ergonomic-si-confortabil-pentru-birou-sau-gaming-negru?variant=56288944554368",
-"pret_vechi": 2199.9,
-"verificat": "2026-12-16"
-},
-{
 "titlu": "Scaun de gaming Arozzi - Mezzo V2 Fabric, alb",
 "pret": 798.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/g/e/geyming_stol_arozzi_mezzo_v2_fabric_byal_1710497904_0.jpg",
@@ -13494,8 +13480,7 @@
 "magazine": [
 "dwyn.ro",
 "ozone.ro",
-"scauneonline.ro",
-"timebox.ro"
+"scauneonline.ro"
 ]
 },
 {
@@ -13525,30 +13510,6 @@
 }
 ],
 "produse": [
-{
-"titlu": "Scaun de birou ergonomic cu spatar mesh, sezut tapitat, inaltime reglabila, 59,5x44x83-93 cm, negru si crom",
-"pret": 249.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/scaun-de-birou-ergonomic-cu-spatar-HF-0071-1_e97c5dc8-759d-4be7-ab07-ceb16c0e93c8.png?v=1795590860",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fscaun-de-birou-ergonomic-cu-spatar-din-plasa-mesh-respirabila-sezut-tapitat-cu-burete-moale-cotiere-pentru-sustinere-baza-metalica-stabila-cu-5-roti-pivotante-maxim-100-kg-60x44x83-93-cm-negru%3Fvariant%3D60460797297024",
-"magazin": "timebox.ro",
-"id": "NVRmRtyJJW-_",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/scaun-de-birou-ergonomic-cu-spatar-din-plasa-mesh-respirabila-sezut-tapitat-cu-burete-moale-cotiere-pentru-sustinere-baza-metalica-stabila-cu-5-roti-pivotante-maxim-100-kg-60x44x83-93-cm-negru?variant=60460797297024",
-"pret_vechi": 269.99,
-"verificat": "2026-12-16"
-},
-{
-"titlu": "Scaun de birou ergonomic pentru sala de sedinte, pivotant, capitonat, inaltime reglabila si rabatabil, negru",
-"pret": 419.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/scaun-de-birou-ergonomic-pentru-sala-EZ-OBN034B01-1_a54ef4a9-ca6f-4462-8afd-69e970d8ca25.png?v=1795595372",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fsongmics-scaun-de-birou-ergonomic-pentru-sala-de-sedinte-pivotant-capitonat-inaltime-reglabila-si-rabatabil-negru%3Fvariant%3D59946881679744",
-"magazin": "timebox.ro",
-"id": "BlCMTdxN-QMI",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/songmics-scaun-de-birou-ergonomic-pentru-sala-de-sedinte-pivotant-capitonat-inaltime-reglabila-si-rabatabil-negru?variant=59946881679744",
-"pret_vechi": 599.99,
-"verificat": "2026-12-16"
-},
 {
 "titlu": "SCAUN DE BIROU ergonomic cu cadru negru și plasă gri închis",
 "pret": 470.1,
@@ -13606,18 +13567,6 @@
 "verificat": "2026-12-16"
 },
 {
-"titlu": "Scaun de birou ergonomic cu tetiera si brate rabatabile, 150 kg, 76x70x111-121 cm, negru",
-"pret": 649.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/scaun-de-birou-ergonomic-cu-tetiera-EZ-OBG51B-1.png?v=1793115007",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fscaun-de-birou-ergonomic-cu-tetiera-spatar-inalt-brate-rabatabile-maxim-150-kg-76x70x111-121-cm-negru%3Fvariant%3D60232842871168",
-"magazin": "timebox.ro",
-"id": "zyKUGm2kDu_B",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/scaun-de-birou-ergonomic-cu-tetiera-spatar-inalt-brate-rabatabile-maxim-150-kg-76x70x111-121-cm-negru?variant=60232842871168",
-"pret_vechi": 769.99,
-"verificat": "2026-12-16"
-},
-{
 "titlu": "Scaun de birou ergonomic din mesh cu tetieră și brațe rabatabile OFF 440 alb",
 "pret": 699.38,
 "imagine": "https://www.scauneonline.ro/image/cache/catalog/OFF440/scaun-birou-ergonomic-mesh-tetiera-brate-rabatabile-off-440-alb-1-1000x1000.jpg",
@@ -13639,30 +13588,6 @@
 "brand": "Beliani",
 "url_magazin": "https://www.xxxlutz.ro/p/beliani-scaun-de-birou-ergonomic-piele-ecologica-gri-deschis-serene-800001831089",
 "pret_vechi": null
-},
-{
-"titlu": "Scaun de birou ergonomic, inaltime reglabila, 60x60x(80-90) cm, roz pastel",
-"pret": 729.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/scaun-de-birou-ergonomic-inaltime-reglabila-EZ-OBG020R02-1_4103934f-e6d4-4bd5-be19-7c2f86bcd557.png?v=1794997050",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fsongmics-scaun-de-birou-ergonomic-inaltime-reglabila-60x60x80-90-cm-roz-pastel%3Fvariant%3D59946859954560",
-"magazin": "timebox.ro",
-"id": "NqVlErx_VE9t",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/songmics-scaun-de-birou-ergonomic-inaltime-reglabila-60x60x80-90-cm-roz-pastel?variant=59946859954560",
-"pret_vechi": 969.99,
-"verificat": "2026-12-16"
-},
-{
-"titlu": "Scaun de birou ergonomic, reglabil pe inaltime, functie balans, piele sintetica, 54x50x112-122 cm, negru",
-"pret": 779.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/songmics-scaun-de-birou-ergonomic-rotativ-EZ-OBG22B-1.png?v=1792740502",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fsongmics-scaun-de-birou-ergonomic-rotativ-360-reglabil-pe-inaltime-112-122-cm-tapiterie-din-piele-ecologica-negru%3Fvariant%3D60189732110720",
-"magazin": "timebox.ro",
-"id": "uQOYZeKVaWGC",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/songmics-scaun-de-birou-ergonomic-rotativ-360-reglabil-pe-inaltime-112-122-cm-tapiterie-din-piele-ecologica-negru?variant=60189732110720",
-"pret_vechi": 969.99,
-"verificat": "2026-12-16"
 },
 {
 "titlu": "Scaun de birou ergonomic negru din mesh cu brațe reglabile 3D SYYT 9518",
@@ -13737,18 +13662,6 @@
 "verificat": "2026-12-16"
 },
 {
-"titlu": "Scaun ergonomic de birou cu tetieră 4D, spătar reglabil în 5 poziții și reclinare până la 135°",
-"pret": 1049.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/930-1-negru-main-v20302-1792093368539.jpg?v=1792093370",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fvertex-pro-scaun-ergonomic-tetiera-4d-spatar-reglabil-pe-inal%C8%9Bime-5-trepte-suport-lombar-multipunct-cotiere-3d-%C8%99ezut-mesh-translatabil-5-cm-recliner-135-suport-picioare-negru%3Fvariant%3D60041257910656",
-"magazin": "timebox.ro",
-"id": "OgexK-Tm7xOn",
-"brand": "Impasan",
-"url_magazin": "https://timebox.ro/products/vertex-pro-scaun-ergonomic-tetiera-4d-spatar-reglabil-pe-inal%C8%9Bime-5-trepte-suport-lombar-multipunct-cotiere-3d-%C8%99ezut-mesh-translatabil-5-cm-recliner-135-suport-picioare-negru?variant=60041257910656",
-"pret_vechi": 1219.99,
-"verificat": "2026-12-16"
-},
-{
 "titlu": "Scaun birou ergonomic gri din mesh cu tetieră reglabilă, brațe 4D și șezut culisant SYYT 9520",
 "pret": 1099.89,
 "imagine": "https://www.scauneonline.ro/image/cache/catalog/SYYT9520/scaun-birou-ergonomic-gri-mesh-tetiera-reglabil-brațe-4D-sezut-culisant-syyt-9520-1-1000x1000.jpg",
@@ -13795,23 +13708,11 @@
 "url_magazin": "https://www.dacris.net/2528-jnf-scaun-de-birou-ergonomic-rotativ-bej-deschis--vector/p?skuId=255800",
 "pret_vechi": null,
 "verificat": "2026-12-16"
-},
-{
-"titlu": "Scaun Birou Ergonomic Timebox, Reclinabil, Negru",
-"pret": 1399.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/scaun-birou-ergonomic-timebox-reclinabil-negru-GS-859-NE-1.jpg?v=1793371924",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fscaun-birou-ergonomic-timebox-reclinabil-suport-picioare-negru%3Fvariant%3D57144313938304",
-"magazin": "timebox.ro",
-"id": "QBaYvrTyRGy0",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/scaun-birou-ergonomic-timebox-reclinabil-suport-picioare-negru?variant=57144313938304",
-"pret_vechi": null
 }
 ],
 "magazine": [
 "dacris.net",
 "scauneonline.ro",
-"timebox.ro",
 "xxxlutz.ro"
 ]
 },
@@ -15977,42 +15878,6 @@
 "magazine": [
 "afisport.ro"
 ]
-},
-{
-"slug": "anvelope-iarna-205-55-r16",
-"tema": "anvelope",
-"tema_nume": "Anvelope",
-"titlu": "Anvelope de iarnă 205/55 R16",
-"nota": null,
-"in_text": null,
-"actualizat": "2026-12-18",
-"feeduri": [],
-"produse": [],
-"magazine": []
-},
-{
-"slug": "anvelope-iarna-195-65-r15",
-"tema": "anvelope",
-"tema_nume": "Anvelope",
-"titlu": "Anvelope de iarnă 195/65 R15",
-"nota": null,
-"in_text": null,
-"actualizat": "2026-12-18",
-"feeduri": [],
-"produse": [],
-"magazine": []
-},
-{
-"slug": "anvelope-iarna-225-45-r17",
-"tema": "anvelope",
-"tema_nume": "Anvelope",
-"titlu": "Anvelope de iarnă 225/45 R17",
-"nota": null,
-"in_text": null,
-"actualizat": "2026-12-18",
-"feeduri": [],
-"produse": [],
-"magazine": []
 },
 {
 "slug": "parfum-dior-sauvage",
@@ -21741,17 +21606,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Masina RC Timebox, - Lamborghini 4WD pentru viteza si drift, Verde",
-"pret": 109.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/masina-rc-timebox-lamborghini-4wd-pentru-GS-743-VE-1.jpg?v=1793271122",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fmasina-rc-timebox-lamborghini-4wd-pentru-viteza-si-drift-model-cu-3-trepte-de-acceleratie-2-seturi-de-anvelope-obstacole-si-lumini-incluse-baterie-reincarcabila-cu-autonomie-extinsa-verde-1%3Fvariant%3D56981827453312",
-"magazin": "timebox.ro",
-"id": "RRe7rhe1FICE",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/masina-rc-timebox-lamborghini-4wd-pentru-viteza-si-drift-model-cu-3-trepte-de-acceleratie-2-seturi-de-anvelope-obstacole-si-lumini-incluse-baterie-reincarcabila-cu-autonomie-extinsa-verde-1?variant=56981827453312",
-"pret_vechi": 209.99
-},
-{
 "titlu": "Masina Cu Telecomanda Range Rover Sport Sv Alb Scara 1 La 24",
 "pret": 116.9,
 "imagine": "https://www.ookee.ro/422337-large_default/masina-cu-telecomanda-range-rover-sport-sv-alb-scara-1-la-24.jpg",
@@ -21840,17 +21694,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Masina RC Van Off-Road 4WD pentru drift si viteza, Telecomanda 2.4GHz, Verde",
-"pret": 119.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/masina-rc-van-off-road-4wd-GS-745-VE-1.jpg?v=1792749275",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fmasina-rc-van-off-road-4wd-pentru-drift-si-viteza-telecomanda-2-4ghz-faruri-led-anvelope-interschimbabile-strada-off-road-set-obstacole-baterie-reincarcabila-potrivita-pentru-fete-si-baieti-verde%3Fvariant%3D56975552774528",
-"magazin": "timebox.ro",
-"id": "_xJhSKMstLpa",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/masina-rc-van-off-road-4wd-pentru-drift-si-viteza-telecomanda-2-4ghz-faruri-led-anvelope-interschimbabile-strada-off-road-set-obstacole-baterie-reincarcabila-potrivita-pentru-fete-si-baieti-verde?variant=56975552774528",
-"pret_vechi": 249.99
-},
-{
 "titlu": "Masina cu telecomanda, DC Superman, Monster Truck, 1:18",
 "pret": 129.99,
 "imagine": "https://noriel.ro/media/catalog/product/n/0/n00030117_5061051301176_1_.jpg",
@@ -21882,24 +21725,12 @@
 "brand": "Maisto",
 "url_magazin": "https://noriel.ro/masina-metalica-cu-telecomanda-maisto-drifters-porsche-911-gt3-rs-1-43-galben",
 "pret_vechi": null
-},
-{
-"titlu": "Masina cu telecomanda RC Timebox, 30km/h, 1:24, 4x4, Drift car, Albastru",
-"pret": 169.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/masina-cu-telecomanda-rc-timebox-30km-GS-383-ARU-1.webp?v=1791788841",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fmasina-cu-telecomanda-rc-timebox-drift-car-30km-h-4x4-lumini-led-cauciucuri-interschimbabile-124-albastru%3Fvariant%3D55855633662336",
-"magazin": "timebox.ro",
-"id": "sswj186CrxOz",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/masina-cu-telecomanda-rc-timebox-drift-car-30km-h-4x4-lumini-led-cauciucuri-interschimbabile-124-albastru?variant=55855633662336",
-"pret_vechi": 217.99
 }
 ],
 "magazine": [
 "bazarulonline.ro",
 "noriel.ro",
-"ookee.ro",
-"timebox.ro"
+"ookee.ro"
 ]
 },
 {
@@ -24174,28 +24005,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Brad artificial de Crăciun Iarna Scandinavă, 2D, 150 cm, 354 ramificații",
-"pret": 329.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-danemark-2d-150cm-SRS1582-1.png?v=1794852725",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-danemark-2d-150cm%3Fvariant%3D60386338832768",
-"magazin": "timebox.ro",
-"id": "3GACQmVXNvg_",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-danemark-2d-150cm?variant=60386338832768",
-"pret_vechi": 389.99
-},
-{
-"titlu": "Brad artificial de Crăciun Frasin de Munte, 2D, 150 cm, 407 ramificații",
-"pret": 329.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-frasin-de-munte-2d-SRS0967-1.png?v=1794858803",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-frasin-de-munte-2d-150cm%3Fvariant%3D60386342961536",
-"magazin": "timebox.ro",
-"id": "1N4AWqDdTlw4",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-frasin-de-munte-2d-150cm?variant=60386342961536",
-"pret_vechi": 399.99
-},
-{
 "titlu": "vidaXL Brad de Crăciun artificial cu ramuri articulare 150 cm",
 "pret": 336.09,
 "imagine": "https://vdxl.im/8721288286178_mo-im_en_hd_1.jpg",
@@ -24216,17 +24025,6 @@
 "brand": "vidaXL",
 "url_magazin": "https://www.vidaxl.ro/e/vidaXLBraddeCrăciunartificial150cm150LED-uriAlbcald/8721288283054.html?utm_source=2performant&utm_medium=affiliate",
 "pret_vechi": null
-},
-{
-"titlu": "Brad artificial de Crăciun Polar, nins cu merișoare, 2D+3D, 150 cm, 310 ramificații",
-"pret": 399.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-de-craciun-polar-nins-U-Diamond-150-1.png?v=1792150978",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-de-craciun-polar-nins-cu-merisoare-2d-3d-150-cm%3Fvariant%3D60129620492672",
-"magazin": "timebox.ro",
-"id": "9e0WWGrKAMvi",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-de-craciun-polar-nins-cu-merisoare-2d-3d-150-cm?variant=60129620492672",
-"pret_vechi": 469.99
 },
 {
 "titlu": "vidaXL Brad de Crăciun artificial cu glob 150 cm 150 LED-uri Alb cald",
@@ -24260,32 +24058,9 @@
 "brand": "vidaXL",
 "url_magazin": "https://www.vidaxl.ro/e/vidaXLBraddeCrăciunartificialcuramuriarticulate150cm/8721288284334.html?utm_source=2performant&utm_medium=affiliate",
 "pret_vechi": null
-},
-{
-"titlu": "Brad artificial de Crăciun Alpin, nins, 3D, 150 cm, 197 ramificații",
-"pret": 589.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-viena-nins-3d-150cm-U-Viena-Snow-150-1.png?v=1794850449",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-viena-nins-3d-150cm%3Fvariant%3D60386326806912",
-"magazin": "timebox.ro",
-"id": "8o5g2QRc-jXm",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-viena-nins-3d-150cm?variant=60386326806912",
-"pret_vechi": 719.99
-},
-{
-"titlu": "Brad artificial de Crăciun Nordic, nins, 3D, 150 cm, 218 ramificații",
-"pret": 699.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-de-craciun-nordic-nins-U-Kovaliska-Snow-150-1.png?v=1792150172",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-de-craciun-nordic-nins-3d-150-cm%3Fvariant%3D60129625014656",
-"magazin": "timebox.ro",
-"id": "COje8ZBaKOph",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-de-craciun-nordic-nins-3d-150-cm?variant=60129625014656",
-"pret_vechi": 809.99
 }
 ],
 "magazine": [
-"timebox.ro",
 "vidaxl.ro"
 ]
 },
@@ -24328,17 +24103,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Brad artificial de Crăciun Pădure de Iarnă, nins, 2D, 180 cm, 312 ramificații",
-"pret": 259.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-lidia-nins-2d-180cm-U-Lidia-White-180-1.png?v=1794847438",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-lidia-nins-2d-180cm%3Fvariant%3D60386097758592",
-"magazin": "timebox.ro",
-"id": "trv_0mIzjq13",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-lidia-nins-2d-180cm?variant=60386097758592",
-"pret_vechi": 309.99
-},
-{
 "titlu": "Brad artificial verde Jodla 180 cm - Ungaria",
 "pret": 280.0,
 "imagine": "https://bazarulonline.ro/images/detailed/666/brad-artificial-verde-jodla-180-cm-ungaria.jpg",
@@ -24372,39 +24136,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Brad artificial de Crăciun Fulg de Nea, nins cu merișoare albe, 2D, 180 cm, 368 ramificații",
-"pret": 399.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-de-craciun-fulg-de-U-Crystal-Bry-180-1_e89eb63c-1005-4d6e-8e79-5e6aae939bf6.png?v=1792150789",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-de-craciun-fulg-de-nea-nins-cu-merisoare-albe-2d-180-cm%3Fvariant%3D60129630749056",
-"magazin": "timebox.ro",
-"id": "i3lst6IaZ_ng",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-de-craciun-fulg-de-nea-nins-cu-merisoare-albe-2d-180-cm?variant=60129630749056",
-"pret_vechi": 459.99
-},
-{
-"titlu": "Brad artificial de Crăciun Frasin de Munte, 2D, 180 cm, 491 ramificații",
-"pret": 409.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-frasin-de-munte-2d-SRS0998-1.png?v=1794863419",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-frasin-de-munte-2d-180cm%3Fvariant%3D60386334867840",
-"magazin": "timebox.ro",
-"id": "BMFWqUhFMgjH",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-frasin-de-munte-2d-180cm?variant=60386334867840",
-"pret_vechi": 489.99
-},
-{
-"titlu": "Brad artificial de Crăciun Perle Albe, 2D, 180 cm, 524 ramificații",
-"pret": 419.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-whiteberry-2d-180cm-SRS1544-1.png?v=1794839568",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-whiteberry-2d-180cm%3Fvariant%3D60386006106496",
-"magazin": "timebox.ro",
-"id": "BRyaH__9W3iH",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-whiteberry-2d-180cm?variant=60386006106496",
-"pret_vechi": 509.99
-},
-{
 "titlu": "vidaXL Brad de Crăciun artificial 180 cm 300 LED-uri Auriu PVC și Oțel",
 "pret": 445.99,
 "imagine": "https://vdxl.im/8721364889125_mo-im_en_px16_1.jpg?t=1762012201829",
@@ -24414,28 +24145,6 @@
 "brand": "vidaXL",
 "url_magazin": "https://www.vidaxl.ro/e/vidaXLBraddeCrăciunartificial180cm300LED-uriAuriuPVCșiOțel/8721364889125.html?utm_source=2performant&utm_medium=affiliate",
 "pret_vechi": null
-},
-{
-"titlu": "Brad artificial de Crăciun Polar, nins cu merișoare, 2D+3D, 180 cm, 529 ramificații",
-"pret": 459.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-de-craciun-polar-nins-U-Diamond-180-1.png?v=1792151357",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-de-craciun-polar-nins-cu-merisoare-2d-3d-180-cm%3Fvariant%3D60129620066688",
-"magazin": "timebox.ro",
-"id": "cTi6BlOh9Wq5",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-de-craciun-polar-nins-cu-merisoare-2d-3d-180-cm?variant=60129620066688",
-"pret_vechi": 569.99
-},
-{
-"titlu": "Brad artificial de Crăciun Iarna Albă, nins, 2D, 180 cm, 474 ramificații",
-"pret": 469.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-victoria-nins-2d-180cm-U-Victoria-Snow-180-1.png?v=1794858661",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-victoria-nins-2d-180cm%3Fvariant%3D60386060337536",
-"magazin": "timebox.ro",
-"id": "7U27ndCsimD1",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-victoria-nins-2d-180cm?variant=60386060337536",
-"pret_vechi": 549.99
 },
 {
 "titlu": "vidaXL Brad Crăciun artificial articulat cu 300 LED-uri, 180 cm",
@@ -24483,28 +24192,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Brad artificial de Crăciun Arctic, nins, mix 2D+3D, 180 cm, 445 ramificații",
-"pret": 649.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-global-nins-mix-2d-U-Global-Snow-180-1.png?v=1794858606",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-global-nins-mix-2d-3d-180cm%3Fvariant%3D60385980580224",
-"magazin": "timebox.ro",
-"id": "u5uRdSGfae2e",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-global-nins-mix-2d-3d-180cm?variant=60385980580224",
-"pret_vechi": 799.99
-},
-{
-"titlu": "Brad artificial de Crăciun Postăvaru, argintiu, integral 3D, 180 cm, 629 ramificații",
-"pret": 729.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-laponia-select-argintiu-integral-SYG-Lapland-Blue-180-1.png?v=1794857312",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-laponia-select-argintiu-integral-3d-180cm%3Fvariant%3D60386331492736",
-"magazin": "timebox.ro",
-"id": "V11FDt8zyNxK",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-laponia-select-argintiu-integral-3d-180cm?variant=60386331492736",
-"pret_vechi": 889.99
-},
-{
 "titlu": "vidaXL Brad de Crăciun artificial cu ramuri articulate 180 cm",
 "pret": 835.99,
 "imagine": "https://vdxl.im/8721288284488_mo-im_en_hd_1.jpg",
@@ -24519,7 +24206,6 @@
 "magazine": [
 "noriel.ro",
 "robazar.ro",
-"timebox.ro",
 "vidaxl.ro"
 ]
 },
@@ -24649,99 +24335,10 @@
 "brand": "vidaXL",
 "url_magazin": "https://www.vidaxl.ro/e/vidaXLBradartificialLEDdeCrăciun210cmVerde/8720286495575.html?utm_source=2performant&utm_medium=affiliate",
 "pret_vechi": null
-},
-{
-"titlu": "Brad artificial de Crăciun Alpin, 2D+3D, 210 cm, 1077 ramificații",
-"pret": 719.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-viena-slim-2d-3d-U-Viena-Slim-210-1.png?v=1794850353",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-viena-slim-2d-3d-210cm%3Fvariant%3D60386308882816",
-"magazin": "timebox.ro",
-"id": "98h5jD9wCMmI",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-viena-slim-2d-3d-210cm?variant=60386308882816",
-"pret_vechi": 889.99
-},
-{
-"titlu": "Brad artificial de Crăciun Carpați, cu vârfuri verzi, 2D+3D, 210 cm, 1048 ramificații",
-"pret": 759.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-carpati-cu-varfuri-verzi-U-Carpati-GrTips-210-1.png?v=1794858767",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-carpati-cu-varfuri-verzi-2d-3d-210cm%3Fvariant%3D60386103361920",
-"magazin": "timebox.ro",
-"id": "8WqEUCdO1xpR",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-carpati-cu-varfuri-verzi-2d-3d-210cm?variant=60386103361920",
-"pret_vechi": 899.99
-},
-{
-"titlu": "Brad artificial de Crăciun Făgăraș, mix, 2D+3D, 210 cm, 1272 ramificații",
-"pret": 779.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-de-craciun-fagaras-mix-U-Canada--PVC-PE-green-210-1.png?v=1795091540",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-canada-mix-2d-3d-210cm%3Fvariant%3D60386325135744",
-"magazin": "timebox.ro",
-"id": "kEXw1-HlIEmR",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-canada-mix-2d-3d-210cm?variant=60386325135744",
-"pret_vechi": 959.99
-},
-{
-"titlu": "Brad artificial de Crăciun Arctic, nins, mix 2D+3D, 210 cm, 578 ramificații",
-"pret": 799.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-global-nins-mix-2d-U-Global-Snow-210-1.png?v=1794839659",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-global-nins-mix-2d-3d-210cm%3Fvariant%3D60385977598336",
-"magazin": "timebox.ro",
-"id": "0l8Idn6zcnqG",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-global-nins-mix-2d-3d-210cm?variant=60385977598336",
-"pret_vechi": 929.99
-},
-{
-"titlu": "Brad artificial de Crăciun Nordic, argintiu, integral 3D, 210 cm, 484 ramificații",
-"pret": 909.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-kovalivka-select-argintiu-integral-SYG-Kovalivka-Blue-210-1.png?v=1794852690",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-kovalivka-select-argintiu-integral-3d-210-cm%3Fvariant%3D60386308686208",
-"magazin": "timebox.ro",
-"id": "ZtsyEunF06dO",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-kovalivka-select-argintiu-integral-3d-210-cm?variant=60386308686208",
-"pret_vechi": 1059.99
-},
-{
-"titlu": "Brad artificial de Crăciun Nordic, verde, 3D, 210 cm, 470 ramificații",
-"pret": 949.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-kovalivska-verde-3d-210cm-U-Kovaliska-Gr-210-1.png?v=1794839714",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-kovalivska-verde-3d-210cm%3Fvariant%3D60386081079680",
-"magazin": "timebox.ro",
-"id": "v8jWGlQ4nab5",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-kovalivska-verde-3d-210cm?variant=60386081079680",
-"pret_vechi": 1099.99
-},
-{
-"titlu": "Brad artificial de Crăciun Alpin, verde, 3D, 210 cm, 949 ramificații",
-"pret": 949.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-de-craciun-alpin-verde-U-Viena-Green-210-1.png?v=1792150572",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-de-craciun-alpin-verde-3d-210-cm%3Fvariant%3D60129622917504",
-"magazin": "timebox.ro",
-"id": "CPSOv3AR759Q",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-de-craciun-alpin-verde-3d-210-cm?variant=60129622917504",
-"pret_vechi": 1119.99
-},
-{
-"titlu": "Brad artificial de Crăciun Făgăraș, verde, 3D, 210 cm, 740 ramificații",
-"pret": 969.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/brad-artificial-de-craciun-fagaras-verde-U-Canada--GREEN-simplu--210-1.png?v=1795091421",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fbrad-artificial-canada-verde-3d-210cm%3Fvariant%3D60386284962176",
-"magazin": "timebox.ro",
-"id": "ff3MWRY6l9IR",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/brad-artificial-canada-verde-3d-210cm?variant=60386284962176",
-"pret_vechi": 1129.99
 }
 ],
 "magazine": [
 "noriel.ro",
-"timebox.ro",
 "vidaxl.ro"
 ]
 },
@@ -26947,28 +26544,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Set gantere reglabile cu bara, 30 kg, 16 discuri, conector cu spuma, negru",
-"pret": 244.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/set-gantere-reglabile-timebox-30-kg-ACT-0044-1.png?v=1795593307",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fset-gantere-si-bara-ajustabila-30-kg-16-discuri-conector-metalic-cu-spuma-negru%3Fvariant%3D60480533987712",
-"magazin": "timebox.ro",
-"id": "QhxG2szjMyQy",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/set-gantere-si-bara-ajustabila-30-kg-16-discuri-conector-metalic-cu-spuma-negru?variant=60480533987712",
-"pret_vechi": 299.99
-},
-{
-"titlu": "Set gantere reglabile 30 kg, 2 in 1 cu haltera, 16 discuri si coliere spinlock, negru",
-"pret": 319.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/set-gantere-reglabile-30-kg-2-EZ-SYL30HBK-1_4a4ac399-206f-4f0c-a17e-a25dd13827b6.png?v=1795589558",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fset-gantere-si-haltera-reglabile-2x15kg-cu-bara-din-otel%3Fvariant%3D60480424771968",
-"magazin": "timebox.ro",
-"id": "PKCNkBpu77Pz",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/set-gantere-si-haltera-reglabile-2x15kg-cu-bara-din-otel?variant=60480424771968",
-"pret_vechi": 379.99
-},
-{
 "titlu": "Set gantere reglabile, 15 - 45 KG, Gorilla Sports - 35 KG",
 "pret": 396.9,
 "imagine": "https://cdn.shopify.com/s/files/1/0576/5031/5369/files/5-3.jpg?v=1749808134",
@@ -26980,28 +26555,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Set 2 gantere reglabile cu bara de haltera, 8 discuri din fonta, 20 kg, negru",
-"pret": 439.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/set-gantere-si-haltera-reglabile-integral-EZ-SYL20LBKV1-1_57249ca6-c2a1-4c2c-803c-c17fbf1540f3.png?v=1796549574",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fset-gantere-si-haltera-reglabile-integral-din-otel-20kg%3Fvariant%3D60385970815360",
-"magazin": "timebox.ro",
-"id": "8sP4lO98XFl5",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/set-gantere-si-haltera-reglabile-integral-din-otel-20kg?variant=60385970815360",
-"pret_vechi": 509.99
-},
-{
-"titlu": "Set gantere reglabile cu bara, 40 kg, 16 discuri, conector metalic, negru",
-"pret": 459.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/set-gantere-reglabile-cu-bara-40-ACT-0045A-ACT-0045B-1_b856da9d-c654-47ad-9d69-7f056a750df0.png?v=1795588517",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fset-gantere-si-bara-ajustabila-40-kg-16-discuri-conector-metalic-cu-spuma-negru%3Fvariant%3D60481064501632",
-"magazin": "timebox.ro",
-"id": "D0jwcm7tOAWm",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/set-gantere-si-bara-ajustabila-40-kg-16-discuri-conector-metalic-cu-spuma-negru?variant=60481064501632",
-"pret_vechi": 549.99
-},
-{
 "titlu": "Set gantere reglabile, 15 - 45 KG, Gorilla Sports - 45 KG",
 "pret": 487.9,
 "imagine": "https://cdn.shopify.com/s/files/1/0576/5031/5369/files/6-3_1.jpg?v=1749808134",
@@ -27011,17 +26564,6 @@
 "brand": "Gorilla Sports",
 "url_magazin": "https://www.gorillasports.ro/products/set-gantere-de-15-45-kg?variant=55424639992191",
 "pret_vechi": null
-},
-{
-"titlu": "Set gantere reglabile 30 kg din fonta, 12 discuri, cu bara extensibila",
-"pret": 619.99,
-"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/set-gantere-reglabile-30-kg-din-EZ-SYL30LBK-1_0a24208e-9778-4056-805a-2507ad36abc6.png?v=1795500281",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fsongmics-set-gantere-reglabile-30-kg-din-fonta-12-discuri-cu-bara-extensibila%3Fvariant%3D59946864083328",
-"magazin": "timebox.ro",
-"id": "3UAQ0bzsbD-j",
-"brand": "Timebox",
-"url_magazin": "https://timebox.ro/products/songmics-set-gantere-reglabile-30-kg-din-fonta-12-discuri-cu-bara-extensibila?variant=59946864083328",
-"pret_vechi": 749.99
 },
 {
 "titlu": "Set gantere reglabile 25 kg (2 x 12,5 kg)",
@@ -27036,8 +26578,7 @@
 }
 ],
 "magazine": [
-"gorillasports.ro",
-"timebox.ro"
+"gorillasports.ro"
 ]
 },
 {
