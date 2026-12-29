@@ -24,6 +24,14 @@
   "oferta": "INTICEMBER 2026"
  },
  {
+  "magazin": "moftcollection.ro",
+  "nume": "Moftcollection",
+  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/13200/medium/13200.png",
+  "categorie": "Electronice & IT",
+  "are_cod": false,
+  "oferta": "Livrare Gratuita la comenzi de peste 200 lei"
+ },
+ {
   "magazin": "manukashop.ro",
   "nume": "Manukashop",
   "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/8626/medium/8626.png",
@@ -86,13 +94,5 @@
   "categorie": "Fashion",
   "are_cod": true,
   "oferta": "Cadoul perfect: Ochelari de soare cu până la -40%"
- },
- {
-  "magazin": "uniquestore.ro",
-  "nume": "Uniquestore",
-  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11507/medium/11507.png",
-  "categorie": "Fashion",
-  "are_cod": true,
-  "oferta": "Extra 15% cu codul \"SALE\""
  }
 ]

@@ -8,10 +8,84 @@
 "titlu": "Mașini de spălat de 6 kg",
 "nota": "Capacitatea se referă la greutatea rufelor uscate pe care le poți pune o dată în cuvă.",
 "in_text": "\\b6\\s*kg\\b",
-"actualizat": "2026-12-25",
-"feeduri": [],
-"produse": [],
-"magazine": []
+"actualizat": "2026-12-29",
+"feeduri": [
+{
+"id": 1539,
+"magazin": "dwyn.ro"
+}
+],
+"produse": [
+{
+"titlu": "Samsung Masina de spalat rufe Slim Samsung WW60A3120BE/LE, 6 kg, Clasa C, 1200 RPM, Hygiene Steam, Alb",
+"pret": 1918.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202606122129/484393/full/samsung-ww60a3120be-le-1527949.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fsamsung%2F484393-masina-de-spalat-rufe-slim-samsung-ww60a3120be-le-6-kg-clasa-c-1200-rpm-hygiene-steam-alb%2F",
+"magazin": "dwyn.ro",
+"id": "51x9RJm5RTnw",
+"brand": "Samsung",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/samsung/484393-masina-de-spalat-rufe-slim-samsung-ww60a3120be-le-6-kg-clasa-c-1200-rpm-hygiene-steam-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "INDESIT Masina de spalat rufe Indesit BTW S60400 EU/N, 6 kg, 1000 rpm, Clasa C, Incarcare verticala, Alb",
+"pret": 1949.0,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/380021/full/indesit-indesit-washing-machine-btw-s60400-eu-n-c-top-loading-washing-capacity-6-kg-951-rpm-depth-60-cm-white-1116728.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Findesit%2F380021-masina-de-spalat-rufe-indesit-btw-s60400-eu-n-6-kg-1000-rpm-clasa-c-incarcare-verticala-alb%2F",
+"magazin": "dwyn.ro",
+"id": "G5dGd1bfR3yU",
+"brand": "INDESIT",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/indesit/380021-masina-de-spalat-rufe-indesit-btw-s60400-eu-n-6-kg-1000-rpm-clasa-c-incarcare-verticala-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "Beko Masina de spalat rufe Beko TB621DAESEE, incarcare verticala, 6 kg, 1200 rpm, EnergySpin, clasa A",
+"pret": 2103.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/455581/full/beko-masina-de-spalat-rufe-beko-tb621daesee-incarcare-verticala-6-kg-1200-rpm-energyspin-clasa-a-1596334.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fbeko%2F455581-masina-de-spalat-rufe-beko-tb621daesee-incarcare-verticala-6-kg-1200-rpm-energyspin-clasa-a%2F",
+"magazin": "dwyn.ro",
+"id": "Zu9QOd-CkWw3",
+"brand": "Beko",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/beko/455581-masina-de-spalat-rufe-beko-tb621daesee-incarcare-verticala-6-kg-1200-rpm-energyspin-clasa-a/",
+"pret_vechi": null
+},
+{
+"titlu": "CANDY Masina de spalat rufe Candy ProWash 500 TCA264TM5-S, incarcare verticala, 6 kg, 1200 rpm, Wi-Fi, clasa A",
+"pret": 2619.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/380048/full/candy-masina-de-spalat-rufe-candy-prowash-500-tca264tm5-s-incarcare-verticala-6-kg-1200-rpm-wi-fi-clasa-a-1596415.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fcandy%2F380048-masina-de-spalat-rufe-candy-prowash-500-tca264tm5-s-incarcare-verticala-6-kg-1200-rpm-wi-fi-clasa-a%2F",
+"magazin": "dwyn.ro",
+"id": "4H6FHajG67ST",
+"brand": "CANDY",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/candy/380048-masina-de-spalat-rufe-candy-prowash-500-tca264tm5-s-incarcare-verticala-6-kg-1200-rpm-wi-fi-clasa-a/",
+"pret_vechi": null
+},
+{
+"titlu": "Electrolux Masina de spalat rufe verticala Electrolux EW6T826E, 6 kg, 1200 rpm, clasa A, Inverter, alb",
+"pret": 2984.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/455641/full/electrolux-masina-de-spalat-rufe-verticala-electrolux-ew6t826e-6-kg-1200-rpm-clasa-a-inverter-alb-1596514.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Felectrolux%2F455641-masina-de-spalat-rufe-verticala-electrolux-ew6t826e-6-kg-1200-rpm-clasa-a-inverter-alb%2F",
+"magazin": "dwyn.ro",
+"id": "Xoc3aE_C_iIO",
+"brand": "Electrolux",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/electrolux/455641-masina-de-spalat-rufe-verticala-electrolux-ew6t826e-6-kg-1200-rpm-clasa-a-inverter-alb/",
+"pret_vechi": null
+},
+{
+"titlu": "Beko Masina de spalat rufe Beko TB622ECWEE, incarcare verticala, 6 kg, 1200 rpm, ProSmart Inverter, clasa B",
+"pret": 2987.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/455593/full/beko-masina-de-spalat-rufe-beko-tb622ecwee-incarcare-verticala-6-kg-1200-rpm-prosmart-inverter-clasa-b-1596343.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fbeko%2F455593-masina-de-spalat-rufe-beko-tb622ecwee-incarcare-verticala-6-kg-1200-rpm-prosmart-inverter-clasa-b%2F",
+"magazin": "dwyn.ro",
+"id": "CNzAWEtvBy7b",
+"brand": "Beko",
+"url_magazin": "https://www.dwyn.ro/masina-de-spalat-rufe/beko/455593-masina-de-spalat-rufe-beko-tb622ecwee-incarcare-verticala-6-kg-1200-rpm-prosmart-inverter-clasa-b/",
+"pret_vechi": null
+}
+],
+"magazine": [
+"dwyn.ro"
+]
 },
 {
 "slug": "masina-de-spalat-7-kg",
@@ -600,7 +674,7 @@
 "titlu": "Mașini de spălat de 10 kg",
 "nota": "Capacitatea se referă la greutatea rufelor uscate pe care le poți pune o dată în cuvă.",
 "in_text": "\\b10\\s*kg\\b",
-"actualizat": "2026-12-25",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 1096,
@@ -754,7 +828,7 @@
 },
 {
 "titlu": "BOSCH Masina de spalat rufe BOSCH Seria 8 WGB256041, 10 kg, 1600 rpm, Clasa A, Home Connect, IronAssist, MiniLoad, EcoSi",
-"pret": 6356.99,
+"pret": 6355.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202503142150/288879/full/bosch-masina-de-spalat-rufe-bosch-seria-8-wgb256041-10-kg-1600-rpm-clasa-a-home-connect-ironassist-miniload-ecosilence-drive-alb-706177.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fmasina-de-spalat-rufe%2Fbosch%2F288879-masina-de-spalat-rufe-bosch-seria-8-wgb256041-10-kg-1600-rpm-clasa-a-home-connect-ironassist-miniload-ecosilence-drive-alb%2F",
 "magazin": "dwyn.ro",
@@ -22329,7 +22403,7 @@
 "titlu": "Păpuși Barbie",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 8314,
@@ -22438,17 +22512,6 @@
 "pret_vechi": 58.9
 },
 {
-"titlu": "BARBIE PAPUSA CHELSEA BLONDA CU ROCHITA ROZ CU CAPSUNI",
-"pret": 51.28,
-"imagine": "https://gomagcdn.ro/domains/atelierulfamiliei.ro/files/product/large/barbie-papusa-chelsea-blonda-cu-rochita-roz-cu-capsuni-040611.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.atelierulfamiliei.ro%2Fbarbie-papusa-chelsea-blonda-cu-rochita-roz-cu-capsuni.html",
-"magazin": "atelierulfamiliei.ro",
-"id": "nPMipVJSzNQO",
-"brand": "Mattel",
-"url_magazin": "https://www.atelierulfamiliei.ro/barbie-papusa-chelsea-blonda-cu-rochita-roz-cu-capsuni.html",
-"pret_vechi": 81.38
-},
-{
 "titlu": "BARBIE PAPUSA CHELSEA BLONDA CU ROCHITA ROZ CU BULINE",
 "pret": 51.28,
 "imagine": "https://gomagcdn.ro/domains/atelierulfamiliei.ro/files/product/large/barbie-papusa-chelsea-blonda-cu-rochita-roz-cu-buline-033499.jpg",
@@ -22457,6 +22520,17 @@
 "id": "u-zQsn56HmBp",
 "brand": "Mattel",
 "url_magazin": "https://www.atelierulfamiliei.ro/barbie-papusa-chelsea-blonda-cu-rochita-roz-cu-buline.html",
+"pret_vechi": 81.38
+},
+{
+"titlu": "BARBIE PAPUSA CHELSEA BLONDA CU ROCHITA ROZ CU CAPSUNI",
+"pret": 51.28,
+"imagine": "https://gomagcdn.ro/domains/atelierulfamiliei.ro/files/product/large/barbie-papusa-chelsea-blonda-cu-rochita-roz-cu-capsuni-040611.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.atelierulfamiliei.ro%2Fbarbie-papusa-chelsea-blonda-cu-rochita-roz-cu-capsuni.html",
+"magazin": "atelierulfamiliei.ro",
+"id": "nPMipVJSzNQO",
+"brand": "Mattel",
+"url_magazin": "https://www.atelierulfamiliei.ro/barbie-papusa-chelsea-blonda-cu-rochita-roz-cu-capsuni.html",
 "pret_vechi": 81.38
 },
 {
@@ -22549,36 +22623,25 @@
 },
 {
 "titlu": "PAPUSA BARBIE CARIERE",
-"pret": 82.35,
+"pret": 84.93,
 "imagine": "https://gomagcdn.ro/domains/atelierulfamiliei.ro/files/product/large/papusa-barbie-cariere-778430.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.atelierulfamiliei.ro%2Fpapusa-barbie-cariere.html",
 "magazin": "atelierulfamiliei.ro",
 "id": "-eHFjZb3pfhy",
 "brand": "Mattel",
 "url_magazin": "https://www.atelierulfamiliei.ro/papusa-barbie-cariere.html",
-"pret_vechi": 130.78
+"pret_vechi": 134.87
 },
 {
 "titlu": "BARBIE PAPUSA BARBIE JUCATOARE DE GOLF",
-"pret": 82.35,
+"pret": 84.93,
 "imagine": "https://gomagcdn.ro/domains/atelierulfamiliei.ro/files/product/large/barbie-papusa-barbie-jucatoare-de-golf-634682.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.atelierulfamiliei.ro%2Fbarbie-papusa-barbie-jucatoare-de-golf.html",
 "magazin": "atelierulfamiliei.ro",
 "id": "1mWVRQFPIEnq",
 "brand": "Mattel",
 "url_magazin": "https://www.atelierulfamiliei.ro/barbie-papusa-barbie-jucatoare-de-golf.html",
-"pret_vechi": 130.78
-},
-{
-"titlu": "Barbie Papusa Barbie You Can Be Gimnasta Blonda",
-"pret": 91.2,
-"imagine": "https://gomagcdn.ro/domains/atelierulfamiliei.ro/files/product/large/barbie-papusa-barbie-you-can-be-gimnasta-blonda-124032.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.atelierulfamiliei.ro%2Fbarbie-papusa-barbie-you-can-be-gimnasta-blonda.html",
-"magazin": "atelierulfamiliei.ro",
-"id": "6r50vTV0Qprg",
-"brand": "Mattel",
-"url_magazin": "https://www.atelierulfamiliei.ro/barbie-papusa-barbie-you-can-be-gimnasta-blonda.html",
-"pret_vechi": 144.85
+"pret_vechi": 134.87
 },
 {
 "titlu": "Papusa Barbie Fashionista Style Ken JJN67",
@@ -22603,15 +22666,26 @@
 "pret_vechi": null
 },
 {
+"titlu": "Barbie Papusa Barbie You Can Be Gimnasta Blonda",
+"pret": 94.05,
+"imagine": "https://gomagcdn.ro/domains/atelierulfamiliei.ro/files/product/large/barbie-papusa-barbie-you-can-be-gimnasta-blonda-124032.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.atelierulfamiliei.ro%2Fbarbie-papusa-barbie-you-can-be-gimnasta-blonda.html",
+"magazin": "atelierulfamiliei.ro",
+"id": "6r50vTV0Qprg",
+"brand": "Mattel",
+"url_magazin": "https://www.atelierulfamiliei.ro/barbie-papusa-barbie-you-can-be-gimnasta-blonda.html",
+"pret_vechi": 149.37
+},
+{
 "titlu": "Papusa Barbie Fashionista Satena Cu Rochie Roz",
-"pret": 107.74,
+"pret": 111.11,
 "imagine": "https://gomagcdn.ro/domains/atelierulfamiliei.ro/files/product/large/papusa-barbie-fashionista-satena-cu-rochie-roz-440814.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.atelierulfamiliei.ro%2Fpapusa-barbie-fashionista-satena-cu-rochie-roz.html",
 "magazin": "atelierulfamiliei.ro",
 "id": "_nH7Ljf5kWmR",
 "brand": "Mattel",
 "url_magazin": "https://www.atelierulfamiliei.ro/papusa-barbie-fashionista-satena-cu-rochie-roz.html",
-"pret_vechi": 171.15
+"pret_vechi": 176.5
 }
 ],
 "magazine": [
@@ -22627,7 +22701,7 @@
 "titlu": "Jocuri de societate",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 811,
@@ -22791,6 +22865,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "SEX Play Joc erotic de societate pentru cupluri",
+"pret": 56.81,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/745986-134228296103962954.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fsex-play-joc-erotic-de-societate-pentru-cupluri%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "I2nH6cpfl6sd",
+"brand": "",
+"url_magazin": "https://liki24.ro/p/sex-play-joc-erotic-de-societate-pentru-cupluri/?nlr=1",
+"pret_vechi": null
+},
+{
 "titlu": "Joc de societate Camioane Noroioase, 3-6 ani, Orchard",
 "pret": 60.03,
 "imagine": "https://liki24.ro/image/catalog/product/newupload/129366-133578326323495013.jpg",
@@ -22799,17 +22884,6 @@
 "id": "89c51866f",
 "brand": "Orchard Toys",
 "url_magazin": "https://liki24.ro/p/joc-de-societate-camioane-noroioase-3-6-ani-orchard/?nlr=1",
-"pret_vechi": null
-},
-{
-"titlu": "SEX Play Joc erotic de societate pentru cupluri",
-"pret": 66.27,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/745986-134228296103962954.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fsex-play-joc-erotic-de-societate-pentru-cupluri%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "I2nH6cpfl6sd",
-"brand": "",
-"url_magazin": "https://liki24.ro/p/sex-play-joc-erotic-de-societate-pentru-cupluri/?nlr=1",
 "pret_vechi": null
 },
 {
@@ -22857,17 +22931,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Joc de societate Distractia Unicornilor, 4-8, Orchard",
-"pret": 83.03,
-"imagine": "https://liki24.ro/image/catalog/product/newupload/129368-133578326503387305.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fjoc-de-societate-distractia-unicornilor-4-8-orchard%2F%3Fnlr%3D1",
-"magazin": "liki24.ro",
-"id": "2d4b60e94",
-"brand": "Orchard Toys",
-"url_magazin": "https://liki24.ro/p/joc-de-societate-distractia-unicornilor-4-8-orchard/?nlr=1",
-"pret_vechi": null
-},
-{
 "titlu": "Joc de societate: Roomy Memo",
 "pret": 85.0,
 "imagine": "https://www.libris.ro/img/pozeprod/43634/43633576-1-small-1.jpg",
@@ -22890,17 +22953,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Joc de societate: Shit Happens. Sfarsitul lumii",
-"pret": 89.9,
-"imagine": "https://www.libris.ro/img/pozeprod/48976/48975563-1-small-1.jpg?ver=1794483559",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fjoc%2Fjoc-de-societate-shit-happens-sfarsitul-lumii%2F48975563",
-"magazin": "libris.ro",
-"id": "u-DrV5Ao1B_S",
-"brand": "-",
-"url_magazin": "https://www.libris.ro/joc/joc-de-societate-shit-happens-sfarsitul-lumii/48975563",
-"pret_vechi": null
-},
-{
 "titlu": "Joc de societate Clans and Glory - Familial",
 "pret": 92.55,
 "imagine": "https://www.ozone.ro/media/catalog/product/n/a/nastolna_igra_clans_and_glory_semeyna_1744640544_0.jpg",
@@ -22909,6 +22961,28 @@
 "id": "O3zXJMEN4b_H",
 "brand": "HUCH! & friends",
 "url_magazin": "https://www.ozone.ro/product/joc-de-societate-clans-and-glory-familial/",
+"pret_vechi": null
+},
+{
+"titlu": "Joc de societate, Primul meu Activity, Piatnik",
+"pret": 93.33,
+"imagine": "https://liki24.ro/image/catalog/product/newupload/397575-133717648347856738.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fliki24.ro%2Fp%2Fjoc-de-societate-primul-meu-activity-piatnik%2F%3Fnlr%3D1",
+"magazin": "liki24.ro",
+"id": "5ASO1l9pvm8P",
+"brand": "Piatnik",
+"url_magazin": "https://liki24.ro/p/joc-de-societate-primul-meu-activity-piatnik/?nlr=1",
+"pret_vechi": null
+},
+{
+"titlu": "Joc de societate How I Met Your Series - Party",
+"pret": 95.05,
+"imagine": "https://www.ozone.ro/media/catalog/product/n/a/nastolna_igra_how_i_met_your_series_parti_1797414858_4.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fjoc-de-societate-how-i-met-your-series-party%2F",
+"magazin": "ozone.ro",
+"id": "xycO3gu5y7z5",
+"brand": "",
+"url_magazin": "https://www.ozone.ro/product/joc-de-societate-how-i-met-your-series-party/",
 "pret_vechi": null
 }
 ],
@@ -22926,7 +23000,7 @@
 "titlu": "Trenulețe electrice",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 8811,
@@ -22958,17 +23032,6 @@
 "pret_vechi": 1321.0
 },
 {
-"titlu": "Trenulet electric pentru 2 copii SX1919 90W 12V cu ROTI MOI Rosu",
-"pret": 810.0,
-"imagine": "https://gomagcdn.ro/domains/kinderauto.ro/files/product/original/trenulet-electrica-pentru-copii-sx1919-90w-12v-standard-rosu-632-4423.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.kinderauto.ro%2Ftrenulet-electrica-pentru-copii-sx1919-90w-12v-standard-rosu.html",
-"magazin": "kinderauto.ro",
-"id": "E4CWV4bR4vkj",
-"brand": "",
-"url_magazin": "https://www.kinderauto.ro/trenulet-electrica-pentru-copii-sx1919-90w-12v-standard-rosu.html",
-"pret_vechi": null
-},
-{
 "titlu": "Trenulet electric pentru 2 copii SX1919 90W 12V cu ROTI MOI Albastru",
 "pret": 810.0,
 "imagine": "https://gomagcdn.ro/domains/kinderauto.ro/files/product/original/trenulet-electrica-pentru-copii-sx1919-90w-12v-standard-albastru-633-2251.jpeg",
@@ -22977,6 +23040,17 @@
 "id": "1-c5pskA4y15",
 "brand": "",
 "url_magazin": "https://www.kinderauto.ro/trenulet-electrica-pentru-copii-sx1919-90w-12v-standard-albastru.html",
+"pret_vechi": null
+},
+{
+"titlu": "Trenulet electric pentru 2 copii SX1919 90W 12V cu ROTI MOI Rosu",
+"pret": 810.0,
+"imagine": "https://gomagcdn.ro/domains/kinderauto.ro/files/product/original/trenulet-electrica-pentru-copii-sx1919-90w-12v-standard-rosu-632-4423.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.kinderauto.ro%2Ftrenulet-electrica-pentru-copii-sx1919-90w-12v-standard-rosu.html",
+"magazin": "kinderauto.ro",
+"id": "E4CWV4bR4vkj",
+"brand": "",
+"url_magazin": "https://www.kinderauto.ro/trenulet-electrica-pentru-copii-sx1919-90w-12v-standard-rosu.html",
 "pret_vechi": null
 },
 {
@@ -24418,7 +24492,7 @@
 "titlu": "Radiatoare electrice cu ulei",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 9053,
@@ -24496,7 +24570,7 @@
 "titlu": "Aeroterme",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 6119,
@@ -24594,6 +24668,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Aeroterma Esperanza WAIKIKI EHH004, 2000W, 2 trepte (Alb)",
+"pret": 64.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F1425%2F1425568%2F14858668711.jpg&type=auto&width=500&sign=JQf_dPgYqlBL_p6L8dmscUWC1OM4uxk4jSeclk5ETs0",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Fesperanza-aeroterma-esperanza-waikiki-ehh004-2000w-2-trepte-alb-1425568.html",
+"magazin": "evomag.ro",
+"id": "gCkiNbxzCtqx",
+"brand": "ESPERANZA",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/esperanza-aeroterma-esperanza-waikiki-ehh004-2000w-2-trepte-alb-1425568.html",
+"pret_vechi": null
+},
+{
 "titlu": "Aeroterma Electrica Quartz Heater, Putere 800W, 2 Trepte de Incalzire, Radiator portabil",
 "pret": 65.0,
 "imagine": "https://bazarulonline.ro/images/detailed/12688/KETAO_Quartz_Heater_with_Radiant_Heat_Rays_v64h-m3.jpg",
@@ -24616,17 +24701,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Aeroterma Esperanza WAIKIKI EHH004, 2000W, 2 trepte (Alb)",
-"pret": 65.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F1425%2F1425568%2F14858668711.jpg&type=auto&width=500&sign=JQf_dPgYqlBL_p6L8dmscUWC1OM4uxk4jSeclk5ETs0",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Fesperanza-aeroterma-esperanza-waikiki-ehh004-2000w-2-trepte-alb-1425568.html",
-"magazin": "evomag.ro",
-"id": "gCkiNbxzCtqx",
-"brand": "ESPERANZA",
-"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/esperanza-aeroterma-esperanza-waikiki-ehh004-2000w-2-trepte-alb-1425568.html",
-"pret_vechi": null
-},
-{
 "titlu": "Aeroterma Albatros AC-22A1, Putere maxima 2000 W, 2 Trepte de viteza, Protectie Supraincalzire (Alb)",
 "pret": 65.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F3684%2F3684146%2F1554989443Aeroterma+ceramiaca+Albatros+AC-22A1%2C+2000W%2C+2+trepte+de+putere%2C+termostat+reglabil+%28Alb%29+1.jpg&type=auto&width=500&sign=AytHe86P_PjrFBedgFC4QqVfSUcZsHKgJjLH1UPXVWU",
@@ -24635,7 +24709,7 @@
 "id": "5MwJuuPKlFKO",
 "brand": "Albatros",
 "url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/albatros-aeroterma-albatros-ac-22a1-putere-maxima-2000-w-2-trepte-de-viteza-protectie-supraincalzire-alb-3684146.html",
-"pret_vechi": null
+"pret_vechi": 101.99
 },
 {
 "titlu": "Aeroterma Ravanson FH-2000RW, 2000 W, 2 trepte putere (Alb)",
@@ -24794,7 +24868,7 @@
 "titlu": "Convectoare electrice",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 9053,
@@ -24823,7 +24897,7 @@
 "id": "5841dbe8a",
 "brand": "Albatros",
 "url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/albatros-convector-electric-albatros-ct-20turbo-3-trepte-2000-w-alb-3765496.html",
-"pret_vechi": null
+"pret_vechi": 170.99
 },
 {
 "titlu": "Convector electric Platinet PEH01, 2000 W, 3 trepte putere, Cablu 1.4m (Alb)",
@@ -25024,17 +25098,6 @@
 "pret_vechi": 626.0
 },
 {
-"titlu": "Convector electric de perete AENO AGH0012S, 500W, 12 m², LED, Wi-Fi, Senzori de inclinare si cadere, IP24 (Negru)",
-"pret": 1099.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4291%2F4291125%2F69cf520394c50.png&type=auto&width=500&sign=wRWAT4YhgrhJ9mSYsU9upRtxScLuNPpdQMC7QPjUZTg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Faeno-convector-electric-de-perete-aeno-agh0012s-500w-12-m-led-wi-fi-senzori-de-inclinare-si-cadere-ip24-negru-4291125.html",
-"magazin": "evomag.ro",
-"id": "qIkN9pBb0RK1",
-"brand": "AENO",
-"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/aeno-convector-electric-de-perete-aeno-agh0012s-500w-12-m-led-wi-fi-senzori-de-inclinare-si-cadere-ip24-negru-4291125.html",
-"pret_vechi": null
-},
-{
 "titlu": "Convector electric de perete AENO AGH0011S, 500W, 12 m², LED, Wi-Fi, Senzori de inclinare si cadere, IP24 (Alb)",
 "pret": 1099.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4291%2F4291126%2F69cf51f053ba1.png&type=auto&width=500&sign=EMoSqKFt2WhcoZRwQ1-gkiAwukCfyqXt0F59JTyQdS4",
@@ -25043,6 +25106,17 @@
 "id": "ZUFcgzhfF-uj",
 "brand": "AENO",
 "url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/aeno-convector-electric-de-perete-aeno-agh0011s-500w-12-m-led-wi-fi-senzori-de-inclinare-si-cadere-ip24-alb-4291126.html",
+"pret_vechi": null
+},
+{
+"titlu": "Convector electric de perete AENO AGH0012S, 500W, 12 m², LED, Wi-Fi, Senzori de inclinare si cadere, IP24 (Negru)",
+"pret": 1099.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4291%2F4291125%2F69cf520394c50.png&type=auto&width=500&sign=wRWAT4YhgrhJ9mSYsU9upRtxScLuNPpdQMC7QPjUZTg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Felectrocasnice-aparate-de-caldura-aparate-de-incalzit%2Faeno-convector-electric-de-perete-aeno-agh0012s-500w-12-m-led-wi-fi-senzori-de-inclinare-si-cadere-ip24-negru-4291125.html",
+"magazin": "evomag.ro",
+"id": "qIkN9pBb0RK1",
+"brand": "AENO",
+"url_magazin": "https://www.evomag.ro/electrocasnice-aparate-de-caldura-aparate-de-incalzit/aeno-convector-electric-de-perete-aeno-agh0012s-500w-12-m-led-wi-fi-senzori-de-inclinare-si-cadere-ip24-negru-4291125.html",
 "pret_vechi": null
 }
 ],
@@ -25059,7 +25133,7 @@
 "titlu": "Panouri radiante",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-24",
+"actualizat": "2026-12-29",
 "feeduri": [
 {
 "id": 6225,
@@ -25136,7 +25210,7 @@
 },
 {
 "titlu": "Panou radiant pentru tavan MAGNUM Sol Tip 250: 59 x 59 x 4 cm 300 W",
-"pret": 828.53,
+"pret": 828.5,
 "imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/36326.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-pentru-tavan-magnum-sol-tip-250-59-x-59-x-4-cm-240-w%3Fshare%3D55742",
 "magazin": "materialeelectrice.ro",
@@ -25154,11 +25228,11 @@
 "id": "23a088564",
 "brand": "Zobo",
 "url_magazin": "https://micul-meserias.ro/panou-radiant-infrarosu-industrial-3200w-zobo-zb-ie32-100-mc",
-"pret_vechi": 950.0
+"pret_vechi": 1000.0
 },
 {
 "titlu": "Panou radiant Sunpower 350W, IP44, TÜV, max 105°C",
-"pret": 864.21,
+"pret": 864.18,
 "imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/1427355.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-sunpower-350w-ip44-tuev-max-1050c-270857%3Fshare%3D55742",
 "magazin": "materialeelectrice.ro",
@@ -25169,7 +25243,7 @@
 },
 {
 "titlu": "Panou radiant de perete din marmura 250W 60x40 cm",
-"pret": 952.2,
+"pret": 952.17,
 "imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/45671.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-de-perete-din-marmura-magnum-marbel-650w%3Fshare%3D55742",
 "magazin": "materialeelectrice.ro",
@@ -25180,7 +25254,7 @@
 },
 {
 "titlu": "Panou radiant MAGNUM Glassheat Bathroompanel 400W 48x84x14cm alb, termostat inclus",
-"pret": 1184.41,
+"pret": 1184.36,
 "imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/36318.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-magnum-glassheat-bathroompanel-400w-48x84x14cm-alb-termostat-inclus%3Fshare%3D55742",
 "magazin": "materialeelectrice.ro",
@@ -25191,7 +25265,7 @@
 },
 {
 "titlu": "Panou radiant Sunpower 550W, IP44, TÜV, max 105°C",
-"pret": 1207.93,
+"pret": 1207.88,
 "imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/1427356.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-sunpower-550w-ip44-tuev-max-1050c-270858%3Fshare%3D55742",
 "magazin": "materialeelectrice.ro",
@@ -25202,7 +25276,7 @@
 },
 {
 "titlu": "Panou radiant pentru tavan MAGNUM Sol Tip 500: 119 x 59 x 4 cm 500 W",
-"pret": 1242.81,
+"pret": 1242.77,
 "imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/36327.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-pentru-tavan-magnum-sol-tip-500-119-x-59-x-4-cm-500-w%3Fshare%3D55742",
 "magazin": "materialeelectrice.ro",
@@ -25213,7 +25287,7 @@
 },
 {
 "titlu": "Panou radiant MAGNUM Infrarosu 1000W",
-"pret": 1301.18,
+"pret": 1301.13,
 "imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/36320.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-magnum-infrarosu-1000w%3Fshare%3D55742",
 "magazin": "materialeelectrice.ro",
@@ -25224,7 +25298,7 @@
 },
 {
 "titlu": "Panou radiant Sunpower 750W, IP44, TÜV, max 105°C",
-"pret": 1372.31,
+"pret": 1372.25,
 "imagine": "https://storage.googleapis.com/backupmateriale2018/product/800x600/1427357.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.materialeelectrice.ro%2Fpanou-radiant-sunpower-750w-ip44-tuev-max-1050c-270859%3Fshare%3D55742",
 "magazin": "materialeelectrice.ro",
