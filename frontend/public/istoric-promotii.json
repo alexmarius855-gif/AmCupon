@@ -736,8 +736,8 @@
    "magazine": 118
   },
   "2026-12-29": {
-   "promotii": 210,
-   "magazine": 121
+   "promotii": 209,
+   "magazine": 119
   }
  },
  "magazine": {
@@ -5266,7 +5266,7 @@
     "prima": "2026-11-27",
     "ultima": "2026-12-29",
     "expira": "2026-12-30",
-    "activa": true
+    "activa": false
    },
    {
     "k": "5discountlaprimacomanda|feranew",
@@ -5275,7 +5275,7 @@
     "prima": "2026-11-27",
     "ultima": "2026-12-29",
     "expira": "2027-01-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "panala25discount|",
@@ -6519,7 +6519,7 @@
     "prima": "2026-12-03",
     "ultima": "2026-12-29",
     "expira": "2026-12-30",
-    "activa": true
+    "activa": false
    },
    {
     "k": "blackfridaymareabubuiala|",
@@ -7388,6 +7388,42 @@
    }
   ],
   "lenjeriapufoasa.ro": [
+   {
+    "k": "trio3husedepatcuelasticla159lei|",
+    "titlu": "TRIO: 3 huse de pat cu elastic la 159 lei",
+    "cod": false,
+    "prima": "2026-12-29",
+    "ultima": "2026-12-29",
+    "expira": "2027-01-31",
+    "activa": true
+   },
+   {
+    "k": "duo2lenjeriidepatfaraelasticla209lei|",
+    "titlu": "DUO: 2 lenjerii de pat fără elastic la 209 lei",
+    "cod": false,
+    "prima": "2026-12-29",
+    "ultima": "2026-12-29",
+    "expira": "2027-01-31",
+    "activa": true
+   },
+   {
+    "k": "duo2lenjeriidepatcuelasticla219lei|",
+    "titlu": "DUO: 2 lenjerii de pat cu elastic la 219 lei",
+    "cod": false,
+    "prima": "2026-12-29",
+    "ultima": "2026-12-29",
+    "expira": "2027-01-31",
+    "activa": true
+   },
+   {
+    "k": "5la2bucati10la3bucati|",
+    "titlu": "-5% la 2 bucăți, -10% la 3 bucăți",
+    "cod": false,
+    "prima": "2026-12-29",
+    "ultima": "2026-12-29",
+    "expira": "2027-01-31",
+    "activa": true
+   },
    {
     "k": "cumperimaimultplatestimaiputin|",
     "titlu": "Cumperi mai mult, plătești mai puțin!",
@@ -12507,7 +12543,7 @@
     "prima": "2026-09-08",
     "ultima": "2026-12-29",
     "expira": "2027-01-01",
-    "activa": true
+    "activa": false
    },
    {
     "k": "im99off|",
@@ -12516,7 +12552,7 @@
     "prima": "2026-09-08",
     "ultima": "2026-12-29",
     "expira": "2027-01-01",
-    "activa": true
+    "activa": false
    }
   ],
   "xmind.com": [
