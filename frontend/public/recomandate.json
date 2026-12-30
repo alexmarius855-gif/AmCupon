@@ -16,14 +16,6 @@
   "oferta": "Reducere de 10% la toate produsele Intimplay.ro"
  },
  {
-  "magazin": "intimax.ro",
-  "nume": "Intimax",
-  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/13590/medium/13590.png",
-  "categorie": "Marketplace",
-  "are_cod": false,
-  "oferta": "INTICEMBER 2026"
- },
- {
   "magazin": "moftcollection.ro",
   "nume": "Moftcollection",
   "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/13200/medium/13200.png",
@@ -94,5 +86,13 @@
   "categorie": "Fashion",
   "are_cod": true,
   "oferta": "Cadoul perfect: Ochelari de soare cu până la -40%"
+ },
+ {
+  "magazin": "uniquestore.ro",
+  "nume": "Uniquestore",
+  "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11507/medium/11507.png",
+  "categorie": "Fashion",
+  "are_cod": true,
+  "oferta": "Extra 15% cu codul \"SALE\""
  }
 ]

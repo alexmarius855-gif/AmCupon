@@ -2887,7 +2887,7 @@
 "titlu": "Televizoare de 43 inch",
 "nota": null,
 "in_text": "\\b43\\s*(inch|\\\")",
-"actualizat": "2026-12-26",
+"actualizat": "2026-12-30",
 "feeduri": [
 {
 "id": 235,
@@ -2919,8 +2919,19 @@
 "pret_vechi": null
 },
 {
+"titlu": "Televizor QLED TCL 109 cm (43inch) 43S5L, Full HD, Smart TV, WiFi, Clasa F (Model 2026)",
+"pret": 1149.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4305%2F4305575%2F6a5624d0baff3.jpg&type=auto&width=500&sign=5z9tGjdp_FIxJMDrY22ZwK6JDXmGaJMfr0m48ZqebjU",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Ftcl-televizor-qled-tcl-109-cm-43-43s5l-full-hd-smart-tv-wifi-clasa-f-model-2026-4305575.html",
+"magazin": "evomag.ro",
+"id": "CrFZgF0nFs3T",
+"brand": "TCL",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/tcl-televizor-qled-tcl-109-cm-43-43s5l-full-hd-smart-tv-wifi-clasa-f-model-2026-4305575.html",
+"pret_vechi": 1499.99
+},
+{
 "titlu": "Televizor LED Dahua 109 cm (43inch) LTV43-SD200, Full HD, Smart TV, WiFi, CI",
-"pret": 1115.99,
+"pret": 1188.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4321%2F4321856%2Fdhi-ltv43-sd200-6ae9af18287da.JPG&type=auto&width=500&sign=rK31pmTvbNfzbWjKHxWMDir03TbopOdfI3aFBAlmxZU",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fdahua-televizor-led-dahua-109-cm-43-ltv43-sd200-full-hd-smart-tv-wifi-ci-4321856.html",
 "magazin": "evomag.ro",
@@ -2930,15 +2941,15 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor QLED TCL 109 cm (43inch) 43S5L, Full HD, Smart TV, WiFi, Clasa F (Model 2026)",
-"pret": 1149.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4305%2F4305575%2F6a5624d0baff3.jpg&type=auto&width=500&sign=5z9tGjdp_FIxJMDrY22ZwK6JDXmGaJMfr0m48ZqebjU",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Ftcl-televizor-qled-tcl-109-cm-43-43s5l-full-hd-smart-tv-wifi-clasa-f-model-2026-4305575.html",
-"magazin": "evomag.ro",
-"id": "CrFZgF0nFs3T",
-"brand": "TCL",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/tcl-televizor-qled-tcl-109-cm-43-43s5l-full-hd-smart-tv-wifi-clasa-f-model-2026-4305575.html",
-"pret_vechi": 1599.99
+"titlu": "Televizor smart Tesla – 43E655BUS, 43'', 4K, UHD, DLED, Dolby Vision, 2x10W, Google TV, negru",
+"pret": 1215.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tesla_43e655bus_43_dled_4k_cheren_1777463790_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-tesla-43e655bus-43-dled-4k-negru%2F",
+"magazin": "ozone.ro",
+"id": "pJiJtvLVvBFh",
+"brand": "Tesla",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-tesla-43e655bus-43-dled-4k-negru/",
+"pret_vechi": null
 },
 {
 "titlu": "Televizor LED LG 109 cm (43inch) 43NU850B3LA, Ultra HD 4K, Smart TV, WiFi, CI+",
@@ -3004,7 +3015,7 @@
 "id": "OOFk6q_rEXnw",
 "brand": "Coocaa",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/coocaa-televizor-qled-coocaa-109-cm-43-43cgqh40z-full-hd-smart-tv-wifi-ci-4317445.html",
-"pret_vechi": 1450.99
+"pret_vechi": null
 },
 {
 "titlu": "Televizor smart Philips - 43PUS7001/12, 43'', 4K, LED, Titan OS, negru",
@@ -3019,24 +3030,13 @@
 },
 {
 "titlu": "Televizor smart LG - 43NU850B3LA, 43\", 4K UHD, negru",
-"pret": 1427.99,
+"pret": 1480.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_43nu850b3la_43_4k_uhd_cheren_1793873327_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-43nu850b3la-43-4k-uhd-negru%2F",
 "magazin": "ozone.ro",
 "id": "s6bLYcdiAdjN",
 "brand": "LG",
 "url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-43nu850b3la-43-4k-uhd-negru/",
-"pret_vechi": null
-},
-{
-"titlu": "Televizor smart Sharp - Aquos 43HL4265E, 43'', 4K Ultra HD, Dolby Vision-Atmos 2x10W, Google TV, negru",
-"pret": 1480.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_sharp_aquos_43hl4265e_43_led_4k_cheren_1774889876_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-sharp-aquos-43hl4265e-43-led-4k-negru%2F",
-"magazin": "ozone.ro",
-"id": "5wJ6CShF61x9",
-"brand": "Sharp",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-sharp-aquos-43hl4265e-43-led-4k-negru/",
 "pret_vechi": null
 },
 {
@@ -3052,20 +3052,8 @@
 "verificat": "2026-12-16"
 },
 {
-"titlu": "Televizor LED Horizon Diamant 43HL4331F/C 43 inch (109 cm) Full HD VIDAA LED TV 43` DIAMANT FHD-SMART 43HL4331F/C",
-"pret": 1632.81,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/633776/LED-TV-43-DIAMANT-FHD-SMART-43HL4331F-C-0.jpg?v=638962895740270000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F43hl4331f-c-led-tv-43--diamant-fhd-smart-43hl4331f-c%2Fp%3FskuId%3D228399",
-"magazin": "dacris.net",
-"id": "CwaDsuaHmYRU",
-"brand": "Horizon",
-"url_magazin": "https://www.dacris.net/43hl4331f-c-led-tv-43--diamant-fhd-smart-43hl4331f-c/p?skuId=228399",
-"pret_vechi": null,
-"verificat": "2026-12-21"
-},
-{
 "titlu": "Televizor smart LG - 43QNED70B3C, 43\", 4K, QNED, MiniLED, Alpha 7 AI Processor 4K Gen9, webOS 26 ThinQ, negru",
-"pret": 1692.99,
+"pret": 1746.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_43qned70b3c_43_qned_miniled_4k_cheren_1793974118_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-43qned70b3c-43-qned-miniled-4k-negru%2F",
 "magazin": "ozone.ro",
@@ -3086,17 +3074,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor smart LG - 43QNED81B3C, 43\", QNED, MiniLED, 4K, negru",
-"pret": 1958.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_43qned81b3c_43_qned_miniled_4k_cheren_1791866780_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-43qned81b3c-43-qned-miniled-4k-negru%2F",
-"magazin": "ozone.ro",
-"id": "8p-_1oqkCLu1",
-"brand": "LG",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-43qned81b3c-43-qned-miniled-4k-negru/",
-"pret_vechi": null
-},
-{
 "titlu": "Samsung Televizor LED Smart TV, SAMSUNG LH43BEFHLGUXEN, 43 inch, 4k, 3840 x 2160 pixeli, WiFi, USB, HDMI, Negru",
 "pret": 1980.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202512311121/369653/full/samsung-televizor-led-smart-tv-samsung-lh43befhlguxen-43-inch-4k-3840-x-2160-pixeli-wifi-usb-hdmi-negru-1058516.png",
@@ -3108,14 +3085,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor smart Philips - 43PQS8501/12, 43\", 4K, QLED, Pixel Precise, Ambilight, Dolby Atmos 20W, negru",
-"pret": 2011.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_43pqs8501_12_43_4k_qled_ambilight_cheren_1796800256_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-philips-43pqs8501-12-43-4k-qled-ambilight-negru%2F",
-"magazin": "ozone.ro",
-"id": "KKQrX-kseoDN",
-"brand": "Philips",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-philips-43pqs8501-12-43-4k-qled-ambilight-negru/",
+"titlu": "Samsung Televizor LED SAMSUNG UE43U7022F, 109 cm / 43 inch, Ultra HD 4k, Smart TV, WiFi, CI+, 50 Hz, Negru",
+"pret": 2043.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202508191322/300484/full/samsung-televizor-led-samsung-ue43u7022f-109-cm-43-inch-ultra-hd-4k-smart-tv-wifi-ci-plus-negru-781069.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fsamsung%2F300484-televizor-led-samsung-ue43u7022f-109-cm-43-inch-ultra-hd-4k-smart-tv-wifi-ci-plus-50-hz-negru%2F",
+"magazin": "dwyn.ro",
+"id": "36t2bIKJoKY_",
+"brand": "Samsung",
+"url_magazin": "https://www.dwyn.ro/televizoare/samsung/300484-televizor-led-samsung-ue43u7022f-109-cm-43-inch-ultra-hd-4k-smart-tv-wifi-ci-plus-50-hz-negru/",
 "pret_vechi": null
 },
 {
@@ -3129,6 +3106,28 @@
 "url_magazin": "https://www.dacris.net/43hl7590u-d-led-tv-43--horizon-4k-gtv-43hl7590u-d/p?skuId=228420",
 "pret_vechi": null,
 "verificat": "2026-12-16"
+},
+{
+"titlu": "Televizor smart Philips - 43PQS8501/12, 43\", 4K, QLED, Pixel Precise, Ambilight, Dolby Atmos 20W, negru",
+"pret": 2117.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_43pqs8501_12_43_4k_qled_ambilight_cheren_1796800256_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-philips-43pqs8501-12-43-4k-qled-ambilight-negru%2F",
+"magazin": "ozone.ro",
+"id": "KKQrX-kseoDN",
+"brand": "Philips",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-philips-43pqs8501-12-43-4k-qled-ambilight-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart LG - 43QNED81B3C, 43\", QNED, MiniLED, 4K, negru",
+"pret": 2117.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_43qned81b3c_43_qned_miniled_4k_cheren_1791866780_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-43qned81b3c-43-qned-miniled-4k-negru%2F",
+"magazin": "ozone.ro",
+"id": "8p-_1oqkCLu1",
+"brand": "LG",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-43qned81b3c-43-qned-miniled-4k-negru/",
+"pret_vechi": null
 },
 {
 "titlu": "Televizor QLED Horizon 43HQ8560U/D 43 inch 4K UHD TiVo QLED TV 43` HORIZON 4K-SMART 43HQ8560U/D",
@@ -3192,7 +3191,7 @@
 "titlu": "Televizoare de 50 inch",
 "nota": null,
 "in_text": "\\b50\\s*(inch|\\\")",
-"actualizat": "2026-12-26",
+"actualizat": "2026-12-30",
 "feeduri": [
 {
 "id": 235,
@@ -3224,28 +3223,6 @@
 "pret_vechi": 1739.99
 },
 {
-"titlu": "Televizor LED TCL 127 cm (50inch) 50P6K, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 1399.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4295%2F4295542%2Fled-tv-4k-50126cm-tcl-50p6-69fade477aefc.JPG&type=auto&width=500&sign=eBkGTNB0d7XfTiu23oe1vBTCAzButk_mzDgf1casSEM",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Ftcl-televizor-led-tcl-127-cm-50-50p6k-ultra-hd-4k-smart-tv-wifi-ci-4295542.html",
-"magazin": "evomag.ro",
-"id": "u8EZC0po3oUE",
-"brand": "TCL",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/tcl-televizor-led-tcl-127-cm-50-50p6k-ultra-hd-4k-smart-tv-wifi-ci-4295542.html",
-"pret_vechi": null
-},
-{
-"titlu": "Televizor smart METZ - 50MUF7000Z, 50'', 4K Ultra HD, DirectLED, HDR10, Dolby Audio-Vision, Google TV, negru",
-"pret": 1533.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_metz_50muf7000z_50_directled_4k_ultra_hd_hdr10_dolby_audio_vision_google_tv_cheren_1772139043_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-metz-50muf7000z-50-directled-4k-ultra-hd-hdr10-dolby-audio-vision-google-tv-negru%2F",
-"magazin": "ozone.ro",
-"id": "KW1KDkbM2wQB",
-"brand": "METZ",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-metz-50muf7000z-50-directled-4k-ultra-hd-hdr10-dolby-audio-vision-google-tv-negru/",
-"pret_vechi": null
-},
-{
 "titlu": "Televizor MiniLED Samsung 127 cm (50inch) UE50M1EHAUXXH, Ultra HD 4K, Smart TV, WiFi, CI+",
 "pret": 1599.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4322%2F4322522%2Ftelevizor-miniled-samsung-127-6af15dc68e6ee.JPG&type=auto&width=500&sign=7dYWlJh8NNLgYM5lxqX0XhBgEAen-S57jTvs-gE1qk4",
@@ -3268,17 +3245,6 @@
 "pret_vechi": 1699.99
 },
 {
-"titlu": "Televizor MiniLED Samsung 127 cm (50inch) UE50M70HAUXXH, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 1629.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4306%2F4306631%2Ftelevizor-miniled-samsung-127-6a5efa21408f9.JPG&type=auto&width=500&sign=ZKn7tSB4hEu6LoLMdm4CxgeIU_sZlzhUdSiUROUcxTY",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsamsung-televizor-miniled-samsung-127-cm-50-ue50m70hauxxh-ultra-hd-4k-smart-tv-wifi-ci-4306631.html",
-"magazin": "evomag.ro",
-"id": "3rSZuBIYa7f0",
-"brand": "Samsung",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-miniled-samsung-127-cm-50-ue50m70hauxxh-ultra-hd-4k-smart-tv-wifi-ci-4306631.html",
-"pret_vechi": 1899.99
-},
-{
 "titlu": "Televizor LED Samsung 127 cm (50inch) UE50U7022F, Ultra HD 4k, Smart TV, WiFi, CI+",
 "pret": 1629.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4260%2F4260443%2Ftelevizor-led-samsung-127-cm-6914484d71d91.JPG&type=auto&width=500&sign=tBONHP4QXhX3rQTPf5CWU081hbQtqUq6gjhp9HepGUA",
@@ -3290,19 +3256,8 @@
 "pret_vechi": 1699.99
 },
 {
-"titlu": "Televizor QNED LG 127 cm (50inch) 50QNED82A3B, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 1649.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4312%2F4312225%2Ftelevizor-qned-lg-127-cm-50-6a90292071c7c.JPG&type=auto&width=500&sign=vIoSF9jFMXCKd_r3vWXwdewfGC4LvfvkN2fP0-_6uHE",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Flg-televizor-qned-lg-127-cm-50-50qned82a3b-ultra-hd-4k-smart-tv-wifi-ci-4312225.html",
-"magazin": "evomag.ro",
-"id": "caU9YQqFlAZi",
-"brand": "LG",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/lg-televizor-qned-lg-127-cm-50-50qned82a3b-ultra-hd-4k-smart-tv-wifi-ci-4312225.html",
-"pret_vechi": null
-},
-{
 "titlu": "Televizor QLED CHiQ 127 cm (50inch) U50QM10V, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 1661.99,
+"pret": 1663.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4320%2F4320730%2Ftelewizor-50-cali-qled-u50qm10-6ae05920b6b82.JPG&type=auto&width=500&sign=RuwYs7et5dLCc-MT3avajEyixTf_tFh6i_8AHaTIk0Q",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fchiq-televizor-qled-chiq-127-cm-50-u50qm10v-ultra-hd-4k-smart-tv-wifi-ci-4320730.html",
 "magazin": "evomag.ro",
@@ -3312,14 +3267,25 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor smart Philips - 50PUS7001/12, 50\", 4K, LED, Pixel Precise Ultra HD, 20W RMS 2x10W Dolby Atmos, negru",
-"pret": 1746.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_50pus7001_12_50_4k_led_cheren_1787753345_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-philips-50pus7001-12-50-4k-led-negru%2F",
-"magazin": "ozone.ro",
-"id": "F2-Fdz9ARYCh",
-"brand": "Philips",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-philips-50pus7001-12-50-4k-led-negru/",
+"titlu": "Televizor QLED TCL 127 cm (50inch) 50QLED780L, Ultra HD 4K, Smart TV, WiFi, CI",
+"pret": 1699.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4317%2F4317176%2Foverlay_315b151c6322ac54cdfee567c8634f1c.png&type=auto&width=500&sign=bET1sYynP0u1Fx46tIJa3tLSb88ZbVKt6mCW3gcjaGs",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Ftcl-televizor-qled-tcl-127-cm-50-50qled780l-ultra-hd-4k-smart-tv-wifi-ci-4317176.html",
+"magazin": "evomag.ro",
+"id": "yYIy88zOKBas",
+"brand": "TCL",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/tcl-televizor-qled-tcl-127-cm-50-50qled780l-ultra-hd-4k-smart-tv-wifi-ci-4317176.html",
+"pret_vechi": 2399.99
+},
+{
+"titlu": "Televizor MiniLED Samsung 127 cm (50inch) UE50M72HAUXXH, Ultra HD 4K, Smart TV, WiFi, CI+",
+"pret": 1699.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4314%2F4314460%2Fsamsung-ue50m72hauxxh-6a9fdb1acf74f.JPG&type=auto&width=500&sign=E5aDnR8Hm7YPlp1xYNX43G5HXhtXZtWhRnMTDgnwS4k",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsamsung-televizor-miniled-samsung-127-cm-50-ue50m72hauxxh-ultra-hd-4k-smart-tv-wifi-ci-4314460.html",
+"magazin": "evomag.ro",
+"id": "B4OfQGKIgEuU",
+"brand": "Samsung",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-miniled-samsung-127-cm-50-ue50m72hauxxh-ultra-hd-4k-smart-tv-wifi-ci-4314460.html",
 "pret_vechi": null
 },
 {
@@ -3333,6 +3299,28 @@
 "url_magazin": "https://www.dacris.net/50s5l-qled-tv-fhd-50---127cm--tcl-50s5l/p?skuId=251762",
 "pret_vechi": null,
 "verificat": "2026-12-16"
+},
+{
+"titlu": "Televizor LED Samsung 127 cm (50inch) UE50U8072HUXXH, ultra HD 4K, Smart TV, WiFi, CI+",
+"pret": 1765.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4313%2F4313213%2Ftelevizor-led-samsung-127-cm-6a96c05375fa8.JPG&type=auto&width=500&sign=i1q05_EgChwveAvDAP2Cs-utKzts8e3ktXIOfn092TQ",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsamsung-televizor-led-samsung-127-cm-50-ue50u8072huxxh-ultra-hd-4k-smart-tv-wifi-ci-4313213.html",
+"magazin": "evomag.ro",
+"id": "Kj-97IcUfd1J",
+"brand": "Samsung",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-led-samsung-127-cm-50-ue50u8072huxxh-ultra-hd-4k-smart-tv-wifi-ci-4313213.html",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart Philips - 50PUS7001/12, 50\", 4K, LED, Pixel Precise Ultra HD, 20W RMS 2x10W Dolby Atmos, negru",
+"pret": 1799.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_50pus7001_12_50_4k_led_cheren_1787753345_0.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-philips-50pus7001-12-50-4k-led-negru%2F",
+"magazin": "ozone.ro",
+"id": "F2-Fdz9ARYCh",
+"brand": "Philips",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-philips-50pus7001-12-50-4k-led-negru/",
+"pret_vechi": null
 },
 {
 "titlu": "Televizor smart Hisense - 50E7S PRO, 50\", QLED, 4K, Native 144Hz, AMD FreeSync Premium Pro, HDR10+ Adaptive, Dolby Visio",
@@ -3393,7 +3381,7 @@
 },
 {
 "titlu": "Televizor Smart Philips - 50PUS8001/12, 50\", 4K, LED, Ambilight, negru",
-"pret": 2011.99,
+"pret": 2064.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_50pus8001_12_50_4k_led_ambilight_cheren_1790749055_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-philips-50pus8001-12-50-4k-led-ambilight-negru%2F",
 "magazin": "ozone.ro",
@@ -3404,24 +3392,13 @@
 },
 {
 "titlu": "Televizor smart LG - 50QNED81B3C, 50\", 4K, QNED Mini LED, 20W 2.0 AI Sound Pro, Alpha 7 AI Processor, negru",
-"pret": 2064.99,
+"pret": 2117.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_lg_50qned81b3c_50_qned_mini_led_4k_cheren_1787746691_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-lg-50qned81b3c-50-qned-mini-led-4k-negru%2F",
 "magazin": "ozone.ro",
 "id": "hMqKw2SRgUnQ",
 "brand": "LG",
 "url_magazin": "https://www.ozone.ro/product/televizor-smart-lg-50qned81b3c-50-qned-mini-led-4k-negru/",
-"pret_vechi": null
-},
-{
-"titlu": "Smart televizor TCL - 50P7L, 50'', 4K Ultra HD, QLED Premium, ONKYO 2.0 Hi-Fi System, Google TV, negru",
-"pret": 2276.99,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tcl_50p7l_50_4k_ultra_hd_qled_premium_onkyo_2_0_hi_fi_system_google_tv_cheren_1782139348_0.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Fsmart-televizor-tcl-50p7l-50-qled-4k-google-tv-negru%2F",
-"magazin": "ozone.ro",
-"id": "YMdtp0dy0hFX",
-"brand": "TCL",
-"url_magazin": "https://www.ozone.ro/product/smart-televizor-tcl-50p7l-50-qled-4k-google-tv-negru/",
 "pret_vechi": null
 },
 {
@@ -3473,13 +3450,35 @@
 },
 {
 "titlu": "Televizor smart Sony - BRAVIA 2 II K50S25M2, 50'', 4K X-Reality PRO, LCD Direct LED, Motionflow XR 200, Google TV, negru",
-"pret": 3072.99,
+"pret": 3178.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_sony_bravia_2_ii_k50s25m2_50_4k_lcd_dled_4k_x_reality_pro_motionflow_xr_200_google_t_1781851963_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-sony-bravia-2-ii-k50s25m2-50-dled-4k-negru%2F",
 "magazin": "ozone.ro",
 "id": "wRKzsPtE0VAp",
 "brand": "Sony",
 "url_magazin": "https://www.ozone.ro/product/televizor-smart-sony-bravia-2-ii-k50s25m2-50-dled-4k-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor smart Sony - BRAVIA 3 II, 50\", 4K, Direct LED, 120Hz, XR Processor™, XR Clear Image, Triluminos PRO, Live Colo",
+"pret": 3974.99,
+"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_sony_bravia_3_ii_50_65_4k_direct_led_120hz_xr_processor_xr_clear_image_triluminos_pr_1795681152_15.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-sony-bravia-3-ii-50-4k-dled-120hz-negru%2F",
+"magazin": "ozone.ro",
+"id": "lry1e1PU63ft",
+"brand": "Sony",
+"url_magazin": "https://www.ozone.ro/product/televizor-smart-sony-bravia-3-ii-50-4k-dled-120hz-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Samsung Televizor LED Samsung HG50U700FEUXEN, 127 cm / 50 inch, Ultra HD 4K, Smart TV, Mod Hotel, WiFi, CI+, Negru",
+"pret": 4045.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202512311121/385214/full/samsung-televizor-led-samsung-hg50u700feuxen-127-cm-50-inch-ultra-hd-4k-smart-tv-mod-hotel-wifi-ci-plus-negru-1181501.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fsamsung%2F385214-televizor-led-samsung-hg50u700feuxen-127-cm-50-inch-ultra-hd-4k-smart-tv-mod-hotel-wifi-ci-plus-negru%2F",
+"magazin": "dwyn.ro",
+"id": "SXCbogsWF6Ph",
+"brand": "Samsung",
+"url_magazin": "https://www.dwyn.ro/televizoare/samsung/385214-televizor-led-samsung-hg50u700feuxen-127-cm-50-inch-ultra-hd-4k-smart-tv-mod-hotel-wifi-ci-plus-negru/",
 "pret_vechi": null
 }
 ],
@@ -3497,7 +3496,7 @@
 "titlu": "Televizoare de 55 inch",
 "nota": null,
 "in_text": "\\b55\\s*(inch|\\\")",
-"actualizat": "2026-12-26",
+"actualizat": "2026-12-30",
 "feeduri": [
 {
 "id": 235,
@@ -3526,17 +3525,6 @@
 "id": "GDtRwyKt55cY",
 "brand": "TCL",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/tcl-televizor-led-tcl-139-cm-55-55p6l-ultra-hd-4k-smart-tv-wifi-ci-4327402.html",
-"pret_vechi": 1799.99
-},
-{
-"titlu": "Televizor MiniLED Samsung 139 cm (55inch) UE55M1EHAUXXH, Ultra HD 4K, Smart TV, WiFi, CI+",
-"pret": 1749.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4322%2F4322526%2Ftelevizor-miniled-samsung-139-6af165b0e5605.JPG&type=auto&width=500&sign=AdWzZHVzktHgnJQUddnpTH_GIYELENHoI0PLwg7Qswo",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsamsung-televizor-miniled-samsung-139-cm-55-ue55m1ehauxxh-ultra-hd-4k-smart-tv-wifi-ci-4322526.html",
-"magazin": "evomag.ro",
-"id": "VpgqMlWxXGhe",
-"brand": "Samsung",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-miniled-samsung-139-cm-55-ue55m1ehauxxh-ultra-hd-4k-smart-tv-wifi-ci-4322526.html",
 "pret_vechi": null
 },
 {
@@ -3571,6 +3559,17 @@
 "brand": "LG",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/lg-televizor-qned-lg-139-cm-55-55qned70a6a-ultra-hd-4k-smart-tv-wifi-ci-4291944.html",
 "pret_vechi": 1899.99
+},
+{
+"titlu": "Televizor MiniLED Samsung 139 cm (55inch) UE55M1EHAUXXH, Ultra HD 4K, Smart TV, WiFi, CI+",
+"pret": 1799.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4322%2F4322526%2Ftelevizor-miniled-samsung-139-6af165b0e5605.JPG&type=auto&width=500&sign=AdWzZHVzktHgnJQUddnpTH_GIYELENHoI0PLwg7Qswo",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsamsung-televizor-miniled-samsung-139-cm-55-ue55m1ehauxxh-ultra-hd-4k-smart-tv-wifi-ci-4322526.html",
+"magazin": "evomag.ro",
+"id": "VpgqMlWxXGhe",
+"brand": "Samsung",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/samsung-televizor-miniled-samsung-139-cm-55-ue55m1ehauxxh-ultra-hd-4k-smart-tv-wifi-ci-4322526.html",
+"pret_vechi": null
 },
 {
 "titlu": "Televizor LED LG 139 cm (55inch) 55UA75006LA, Ultra HD 4K, Smart TV, WIFI, CI+",
@@ -3626,18 +3625,6 @@
 "id": "4lb6uqTkOZrD",
 "brand": "LG",
 "url_magazin": "https://www.dacris.net/55nu85cb6la-aeu-led-tv-4k-55---138cm--lg-55nu85cb6la/p?skuId=253570",
-"pret_vechi": null,
-"verificat": "2026-12-17"
-},
-{
-"titlu": "Televizor LED Horizon Diamant 55HL5530U/C 55 inch (139 cm) 4K UHD VIDAA LED TV 55` DIAMANT 4K-SMART 55HL5530U/C",
-"pret": 2706.42,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/654661/LED-TV-55-DIAMANT-4K-SMART-55HL5530U-C-0.jpg?v=638962897064000000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F55hl5530u-c-led-tv-55--diamant-4k-smart-55hl5530u-c%2Fp%3FskuId%3D228425",
-"magazin": "dacris.net",
-"id": "bfYclTl0vqLn",
-"brand": "Horizon",
-"url_magazin": "https://www.dacris.net/55hl5530u-c-led-tv-55--diamant-4k-smart-55hl5530u-c/p?skuId=228425",
 "pret_vechi": null,
 "verificat": "2026-12-17"
 },
@@ -3701,6 +3688,17 @@
 "verificat": "2026-12-22"
 },
 {
+"titlu": "Xiaomi Televizor Xiaomi TV S Pro Mini LED 55 2026 (67524), 55 Inch, 138 CM, MINILED, 4K UHD, Smart TV, Wi-Fi, Bluetooth,",
+"pret": 3484.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202508191322/357908/full/xiaomi-xiaomi-tv-s-pro-mini-led-55-2026-67524-1010600.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fxiaomi%2F357908-televizor-xiaomi-tv-s-pro-mini-led-55-2026-67524-55-inch-138-cm-miniled-4k-uhd-smart-tv-wi-fi-bluetooth-negru%2F",
+"magazin": "dwyn.ro",
+"id": "6PRfusnCzRgX",
+"brand": "Xiaomi",
+"url_magazin": "https://www.dwyn.ro/televizoare/xiaomi/357908-televizor-xiaomi-tv-s-pro-mini-led-55-2026-67524-55-inch-138-cm-miniled-4k-uhd-smart-tv-wi-fi-bluetooth-negru/",
+"pret_vechi": null
+},
+{
 "titlu": "Televizor QLED+ Horizon 55HQ9730U/B 55 inch 4K UHD HOS 3.0 JBL QLED TV 55` HORIZON 4K-SMART 55HQ9730U/B",
 "pret": 3515.5,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/654673/QLED-TV-55-HORIZON-4K-SMART-55HQ9730U-B-0.jpg?v=638962897332570000",
@@ -3713,15 +3711,16 @@
 "verificat": "2026-12-17"
 },
 {
-"titlu": "Xiaomi Televizor Xiaomi TV S Pro Mini LED 55 2026 (67524), 55 Inch, 138 CM, MINILED, 4K UHD, Smart TV, Wi-Fi, Bluetooth,",
-"pret": 3581.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202508191322/357908/full/xiaomi-xiaomi-tv-s-pro-mini-led-55-2026-67524-1010600.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Ftelevizoare%2Fxiaomi%2F357908-televizor-xiaomi-tv-s-pro-mini-led-55-2026-67524-55-inch-138-cm-miniled-4k-uhd-smart-tv-wi-fi-bluetooth-negru%2F",
-"magazin": "dwyn.ro",
-"id": "6PRfusnCzRgX",
-"brand": "Xiaomi",
-"url_magazin": "https://www.dwyn.ro/televizoare/xiaomi/357908-televizor-xiaomi-tv-s-pro-mini-led-55-2026-67524-55-inch-138-cm-miniled-4k-uhd-smart-tv-wi-fi-bluetooth-negru/",
-"pret_vechi": null
+"titlu": "Televizor QD-MiniLED TCL 55MQLED75L 55 inch (138 cm) 4K UHD 144Hz Google TV Onkyo QD-MiniLED TV 55''(138 cm) TCL MQLED75",
+"pret": 3633.09,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1075049/overlay_757e9b4e608dda868bf02f39c350a647.png.png?v=639182043073770000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F55mqled75l-qd-miniled-tv-55---138-cm--tcl-mqled75l%2Fp%3FskuId%3D250156",
+"magazin": "dacris.net",
+"id": "eMRubSdd4JKv",
+"brand": "TCL",
+"url_magazin": "https://www.dacris.net/55mqled75l-qd-miniled-tv-55---138-cm--tcl-mqled75l/p?skuId=250156",
+"pret_vechi": null,
+"verificat": "2026-12-30"
 },
 {
 "titlu": "LG Televizor Smart LG Gallery TV LX7, 55 inch (139 cm), QNED MiniLED, 4K Ultra HD, 60 Hz, webOS 26, Negru / Argintiu",
@@ -19752,6 +19751,18 @@
 ]
 },
 {
+"slug": "adidasi-barbati",
+"tema": "incaltaminte",
+"tema_nume": "Încălțăminte",
+"titlu": "Adidași pentru bărbați",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-30",
+"feeduri": [],
+"produse": [],
+"magazine": []
+},
+{
 "slug": "adidasi-dama",
 "tema": "incaltaminte",
 "tema_nume": "Încălțăminte",
@@ -19874,6 +19885,18 @@
 "bazarulonline.ro",
 "dehaine.ro"
 ]
+},
+{
+"slug": "ghete-dama",
+"tema": "incaltaminte",
+"tema_nume": "Încălțăminte",
+"titlu": "Ghete și botine de damă",
+"nota": null,
+"in_text": null,
+"actualizat": "2026-12-30",
+"feeduri": [],
+"produse": [],
+"magazine": []
 },
 {
 "slug": "geaca-iarna-barbati",
@@ -27028,7 +27051,7 @@
 "titlu": "Baterii externe de 10.000 mAh",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-25",
+"actualizat": "2026-12-30",
 "feeduri": [
 {
 "id": 1539,
@@ -27148,15 +27171,15 @@
 "pret_vechi": null
 },
 {
-"titlu": "Baterie externa Borofone BJ80, 10000 mAh, 2x USB, 1x USB-C, 22.5 W (Alb)",
-"pret": 73.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4286%2F4286883%2Fpower-bank-borofone-bj80-10-69abe3cfaff88.jpg&type=auto&width=500&sign=1wg7LOK-5VI2bJF6vQE0w6mRy5bNlHG8C8P7yNjrq3A",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi%2Fborofone-baterie-externa-borofone-bj80-10000-mah-2x-usb-1x-usb-c-22.5-w-alb-4286883.html",
+"titlu": "Baterie Externa Baseus EnerFill FP11, 10000mAh, 15W, 1 x USB-A - 1 x USB-C, Neagra P1008210C123",
+"pret": 72.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4328%2F4328112%2Fbaterie-externa-baseus-enerfill-1-1791552377.png&type=auto&width=500&sign=Ej59_4sgLoHNOLK845ud83Vlqr1Q5zaGu54tFH_Dx3I",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftelefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi%2Fbaseus-baterie-externa-baseus-enerfill-fp11-10000mah-15w-1-x-usb-a-1-x-usb-c-neagra-p1008210c123-4328112.html",
 "magazin": "evomag.ro",
-"id": "IcnoAr497618",
-"brand": "Borofone",
-"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi/borofone-baterie-externa-borofone-bj80-10000-mah-2x-usb-1x-usb-c-22.5-w-alb-4286883.html",
-"pret_vechi": null
+"id": "t253T17j9f3g",
+"brand": "BASEUS",
+"url_magazin": "https://www.evomag.ro/telefoane-tablete-accesorii-accesorii-telefoane-acumulatori-externi/baseus-baterie-externa-baseus-enerfill-fp11-10000mah-15w-1-x-usb-a-1-x-usb-c-neagra-p1008210c123-4328112.html",
+"pret_vechi": 75.98
 },
 {
 "titlu": "XO Design Baterie externa XO Design PR251, 10000 mAh, 10 W, 2 x USB-A, neagra",
@@ -27226,7 +27249,7 @@
 },
 {
 "titlu": "Powerbank 10000 mAh Powerbank 10000 mAh",
-"pret": 100.9,
+"pret": 100.88,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/473888/Powerbank-10000-mAh-0.jpg?v=638962827705070000",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fmo6770-85-powerbank-10000-mah%2Fp%3FskuId%3D225442",
 "magazin": "dacris.net",
@@ -27259,7 +27282,7 @@
 },
 {
 "titlu": "Powerbank wireless 10000 mAh Powerbank wireless 10000 mAh",
-"pret": 160.2,
+"pret": 160.17,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/716169/Powerbank-wireless-10000-mAh-0.jpg?v=638962828489930000",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fmo6844-13-powerbank-wireless-10000-mah%2Fp%3FskuId%3D225484",
 "magazin": "dacris.net",
@@ -27506,7 +27529,7 @@
 "titlu": "SSD de 1 TB",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-25",
+"actualizat": "2026-12-30",
 "feeduri": [
 {
 "id": 1096,
@@ -27528,7 +27551,7 @@
 "produse": [
 {
 "titlu": "SSD Goodram CX400 1TB 2.5\"",
-"pret": 538.76,
+"pret": 546.42,
 "imagine": "http://www.itarena.ro/images/products/2021-12-13/original/344356_jpg.webp",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fsolid_state_drive_ssd%2Fssd_goodram_cx400_1tb_25.html",
 "magazin": "itarena.ro",
@@ -27539,7 +27562,7 @@
 },
 {
 "titlu": "SSD intern Kingston NV3, 1 TB, PCI Express 4.0 x4, NVMe, M.2",
-"pret": 964.2,
+"pret": 964.69,
 "imagine": "http://1cctv.ro/116198/ssd-intern-kingston-nv3-1-tb-pci-express-40-x4-nvme-m2.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fssd%2F37722-ssd-intern-kingston-nv3-1-tb-pci-express-40-x4-nvme-m2.html%3Futm_source%3D2performant",
 "magazin": "1cctv.ro",
@@ -27550,7 +27573,7 @@
 },
 {
 "titlu": "SSD Samsung 990 EVO 1TB PCI Express 4.0",
-"pret": 1030.54,
+"pret": 1030.5,
 "imagine": "http://1cctv.ro/167641/ssd-samsung-990-evo-1tb-pci-express-40.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fssd%2F43135-ssd-samsung-990-evo-1tb-pci-express-40.html%3Futm_source%3D2performant",
 "magazin": "1cctv.ro",
@@ -27561,7 +27584,7 @@
 },
 {
 "titlu": "SSD extern Kingston XS1000R, 1 TB, USB 3.2 Gen 2, Rosu",
-"pret": 1209.28,
+"pret": 1209.9,
 "imagine": "http://1cctv.ro/116201/ssd-extern-kingston-xs1000r-1-tb-usb-32-gen-2-rosu.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fhdd-extern%2F37725-ssd-extern-kingston-xs1000r-1-tb-usb-32-gen-2-rosu.html%3Futm_source%3D2performant",
 "magazin": "1cctv.ro",
@@ -27572,7 +27595,7 @@
 },
 {
 "titlu": "SSD Samsung 9100 PRO 1TB NVMe PCIe 5.0",
-"pret": 1474.12,
+"pret": 1474.07,
 "imagine": "http://1cctv.ro/164611/ssd-samsung-9100-pro-1tb-nvme-pcie-50.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fssd%2F41275-ssd-samsung-9100-pro-1tb-nvme-pcie-50.html%3Futm_source%3D2performant",
 "magazin": "1cctv.ro",
@@ -27583,7 +27606,7 @@
 },
 {
 "titlu": "SSD Extern Western Digital My Passport SSD 1TB USB 3.2 Gold",
-"pret": 1656.87,
+"pret": 1680.44,
 "imagine": "http://www.itarena.ro/images/products/2021-03-22/original/318613_jpg.webp",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fsolid_state_drive_ssd%2Fssd_extern_western_digital_my_passport_ssd_1tb_usb_32_gold.html",
 "magazin": "itarena.ro",
@@ -27605,7 +27628,7 @@
 "titlu": "Plăci video NVIDIA RTX",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-25",
+"actualizat": "2026-12-30",
 "feeduri": [
 {
 "id": 1096,
@@ -27703,30 +27726,30 @@
 "pret_vechi": null
 },
 {
-"titlu": "Placa video GIGABYTE RTX 5050 WINDFORCE OC 8GB GDDR6 128-bit",
-"pret": 2399.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4261%2F4261156%2Fplaca-video-gigabyte-rtx-5050-691b1b3a99066.jpg&type=auto&width=500&sign=nA2dQW93Zi3wgC44s0XUYVA7fb97qPIqdCbOdw4O3Ps",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fcomponente-pc-gaming-placi-video%2Fgigabyte-placa-video-gigabyte-rtx-5050-windforce-oc-8gb-gddr6-128-bit-4261156.html",
+"titlu": "Placa video PALIT GeForce RTX 5060 Ti INFINITY 3 16GB 128-Bit GDDR7 DLSS 4.0",
+"pret": 2518.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4219%2F4219824%2Fplaca-video-palit-geforce-rtx-6819e2a4b63d6.png&type=auto&width=500&sign=JWYjkeU8IunG9hnkbHElvJ54cv5z3cRzJqmH3rXzlbw",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fcomponente-pc-gaming-placi-video%2Fpalit-placa-video-palit-geforce-rtx-5060-ti-infinity-3-16gb-128-bit-gddr7-dlss-4.0-4219824.html",
 "magazin": "evomag.ro",
-"id": "1Du1EsBtbCbt",
-"brand": "GIGABYTE",
-"url_magazin": "https://www.evomag.ro/componente-pc-gaming-placi-video/gigabyte-placa-video-gigabyte-rtx-5050-windforce-oc-8gb-gddr6-128-bit-4261156.html",
+"id": "6lIgja8R0YEB",
+"brand": "Palit",
+"url_magazin": "https://www.evomag.ro/componente-pc-gaming-placi-video/palit-placa-video-palit-geforce-rtx-5060-ti-infinity-3-16gb-128-bit-gddr7-dlss-4.0-4219824.html",
 "pret_vechi": null
 },
 {
-"titlu": "Placa video MSI RTX 5050 SHADOW 2X OC 8GB GDDR6 128-bit",
-"pret": 2399.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4238%2F4238372%2Fmsi-geforce-rtx-5050-8g-shadow-688a122415319.png&type=auto&width=500&sign=Y78FMrbX_w6ncYHOQ71U0cboVjmcJJwuOXxv9CsuAvg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fcomponente-pc-gaming-placi-video%2Fmsi-placa-video-msi-rtx-5050-shadow-2x-oc-8gb-gddr6-128-bit-4238372.html",
+"titlu": "Placa video Gainward GeForce RTX 5060 Ti Python III OC 16GB 128-Bit GDDR7 DLSS 4.0",
+"pret": 2599.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4245%2F4245612%2Fplaca-video-gainward-geforce-r-68b95b31ba83c.png&type=auto&width=500&sign=vtJ-2VEVw6H0Kcis4zMzy1f6ybM2BPE4sWyIIWVrHXs",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Fcomponente-pc-gaming-placi-video%2Fgainward-placa-video-gainward-geforce-rtx-5060-ti-python-iii-oc-16gb-128-bit-gddr7-dlss-4.0-4245612.html",
 "magazin": "evomag.ro",
-"id": "tLHuhelokPRK",
-"brand": "MSI",
-"url_magazin": "https://www.evomag.ro/componente-pc-gaming-placi-video/msi-placa-video-msi-rtx-5050-shadow-2x-oc-8gb-gddr6-128-bit-4238372.html",
+"id": "b6JDiAUTgdTO",
+"brand": "GainWard",
+"url_magazin": "https://www.evomag.ro/componente-pc-gaming-placi-video/gainward-placa-video-gainward-geforce-rtx-5060-ti-python-iii-oc-16gb-128-bit-gddr7-dlss-4.0-4245612.html",
 "pret_vechi": null
 },
 {
 "titlu": "Gigabyte Placa video Gigabyte GeForce RTX 5060 WINDFORCE MAX OC V2, 8GB GDDR7, 128-bit",
-"pret": 3718.99,
+"pret": 3501.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/507973/full/gigabyte-geforce-rtx-5060-windforce-max-oc-v2-8gb-gddr7-128-bit-pcie-5-0-2-x-hdmi-2-x-dp-negru-1630963.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fplaci-video%2Fgigabyte%2F507973-placa-video-gigabyte-geforce-rtx-5060-windforce-max-oc-v2-8gb-gddr7-128-bit%2F",
 "magazin": "dwyn.ro",
@@ -27737,7 +27760,7 @@
 },
 {
 "titlu": "Gigabyte Placa video Gigabyte GeForce RTX 5060 GAMING OC V2, 8GB GDDR7, 128-bit",
-"pret": 3777.99,
+"pret": 3776.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/481231/full/gigabyte-placa-video-gigabyte-geforce-rtx-5060-gaming-oc-v2-8gb-gddr7-128-bit-1652026.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fplaci-video%2Fgigabyte%2F481231-placa-video-gigabyte-geforce-rtx-5060-gaming-oc-v2-8gb-gddr7-128-bit%2F",
 "magazin": "dwyn.ro",
@@ -27758,8 +27781,30 @@
 "pret_vechi": null
 },
 {
+"titlu": "MSI Placa video MSI GeForce RTX 5060 Ti SHADOW 2X OC PLUS 8GB GDDR7 128-bit DLSS 4.0",
+"pret": 4148.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202508191322/343049/full/msi-geforce-rtx-5060-ti-8g-shadow-2x-oc-plus-gddr7-128-bit-negru-g506t-8s2cp-904394.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fplaci-video%2Fmsi%2F343049-placa-video-msi-geforce-rtx-5060-ti-shadow-2x-oc-plus-8gb-gddr7-128-bit-dlss-4-0%2F",
+"magazin": "dwyn.ro",
+"id": "pCuEoxYQPmFY",
+"brand": "MSI",
+"url_magazin": "https://www.dwyn.ro/placi-video/msi/343049-placa-video-msi-geforce-rtx-5060-ti-shadow-2x-oc-plus-8gb-gddr7-128-bit-dlss-4-0/",
+"pret_vechi": null
+},
+{
+"titlu": "Gigabyte Placa video Gigabyte GeForce RTX 5060 Ti WINDFORCE MAX OC, 16GB GDDR7, 128-bit, boost 2587 MHz, Negru",
+"pret": 5493.99,
+"imagine": "https://www.dwyn.ro/images/products/img_202611101603/508000/full/gigabyte-placa-video-gigabyte-geforce-rtx-5060-ti-windforce-max-oc-16g-16-gb-128-bit-gddr7-1631086.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fplaci-video%2Fgigabyte%2F508000-placa-video-gigabyte-geforce-rtx-5060-ti-windforce-max-oc-16gb-gddr7-128-bit-boost-2587-mhz-negru%2F",
+"magazin": "dwyn.ro",
+"id": "XrFz8lT0Vugo",
+"brand": "Gigabyte",
+"url_magazin": "https://www.dwyn.ro/placi-video/gigabyte/508000-placa-video-gigabyte-geforce-rtx-5060-ti-windforce-max-oc-16gb-gddr7-128-bit-boost-2587-mhz-negru/",
+"pret_vechi": null
+},
+{
 "titlu": "PNY Placa video PNY GeForce RTX 5060 Ti EPIC-X RGB OC Triple Fan, 16GB GDDR7, 128-bit",
-"pret": 5602.99,
+"pret": 5603.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202611101603/508033/full/pny-geforce-rtx-5060-ti-16gb-epic-x-rgb-oc-triple-fan-gddr7-128-bit-negru-1631239.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fplaci-video%2Fpny%2F508033-placa-video-pny-geforce-rtx-5060-ti-epic-x-rgb-oc-triple-fan-16gb-gddr7-128-bit%2F",
 "magazin": "dwyn.ro",
@@ -27770,35 +27815,13 @@
 },
 {
 "titlu": "INNO3D Placa video INNO3D NVIDIA GeForce RTX 5060 Ti TWIN X2 OC, 16 GB GDDR7, 128-bit DLSS 4.0, Alb",
-"pret": 5764.99,
+"pret": 5767.99,
 "imagine": "https://www.dwyn.ro/images/products/img_202508191322/363707/full/inno3d-placa-video-inno3d-nvidia-geforce-rtx-5060-ti-twin-x2-oc-16-gb-gddr7-128-bit-dlss-4-0-alb-1021955.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fplaci-video%2Finno3d%2F363707-placa-video-inno3d-nvidia-geforce-rtx-5060-ti-twin-x2-oc-16-gb-gddr7-128-bit-dlss-4-0-alb%2F",
 "magazin": "dwyn.ro",
 "id": "a9YAroo2Zlkd",
 "brand": "INNO3D",
 "url_magazin": "https://www.dwyn.ro/placi-video/inno3d/363707-placa-video-inno3d-nvidia-geforce-rtx-5060-ti-twin-x2-oc-16-gb-gddr7-128-bit-dlss-4-0-alb/",
-"pret_vechi": null
-},
-{
-"titlu": "Gigabyte Placa video Gigabyte GeForce RTX 5060 Ti WINDFORCE MAX OC, 16GB GDDR7, 128-bit, boost 2587 MHz, Negru",
-"pret": 5965.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/508000/full/gigabyte-placa-video-gigabyte-geforce-rtx-5060-ti-windforce-max-oc-16g-16-gb-128-bit-gddr7-1631086.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fplaci-video%2Fgigabyte%2F508000-placa-video-gigabyte-geforce-rtx-5060-ti-windforce-max-oc-16gb-gddr7-128-bit-boost-2587-mhz-negru%2F",
-"magazin": "dwyn.ro",
-"id": "XrFz8lT0Vugo",
-"brand": "Gigabyte",
-"url_magazin": "https://www.dwyn.ro/placi-video/gigabyte/508000-placa-video-gigabyte-geforce-rtx-5060-ti-windforce-max-oc-16gb-gddr7-128-bit-boost-2587-mhz-negru/",
-"pret_vechi": null
-},
-{
-"titlu": "Gigabyte Placa video Gigabyte AORUS GeForce RTX 5070 INFINITY, 12 GB GDDR7, 192-bit, PCIe 5.0",
-"pret": 6636.99,
-"imagine": "https://www.dwyn.ro/images/products/img_202611101603/456244/full/gigabyte-placa-video-gigabyte-aorus-geforce-rtx-5070-infinity-12-gb-gddr7-192-bit-pcie-5-0-1651960.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dwyn.ro%2Fplaci-video%2Fgigabyte%2F456244-placa-video-gigabyte-aorus-geforce-rtx-5070-infinity-12-gb-gddr7-192-bit-pcie-5-0%2F",
-"magazin": "dwyn.ro",
-"id": "IqkNJdwH5XTB",
-"brand": "Gigabyte",
-"url_magazin": "https://www.dwyn.ro/placi-video/gigabyte/456244-placa-video-gigabyte-aorus-geforce-rtx-5070-infinity-12-gb-gddr7-192-bit-pcie-5-0/",
 "pret_vechi": null
 }
 ],
@@ -27814,7 +27837,7 @@
 "titlu": "Drone cu cameră",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-25",
+"actualizat": "2026-12-30",
 "feeduri": [
 {
 "id": 6119,
@@ -27830,17 +27853,6 @@
 }
 ],
 "produse": [
-{
-"titlu": "Drona E88 PRO 4K brate pliabile 2 camere wifi buton de Return To Home camera 4k HD cu transmisie live pe telefon",
-"pret": 139.99,
-"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/drona_e88_pro_4k_brate_pliabile_2_camere_wifi_buton_de_return_to_home_camera_4k_hd_cu_transmisie_live_pe_telefon.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Fdrona-e88-pro-4k-brate-pliabile-2-camere-wifi-buton-de-return-to-home-camera-4k-hd-cu-transmisie-live-pe-telefon",
-"magazin": "gave.ro",
-"id": "QWPcXJ2S_4-x",
-"brand": "GAVE",
-"url_magazin": "https://gave.ro/drona-e88-pro-4k-brate-pliabile-2-camere-wifi-buton-de-return-to-home-camera-4k-hd-cu-transmisie-live-pe-telefon",
-"pret_vechi": 320.0
-},
 {
 "titlu": "Drona Engros, pliabila, cu camera ULTRA HD, SKY-769",
 "pret": 254.38,
@@ -27954,7 +27966,7 @@
 "titlu": "Camere de supraveghere Wi-Fi",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-25",
+"actualizat": "2026-12-30",
 "feeduri": [
 {
 "id": 6119,
@@ -27983,17 +27995,6 @@
 "id": "UWT8bRvmR0T_",
 "brand": "",
 "url_magazin": "https://bazarulonline.ro/camer-supraveghere-wifi-interior-4mp-engros-pan-tilt-360-baby-monitor-detectie-ai-viziune-nocturn-audio-bidirecional-alarm-control-vocal",
-"pret_vechi": null
-},
-{
-"titlu": "UB Camera de supraveghere 1920x1080p cu 8 LED Wifi 2MP zoom digital 4X",
-"pret": 60.15,
-"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/camera_de_supraveghere_1920x1080p_cu_8_led_wifi_2mp_zoom_digital_4x.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Fub-camera-de-supraveghere-1920x1080p-cu-8-led-wifi-2mp-zoom-digital-4x",
-"magazin": "gave.ro",
-"id": "hrlBjh8sFUO5",
-"brand": "GAVE",
-"url_magazin": "https://gave.ro/ub-camera-de-supraveghere-1920x1080p-cu-8-led-wifi-2mp-zoom-digital-4x",
 "pret_vechi": null
 },
 {
@@ -28061,6 +28062,17 @@
 "brand": "",
 "url_magazin": "https://bazarulonline.ro/camer-de-supraveghere-wifi-smart-tripl-engros-tip-bec-e27-3-lentile-vizualizare-panoramic-360-ecran-triplu-night-vision-ir-audio-bidirecional-detectare-micare-alb",
 "pret_vechi": null
+},
+{
+"titlu": "Camera supraveghere WiFi 8177HJ tip bec cu soclu E27 vedere nocturna",
+"pret": 78.09,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/271124281/image-3eab14dc39754bf8b44f91ff9975f200.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fcamera-supraveghere-wifi-8177hj-tip-bec-cu-soclu-e27-vedere-nocturna-9073149%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "zblFHi9M2XVY",
+"brand": "MIKI",
+"url_magazin": "https://infinity.ro/camera-supraveghere-wifi-8177hj-tip-bec-cu-soclu-e27-vedere-nocturna-9073149/p?utm_source=2performant",
+"pret_vechi": 181.5
 },
 {
 "titlu": "Cameră de Supraveghere WiFi Tip Bec E27 Engros, Lentilă Dublă, 1080P, Monitorizare Duală, Urmărire Automată, Control PTZ",
@@ -28162,6 +28174,17 @@
 "pret_vechi": null
 },
 {
+"titlu": "Camera de supraveghere ROTUNDA model Andowl Q S710 WiFi 1080p Full HD rotatie 360 grade Night Vision",
+"pret": 133.0,
+"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/camera_de_supraveghere_rotunda_model_andowl_q_s710_wifi_1080p_full_hd_rotatie_360_grade_night_vision.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Fcamera-de-supraveghere-rotunda-model-andowl-q-s710-wifi-1080p-full-hd-rotatie-360-grade-night-vision",
+"magazin": "gave.ro",
+"id": "ff927f16c",
+"brand": "GAVE",
+"url_magazin": "https://gave.ro/camera-de-supraveghere-rotunda-model-andowl-q-s710-wifi-1080p-full-hd-rotatie-360-grade-night-vision",
+"pret_vechi": 225.0
+},
+{
 "titlu": "Camera de supraveghere Clip Sonic X95PC, Wifi",
 "pret": 136.49,
 "imagine": "https://infinityro.vteximg.com.br/arquivos/ids/268737764/image-41578ef89bdc4d76bba1e56702028d44.jpg",
@@ -28184,17 +28207,6 @@
 "pret_vechi": 309.0
 },
 {
-"titlu": "UB Camera Supraveghere WiFi BT Ultra HD 4 Lentile Unghi Larg Zoom 8X Night Vision Autotracking Audio Bidirectional",
-"pret": 141.76,
-"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/Screenshot%202026-04-07%20at%2010.52.42.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Fub-camera-supraveghere-wifi-bt-ultra-hd-4-lentile-unghi-larg-zoom-8x-night-vision-autotracking-audio-bidirectional",
-"magazin": "gave.ro",
-"id": "kCbWlWMVepaJ",
-"brand": "GAVE",
-"url_magazin": "https://gave.ro/ub-camera-supraveghere-wifi-bt-ultra-hd-4-lentile-unghi-larg-zoom-8x-night-vision-autotracking-audio-bidirectional",
-"pret_vechi": null
-},
-{
 "titlu": "Camera de supraveghere Andowl Q S805 smart bulb PTZ WIFI 2.4G 1080P tip bec E27 cu senzor de miscare",
 "pret": 143.99,
 "imagine": "https://gave.ro/image/catalog/CATEGORII_OK/camera_de_supraveghere_andowl_q_s805_smart_bulb_ptz_wifi_2.4g_1080p_tip_bec_e27_cu_senzor_de_miscare.png",
@@ -28206,26 +28218,15 @@
 "pret_vechi": 255.0
 },
 {
-"titlu": "Camera supraveghere video WIFI Ezviz CS-H3C-R100-1K3WKFL Senzor:1/2.7\" Progressive Scan CMOSRezolutie 3MP,2304 × 1296 Le",
-"pret": 172.89,
-"imagine": "http://1cctv.ro/110943/camera-supraveghere-video-wifi-ezviz-cs-h3c-r100-1k3wkfl-senzor1-27-progressive-scan-cmosrezolutie-3mp2304-x-1296-lentila4m.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fcamere-ip-hikvision%2F34861-camera-supraveghere-video-wifi-ezviz-cs-h3c-r100-1k3wkfl-senzor1-27-progressive-scan-cmosrezolutie-3mp2304-x-1296-lentila4m.html%3Futm_source%3D2performant",
-"magazin": "1cctv.ro",
-"id": "qZ-nLzclhbM9",
-"brand": "EZVIZ",
-"url_magazin": "https://1cctv.ro/ro/camere-ip-hikvision/34861-camera-supraveghere-video-wifi-ezviz-cs-h3c-r100-1k3wkfl-senzor1-27-progressive-scan-cmosrezolutie-3mp2304-x-1296-lentila4m.html?utm_source=2performant",
-"pret_vechi": null
-},
-{
-"titlu": "Camera Supraveghere WiFi SriHome SH064 – 8MP, Audio, IR",
-"pret": 183.8,
-"imagine": "http://1cctv.ro/164467/camera-supraveghere-wifi-srihome-sh064-8mp-audio-ir.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fcamere-supraveghere-wireless-sricam-srihome%2F41156-camera-supraveghere-wifi-srihome-sh064-8mp-audio-ir.html%3Futm_source%3D2performant",
-"magazin": "1cctv.ro",
-"id": "0eWE8SmQ046r",
-"brand": "Sricam",
-"url_magazin": "https://1cctv.ro/ro/camere-supraveghere-wireless-sricam-srihome/41156-camera-supraveghere-wifi-srihome-sh064-8mp-audio-ir.html?utm_source=2performant",
-"pret_vechi": null
+"titlu": "Camera de Supraveghere Wifi IP66 Hd wireless 2 MP 1920 x 1080 pixeli ALB",
+"pret": 161.1,
+"imagine": "https://gave.ro/image/catalog/CATEGORII_OK/Screenshot%202026-03-10%20at%2012.29.44.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fgave.ro%2Fcamera-de-supraveghere-wifi-ip66-hd-wireless-2-mp-1920-x-1080-pixeli-alb",
+"magazin": "gave.ro",
+"id": "OKDcuZY-YTEZ",
+"brand": "GAVE",
+"url_magazin": "https://gave.ro/camera-de-supraveghere-wifi-ip66-hd-wireless-2-mp-1920-x-1080-pixeli-alb",
+"pret_vechi": 350.0
 },
 {
 "titlu": "Camera de supraveghere, Q1, 3MP, 360°, Wifi, rotire, comunicare bidirectionala, vedere nocturna, senzor miscare",
@@ -28237,10 +28238,20 @@
 "brand": "Spionescu",
 "url_magazin": "https://infinity.ro/camera-de-supraveghere-q1-3mp-360-wifi-rotire-comunicare-bidirectionala-vedere-nocturna-senzor-miscare-1091868/p?utm_source=2performant",
 "pret_vechi": 249.01
+},
+{
+"titlu": "Mini camera de supraveghere SX82, WiFi, tip baby monitor, HD, infrarosu, senzor de miscare, negru",
+"pret": 206.85,
+"imagine": "https://infinityro.vteximg.com.br/arquivos/ids/266496245/image-ee4b1e18e47841acb23c082809db9aad.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Finfinity.ro%2Fmini-camera-de-supraveghere-sx82-wifi-tip-baby-monitor-hd-infrarosu-senzor-de-miscare-negru-1175363%2Fp%3Futm_source%3D2performant",
+"magazin": "infinity.ro",
+"id": "EQr4kfs_wOZp",
+"brand": "Divendi-ro",
+"url_magazin": "https://infinity.ro/mini-camera-de-supraveghere-sx82-wifi-tip-baby-monitor-hd-infrarosu-senzor-de-miscare-negru-1175363/p?utm_source=2performant",
+"pret_vechi": 293.39
 }
 ],
 "magazine": [
-"1cctv.ro",
 "bazarulonline.ro",
 "gave.ro",
 "infinity.ro"
