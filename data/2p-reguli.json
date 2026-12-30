@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-12-29",
+"actualizat": "2026-12-30",
 "magazine": {
 "10qaroma.ro": {
 "cupoane": "yes",
@@ -292,6 +292,11 @@
 "cashback": "yes"
 },
 "bigiottos.com": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
+"bijuteriairis.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"
@@ -1427,6 +1432,11 @@
 "cashback": "yes"
 },
 "maprofi.ro": {
+"cupoane": "yes",
+"google_ads": "yes",
+"cashback": "yes"
+},
+"maranc.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
 "cashback": "yes"

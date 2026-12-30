@@ -1,6 +1,6 @@
 {
 "_nota": "Generat de scripts/criterii_produse.py. Doar pagini aprobate, doar produse cu pretul confirmat pe site-ul magazinului.",
-"actualizat": "2026-12-29",
+"actualizat": "2026-12-30",
 "criterii": [
 {
 "slug": "espressor-automat",
@@ -30,18 +30,6 @@
 ],
 "produse": [
 {
-"titlu": "Espressor Automat BEKO CaffeExperto CEG7302B, 2l, 1350W, 19 Bar, 6 tipuri de bauturi, Sistem spumare lapte, Negru-Argint",
-"pret": 1599.0,
-"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-automat-beko-caffeexperto-ceg7302b-2l-1350w-19-bar-negru-argintiu-186438.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-automat-beko-caffeexperto-ceg7302b-2l-1350w-19-bar-negru-argintiu.html",
-"magazin": "brico.ro",
-"id": "8qJnLNYg1mwf",
-"brand": "BEKO",
-"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-beko-caffeexperto-ceg7302b-2l-1350w-19-bar-negru-argintiu.html",
-"pret_vechi": 2267.0,
-"verificat": "2026-12-19"
-},
-{
 "titlu": "Espressor automat Philips Series 2300 EP2333/40 automat boabe Alb",
 "pret": 1879.55,
 "imagine": "http://www.itarena.ro/images/products/2026-11-03/original/536253_jpg.webp",
@@ -52,42 +40,6 @@
 "url_magazin": "https://www.itarena.ro/expressor_cafea/espressor_automat_philips_series_2300_ep233340_automat_boabe_alb.html",
 "pret_vechi": null,
 "verificat": "2026-12-26"
-},
-{
-"titlu": "Espressor automat Krups Sensation EA910B10, 1450W, 15 bari, 5 retete, ecran tactil, rezervor cafea 260g, duza de abur, S",
-"pret": 1999.0,
-"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-automat-krups-sensation-ea910b10-1450w-15-bari-5-retete-ecran-tactil-rezervor-cafea-260g-duza-de-abur-sistem-thermoblock-compact-n-652608.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-automat-krups-sensation-ea910b10-1450w-15-bari-5-retete-ecran-tactil-rezervor-cafea-260g-duza-de-abur-sistem-thermoblock-compact-n.html",
-"magazin": "brico.ro",
-"id": "qDWiMhuD8NLe",
-"brand": "Krups",
-"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-krups-sensation-ea910b10-1450w-15-bari-5-retete-ecran-tactil-rezervor-cafea-260g-duza-de-abur-sistem-thermoblock-compact-n.html",
-"pret_vechi": null,
-"verificat": "2026-12-19"
-},
-{
-"titlu": "Espressor automat Philips EP1223/00, 1200, tip espressor automat, purete w 1500, calitate superioara pentru baia ta",
-"pret": 2123.0,
-"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-automat-philips-ep1223-00-1200-tip-espressor-automat-purete-w-1500-calitate-superioara-pentru-baia-ta-748325.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-automat-philips-ep1223-00-1200-tip-espressor-automat-purete-w-1500-calitate-superioara-pentru-baia-ta.html",
-"magazin": "brico.ro",
-"id": "A113cdHgCp8a",
-"brand": "Philips",
-"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-philips-ep1223-00-1200-tip-espressor-automat-purete-w-1500-calitate-superioara-pentru-baia-ta.html",
-"pret_vechi": 2654.0,
-"verificat": "2026-12-19"
-},
-{
-"titlu": "Espressor automat ZILAN Baristouch Extra ZLN9000, rasnita integrata, 15 bari, rezervor apa 1.8L, 7 bauturi, 1725W",
-"pret": 2448.0,
-"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-automat-zilan-baristouch-extra-zln9000-rasnita-integrata-15-bari-rezervor-apa-1-8l-7-bauturi-1725w-877098.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-automat-zilan-baristouch-extra-zln9000-rasnita-integrata-15-bari-rezervor-apa-1-8l-7-bauturi-1725w.html",
-"magazin": "brico.ro",
-"id": "VISUx_Tn5xiZ",
-"brand": "Zilan",
-"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-automat-zilan-baristouch-extra-zln9000-rasnita-integrata-15-bari-rezervor-apa-1-8l-7-bauturi-1725w.html",
-"pret_vechi": 3060.0,
-"verificat": "2026-12-19"
 },
 {
 "titlu": "Espressor automat Krups Espresseria EA816170, 1450W, 15 bari, 3 trepte de temperatura, rezervor boabe 260g, rezervor apa",
@@ -256,7 +208,7 @@
 "titlu": "Laptopuri cu Intel Core i7",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-25",
+"actualizat": "2026-12-30",
 "feeduri": [
 {
 "id": 8937,
@@ -277,16 +229,16 @@
 "verificat": "2026-12-25"
 },
 {
-"titlu": "Laptop Dell Pro 15 Essential 15.6`, Core i7-1355U, 16GB RAM, 1TB SSD, Windows 11 Pro DL PV15250 FHD i7-1355U 16 1 W11P",
-"pret": 6943.81,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1061125/4d2d22e47d9ba089f506a224a7cb83d0.jpeg.jpg?v=639125890573900000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fpv15250_rplu_008_p8l-dl-pv15250-fhd-i7-1355u-16-1-w11p%2Fp%3FskuId%3D246172",
+"titlu": "Laptop Dell Pro 15 Essential 15.6`, Core i7-1355U, 16GB RAM, 1TB SSD, Ubuntu DL PV15250 FHD i7-1355U 16 1 UBU",
+"pret": 5869.86,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1073226/8ccc702102e7e2c697a8ae34db84e477.png.png?v=639155269245930000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fpv15250_rplu_008_p8l_ubu-dl-pv15250-fhd-i7-1355u-16-1-ubu%2Fp%3FskuId%3D249314",
 "magazin": "dacris.net",
-"id": "lMeaKNMASwju",
+"id": "VpIKy0bJJQmi",
 "brand": "Dell",
-"url_magazin": "https://www.dacris.net/pv15250_rplu_008_p8l-dl-pv15250-fhd-i7-1355u-16-1-w11p/p?skuId=246172",
+"url_magazin": "https://www.dacris.net/pv15250_rplu_008_p8l_ubu-dl-pv15250-fhd-i7-1355u-16-1-ubu/p?skuId=249314",
 "pret_vechi": null,
-"verificat": "2026-12-25"
+"verificat": "2026-12-30"
 },
 {
 "titlu": "Laptop gaming Acer Predator Helios Neo 16, Core i7-14650HX, 16GB RAM, 512GB SSD, RTX 5060, Free DOS PHN16 WUXGA I7-14650",
@@ -309,18 +261,6 @@
 "id": "jx2NCV4WxSvm",
 "brand": "ASUS",
 "url_magazin": "https://www.dacris.net/fx610jp-tu003-as-16-i7-14650hx-16-512-5070-wuxga-dos/p?skuId=259082",
-"pret_vechi": null,
-"verificat": "2026-12-25"
-},
-{
-"titlu": "Laptop gaming ASUS ROG Strix G16 16`, Core i7-14650HX, 16GB RAM, 512GB SSD, RTX 5070, Free DOS AS 16 I7-14650HX 16 512 5",
-"pret": 13968.39,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116238/1b9143777b4f55dcfcf414d4ea313284.png.png?v=639319462355770000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fg615jpr-ts279-as-16-i7-14650hx-16-512-5070-dos%2Fp%3FskuId%3D259083",
-"magazin": "dacris.net",
-"id": "LCOsgq2rwXA-",
-"brand": "ASUS",
-"url_magazin": "https://www.dacris.net/g615jpr-ts279-as-16-i7-14650hx-16-512-5070-dos/p?skuId=259083",
 "pret_vechi": null,
 "verificat": "2026-12-25"
 }
@@ -924,42 +864,6 @@
 "verificat": "2026-12-22"
 },
 {
-"titlu": "Monitor LED AOC U27B3A 27\" 4K Ultra HD 60Hz HDMI DP Black",
-"pret": 1306.63,
-"imagine": "http://www.itarena.ro/images/products/2024-11-05/original/474614_jpg.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fmonitoare%2Fmonitor_led_aoc_u27b3a_27_4k_ultra_hd_60hz_hdmi_dp_black.html",
-"magazin": "itarena.ro",
-"id": "_T3V6Hs1pC1k",
-"brand": "AOC",
-"url_magazin": "https://www.itarena.ro/monitoare/monitor_led_aoc_u27b3a_27_4k_ultra_hd_60hz_hdmi_dp_black.html",
-"pret_vechi": null,
-"verificat": "2026-12-19"
-},
-{
-"titlu": "Monitor LED Gigabyte G27U 27\" 4K Ultra HD 160Hz 1ms Black",
-"pret": 1434.38,
-"imagine": "http://www.itarena.ro/images/products/2026-05-18/original/517770_jpg.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fmonitoare%2Fmonitor_led_gigabyte_g27u_27_4k_ultra_hd_160hz_1ms_black.html",
-"magazin": "itarena.ro",
-"id": "rHpH21i0rUHj",
-"brand": "Gigabyte",
-"url_magazin": "https://www.itarena.ro/monitoare/monitor_led_gigabyte_g27u_27_4k_ultra_hd_160hz_1ms_black.html",
-"pret_vechi": null,
-"verificat": "2026-12-19"
-},
-{
-"titlu": "Monitor LED MSI MAG 272URDF E16 27\" Dual Mode 4K UHD/FHD 160/320Hz 0.5ms Black",
-"pret": 1533.3,
-"imagine": "http://www.itarena.ro/images/products/2026-09-29/original/529975_jpg.webp",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fmonitoare%2Fmonitor_led_msi_mag_272urdf_e16_27_dual_mode_4k_uhdfhd_160320hz_05ms_black.html",
-"magazin": "itarena.ro",
-"id": "qu5_DNebat3U",
-"brand": "MSI",
-"url_magazin": "https://www.itarena.ro/monitoare/monitor_led_msi_mag_272urdf_e16_27_dual_mode_4k_uhdfhd_160320hz_05ms_black.html",
-"pret_vechi": null,
-"verificat": "2026-12-19"
-},
-{
 "titlu": "Monitor gaming Gigabyte G27U 27 inch SS IPS 4K UHD 160Hz Monitor gaming Gigabyte 27` G27U",
 "pret": 1544.2,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/1062650/0f72223359e9048c86ad8343a2763490.png.png?v=639137982498230000",
@@ -970,18 +874,6 @@
 "url_magazin": "https://www.dacris.net/g27u-monitor-gaming-gigabyte-27--g27u/p?skuId=246438",
 "pret_vechi": null,
 "verificat": "2026-12-22"
-},
-{
-"titlu": "Monitor gaming Gigabyte G27UP 27 inch IPS 4K UHD 160Hz Dual Mode FHD 320Hz GIGABYTE Gaming Monitor 27` G27UP",
-"pret": 1681.5,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1064911/d51b91e496f3b0c6d541795938ef5218.png.png?v=639148350917470000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fg27up-gigabyte-gaming-monitor-27--g27up%2Fp%3FskuId%3D246760",
-"magazin": "dacris.net",
-"id": "ox1SdkxBSZFZ",
-"brand": "Gigabyte",
-"url_magazin": "https://www.dacris.net/g27up-gigabyte-gaming-monitor-27--g27up/p?skuId=246760",
-"pret_vechi": null,
-"verificat": "2026-12-19"
 },
 {
 "titlu": "Monitor Samsung LS27H800UAUXEN 27 inch IPS 4K UHD 60Hz Monitor Samsung 27` LS27H800UAUXEN",
@@ -1021,8 +913,7 @@
 }
 ],
 "magazine": [
-"dacris.net",
-"itarena.ro"
+"dacris.net"
 ],
 "publicat": true
 }

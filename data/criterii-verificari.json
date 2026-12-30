@@ -1343,20 +1343,12 @@
 "pret": 5073.05,
 "data": "2026-12-25"
 },
-"https://www.dacris.net/pv15250_rplu_008_p8l-dl-pv15250-fhd-i7-1355u-16-1-w11p/p?skuId=246172": {
-"pret": 6943.81,
-"data": "2026-12-25"
-},
 "https://www.dacris.net/nh-u64ex-00b-phn16-wuxga-i7-14650hx-16-512gb-5060-dos/p?skuId=258315": {
 "pret": 10916.4,
 "data": "2026-12-25"
 },
 "https://www.dacris.net/fx610jp-tu003-as-16-i7-14650hx-16-512-5070-wuxga-dos/p?skuId=259082": {
 "pret": 12612.75,
-"data": "2026-12-25"
-},
-"https://www.dacris.net/g615jpr-ts279-as-16-i7-14650hx-16-512-5070-dos/p?skuId=259083": {
-"pret": 13968.39,
 "data": "2026-12-25"
 },
 "https://www.itarena.ro/expressor_cafea/espressor_automat_philips_series_2300_ep233340_automat_boabe_alb.html": {
@@ -1394,5 +1386,9 @@
 "https://www.dacris.net/vg27uq1a-monitor-27--asus-vg27uq1a/p?skuId=231377": {
 "pret": 1893.54,
 "data": "2026-12-27"
+},
+"https://www.dacris.net/pv15250_rplu_008_p8l_ubu-dl-pv15250-fhd-i7-1355u-16-1-ubu/p?skuId=249314": {
+"pret": 5869.86,
+"data": "2026-12-30"
 }
 }

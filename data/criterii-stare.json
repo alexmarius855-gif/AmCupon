@@ -1,5 +1,5 @@
 {
-"actualizat": "2026-12-29",
+"actualizat": "2026-12-30",
 "criterii": [
 {
 "slug": "masina-de-spalat-6-kg",
@@ -2640,7 +2640,7 @@
 "titlu": "Televizoare de 32 inch",
 "nota": null,
 "in_text": "\\b32\\s*(inch|\\\")",
-"actualizat": "2026-12-25",
+"actualizat": "2026-12-30",
 "feeduri": [
 {
 "id": 235,
@@ -2662,7 +2662,7 @@
 "produse": [
 {
 "titlu": "Televizor Metz – 32MTH2000Z, 32'', DLED, HD Ready, 2x8W Dolby Digital Plus, negru",
-"pret": 567.85,
+"pret": 573.19,
 "imagine": "https://www.ozone.ro/media/catalog/product/t/e/televizor_metz_32mth2000z_32_dled_hd_ready_cheren_1781862688_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-metz-32mth2000z-32-dled-hd-ready-negru%2F",
 "magazin": "ozone.ro",
@@ -2694,17 +2694,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor LED Sharp 80 cm (32inch) 32HA1205E, HD Ready, CI+",
-"pret": 669.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4227%2F4227908%2Fsharp-32ha1205e-32-81cm-h-684aa66426946.JPG&type=auto&width=500&sign=9LIViWpqoHj08s_8ssB3qA0G7AWI92uXg6OzGW7jTTY",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fsharp-televizor-led-sharp-80-cm-32-32ha1205e-hd-ready-ci-4227908.html",
-"magazin": "evomag.ro",
-"id": "W1KC7Bi6hu18",
-"brand": "Sharp",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/sharp-televizor-led-sharp-80-cm-32-32ha1205e-hd-ready-ci-4227908.html",
-"pret_vechi": null
-},
-{
 "titlu": "Televizor LED Kruger&Matz 80 cm (32inch) KM0232-T6, HD Ready, CI",
 "pret": 735.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4324%2F4324398%2Ftv-hd-32-inch-81cm-dvb-t2-h26-6b053ad19a9ff.JPG&type=auto&width=500&sign=Owod1-CKqLJiWUStprU5yo18RdQPB7B7-DiBJm5oQeo",
@@ -2717,7 +2706,7 @@
 },
 {
 "titlu": "Televizor smart Xiaomi – A Pro 2026, 32'', QLED, HD Ready, 20W Xiaomi Sound, Dolby Audio, Google TV, Dark Gray, negru",
-"pret": 790.75,
+"pret": 780.15,
 "imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_xiaomi_a_pro_o39pb_32_qled_hd_ready_cheren_1784524717_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-xiaomi-a-pro-2026-32-qled-hd-ready-20w-xiaomi-sound-dolby-audio-google-tv-dark-gray-negru%2F",
 "magazin": "ozone.ro",
@@ -2725,6 +2714,17 @@
 "brand": "Xiaomi",
 "url_magazin": "https://www.ozone.ro/product/televizor-smart-xiaomi-a-pro-2026-32-qled-hd-ready-20w-xiaomi-sound-dolby-audio-google-tv-dark-gray-negru/",
 "pret_vechi": null
+},
+{
+"titlu": "Televizor LED Allview 80 cm (32inch) 32ATC6200-H, HD Ready, CI+",
+"pret": 803.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4311%2F4311052%2Ftelewizor-32-cale-led-32atc620-6a82f15678e54.JPG&type=auto&width=500&sign=FaLRB6fPMHczK-8uvO3I8iw3fyWJPgzyWoxl8uI8tHc",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fallview-televizor-led-allview-80-cm-32-32atc6200-h-hd-ready-ci-4311052.html",
+"magazin": "evomag.ro",
+"id": "P08xIw4IfY-R",
+"brand": "Allview",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/allview-televizor-led-allview-80-cm-32-32atc6200-h-hd-ready-ci-4311052.html",
+"pret_vechi": 841.99
 },
 {
 "titlu": "Televizor LED Sharp 80 cm (32inch) 32FG2EA, HD Ready, Smart TV, WiFi",
@@ -2739,7 +2739,7 @@
 },
 {
 "titlu": "Televizor Smart TCL – 32S4K, 32”, QLED, rezoluție HD Ready, HDR10, Dolby Audio, sistem audio 2 × 8 W, Google TV, culoare",
-"pret": 822.59,
+"pret": 843.85,
 "imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_tcl_32s4k_32_qled_hd_ready_hdr10_dolby_2x8w_cheren_1773910998_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-tcl-32s4k-32-qled-hdr-negru%2F",
 "magazin": "ozone.ro",
@@ -2749,37 +2749,15 @@
 "pret_vechi": null
 },
 {
-"titlu": "Televizor smart Hisense – 32A4S, 32'', HD, DLED, HDR10, Slim design, Dolby Atmos 2x7W, negru",
-"pret": 833.2,
-"imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_hisense_32a4s_32_hd_dled_hdr10_slim_design_dolby_atmos_2x7w_cheren_1791973014_6.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-hisense-32a4s-32-hd-dled-negru%2F",
-"magazin": "ozone.ro",
-"id": "nKP24HAPzykW",
-"brand": "Hisense",
-"url_magazin": "https://www.ozone.ro/product/televizor-smart-hisense-32a4s-32-hd-dled-negru/",
-"pret_vechi": null
-},
-{
-"titlu": "Televizor LED Allview 80 cm (32inch) 32ATC6200-H, HD Ready, CI+",
-"pret": 841.99,
-"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4311%2F4311052%2Ftelewizor-32-cale-led-32atc620-6a82f15678e54.JPG&type=auto&width=500&sign=FaLRB6fPMHczK-8uvO3I8iw3fyWJPgzyWoxl8uI8tHc",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fallview-televizor-led-allview-80-cm-32-32atc6200-h-hd-ready-ci-4311052.html",
-"magazin": "evomag.ro",
-"id": "P08xIw4IfY-R",
-"brand": "Allview",
-"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/allview-televizor-led-allview-80-cm-32-32atc6200-h-hd-ready-ci-4311052.html",
-"pret_vechi": null
-},
-{
 "titlu": "Televizor LED Kruger&Matz 80 cm (32inch) KM0232-V3, HD Ready, Smart TV, WiFi, CI+",
-"pret": 854.99,
+"pret": 853.99,
 "imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4277%2F4277093%2Ftv-hd-32-inch-81-cm-dvb-t2s2-69789f6354e37.JPG&type=auto&width=500&sign=uL9zc_LgEPOBeheMX0BY7wyvqRxcV14AIDb6QU-Xz1c",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fkruger-matz-televizor-led-kruger-matz-80-cm-32-km0232-v3-hd-ready-smart-tv-wifi-ci-4277093.html",
 "magazin": "evomag.ro",
 "id": "eG3T1PvZs84g",
 "brand": "Kruger&Matz",
 "url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/kruger-matz-televizor-led-kruger-matz-80-cm-32-km0232-v3-hd-ready-smart-tv-wifi-ci-4277093.html",
-"pret_vechi": 963.99
+"pret_vechi": null
 },
 {
 "titlu": "Televizor QLED TCL 80 cm (32inch) 32S4K, HD Ready, Smart TV, WiFi, CI+",
@@ -2794,13 +2772,24 @@
 },
 {
 "titlu": "Televizor smart Metz – 32MQH7000Z, 32\", QLED+, HD, Google TV, negru",
-"pret": 875.69,
+"pret": 886.29,
 "imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_metz_32mqh7000z_32_qled_hd_google_tv_cheren_1787810956_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-smart-metz-32mqh7000z-32-qled-hd-google-tv-negru%2F",
 "magazin": "ozone.ro",
 "id": "jF3NPU3GprZf",
 "brand": "METZ",
 "url_magazin": "https://www.ozone.ro/product/televizor-smart-metz-32mqh7000z-32-qled-hd-google-tv-negru/",
+"pret_vechi": null
+},
+{
+"titlu": "Televizor Qled CHiQ 80 cm (32inch) L32QM10V, Full HD, Smart TV, WiFi, CI",
+"pret": 890.99,
+"imagine": "https://static2.evomag.ro/img?extend=white&file=products%2F4320%2F4320724%2Ftelewizor-32-cale-qled-l32qm10-6ae051602df3d.JPG&type=auto&width=500&sign=-7bwxAgBvK_mp03vnmh5IuRBEiV9dyHNAZrSQZLjS5I",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.evomag.ro%2Ftv-multimedia-televizoare%2Fchiq-televizor-qled-chiq-80-cm-32-l32qm10v-full-hd-smart-tv-wifi-ci-4320724.html",
+"magazin": "evomag.ro",
+"id": "Pyr21ZFcgVmQ",
+"brand": "CHiQ",
+"url_magazin": "https://www.evomag.ro/tv-multimedia-televizoare/chiq-televizor-qled-chiq-80-cm-32-l32qm10v-full-hd-smart-tv-wifi-ci-4320724.html",
 "pret_vechi": null
 },
 {
@@ -2838,7 +2827,7 @@
 },
 {
 "titlu": "Televizor smart Philips - 32PQS6901/12, 32\", QLED, 2K FHD, Pixel Plus HD, Titan OS, negru",
-"pret": 1215.99,
+"pret": 1194.99,
 "imagine": "https://www.ozone.ro/media/catalog/product/s/m/smart_televizor_philips_32pqs6901_12_32_qled_fhd_titan_os_cheren_1790750760_0.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.ozone.ro%2Fproduct%2Ftelevizor-inteligent-philips-32pqs6901-12-32-qled-fhd-titan-os-negru%2F",
 "magazin": "ozone.ro",
@@ -5838,7 +5827,7 @@
 "titlu": "Laptopuri cu Intel Core i7",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-25",
+"actualizat": "2026-12-30",
 "feeduri": [
 {
 "id": 8937,
@@ -5859,16 +5848,16 @@
 "verificat": "2026-12-25"
 },
 {
-"titlu": "Laptop Dell Pro 15 Essential 15.6`, Core i7-1355U, 16GB RAM, 1TB SSD, Windows 11 Pro DL PV15250 FHD i7-1355U 16 1 W11P",
-"pret": 6943.81,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1061125/4d2d22e47d9ba089f506a224a7cb83d0.jpeg.jpg?v=639125890573900000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fpv15250_rplu_008_p8l-dl-pv15250-fhd-i7-1355u-16-1-w11p%2Fp%3FskuId%3D246172",
+"titlu": "Laptop Dell Pro 15 Essential 15.6`, Core i7-1355U, 16GB RAM, 1TB SSD, Ubuntu DL PV15250 FHD i7-1355U 16 1 UBU",
+"pret": 5869.86,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1073226/8ccc702102e7e2c697a8ae34db84e477.png.png?v=639155269245930000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fpv15250_rplu_008_p8l_ubu-dl-pv15250-fhd-i7-1355u-16-1-ubu%2Fp%3FskuId%3D249314",
 "magazin": "dacris.net",
-"id": "lMeaKNMASwju",
+"id": "VpIKy0bJJQmi",
 "brand": "Dell",
-"url_magazin": "https://www.dacris.net/pv15250_rplu_008_p8l-dl-pv15250-fhd-i7-1355u-16-1-w11p/p?skuId=246172",
+"url_magazin": "https://www.dacris.net/pv15250_rplu_008_p8l_ubu-dl-pv15250-fhd-i7-1355u-16-1-ubu/p?skuId=249314",
 "pret_vechi": null,
-"verificat": "2026-12-25"
+"verificat": "2026-12-30"
 },
 {
 "titlu": "Laptop gaming Acer Predator Helios Neo 16, Core i7-14650HX, 16GB RAM, 512GB SSD, RTX 5060, Free DOS PHN16 WUXGA I7-14650",
@@ -5891,18 +5880,6 @@
 "id": "jx2NCV4WxSvm",
 "brand": "ASUS",
 "url_magazin": "https://www.dacris.net/fx610jp-tu003-as-16-i7-14650hx-16-512-5070-wuxga-dos/p?skuId=259082",
-"pret_vechi": null,
-"verificat": "2026-12-25"
-},
-{
-"titlu": "Laptop gaming ASUS ROG Strix G16 16`, Core i7-14650HX, 16GB RAM, 512GB SSD, RTX 5070, Free DOS AS 16 I7-14650HX 16 512 5",
-"pret": 13968.39,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116238/1b9143777b4f55dcfcf414d4ea313284.png.png?v=639319462355770000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fg615jpr-ts279-as-16-i7-14650hx-16-512-5070-dos%2Fp%3FskuId%3D259083",
-"magazin": "dacris.net",
-"id": "LCOsgq2rwXA-",
-"brand": "ASUS",
-"url_magazin": "https://www.dacris.net/g615jpr-ts279-as-16-i7-14650hx-16-512-5070-dos/p?skuId=259083",
 "pret_vechi": null,
 "verificat": "2026-12-25"
 }
@@ -19775,18 +19752,6 @@
 ]
 },
 {
-"slug": "adidasi-barbati",
-"tema": "incaltaminte",
-"tema_nume": "Încălțăminte",
-"titlu": "Adidași pentru bărbați",
-"nota": null,
-"in_text": null,
-"actualizat": "2026-12-19",
-"feeduri": [],
-"produse": [],
-"magazine": []
-},
-{
 "slug": "adidasi-dama",
 "tema": "incaltaminte",
 "tema_nume": "Încălțăminte",
@@ -19909,18 +19874,6 @@
 "bazarulonline.ro",
 "dehaine.ro"
 ]
-},
-{
-"slug": "ghete-dama",
-"tema": "incaltaminte",
-"tema_nume": "Încălțăminte",
-"titlu": "Ghete și botine de damă",
-"nota": null,
-"in_text": null,
-"actualizat": "2026-12-19",
-"feeduri": [],
-"produse": [],
-"magazine": []
 },
 {
 "slug": "geaca-iarna-barbati",
@@ -25322,7 +25275,7 @@
 "titlu": "Hrană uscată pentru câini",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-25",
+"actualizat": "2026-12-30",
 "feeduri": [
 {
 "id": 4943,
@@ -25479,7 +25432,7 @@
 "titlu": "Hrană uscată pentru pisici",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-25",
+"actualizat": "2026-12-30",
 "feeduri": [
 {
 "id": 4943,
@@ -25504,24 +25457,13 @@
 },
 {
 "titlu": "EUKANUBA Cat Hairball Control Adult All Breeds Chicken & Liver Hrana uscata pentru pisici adulte, impotriva formarii ghe",
-"pret": 55.46,
+"pret": 55.38,
 "imagine": "https://fera.ro/images/thumbnails/405/512/detailed/170/8710255123004_1.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ffera.ro%2Feukanuba-cat-hairball-control-adult-all-breeds-chicken-and-liver-hrana-uscata-pentru-pisici-adulte-impotriva-formarii-ghemelor-de-blana-2-kg.html",
 "magazin": "fera.ro",
 "id": "d9KiJ-71oAqj",
 "brand": "EUKANUBA",
 "url_magazin": "https://fera.ro/eukanuba-cat-hairball-control-adult-all-breeds-chicken-and-liver-hrana-uscata-pentru-pisici-adulte-impotriva-formarii-ghemelor-de-blana-2-kg.html",
-"pret_vechi": null
-},
-{
-"titlu": "Petline SensiPlus, hrana uscata superpremium pentru pisici sterilizate, cu somon, 1.5 kg",
-"pret": 57.0,
-"imagine": "https://www.shop4pet.ro/image/catalog/PRODS/Caini/petline-hrana-caine-pisica/petline-hrana-uscata-pisici-sterilizate-somon.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.shop4pet.ro%2Fpetline-hrana-pisici-sterilizate-somon",
-"magazin": "shop4pet.ro",
-"id": "44PoTUjfn7PA",
-"brand": "Petline",
-"url_magazin": "https://www.shop4pet.ro/petline-hrana-pisici-sterilizate-somon",
 "pret_vechi": null
 },
 {
@@ -25555,6 +25497,17 @@
 "id": "QmjQqNI38D72",
 "brand": "Petline",
 "url_magazin": "https://www.shop4pet.ro/petline-hrana-uscata-pisici-probleme-urinare",
+"pret_vechi": null
+},
+{
+"titlu": "Petline SensiPlus, hrana uscata superpremium pentru pisici sterilizate, cu somon, 1.5 kg",
+"pret": 57.0,
+"imagine": "https://www.shop4pet.ro/image/catalog/PRODS/Caini/petline-hrana-caine-pisica/petline-hrana-uscata-pisici-sterilizate-somon.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.shop4pet.ro%2Fpetline-hrana-pisici-sterilizate-somon",
+"magazin": "shop4pet.ro",
+"id": "44PoTUjfn7PA",
+"brand": "Petline",
+"url_magazin": "https://www.shop4pet.ro/petline-hrana-pisici-sterilizate-somon",
 "pret_vechi": null
 },
 {
@@ -25602,19 +25555,19 @@
 "pret_vechi": null
 },
 {
-"titlu": "HAPPY CAT Minkas Hrana uscata pentru pisici, pentru controlul ghemelor de par, 4 kg",
-"pret": 99.99,
-"imagine": "https://fera.ro/images/thumbnails/405/512/detailed/134/4001967074338.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ffera.ro%2Fhappy-cat-minkas-hrana-uscata-pentru-pisici-pentru-controlul-ghemelor-de-par-4-kg.html",
+"titlu": "PURINA Pro Plan Cat Sterilised Optirenal Turkey 1.5kg Hrana uscata pisici sterilizate, cu curcan",
+"pret": 101.29,
+"imagine": "https://fera.ro/images/thumbnails/405/512/detailed/136/7613033566592F1.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ffera.ro%2Fpurina-pro-plan-cat-sterilised-optirenal-turkey-1.5kg-hrana-uscata-pisici-sterilizate-cu-curcan.html",
 "magazin": "fera.ro",
-"id": "DUYZk4q2nfg8",
-"brand": "HAPPY CAT",
-"url_magazin": "https://fera.ro/happy-cat-minkas-hrana-uscata-pentru-pisici-pentru-controlul-ghemelor-de-par-4-kg.html",
+"id": "Hin2_kenKBzK",
+"brand": "PURINA",
+"url_magazin": "https://fera.ro/purina-pro-plan-cat-sterilised-optirenal-turkey-1.5kg-hrana-uscata-pisici-sterilizate-cu-curcan.html",
 "pret_vechi": null
 },
 {
 "titlu": "HAPPY CAT Sterilised Hrana uscata pentru pisici adulte sterilizate, cu carne de vita 4 kg",
-"pret": 100.51,
+"pret": 101.83,
 "imagine": "https://fera.ro/images/thumbnails/405/512/detailed/134/4001967140545.png",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ffera.ro%2Fhappy-cat-sterilised-hrana-uscata-pentru-pisici-adulte-sterilizate-cu-carne-de-vita-4-kg.html",
 "magazin": "fera.ro",
@@ -25624,14 +25577,14 @@
 "pret_vechi": null
 },
 {
-"titlu": "PURINA Pro Plan Cat Sterilised Optirenal Turkey 1.5kg Hrana uscata pisici sterilizate, cu curcan",
-"pret": 101.29,
-"imagine": "https://fera.ro/images/thumbnails/405/512/detailed/136/7613033566592F1.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ffera.ro%2Fpurina-pro-plan-cat-sterilised-optirenal-turkey-1.5kg-hrana-uscata-pisici-sterilizate-cu-curcan.html",
+"titlu": "HAPPY CAT Minkas Hrana uscata pentru pisici, pentru controlul ghemelor de par, 4 kg",
+"pret": 103.64,
+"imagine": "https://fera.ro/images/thumbnails/405/512/detailed/134/4001967074338.png",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ffera.ro%2Fhappy-cat-minkas-hrana-uscata-pentru-pisici-pentru-controlul-ghemelor-de-par-4-kg.html",
 "magazin": "fera.ro",
-"id": "Hin2_kenKBzK",
-"brand": "PURINA",
-"url_magazin": "https://fera.ro/purina-pro-plan-cat-sterilised-optirenal-turkey-1.5kg-hrana-uscata-pisici-sterilizate-cu-curcan.html",
+"id": "DUYZk4q2nfg8",
+"brand": "HAPPY CAT",
+"url_magazin": "https://fera.ro/happy-cat-minkas-hrana-uscata-pentru-pisici-pentru-controlul-ghemelor-de-par-4-kg.html",
 "pret_vechi": null
 },
 {
@@ -25680,7 +25633,7 @@
 "titlu": "Inele din argint",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-25",
+"actualizat": "2026-12-30",
 "feeduri": [
 {
 "id": 5672,
@@ -25694,7 +25647,7 @@
 "produse": [
 {
 "titlu": "Set: Inel argint 925 + Lantisor argint 925, SET92",
-"pret": 119.0,
+"pret": 149.0,
 "imagine": "https://c.cdnmp.net/475442581/p/l/5/set-inel-argint-925-lantisor-argint-925-set92~100265025.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.picadili.ro%2Fcumpara%2Fset-inel-argint-925-lantisor-argint-925-set92-12585",
 "magazin": "picadili.ro",
@@ -25804,7 +25757,7 @@
 "titlu": "Cercei din argint",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-25",
+"actualizat": "2026-12-30",
 "feeduri": [
 {
 "id": 5672,
@@ -25872,19 +25825,19 @@
 "pret_vechi": 70.16
 },
 {
-"titlu": "Cercei argint 925, JW688, model elegant, placati cu rodiu",
-"pret": 64.9,
-"imagine": "https://c.cdnmp.net/475442581/p/l/3/cercei-argint-925-jw688-model-elegant-placati-cu-rodiu~28563.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.picadili.ro%2Fcumpara%2Fcercei-argint-925-jw688-model-elegant-placati-cu-rodiu-6619",
+"titlu": "Cercei argint 925, JW850, model elegant, placati cu rodiu",
+"pret": 71.9,
+"imagine": "https://c.cdnmp.net/475442581/p/l/1/cercei-argint-925-jw850-model-elegant-placati-cu-rodiu~28901.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.picadili.ro%2Fcumpara%2Fcercei-argint-925-jw850-model-elegant-placati-cu-rodiu-6786",
 "magazin": "picadili.ro",
-"id": "JY3hbI5JpNZa",
+"id": "PuGiNBODTVB5",
 "brand": "HAIFENG",
-"url_magazin": "https://www.picadili.ro/cumpara/cercei-argint-925-jw688-model-elegant-placati-cu-rodiu-6619",
-"pret_vechi": 86.43
+"url_magazin": "https://www.picadili.ro/cumpara/cercei-argint-925-jw850-model-elegant-placati-cu-rodiu-6786",
+"pret_vechi": 114.0
 },
 {
 "titlu": "Cercei lungi argint 925, JW963, model trandafir, placati cu rodiu",
-"pret": 69.0,
+"pret": 75.0,
 "imagine": "https://c.cdnmp.net/475442581/p/l/7/cercei-lungi-argint-925-jw963-model-trandafir-placati-cu-rodiu~100281597.jpg",
 "url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.picadili.ro%2Fcumpara%2Fcercei-lungi-argint-925-jw963-model-trandafir-placati-cu-rodiu-6919",
 "magazin": "picadili.ro",
@@ -25894,37 +25847,15 @@
 "pret_vechi": 86.9
 },
 {
-"titlu": "Cercei argint 925, JW1127, model cu perla neagra, placati cu rodiu",
-"pret": 69.0,
-"imagine": "https://c.cdnmp.net/475442581/p/l/2/cercei-argint-925-jw1127-model-cu-perla-neagra-placati-cu-rodiu~100002082.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.picadili.ro%2Fcumpara%2Fcercei-argint-925-jw1127-model-cu-perla-neagra-placati-cu-rodiu-7794",
+"titlu": "Cercei argint 925, JW1720, model inima, placati cu aur",
+"pret": 75.0,
+"imagine": "https://c.cdnmp.net/475442581/p/l/3/cercei-argint-925-jw1720-model-inima-placati-cu-aur~100076053.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.picadili.ro%2Fcumpara%2Fcercei-argint-925-jw1720-model-inima-placati-cu-aur-10479",
 "magazin": "picadili.ro",
-"id": "ouv3GGAFf8N0",
-"brand": "AMANDA",
-"url_magazin": "https://www.picadili.ro/cumpara/cercei-argint-925-jw1127-model-cu-perla-neagra-placati-cu-rodiu-7794",
-"pret_vechi": 100.66
-},
-{
-"titlu": "Cercei Perlati – Picaturi Mov de Visare - Argint 925",
-"pret": 125.0,
-"imagine": "https://cdn7.avanticart.ro/chicbijoux.ro/pictures/products/1500/cercei-perlati-picaturi-mov-de-visare-tija-argint-925-103820.jpeg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcercei-perlati-picaturi-mov-de-visare-tija-argint-925.html",
-"magazin": "chicbijoux.ro",
-"id": "rRWt2j8bExpJ",
-"brand": "Chic Bijoux",
-"url_magazin": "https://chicbijoux.ro/cercei-perlati-picaturi-mov-de-visare-tija-argint-925.html",
-"pret_vechi": null
-},
-{
-"titlu": "Cercei Perlati – Picaturi Negre de Mister - Argint 925",
-"pret": 125.0,
-"imagine": "https://cdn7.avanticart.ro/chicbijoux.ro/pictures/products/1500/cercei-perlati-picaturi-negre-de-mister-argint-925-103829.jpeg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcercei-perlati-picaturi-negre-de-mister-argint-925.html",
-"magazin": "chicbijoux.ro",
-"id": "AUDhsM3YAiib",
-"brand": "Chic Bijoux",
-"url_magazin": "https://chicbijoux.ro/cercei-perlati-picaturi-negre-de-mister-argint-925.html",
-"pret_vechi": null
+"id": "_qF6kBfUKOj1",
+"brand": "ZHUHAI",
+"url_magazin": "https://www.picadili.ro/cumpara/cercei-argint-925-jw1720-model-inima-placati-cu-aur-10479",
+"pret_vechi": 109.0
 },
 {
 "titlu": "Cercei Perlati – Picaturi Albe de Eleganta - Argint 925",
@@ -25935,6 +25866,28 @@
 "id": "nqVWZttNM8M7",
 "brand": "Chic Bijoux",
 "url_magazin": "https://chicbijoux.ro/cercei-perlati-picaturi-albe-de-eleganta-argint-925.html",
+"pret_vechi": null
+},
+{
+"titlu": "Cercei Perlati – Picaturi Roz de Gingasie - Argint 925",
+"pret": 125.0,
+"imagine": "https://cdn7.avanticart.ro/chicbijoux.ro/pictures/products/1500/cercei-perlati-picaturi-roz-de-gingasie-tija-argint-925-103811.jpeg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcercei-perlati-picaturi-roz-de-gingasie-tija-argint-925.html",
+"magazin": "chicbijoux.ro",
+"id": "oP1DfMfM-a6Y",
+"brand": "Chic Bijoux",
+"url_magazin": "https://chicbijoux.ro/cercei-perlati-picaturi-roz-de-gingasie-tija-argint-925.html",
+"pret_vechi": null
+},
+{
+"titlu": "Cercei Perlati – Picaturi Mov de Visare - Argint 925",
+"pret": 125.0,
+"imagine": "https://cdn7.avanticart.ro/chicbijoux.ro/pictures/products/1500/cercei-perlati-picaturi-mov-de-visare-tija-argint-925-103820.jpeg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcercei-perlati-picaturi-mov-de-visare-tija-argint-925.html",
+"magazin": "chicbijoux.ro",
+"id": "rRWt2j8bExpJ",
+"brand": "Chic Bijoux",
+"url_magazin": "https://chicbijoux.ro/cercei-perlati-picaturi-mov-de-visare-tija-argint-925.html",
 "pret_vechi": null
 },
 {
@@ -26005,7 +25958,7 @@
 "titlu": "Coliere din argint",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-25",
+"actualizat": "2026-12-30",
 "feeduri": [
 {
 "id": 5171,
@@ -26110,15 +26063,15 @@
 "pret_vechi": null
 },
 {
-"titlu": "Colier Legaturi Pretioase - 3 bilute personalizate cu nume - Lantisor Forzatina- Argint 925",
-"pret": 199.0,
-"imagine": "https://cdn13.avanticart.ro/chicbijoux.ro/pictures/products/1500/colier-legaturi-pretioase-3-bilute-personalizate-cu-nume-lantisor-forzatina-argint-925-108303.jpeg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcolier-legaturi-pretioase-3-bilute-personalizate-cu-nume-lantisor-forzatina-argint-925.html",
-"magazin": "chicbijoux.ro",
-"id": "R9TrgxGeCpLz",
-"brand": "Chic Bijoux",
-"url_magazin": "https://chicbijoux.ro/colier-legaturi-pretioase-3-bilute-personalizate-cu-nume-lantisor-forzatina-argint-925.html",
-"pret_vechi": null
+"titlu": "Colier cu pandantiv cruce împletită din argint 925 cu citrin fațetat, lanț inclus",
+"pret": 219.0,
+"imagine": "https://cdn.shopify.com/s/files/1/1029/7249/0058/files/PTP24_1_principala.webp?v=1798205769",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.craftmystic.ro%2Fproducts%2Fcolier-cu-pandantiv-cruce-impletita-din-argint-925-cu-citrin-fatetat%3Fvariant%3D64830047879498",
+"magazin": "craftmystic.ro",
+"id": "cT8uF0Yv4kLN",
+"brand": "CraftMystic",
+"url_magazin": "https://www.craftmystic.ro/products/colier-cu-pandantiv-cruce-impletita-din-argint-925-cu-citrin-fatetat?variant=64830047879498",
+"pret_vechi": 319.0
 },
 {
 "titlu": "Colier cu pandantiv cruce împletită din argint 925 cu cuarț roz fațetat, lanț inclus",
@@ -26187,15 +26140,15 @@
 "pret_vechi": 369.0
 },
 {
-"titlu": "Colier Yin & Yang - Pandantiv cu Simbol Punct si Virgula & Sirag de Perle - Argint 925",
+"titlu": "Colier cu pandantiv cruce cu fluture din argint 925 cu citrin, lanț inclus",
 "pret": 349.0,
-"imagine": "https://cdn13.avanticart.ro/chicbijoux.ro/pictures/products/1500/colier-yin-yang-pandantiv-cu-simbol-punct-si-virgula-sirag-de-perle-argint-925-106779.jpeg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcolier-yin-yang-pandantiv-cu-simbol-punct-si-virgula-sirag-de-perle-argint-925.html",
-"magazin": "chicbijoux.ro",
-"id": "AtfiWsDohimK",
-"brand": "Chic Bijoux",
-"url_magazin": "https://chicbijoux.ro/colier-yin-yang-pandantiv-cu-simbol-punct-si-virgula-sirag-de-perle-argint-925.html",
-"pret_vechi": 399.0
+"imagine": "https://cdn.shopify.com/s/files/1/1029/7249/0058/files/PTP21_1_principala.webp?v=1798205609",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.craftmystic.ro%2Fproducts%2Fcolier-cu-pandantiv-cruce-cu-fluture-din-argint-925-cu-citrin-lant%3Fvariant%3D64830033559882",
+"magazin": "craftmystic.ro",
+"id": "_ncKwoxCtAsq",
+"brand": "CraftMystic",
+"url_magazin": "https://www.craftmystic.ro/products/colier-cu-pandantiv-cruce-cu-fluture-din-argint-925-cu-citrin-lant?variant=64830033559882",
+"pret_vechi": 499.0
 },
 {
 "titlu": "Colier cu pandantiv triunghi din argint 925 cu coral, lanț inclus",
@@ -26209,26 +26162,15 @@
 "pret_vechi": 499.0
 },
 {
-"titlu": "Colier cu pandantiv nod celtic din argint 925 cu ametist, lanț inclus",
-"pret": 349.0,
-"imagine": "https://cdn.shopify.com/s/files/1/1029/7249/0058/files/PTP13_g1.webp?v=1796816664",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.craftmystic.ro%2Fproducts%2Fcolier-cu-pandantiv-nod-celtic-din-argint-925-cu-ametist-lant-inclus%3Fvariant%3D64804412293450",
-"magazin": "craftmystic.ro",
-"id": "l6VOBDOkMAZz",
-"brand": "CraftMystic",
-"url_magazin": "https://www.craftmystic.ro/products/colier-cu-pandantiv-nod-celtic-din-argint-925-cu-ametist-lant-inclus?variant=64804412293450",
-"pret_vechi": 369.0
-},
-{
-"titlu": "Colier cu pandantiv nod celtic din argint 925 cu piatra lunii curcubeu, lanț inclus",
-"pret": 349.0,
-"imagine": "https://cdn.shopify.com/s/files/1/1029/7249/0058/files/PTP135_g1.webp?v=1796821858",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.craftmystic.ro%2Fproducts%2Fcolier-cu-pandantiv-nod-celtic-din-argint-925-cu-piatra-lunii-curcubeu%3Fvariant%3D64806651265354",
-"magazin": "craftmystic.ro",
-"id": "w0voWx4cOxlR",
-"brand": "CraftMystic",
-"url_magazin": "https://www.craftmystic.ro/products/colier-cu-pandantiv-nod-celtic-din-argint-925-cu-piatra-lunii-curcubeu?variant=64806651265354",
-"pret_vechi": 369.0
+"titlu": "Colier Inima ta, initiala ta - Combinatie lant & Perle sidef tubulare - Argint 925",
+"pret": 370.0,
+"imagine": "https://cdn13.avanticart.ro/chicbijoux.ro/pictures/products/1500/colier-inima-ta-initiala-ta-combinatie-lant-perle-shell-argint-925-106566.jpeg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcolier-inima-ta-initiala-ta-combinatie-lant-perle-shell-argint-925.html",
+"magazin": "chicbijoux.ro",
+"id": "ZA5cC8BPQsdM",
+"brand": "Chic Bijoux",
+"url_magazin": "https://chicbijoux.ro/colier-inima-ta-initiala-ta-combinatie-lant-perle-shell-argint-925.html",
+"pret_vechi": null
 },
 {
 "titlu": "Lantisor Bucuria Mea - Siluete Copii cu nume gravate & Bilute - Argint 925",
@@ -26261,6 +26203,17 @@
 "id": "3rIlFyZGdPIq",
 "brand": "Chic Bijoux",
 "url_magazin": "https://chicbijoux.ro/colier-cu-perle-eleganta-pura-model-sirag-de-perle-mari-argint-925.html",
+"pret_vechi": null
+},
+{
+"titlu": "Colier Inima Gravata cu Aripi - Sirag de Perle Rice - Argint 925",
+"pret": 391.0,
+"imagine": "https://cdn13.avanticart.ro/chicbijoux.ro/pictures/products/1500/colier-inima-gravata-cu-aripi-sirag-de-perle-rice-argint-925-106527.jpeg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fchicbijoux.ro%2Fcolier-inima-gravata-cu-aripi-sirag-de-perle-rice-argint-925.html",
+"magazin": "chicbijoux.ro",
+"id": "7CNdsm12X2m_",
+"brand": "Chic Bijoux",
+"url_magazin": "https://chicbijoux.ro/colier-inima-gravata-cu-aripi-sirag-de-perle-rice-argint-925.html",
 "pret_vechi": null
 },
 {
@@ -26299,7 +26252,7 @@
 "titlu": "Benzi de alergare",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-25",
+"actualizat": "2026-12-30",
 "feeduri": [
 {
 "id": 9311,
@@ -26434,7 +26387,7 @@
 "titlu": "Biciclete de fitness",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-25",
+"actualizat": "2026-12-30",
 "feeduri": [
 {
 "id": 3197,
@@ -26611,7 +26564,7 @@
 "titlu": "Gantere reglabile",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-25",
+"actualizat": "2026-12-30",
 "feeduri": [
 {
 "id": 3197,
@@ -26687,26 +26640,59 @@
 "pret_vechi": null
 },
 {
-"titlu": "Set gantere reglabile, 15 - 45 KG, Gorilla Sports - 35 KG",
-"pret": 396.9,
-"imagine": "https://cdn.shopify.com/s/files/1/0576/5031/5369/files/5-3.jpg?v=1749808134",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.gorillasports.ro%2Fproducts%2Fset-gantere-de-15-45-kg%3Fvariant%3D55424639959423",
-"magazin": "gorillasports.ro",
-"id": "0ESlgx75pLfh",
-"brand": "Gorilla Sports",
-"url_magazin": "https://www.gorillasports.ro/products/set-gantere-de-15-45-kg?variant=55424639959423",
-"pret_vechi": null
+"titlu": "Set gantere reglabile cu bara, 30 kg, 16 discuri, conector cu spuma, negru",
+"pret": 244.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/set-gantere-reglabile-timebox-30-kg-ACT-0044-1.png?v=1795593307",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fset-gantere-si-bara-ajustabila-30-kg-16-discuri-conector-metalic-cu-spuma-negru%3Fvariant%3D60480533987712",
+"magazin": "timebox.ro",
+"id": "QhxG2szjMyQy",
+"brand": "Timebox",
+"url_magazin": "https://timebox.ro/products/set-gantere-si-bara-ajustabila-30-kg-16-discuri-conector-metalic-cu-spuma-negru?variant=60480533987712",
+"pret_vechi": 299.99
 },
 {
-"titlu": "Set gantere reglabile, 15 - 45 KG, Gorilla Sports - 45 KG",
-"pret": 487.9,
-"imagine": "https://cdn.shopify.com/s/files/1/0576/5031/5369/files/6-3_1.jpg?v=1749808134",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.gorillasports.ro%2Fproducts%2Fset-gantere-de-15-45-kg%3Fvariant%3D55424639992191",
-"magazin": "gorillasports.ro",
-"id": "-JXx8cw8pFJl",
-"brand": "Gorilla Sports",
-"url_magazin": "https://www.gorillasports.ro/products/set-gantere-de-15-45-kg?variant=55424639992191",
-"pret_vechi": null
+"titlu": "Set gantere reglabile 30 kg, 2 in 1 cu haltera, 16 discuri si coliere spinlock, negru",
+"pret": 264.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/set-gantere-reglabile-30-kg-2-EZ-SYL30HBK-1_4a4ac399-206f-4f0c-a17e-a25dd13827b6.png?v=1795589558",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fset-gantere-si-haltera-reglabile-2x15kg-cu-bara-din-otel%3Fvariant%3D60480424771968",
+"magazin": "timebox.ro",
+"id": "PKCNkBpu77Pz",
+"brand": "Timebox",
+"url_magazin": "https://timebox.ro/products/set-gantere-si-haltera-reglabile-2x15kg-cu-bara-din-otel?variant=60480424771968",
+"pret_vechi": 319.99
+},
+{
+"titlu": "Set 2 gantere reglabile cu bara de haltera, 8 discuri din fonta, 20 kg, negru",
+"pret": 439.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/set-gantere-si-haltera-reglabile-integral-EZ-SYL20LBKV1-1_57249ca6-c2a1-4c2c-803c-c17fbf1540f3.png?v=1796549574",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fset-gantere-si-haltera-reglabile-integral-din-otel-20kg%3Fvariant%3D60385970815360",
+"magazin": "timebox.ro",
+"id": "8sP4lO98XFl5",
+"brand": "Timebox",
+"url_magazin": "https://timebox.ro/products/set-gantere-si-haltera-reglabile-integral-din-otel-20kg?variant=60385970815360",
+"pret_vechi": 509.99
+},
+{
+"titlu": "Set gantere reglabile cu bara, 40 kg, 16 discuri, conector metalic, negru",
+"pret": 454.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/set-gantere-reglabile-cu-bara-40-ACT-0045A-ACT-0045B-1_b856da9d-c654-47ad-9d69-7f056a750df0.png?v=1795588517",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fset-gantere-si-bara-ajustabila-40-kg-16-discuri-conector-metalic-cu-spuma-negru%3Fvariant%3D60481064501632",
+"magazin": "timebox.ro",
+"id": "D0jwcm7tOAWm",
+"brand": "Timebox",
+"url_magazin": "https://timebox.ro/products/set-gantere-si-bara-ajustabila-40-kg-16-discuri-conector-metalic-cu-spuma-negru?variant=60481064501632",
+"pret_vechi": 549.99
+},
+{
+"titlu": "Set gantere reglabile 30 kg din fonta, 12 discuri, cu bara extensibila",
+"pret": 608.99,
+"imagine": "https://cdn.shopify.com/s/files/1/0914/5810/9824/files/set-gantere-reglabile-30-kg-din-EZ-SYL30LBK-1_0a24208e-9778-4056-805a-2507ad36abc6.png?v=1795500281",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftimebox.ro%2Fproducts%2Fsongmics-set-gantere-reglabile-30-kg-din-fonta-12-discuri-cu-bara-extensibila%3Fvariant%3D59946864083328",
+"magazin": "timebox.ro",
+"id": "3UAQ0bzsbD-j",
+"brand": "Timebox",
+"url_magazin": "https://timebox.ro/products/songmics-set-gantere-reglabile-30-kg-din-fonta-12-discuri-cu-bara-extensibila?variant=59946864083328",
+"pret_vechi": 749.99
 },
 {
 "titlu": "Set gantere reglabile 25 kg (2 x 12,5 kg)",
@@ -26721,7 +26707,8 @@
 }
 ],
 "magazine": [
-"gorillasports.ro"
+"gorillasports.ro",
+"timebox.ro"
 ]
 },
 {
@@ -26743,7 +26730,7 @@
 "titlu": "Dicționare englez-român",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-25",
+"actualizat": "2026-12-30",
 "feeduri": [
 {
 "id": 1576,
@@ -26775,39 +26762,6 @@
 "pret_vechi": null
 },
 {
-"titlu": "Oxford, dictionar scolar englez-roman",
-"pret": 15.2,
-"imagine": "https://imagini.printrecarti.ro/images/products/originals/226/oxford-dictionar-scolar-englez-roman_225822.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F225822-oxford-dictionar-scolar-englez-roman.html",
-"magazin": "printrecarti.ro",
-"id": "qvrsDvPDfTnh",
-"brand": "Oxford",
-"url_magazin": "https://www.printrecarti.ro/225822-oxford-dictionar-scolar-englez-roman.html",
-"pret_vechi": 19.0
-},
-{
-"titlu": "Irina Panovf - Dictionar englez-roman ilustrat (2 volume)",
-"pret": 15.6,
-"imagine": "https://imagini.printrecarti.ro/images/products/originals/443/irina-panovf-dictionar-englez-roman-ilustrat-2-volume_442960.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F442960-irina-panovf-dictionar-englez-roman-ilustrat-2-volume.html",
-"magazin": "printrecarti.ro",
-"id": "WiTM5VLg1Efz",
-"brand": "Litera",
-"url_magazin": "https://www.printrecarti.ro/442960-irina-panovf-dictionar-englez-roman-ilustrat-2-volume.html",
-"pret_vechi": 26.0
-},
-{
-"titlu": "Constantin Tudose - Dictionar sportiv poliglot (roman-spaniol-italian-francez-rus-englez-german)",
-"pret": 17.0,
-"imagine": "https://imagini.printrecarti.ro/images/products/originals/62/constantin-tudose-dictionar-sportiv-poliglot-roman-spaniol-italian-francez-rus-englez-german_62200.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F62200-constantin-tudose-dictionar-sportiv-poliglot-roman-spaniol-italian-francez-rus-englez-german.html",
-"magazin": "printrecarti.ro",
-"id": "KT-d1nKGlQez",
-"brand": "Stadion",
-"url_magazin": "https://www.printrecarti.ro/62200-constantin-tudose-dictionar-sportiv-poliglot-roman-spaniol-italian-francez-rus-englez-german.html",
-"pret_vechi": null
-},
-{
 "titlu": "Oxford Business. Dictionar englez-roman",
 "pret": 17.4,
 "imagine": "https://imagini.printrecarti.ro/images/products/originals/346/oxford-business-dictionar-englez-roman_346241.jpg",
@@ -26819,15 +26773,15 @@
 "pret_vechi": 29.0
 },
 {
-"titlu": "Gyorgyos Pappas - Dictionar roman-englez-grec",
-"pret": 18.0,
-"imagine": "https://imagini.printrecarti.ro/images/products/originals/148/gyorgyos-pappas-dictionar-roman-englez-grec_147708.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F147708-gyorgyos-pappas-dictionar-roman-englez-grec.html",
+"titlu": "Traian Stoica - Dictionar de termeni medicali englez-roman",
+"pret": 18.2,
+"imagine": "https://imagini.printrecarti.ro/images/products/originals/545/traian-stoica-dictionar-de-termeni-medicali-englez-roman_544618.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F544618-traian-stoica-dictionar-de-termeni-medicali-englez-roman.html",
 "magazin": "printrecarti.ro",
-"id": "e_mDP_bWju6p",
-"brand": "Senaget",
-"url_magazin": "https://www.printrecarti.ro/147708-gyorgyos-pappas-dictionar-roman-englez-grec.html",
-"pret_vechi": null
+"id": "cBVpkWeqMd-K",
+"brand": "Insei Print",
+"url_magazin": "https://www.printrecarti.ro/544618-traian-stoica-dictionar-de-termeni-medicali-englez-roman.html",
+"pret_vechi": 26.0
 },
 {
 "titlu": "Dan Brudascu - Dictionar roman-englez pentru juristi",
@@ -26874,6 +26828,17 @@
 "pret_vechi": 21.14
 },
 {
+"titlu": "Marcel Schonkron - Dictionar englez-roman",
+"pret": 20.8,
+"imagine": "https://imagini.printrecarti.ro/images/products/originals/552/marcel-schonkron-dictionar-englez-roman_551539.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F551539-marcel-schonkron-dictionar-englez-roman.html",
+"magazin": "printrecarti.ro",
+"id": "TqX5UOU6wKft",
+"brand": "Samitca",
+"url_magazin": "https://www.printrecarti.ro/551539-marcel-schonkron-dictionar-englez-roman.html",
+"pret_vechi": 32.0
+},
+{
 "titlu": "Dictionar englez-roman - Cosmina Draghici",
 "pret": 21.0,
 "imagine": "https://www.libris.ro/img/pozeprod/378/377035-1-small-1.jpg",
@@ -26883,6 +26848,17 @@
 "brand": "Cosmina Draghici",
 "url_magazin": "https://www.libris.ro/carte/dictionar-englez-roman-cosmina-draghici/377035?utm_source=2parale&utm_medium=feed",
 "pret_vechi": null
+},
+{
+"titlu": "Adrian David, Marius Golea - Dictionar de termeni religiosi roman-englez",
+"pret": 22.75,
+"imagine": "https://imagini.printrecarti.ro/images/products/originals/578/adrian-david-marius-golea-dictionar-de-termeni-religiosi-roman-englez_577770.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F577770-adrian-david-marius-golea-dictionar-de-termeni-religiosi-roman-englez.html",
+"magazin": "printrecarti.ro",
+"id": "-7PpCEjTsBFs",
+"brand": "Concordia",
+"url_magazin": "https://www.printrecarti.ro/577770-adrian-david-marius-golea-dictionar-de-termeni-religiosi-roman-englez.html",
+"pret_vechi": 35.0
 },
 {
 "titlu": "Dictionar roman-englez, englez-roman - Loredana Stefan",
@@ -26905,6 +26881,17 @@
 "brand": "David Zamfirescu",
 "url_magazin": "https://www.libris.ro/carte/dictionar-roman-englez-englez-roman-david-zamfirescu/946870?utm_source=2parale&utm_medium=feed",
 "pret_vechi": null
+},
+{
+"titlu": "Primul meu dictionar vizual englez-francez-roman Larousse",
+"pret": 27.0,
+"imagine": "https://imagini.printrecarti.ro/images/products/originals/576/primul-meu-dictionar-vizual-englez-francez-roman-larousse_575567.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.printrecarti.ro%2F575567-primul-meu-dictionar-vizual-englez-francez-roman-larousse.html",
+"magazin": "printrecarti.ro",
+"id": "8Xvqj_aY2XU8",
+"brand": "Niculescu",
+"url_magazin": "https://www.printrecarti.ro/575567-primul-meu-dictionar-vizual-englez-francez-roman-larousse.html",
+"pret_vechi": 45.0
 },
 {
 "titlu": "Primul meu dictionar german-englez-roman",
