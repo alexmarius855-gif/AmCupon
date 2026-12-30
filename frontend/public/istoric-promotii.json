@@ -740,8 +740,8 @@
    "magazine": 119
   },
   "2026-12-30": {
-   "promotii": 211,
-   "magazine": 120
+   "promotii": 205,
+   "magazine": 113
   }
  },
  "magazine": {
@@ -864,7 +864,7 @@
     "prima": "2026-10-16",
     "ultima": "2026-12-30",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    }
   ],
   "afisport.ro": [
@@ -1231,13 +1231,40 @@
   ],
   "ashimaryhair.com": [
    {
+    "k": "upto80newyearluxurygifts|",
+    "titlu": "UP TO $80+New Year Luxury Gifts",
+    "cod": false,
+    "prima": "2026-12-30",
+    "ultima": "2026-12-30",
+    "expira": "2027-01-13",
+    "activa": true
+   },
+   {
+    "k": "5offover139|",
+    "titlu": "$5 off over $139",
+    "cod": false,
+    "prima": "2026-12-30",
+    "ultima": "2026-12-30",
+    "expira": "2027-01-13",
+    "activa": true
+   },
+   {
+    "k": "360136lacewigs|",
+    "titlu": "360/ 13*6 lace wigs",
+    "cod": false,
+    "prima": "2026-12-30",
+    "ultima": "2026-12-30",
+    "expira": "2027-01-13",
+    "activa": true
+   },
+   {
     "k": "90offover389|",
     "titlu": "$90 off over $389",
     "cod": false,
     "prima": "2026-12-25",
     "ultima": "2026-12-30",
     "expira": "2026-12-30",
-    "activa": true
+    "activa": false
    },
    {
     "k": "upto120offfreegifts|",
@@ -1660,7 +1687,7 @@
     "prima": "2026-12-14",
     "ultima": "2026-12-30",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "blackfridaycontinuapanape15noiembrie|",
@@ -2649,7 +2676,7 @@
     "prima": "2026-11-27",
     "ultima": "2026-12-30",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    }
   ],
   "conectica.ro": [
@@ -3578,6 +3605,24 @@
   ],
   "drmax.ro": [
    {
+    "k": "superpromoladrmax|",
+    "titlu": "Super Promo la Dr. Max",
+    "cod": false,
+    "prima": "2026-12-30",
+    "ultima": "2026-12-30",
+    "expira": "2027-01-31",
+    "activa": true
+   },
+   {
+    "k": "detoxsivitalitateladrmax|",
+    "titlu": "Detox și Vitalitate la Dr. Max",
+    "cod": false,
+    "prima": "2026-12-30",
+    "ultima": "2026-12-30",
+    "expira": "2027-01-18",
+    "activa": true
+   },
+   {
     "k": "maxdaysmachiajladrmax|",
     "titlu": "Max Days Machiaj la Dr. Max",
     "cod": false,
@@ -3849,7 +3894,7 @@
     "prima": "2026-12-02",
     "ultima": "2026-12-30",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "blackfridayblackweeksreduceridepanala35|",
@@ -6222,7 +6267,7 @@
     "prima": "2026-11-28",
     "ultima": "2026-12-30",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    }
   ],
   "hyper3d.ai": [
@@ -8974,7 +9019,7 @@
     "prima": "2026-12-22",
     "ultima": "2026-12-30",
     "expira": "2026-12-30",
-    "activa": true
+    "activa": false
    },
    {
     "k": "nadulachristmassale32inchwigs99allwigs70off|",
@@ -8983,7 +9028,7 @@
     "prima": "2026-12-22",
     "ultima": "2026-12-30",
     "expira": "2026-12-30",
-    "activa": true
+    "activa": false
    },
    {
     "k": "nadulabranddaychristmassaleupto100off|gold",
@@ -11120,7 +11165,7 @@
     "prima": "2026-12-24",
     "ultima": "2026-12-30",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    }
   ],
   "sisterparty.com": [
@@ -11648,7 +11693,7 @@
     "prima": "2026-09-08",
     "ultima": "2026-12-30",
     "expira": "2026-12-30",
-    "activa": true
+    "activa": false
    }
   ],
   "thriftycars4rent.com": [
@@ -11701,7 +11746,7 @@
     "prima": "2026-12-02",
     "ultima": "2026-12-30",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "gamageldedus1000mltrendviccalitatepremiumcomisioaneatractive|trendvic20",

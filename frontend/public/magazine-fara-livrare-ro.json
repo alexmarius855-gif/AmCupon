@@ -30,16 +30,6 @@
   ]
  },
  {
-  "magazin": "asebbo.com",
-  "url": "https://asebbo.com/",
-  "categorie": "Diverse",
-  "categorie_slug": "online-mall",
-  "program": "Asebbo Affiliate program",
-  "regiuni": [
-   "US"
-  ]
- },
- {
   "magazin": "aspiron.co",
   "url": "http://www.aspiron.co",
   "categorie": "Diverse",
@@ -80,53 +70,12 @@
   ]
  },
  {
-  "magazin": "babysunnies.com",
-  "url": "http://babysunnies.com/",
-  "categorie": "Copii & Jucarii",
-  "categorie_slug": "babies-kids-toys",
-  "program": "Baby Sunnies",
-  "regiuni": [
-   "GERMANY",
-   "US"
-  ]
- },
- {
   "magazin": "bestchoiceproducts.com",
   "url": "https://bestchoiceproducts.com",
   "categorie": "Casa & Gradina",
   "categorie_slug": "casa",
   "program": "Best Choice Products",
   "regiuni": [
-   "US"
-  ]
- },
- {
-  "magazin": "bigbatbox.com",
-  "url": "https://www.bigbatbox.com/",
-  "categorie": "Diverse",
-  "categorie_slug": "online-mall",
-  "program": "Big Bat Box",
-  "regiuni": [
-   "CANADA",
-   "GERMANY",
-   "UK",
-   "ITALY",
-   "BELGIUM",
-   "NETHERLANDS",
-   "FRANCE",
-   "US",
-   "SPAIN"
-  ]
- },
- {
-  "magazin": "bodyotics.com",
-  "url": "https://www.bodyotics.com",
-  "categorie": "Diverse",
-  "categorie_slug": "online-mall",
-  "program": "Bodyotics affiliate program",
-  "regiuni": [
-   "GERMANY",
-   "UK",
    "US"
   ]
  },
@@ -152,16 +101,6 @@
   ]
  },
  {
-  "magazin": "byregroup.com",
-  "url": "https://byregroup.com/",
-  "categorie": "Diverse",
-  "categorie_slug": "online-mall",
-  "program": "Byre Affiliate program",
-  "regiuni": [
-   "UK"
-  ]
- },
- {
   "magazin": "callsunsolar.com",
   "url": "https://callsunsolar.com/",
   "categorie": "Diverse",
@@ -177,26 +116,6 @@
   ]
  },
  {
-  "magazin": "charlemagne-premium.com",
-  "url": "http://charlemagne-premium.com/",
-  "categorie": "Diverse",
-  "categorie_slug": "online-mall",
-  "program": "Charlemange",
-  "regiuni": [
-   "SWEDEN",
-   "FINLAND",
-   "GERMANY",
-   "CZECHREPUBLIC",
-   "BELGIUM",
-   "POLAND",
-   "SWITZERLAND",
-   "NETHERLANDS",
-   "LUXEMBOURG",
-   "AUSTRIA",
-   "DENMARK"
-  ]
- },
- {
   "magazin": "cliganic.com",
   "url": "https://www.cliganic.com",
   "categorie": "Frumusete",
@@ -204,27 +123,6 @@
   "program": "Cliganic",
   "regiuni": [
    "US"
-  ]
- },
- {
-  "magazin": "coachsoak.com",
-  "url": "https://coachsoak.com/",
-  "categorie": "Diverse",
-  "categorie_slug": "online-mall",
-  "program": "Coach Soak affiliate program",
-  "regiuni": [
-   "TURKEY",
-   "BOSNIAHERZEGOVINA",
-   "BELGIUM",
-   "FRANCE",
-   "LUXEMBOURG",
-   "AUSTRIA",
-   "GERMANY",
-   "UK",
-   "SWITZERLAND",
-   "US",
-   "BELARUS",
-   "SPAIN"
   ]
  },
  {
@@ -379,16 +277,6 @@
   ]
  },
  {
-  "magazin": "fofana.co",
-  "url": "https://www.fofana.co/",
-  "categorie": "Diverse",
-  "categorie_slug": "online-mall",
-  "program": "Fofana affiliate program",
-  "regiuni": [
-   "US"
-  ]
- },
- {
   "magazin": "funwhole.com",
   "url": "https://www.funwhole.com/",
   "categorie": "Electronice & IT",
@@ -407,16 +295,6 @@
    "US",
    "SPAIN",
    "AUSTRIA"
-  ]
- },
- {
-  "magazin": "gafly-therapeutics.com",
-  "url": "https://gafly-therapeutics.com/",
-  "categorie": "Diverse",
-  "categorie_slug": "online-mall",
-  "program": "GAFLY",
-  "regiuni": [
-   "US"
   ]
  },
  {
@@ -455,34 +333,6 @@
   ]
  },
  {
-  "magazin": "hanaemistore.com",
-  "url": "https://hanaemistore.com/",
-  "categorie": "Diverse",
-  "categorie_slug": "online-mall",
-  "program": "Hana Emi Affiliate program",
-  "regiuni": [
-   "US"
-  ]
- },
- {
-  "magazin": "happy-sinks.com",
-  "url": "https://happy-sinks.com/",
-  "categorie": "Electronice IT&C",
-  "categorie_slug": "electronics-itc",
-  "program": "Happy Sinks Affiliate Program",
-  "regiuni": [
-   "SWEDEN",
-   "FINLAND",
-   "GERMANY",
-   "UK",
-   "NORWAY",
-   "BELGIUM",
-   "SWITZERLAND",
-   "US",
-   "DENMARK"
-  ]
- },
- {
   "magazin": "helloice.com",
   "url": "https://www.helloice.com/",
   "categorie": "Bijuterii",
@@ -495,37 +345,6 @@
    "UK",
    "FRANCE",
    "US"
-  ]
- },
- {
-  "magazin": "hienosupplies.com",
-  "url": "https://hienosupplies.com/",
-  "categorie": "Diverse",
-  "categorie_slug": "online-mall",
-  "program": "Hieno Affiliate program",
-  "regiuni": [
-   "US"
-  ]
- },
- {
-  "magazin": "indotrickscooter.com",
-  "url": "https://indotrickscooter.com/",
-  "categorie": "Diverse",
-  "categorie_slug": "online-mall",
-  "program": "INDO Trick Scooter affiliate program",
-  "regiuni": [
-   "CANADA",
-   "TURKEY",
-   "BOSNIAHERZEGOVINA",
-   "BELGIUM",
-   "FRANCE",
-   "LUXEMBOURG",
-   "AUSTRIA",
-   "GERMANY",
-   "UKRAINE",
-   "UK",
-   "JAPAN",
-   "SWITZERLAND"
   ]
  },
  {
@@ -724,16 +543,6 @@
   ]
  },
  {
-  "magazin": "mioeco.com",
-  "url": "https://mioeco.com/",
-  "categorie": "Diverse",
-  "categorie_slug": "online-mall",
-  "program": "Mioeco",
-  "regiuni": [
-   "US"
-  ]
- },
- {
   "magazin": "modlily.com",
   "url": "https://www.modlily.com",
   "categorie": "Electronice IT&C",
@@ -829,16 +638,6 @@
   ]
  },
  {
-  "magazin": "ontaki.com",
-  "url": "https://ontaki.com/",
-  "categorie": "Diverse",
-  "categorie_slug": "online-mall",
-  "program": "Ontaki Affiliate program",
-  "regiuni": [
-   "US"
-  ]
- },
- {
   "magazin": "oppo.com",
   "url": "https://www.oppo.com/fr/store",
   "categorie": "Telecom",
@@ -898,17 +697,6 @@
    "BRAZIL",
    "US",
    "INDIA"
-  ]
- },
- {
-  "magazin": "penchantforpleasure.com",
-  "url": "https://penchantforpleasure.com/",
-  "categorie": "Diverse",
-  "categorie_slug": "online-mall",
-  "program": "Penchant for Pleasure",
-  "regiuni": [
-   "CANADA",
-   "US"
   ]
  },
  {
@@ -995,29 +783,6 @@
    "UK",
    "US",
    "MEXICO"
-  ]
- },
- {
-  "magazin": "purescentum.com",
-  "url": "https://www.purescentum.com/",
-  "categorie": "Diverse",
-  "categorie_slug": "online-mall",
-  "program": "Pure Scentum Affiliate Program",
-  "regiuni": [
-   "CANADA",
-   "UK",
-   "US"
-  ]
- },
- {
-  "magazin": "puzzleready.com",
-  "url": "https://puzzleready.com/",
-  "categorie": "Diverse",
-  "categorie_slug": "online-mall",
-  "program": "Puzzle Ready affiliate program",
-  "regiuni": [
-   "FINLAND",
-   "US"
   ]
  },
  {
@@ -1226,16 +991,6 @@
   "program": "valerion.de",
   "regiuni": [
    "GERMANY"
-  ]
- },
- {
-  "magazin": "vikingbeardgear.com",
-  "url": "https://vikingbeardgear.com/",
-  "categorie": "Diverse",
-  "categorie_slug": "online-mall",
-  "program": "Striking Viking",
-  "regiuni": [
-   "US"
   ]
  },
  {

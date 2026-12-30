@@ -9,7 +9,7 @@
 "titlu": "Espressoare automate",
 "nota": null,
 "in_text": "\\bautomat\\w*\\b",
-"actualizat": "2026-12-26",
+"actualizat": "2026-12-30",
 "feeduri": [
 {
 "id": 9053,
@@ -103,7 +103,7 @@
 "titlu": "Espressoare cu capsule",
 "nota": null,
 "in_text": "\\bcapsule\\b",
-"actualizat": "2026-12-26",
+"actualizat": "2026-12-30",
 "feeduri": [
 {
 "id": 9053,
@@ -136,6 +136,18 @@
 "verificat": "2026-12-21"
 },
 {
+"titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A3AF0, 1600W, 15 bari, rezervor apa 0.8L, bauturi reci cald",
+"pret": 309.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3af0-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-calde-gri-456709.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-piccolo-xs-kp1a3af0-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-calde-gri.html",
+"magazin": "brico.ro",
+"id": "QZcC9zt3KhYr",
+"brand": "Krups",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-piccolo-xs-kp1a3af0-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-calde-gri.html",
+"pret_vechi": null,
+"verificat": "2026-12-21"
+},
+{
 "titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A3110, 1600W, 15 bari, capacitate rezervor 0.8 L, functie E",
 "pret": 309.0,
 "imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3110-1600w-15-bari-capacitate-rezervor-0-8-l-functie-eco-alb-rosu-433635.jpg",
@@ -160,30 +172,6 @@
 "verificat": "2026-12-21"
 },
 {
-"titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Piccolo XS KP1A3AF0, 1600W, 15 bari, rezervor apa 0.8L, bauturi reci cald",
-"pret": 309.0,
-"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-piccolo-xs-kp1a3af0-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-calde-gri-456709.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-piccolo-xs-kp1a3af0-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-calde-gri.html",
-"magazin": "brico.ro",
-"id": "QZcC9zt3KhYr",
-"brand": "Krups",
-"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-piccolo-xs-kp1a3af0-1600w-15-bari-rezervor-apa-0-8l-bauturi-reci-calde-gri.html",
-"pret_vechi": null,
-"verificat": "2026-12-21"
-},
-{
-"titlu": "Espressor de cafea HAEGER SUPER ESPRESSO, Presiune 20 bar (pompa ULKA Italia), Cafea macinata si capsule, 1.6L, Extracti",
-"pret": 369.0,
-"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-de-cafea-haeger-super-espresso-presiune-20-bar-pompa-ulka-cafea-macinata-si-capsule-1-6l-extractie-intensa-cu-aroma-bogata-incalzire-cesti-a-042449.png",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-de-cafea-haeger-super-espresso-presiune-20-bar-pompa-ulka-rezervor-apa-1-6l-extractie-intensa-cu-aroma-bogata-suport-inox-pentru-incalzire-cesti.html",
-"magazin": "brico.ro",
-"id": "j7aO4OzpZCoA",
-"brand": "HAEGER",
-"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-de-cafea-haeger-super-espresso-presiune-20-bar-pompa-ulka-rezervor-apa-1-6l-extractie-intensa-cu-aroma-bogata-suport-inox-pentru-incalzire-cesti.html",
-"pret_vechi": 462.0,
-"verificat": "2026-12-21"
-},
-{
 "titlu": "Espressor cu capsule KRUPS NESCAFÉ Dolce Gusto Genio S KP243110, 1500W, 15 bari presiune, rezervor 0.8 L, functie XL, pe",
 "pret": 399.0,
 "imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-genio-s-kp243110-1500w-15-bari-presiune-rezervor-0-8-l-functie-xl-peste-30-retete-bauturi-765401.jpg",
@@ -194,10 +182,107 @@
 "url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-genio-s-kp243110-1500w-15-bari-presiune-rezervor-0-8-l-functie-xl-peste-30-retete-bauturi.html",
 "pret_vechi": null,
 "verificat": "2026-12-21"
+},
+{
+"titlu": "Espressor cu capsule Krups NESCAFÉ Dolce Gusto Genio S KP243AF0, 1500W, 15 bari, rezervor 0.8L, functie XL, peste 30 de",
+"pret": 399.0,
+"imagine": "https://gomagcdn.ro/domains3/brico.ro/files/product/original/espressor-cu-capsule-krups-nescafe-dolce-gusto-genio-s-kp243af0-1500w-15-bari-rezervor-0-8l-functie-xl-peste-30-de-retete-calde-si-reci-384221.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brico.ro%2Felectrocasnice-332%2Fespressor-cu-capsule-krups-nescaf%C3%A9-dolce-gusto-genio-s-kp243af0-1500w-15-bari-rezervor-0-8l-functie-xl-peste-30-de-retete-calde-si-reci.html",
+"magazin": "brico.ro",
+"id": "CNgH7L_nwMcC",
+"brand": "Krups",
+"url_magazin": "https://www.brico.ro/electrocasnice-332/espressor-cu-capsule-krups-nescafé-dolce-gusto-genio-s-kp243af0-1500w-15-bari-rezervor-0-8l-functie-xl-peste-30-de-retete-calde-si-reci.html",
+"pret_vechi": null,
+"verificat": "2026-12-30"
 }
 ],
 "magazine": [
 "brico.ro"
+],
+"publicat": true
+},
+{
+"slug": "laptop-16-gb-ram",
+"tema": "laptopuri",
+"tema_nume": "Laptopuri",
+"titlu": "Laptopuri cu 16 GB RAM",
+"nota": null,
+"in_text": "\\b16 GB\\b",
+"actualizat": "2026-12-30",
+"feeduri": [
+{
+"id": 8937,
+"magazin": "dacris.net"
+},
+{
+"id": 8969,
+"magazin": "ozone.ro"
+}
+],
+"produse": [
+{
+"titlu": "Laptop ASUS ExpertBook P3 16` WUXGA, Intel Core 5 320, 16GB RAM, 512GB SSD, fără sistem de operare",
+"pret": 6812.12,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116060/1985100eb7ab3ac9e221eac7d78bcdeb.png.png?v=639341468175230000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fp3606cma-mb0109-as-16-c5-320-16-512-wuxga-dos%2Fp%3FskuId%3D259033",
+"magazin": "dacris.net",
+"id": "nzV6yaJV1nbw",
+"brand": "ASUS",
+"url_magazin": "https://www.dacris.net/p3606cma-mb0109-as-16-c5-320-16-512-wuxga-dos/p?skuId=259033",
+"pret_vechi": null,
+"verificat": "2026-12-30"
+},
+{
+"titlu": "Laptop ASUS ExpertBook B3 G2 14` WUXGA tactil, AMD Ryzen AI 5 430, 16GB RAM, 512GB SSD, fără OS",
+"pret": 7007.81,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116034/f65384e7618d6107a38e1ac4a8258ef1.png.png?v=639341470729800000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fbm3406cga-tj0538-as-14-r5ai-430-16-512-wuxga-dos%2Fp%3FskuId%3D259017",
+"magazin": "dacris.net",
+"id": "6owmnjAKq1ln",
+"brand": "ASUS",
+"url_magazin": "https://www.dacris.net/bm3406cga-tj0538-as-14-r5ai-430-16-512-wuxga-dos/p?skuId=259017",
+"pret_vechi": null,
+"verificat": "2026-12-30"
+},
+{
+"titlu": "Laptop ASUS ExpertBook P3 16` WUXGA, Intel Core 7 350, 16GB RAM, 512GB SSD, fără OS",
+"pret": 7189.01,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116037/c51c2025be766ee8682d0a83e1215942.png.png?v=639341474735070000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fp3606cma-mb0110-as-16-c7-350-16-512-wuxga-dos%2Fp%3FskuId%3D259020",
+"magazin": "dacris.net",
+"id": "rTZmPM9NdxwW",
+"brand": "ASUS",
+"url_magazin": "https://www.dacris.net/p3606cma-mb0110-as-16-c7-350-16-512-wuxga-dos/p?skuId=259020",
+"pret_vechi": null,
+"verificat": "2026-12-30"
+},
+{
+"titlu": "Laptop ASUS ExpertBook 16` WQXGA 144Hz, AMD Ryzen AI 5 430, 16GB RAM, 512GB SSD, fără OS",
+"pret": 7391.96,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116035/e7c90d11881feec2a8f471ec26c15efd.jpg.jpg?v=639341473936270000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fbm3606cga-pl0284-as-16-r5ai-430-16-512-wqxga-dos%2Fp%3FskuId%3D259018",
+"magazin": "dacris.net",
+"id": "1UEod2Q3HjyA",
+"brand": "ASUS",
+"url_magazin": "https://www.dacris.net/bm3606cga-pl0284-as-16-r5ai-430-16-512-wqxga-dos/p?skuId=259018",
+"pret_vechi": null,
+"verificat": "2026-12-30"
+},
+{
+"titlu": "Laptop Acer ANV15 FHD, Intel Core 9 270H, 16GB RAM, 512GB, RTX 5060, fără sistem de operare",
+"pret": 8703.88,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1116443/bc6da04ab1162bb7063e2e6dcc61fe05.jpg.jpg?v=639341465864370000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fnh-qz8ex-01w-anv15-fhd-core-9-270h-16-512gb-5060-dos%2Fp%3FskuId%3D259104",
+"magazin": "dacris.net",
+"id": "0BApR2p7sPXv",
+"brand": "Acer",
+"url_magazin": "https://www.dacris.net/nh-qz8ex-01w-anv15-fhd-core-9-270h-16-512gb-5060-dos/p?skuId=259104",
+"pret_vechi": null,
+"verificat": "2026-12-30"
+}
+],
+"magazine": [
+"dacris.net"
 ],
 "publicat": true
 },
