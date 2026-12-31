@@ -1,13 +1,13 @@
 {
-  "generat": "2026-12-30",
+  "generat": "2026-12-31",
   "total_magazine": 419,
-  "cu_promotie": 59,
+  "cu_promotie": 58,
   "cu_cod_real": 15,
-  "doar_oferta": 44,
-  "procent_cu_promotie": 14.1,
+  "doar_oferta": 43,
+  "procent_cu_promotie": 13.8,
   "procent_cu_cod": 3.6,
-  "reducere_mediana_generala": 20,
-  "magazine_cu_procent_declarat": 35,
+  "reducere_mediana_generala": 22.5,
+  "magazine_cu_procent_declarat": 34,
   "categorii": [
     {
       "slug": "carti-educatie",
@@ -49,10 +49,10 @@
       "slug": "beauty",
       "nume": "Beauty & îngrijire",
       "magazine": 49,
-      "cu_promotie": 4,
-      "reducere_mediana": 12.5,
+      "cu_promotie": 3,
+      "reducere_mediana": 15,
       "reducere_max": 70,
-      "esantion": 4
+      "esantion": 3
     },
     {
       "slug": "marketplace",
@@ -157,8 +157,8 @@
   "criteriu": "domeniu .ro",
   "international": {
     "total": 483,
-    "cu_promotie": 58,
-    "cu_cod": 40
+    "cu_promotie": 51,
+    "cu_cod": 36
   },
   "retele": [
     "2Performant",
