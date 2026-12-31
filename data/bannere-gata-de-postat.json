@@ -1,5 +1,18 @@
 [
   {
+    "id": 278208,
+    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/278167/original/278167.jpg",
+    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=22b9ee09c&aff_code=541547473&campaign_unique=573b44539",
+    "landing_raw": "https://www.aosom.ro/activity/mega-oferte-de-iarna",
+    "width": 1200,
+    "height": 1200,
+    "merchant": "aosom.ro ",
+    "merchant_slug": "aosom-ro",
+    "name": "TOATE CATEGORIILE",
+    "category": "TOATE CATEGORIILE",
+    "b_type": "image"
+  },
+  {
     "id": 278137,
     "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/278096/original/278096.png",
     "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=080aafc78&aff_code=541547473&campaign_unique=9a6f02fef",
@@ -36,19 +49,6 @@
     "merchant_slug": "kitunghii-ro",
     "name": "-80% STAR NEW YEAR,SECRET BEAUTY BAG GRATUIT",
     "category": "-80% STAR NEW YEAR,SECRET BEAUTY BAG GRATUIT",
-    "b_type": "image"
-  },
-  {
-    "id": 278106,
-    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/278065/original/278065.jpg",
-    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=12dbfa4da&aff_code=541547473&campaign_unique=573b44539",
-    "landing_raw": "https://www.aosom.ro/activity/noul-an-aduce-reduceri",
-    "width": 1200,
-    "height": 1200,
-    "merchant": "aosom.ro ",
-    "merchant_slug": "aosom-ro",
-    "name": "TOATE CATEGORIILE",
-    "category": "TOATE CATEGORIILE",
     "b_type": "image"
   },
   {
@@ -127,19 +127,6 @@
     "merchant_slug": "libris-ro",
     "name": "Cadouri pe ultima sută de metri? Pregătește-i un CRĂCIUN de POVESTE!",
     "category": "Cadouri pe ultima sută de metri? Pregătește-i un CRĂCIUN de POVESTE!",
-    "b_type": "image"
-  },
-  {
-    "id": 277897,
-    "image_url": "https://img.2performant.com/system/paperclip/banner_pictures/pics/277856/original/277856.png",
-    "landing_url": "https://event.2performant.com/events/click?ad_type=banner&unique=8d1e3c99e&aff_code=541547473&campaign_unique=9a6f02fef",
-    "landing_raw": "https://www.libris.ro/lp/cupon",
-    "width": 1080,
-    "height": 1080,
-    "merchant": "libris.ro ",
-    "merchant_slug": "libris-ro",
-    "name": "Cupon ACTIV! -20% la orice* Doar azi!",
-    "category": "Cupon ACTIV! -20% la orice* Doar azi!",
     "b_type": "image"
   }
 ]

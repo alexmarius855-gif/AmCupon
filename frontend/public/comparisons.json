@@ -217,7 +217,7 @@
     "verdict_m1": "Alege Dr. Max pentru medicamente fără rețetă, suplimente și dermatocosmetice.",
     "verdict_m2": "Alege Farmec dacă vrei cosmetice românești Gerovital sau Aslavital, direct de la producător.",
     "stats1": {
-      "promotii_active": 2,
+      "promotii_active": 4,
       "coduri": "—",
       "logo": "https://img.2performant.com/system/paperclip/campaign_logos/pics/8800/medium/8800.png",
       "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.drmax.ro%2F",
@@ -238,6 +238,10 @@
       {
         "nume": "Ofertele Lunii Decembrie la Dr Max",
         "cod_cupon": ""
+      },
+      {
+        "nume": "Detox și Vitalitate la Dr. Max",
+        "cod_cupon": ""
       }
     ],
     "promo2": [],
@@ -248,7 +252,7 @@
       },
       {
         "q": "Are Dr. Max coduri de reducere active?",
-        "a": "Da, Dr. Max are 2 oferte active pe AmCupon.ro în decembrie 2026. Ofertele se actualizează automat de trei ori pe zi."
+        "a": "Da, Dr. Max are 4 oferte active pe AmCupon.ro în decembrie 2026. Ofertele se actualizează automat de trei ori pe zi."
       },
       {
         "q": "Are Farmec coduri de reducere active?",
