@@ -321,6 +321,11 @@
 "google_ads": "yes",
 "cashback": "yes"
 },
+"blissim.ro": {
+"cupoane": "maybe",
+"google_ads": "maybe",
+"cashback": "maybe"
+},
 "bonami.ro": {
 "cupoane": "no",
 "google_ads": "no",
@@ -1984,11 +1989,6 @@
 "reincarcareprepay.ro": {
 "cupoane": "yes",
 "google_ads": "yes",
-"cashback": "yes"
-},
-"remediumfarm.ro": {
-"cupoane": "yes",
-"google_ads": "no",
 "cashback": "yes"
 },
 "republicabio.ro": {

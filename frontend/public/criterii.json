@@ -350,7 +350,7 @@
 "titlu": "Monitoare de 24 inch",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-27",
+"actualizat": "2026-12-31",
 "feeduri": [
 {
 "id": 8527,
@@ -443,7 +443,7 @@
 "titlu": "Monitoare de 27 inch",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-27",
+"actualizat": "2026-12-31",
 "feeduri": [
 {
 "id": 8527,
@@ -494,6 +494,18 @@
 "url_magazin": "https://www.dacris.net/27e1n1200a-00-monitor-philips-27--27e1n1200a-00/p?skuId=242817",
 "pret_vechi": null,
 "verificat": "2026-12-22"
+},
+{
+"titlu": "IIYAMA Monitor LED X2791HS-B1 27\" IPS panel 1920x1080 120Hz 1ms MPRT 350cdm2 1500 1 Speakers HDMI DisplayPort",
+"pret": 647.52,
+"imagine": "http://1cctv.ro/168685/iiyama-monitor-led-x2791hs-b1-27-ips-panel-1920x1080-120hz-1ms-mprt-350cdm2-1500-1-speakers-hdmi-displayport.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43734-iiyama-monitor-led-x2791hs-b1-27-ips-panel-1920x1080-120hz-1ms-mprt-350cdm2-1500-1-speakers-hdmi-displayport.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "9n2tjOHcEUCR",
+"brand": "IIYAMA",
+"url_magazin": "https://1cctv.ro/ro/monitoare/43734-iiyama-monitor-led-x2791hs-b1-27-ips-panel-1920x1080-120hz-1ms-mprt-350cdm2-1500-1-speakers-hdmi-displayport.html?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-31"
 },
 {
 "titlu": "Monitor Philips 27E3C2200 27 inch Full HD MONITOR 27` PHILIPS 27E3C2200/00",
@@ -557,6 +569,7 @@
 }
 ],
 "magazine": [
+"1cctv.ro",
 "dacris.net"
 ],
 "publicat": true
@@ -568,7 +581,7 @@
 "titlu": "Monitoare de 32 inch",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-27",
+"actualizat": "2026-12-31",
 "feeduri": [
 {
 "id": 8527,
@@ -657,7 +670,7 @@
 "titlu": "Monitoare de 144 Hz sau mai rapide",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-27",
+"actualizat": "2026-12-31",
 "feeduri": [
 {
 "id": 8969,
@@ -750,7 +763,7 @@
 "titlu": "Monitoare de gaming",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-27",
+"actualizat": "2026-12-31",
 "feeduri": [
 {
 "id": 8969,
@@ -783,6 +796,18 @@
 "verificat": "2026-12-22"
 },
 {
+"titlu": "Monitor gaming MSI MAG 256F E20 24.5 inch Full HD Monitor MSI MAG 256F E20",
+"pret": 633.44,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1101792/c828f09017e64a961b46cfc1b44b88c4.jpeg.jpg?v=639272770934200000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fmag-256f-e20-monitor-msi-mag-256f-e20%2Fp%3FskuId%3D255243",
+"magazin": "dacris.net",
+"id": "kltJyOAFDDQD",
+"brand": "MSI",
+"url_magazin": "https://www.dacris.net/mag-256f-e20-monitor-msi-mag-256f-e20/p?skuId=255243",
+"pret_vechi": null,
+"verificat": "2026-12-31"
+},
+{
 "titlu": "Monitor gaming Philips Evnia 3000 24M2N3201PL 23.8 inch Full HD Monitor Philips 24` 24M2N3201PL/00",
 "pret": 686.41,
 "imagine": "https://dacris.vteximg.com.br/arquivos/ids/1113200/743aa018d0d5726eaf86bfa313c3d1bd.png.png?v=639277946527930000",
@@ -795,6 +820,18 @@
 "verificat": "2026-12-22"
 },
 {
+"titlu": "Monitor Gaming AOC G4 27G4ZRE, 27\", 1920 x 1080 pixeli, Black-Red, 3 ani Garantie",
+"pret": 698.81,
+"imagine": "http://1cctv.ro/168655/monitor-gaming-aoc-g4-27g4zre-27-1920-x-1080-pixeli-black-red-3-ani-garantie.jpg",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43709-monitor-gaming-aoc-g4-27g4zre-27-1920-x-1080-pixeli-black-red-3-ani-garantie.html%3Futm_source%3D2performant",
+"magazin": "1cctv.ro",
+"id": "mOabO58XkGxU",
+"brand": "AOC",
+"url_magazin": "https://1cctv.ro/ro/monitoare/43709-monitor-gaming-aoc-g4-27g4zre-27-1920-x-1080-pixeli-black-red-3-ani-garantie.html?utm_source=2performant",
+"pret_vechi": null,
+"verificat": "2026-12-31"
+},
+{
 "titlu": "Monitor Gaming AOC G4 24G4ZRE, 23.8\", 1920 x 1080 pixeli, Black-Red, 3 ani Garantie",
 "pret": 700.25,
 "imagine": "http://1cctv.ro/168656/monitor-gaming-aoc-g4-24g4zre-238-1920-x-1080-pixeli-black-red-3-ani-garantie.jpg",
@@ -805,18 +842,6 @@
 "url_magazin": "https://1cctv.ro/ro/monitoare/43710-monitor-gaming-aoc-g4-24g4zre-238-1920-x-1080-pixeli-black-red-3-ani-garantie.html?utm_source=2performant",
 "pret_vechi": null,
 "verificat": "2026-12-27"
-},
-{
-"titlu": "Monitor Gaming LG UltraGear G4 27G411B-B.AEU, 27\", 1920 x 1080 pixeli, Black, 2 ani Garantie",
-"pret": 704.9,
-"imagine": "http://1cctv.ro/168230/monitor-gaming-lg-ultragear-g4-27g411b-baeu-27-1920-x-1080-pixeli-black-2-ani-garantie.jpg",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2F1cctv.ro%2Fro%2Fmonitoare%2F43421-monitor-gaming-lg-ultragear-g4-27g411b-baeu-27-1920-x-1080-pixeli-black-2-ani-garantie.html%3Futm_source%3D2performant",
-"magazin": "1cctv.ro",
-"id": "muBi1SBcqpw1",
-"brand": "LG",
-"url_magazin": "https://1cctv.ro/ro/monitoare/43421-monitor-gaming-lg-ultragear-g4-27g411b-baeu-27-1920-x-1080-pixeli-black-2-ani-garantie.html?utm_source=2performant",
-"pret_vechi": null,
-"verificat": "2026-12-22"
 },
 {
 "titlu": "Monitor gaming LG 27G523B-B 27 inch Full HD MONITOR 27` LG 27G523B-B.AEU",
@@ -855,16 +880,16 @@
 "verificat": "2026-12-22"
 },
 {
-"titlu": "Monitor gaming Philips Evnia 5000 27M2N5201P 27 inch Full HD Monitor Philips 27` 27M2N5201P/00",
-"pret": 914.95,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1113305/256b8269c00c9971c48f1c7a99451fcb.png.png?v=639277946815930000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2F27m2n5201p-00-monitor-philips-27--27m2n5201p-00%2Fp%3FskuId%3D258170",
+"titlu": "Monitor gaming MSI MAG 275F E20 27 inch Full HD Monitor MSI 27` MAG 275F E20",
+"pret": 755.65,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1101794/8488500bc1eb564323731c558b78b221.jpeg.jpg?v=639272770945300000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fmag-275f-e20-monitor-msi-27--mag-275f-e20%2Fp%3FskuId%3D255244",
 "magazin": "dacris.net",
-"id": "vKDDNEV2fUrv",
-"brand": "Philips",
-"url_magazin": "https://www.dacris.net/27m2n5201p-00-monitor-philips-27--27m2n5201p-00/p?skuId=258170",
+"id": "DJWZKrLdqbG2",
+"brand": "MSI",
+"url_magazin": "https://www.dacris.net/mag-275f-e20-monitor-msi-27--mag-275f-e20/p?skuId=255244",
 "pret_vechi": null,
-"verificat": "2026-12-22"
+"verificat": "2026-12-31"
 }
 ],
 "magazine": [
@@ -880,7 +905,7 @@
 "titlu": "Monitoare 4K",
 "nota": null,
 "in_text": null,
-"actualizat": "2026-12-27",
+"actualizat": "2026-12-31",
 "feeduri": [
 {
 "id": 1256,
@@ -937,16 +962,16 @@
 "verificat": "2026-12-22"
 },
 {
-"titlu": "Monitor gaming Gigabyte G27U 27 inch SS IPS 4K UHD 160Hz Monitor gaming Gigabyte 27` G27U",
-"pret": 1544.2,
-"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1062650/0f72223359e9048c86ad8343a2763490.png.png?v=639137982498230000",
-"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fg27u-monitor-gaming-gigabyte-27--g27u%2Fp%3FskuId%3D246438",
-"magazin": "dacris.net",
-"id": "BX0wCxcDEM_B",
-"brand": "Gigabyte",
-"url_magazin": "https://www.dacris.net/g27u-monitor-gaming-gigabyte-27--g27u/p?skuId=246438",
+"titlu": "Monitor SAMSUNG Smart LS32FM700UUXDU 32\" 4K Ultra HD 60Hz 4ms Negru",
+"pret": 1608.01,
+"imagine": "http://www.itarena.ro/images/products/2026-05-12/original/517437_jpg.webp",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.itarena.ro%2Fmonitoare%2Fmonitor_samsung_smart_ls32fm700uuxdu_32_4k_ultra_hd_60hz_4ms_negru.html",
+"magazin": "itarena.ro",
+"id": "5sKru7dUm3Zv",
+"brand": "Samsung",
+"url_magazin": "https://www.itarena.ro/monitoare/monitor_samsung_smart_ls32fm700uuxdu_32_4k_ultra_hd_60hz_4ms_negru.html",
 "pret_vechi": null,
-"verificat": "2026-12-22"
+"verificat": "2026-12-31"
 },
 {
 "titlu": "Monitor Samsung LS27H800UAUXEN 27 inch IPS 4K UHD 60Hz Monitor Samsung 27` LS27H800UAUXEN",
@@ -983,10 +1008,23 @@
 "url_magazin": "https://www.dacris.net/vg27uq1a-monitor-27--asus-vg27uq1a/p?skuId=231377",
 "pret_vechi": null,
 "verificat": "2026-12-27"
+},
+{
+"titlu": "DL MONITOR 31.5 S3225QS 4K UHD 3840x216 DL MONITOR 31.5` S3225QS 4K UHD 3840x216",
+"pret": 2002.31,
+"imagine": "https://dacris.vteximg.com.br/arquivos/ids/1008532/DL-MONITOR-31-5-S3225QS-4K-UHD-3840x216-0.jpg?v=638963014605900000",
+"url": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.dacris.net%2Fs3225qs-dl-monitor-31-5--s3225qs-4k-uhd-3840x216%2Fp%3FskuId%3D233742",
+"magazin": "dacris.net",
+"id": "bYGcvszPvR89",
+"brand": "Dell",
+"url_magazin": "https://www.dacris.net/s3225qs-dl-monitor-31-5--s3225qs-4k-uhd-3840x216/p?skuId=233742",
+"pret_vechi": null,
+"verificat": "2026-12-31"
 }
 ],
 "magazine": [
-"dacris.net"
+"dacris.net",
+"itarena.ro"
 ],
 "publicat": true
 }

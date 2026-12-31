@@ -744,8 +744,8 @@
    "magazine": 113
   },
   "2026-12-31": {
-   "promotii": 183,
-   "magazine": 107
+   "promotii": 148,
+   "magazine": 85
   }
  },
  "magazine": {
@@ -757,7 +757,7 @@
     "prima": "2026-05-24",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    }
   ],
   "12note.ro": [
@@ -1154,7 +1154,7 @@
     "prima": "2026-12-14",
     "ultima": "2026-12-31",
     "expira": "2027-01-01",
-    "activa": true
+    "activa": false
    }
   ],
   "arabescu.ro": [
@@ -2105,7 +2105,7 @@
     "prima": "2026-12-23",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "decemberdealsbrainmarket|",
@@ -2114,7 +2114,7 @@
     "prima": "2026-12-16",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "cadouridecraciunpebrainmarket|",
@@ -2713,7 +2713,7 @@
     "prima": "2026-12-14",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "countrylifehappylife15reducerelatoatecategoriile|",
@@ -2722,7 +2722,7 @@
     "prima": "2026-12-14",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    }
   ],
   "craftmystic.ro": [
@@ -2849,7 +2849,7 @@
     "prima": "2026-06-29",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    }
   ],
   "cvlife.com": [
@@ -3158,6 +3158,123 @@
   ],
   "dhgate.com": [
    {
+    "k": "dh2027jansave8|dh2027jansave8",
+    "titlu": "Save $8 on orders over $80 using coupon DH2027JANSAVE8 at DHgate.",
+    "cod": true,
+    "prima": "2026-12-31",
+    "ultima": "2026-12-31",
+    "expira": "2027-01-31",
+    "activa": true
+   },
+   {
+    "k": "dh2027jansave6|dh2027jansave6",
+    "titlu": "Save $6 on orders over $50 using coupon DH2027JANSAVE6 at DHgate.",
+    "cod": true,
+    "prima": "2026-12-31",
+    "ultima": "2026-12-31",
+    "expira": "2027-01-31",
+    "activa": true
+   },
+   {
+    "k": "dh2027jansave45|dh2027jansave45",
+    "titlu": "Save $45 on orders over $850 using coupon DH2027JANSAVE45 at DHgate.",
+    "cod": true,
+    "prima": "2026-12-31",
+    "ultima": "2026-12-31",
+    "expira": "2027-01-31",
+    "activa": true
+   },
+   {
+    "k": "dh2027jansave35|dh2027jansave35",
+    "titlu": "Save $35 on orders over $600 using coupon DH2027JANSAVE35 at DHgate.",
+    "cod": true,
+    "prima": "2026-12-31",
+    "ultima": "2026-12-31",
+    "expira": "2027-01-31",
+    "activa": true
+   },
+   {
+    "k": "dh2027jansave25|dh2027jansave25",
+    "titlu": "Save $25 on orders over $300 using coupon DH2027JANSAVE25 at DHgate.",
+    "cod": true,
+    "prima": "2026-12-31",
+    "ultima": "2026-12-31",
+    "expira": "2027-01-31",
+    "activa": true
+   },
+   {
+    "k": "dh2027jansave20|dh2027jansave20",
+    "titlu": "Save $20 on orders over $200 using coupon DH2027JANSAVE20 at DHgate.",
+    "cod": true,
+    "prima": "2026-12-31",
+    "ultima": "2026-12-31",
+    "expira": "2027-01-31",
+    "activa": true
+   },
+   {
+    "k": "dh2027jansave16|dh2027jansave16",
+    "titlu": "Save $16 on orders over $160 using coupon DH2027JANSAVE16 at DHgate.",
+    "cod": true,
+    "prima": "2026-12-31",
+    "ultima": "2026-12-31",
+    "expira": "2027-01-31",
+    "activa": true
+   },
+   {
+    "k": "dh2027jansave12|dh2027jansave12",
+    "titlu": "Save $12 on orders over $120 using coupon DH2027JANSAVE12 at DHgate.",
+    "cod": true,
+    "prima": "2026-12-31",
+    "ultima": "2026-12-31",
+    "expira": "2027-01-31",
+    "activa": true
+   },
+   {
+    "k": "dh2027jansave10|dh2027jansave10",
+    "titlu": "Save $10 on orders over $100 using coupon DH2027JANSAVE10 at DHgate.",
+    "cod": true,
+    "prima": "2026-12-31",
+    "ultima": "2026-12-31",
+    "expira": "2027-01-31",
+    "activa": true
+   },
+   {
+    "k": "dh2027jannew8|dh2027jannew8",
+    "titlu": "New user: Save $8 on orders over $50 using coupon DH2027JANNEW8 at DHgate.",
+    "cod": true,
+    "prima": "2026-12-31",
+    "ultima": "2026-12-31",
+    "expira": "2027-01-31",
+    "activa": true
+   },
+   {
+    "k": "dh2027jan4new|dh2027jan4new",
+    "titlu": "New user: Save $4 on orders over $10 using coupon DH2027JAN4NEW at DHgate.",
+    "cod": true,
+    "prima": "2026-12-31",
+    "ultima": "2026-12-31",
+    "expira": "2027-01-31",
+    "activa": true
+   },
+   {
+    "k": "dh2027jan3new|dh2027jan3new",
+    "titlu": "New user: Save $3 on orders over $5 using coupon DH2027JAN3NEW at DHgate.",
+    "cod": true,
+    "prima": "2026-12-31",
+    "ultima": "2026-12-31",
+    "expira": "2027-01-31",
+    "activa": true
+   },
+   {
+    "k": "dh2027jan10new|dh2027jan10new",
+    "titlu": "New user: Save $10 on orders over $85 using coupon DH2027JAN10NEW at DHgate.",
+    "cod": true,
+    "prima": "2026-12-31",
+    "ultima": "2026-12-31",
+    "expira": "2027-01-31",
+    "activa": true
+   },
+   {
     "k": "dh2026decsave8|dh2026decsave8",
     "titlu": "Save $8 on orders over $80 using coupon DH2026DECSAVE8 at DHgate.",
     "cod": true,
@@ -3399,123 +3516,6 @@
     "ultima": "2026-11-29",
     "expira": "2026-11-30",
     "activa": false
-   },
-   {
-    "k": "dh2026novsave45|dh2026novsave45",
-    "titlu": "Save $40 on orders over $850 using coupon DH2026NOVSAVE45 at DHgate.",
-    "cod": true,
-    "prima": "2026-11-01",
-    "ultima": "2026-11-29",
-    "expira": "2026-11-30",
-    "activa": false
-   },
-   {
-    "k": "dh2026novsave35|dh2026novsave35",
-    "titlu": "Save $35 on orders over $600 using coupon DH2026NOVSAVE35 at DHgate.",
-    "cod": true,
-    "prima": "2026-11-01",
-    "ultima": "2026-11-29",
-    "expira": "2026-11-30",
-    "activa": false
-   },
-   {
-    "k": "dh2026novsave25|dh2026novsave25",
-    "titlu": "Save $25 on orders over $300 using coupon DH2026NOVSAVE25 at DHgate.",
-    "cod": true,
-    "prima": "2026-11-01",
-    "ultima": "2026-11-29",
-    "expira": "2026-11-30",
-    "activa": false
-   },
-   {
-    "k": "dh2026novsave20|dh2026novsave20",
-    "titlu": "Save $20 on orders over $200 using coupon DH2026NOVSAVE20 at DHgate.",
-    "cod": true,
-    "prima": "2026-11-01",
-    "ultima": "2026-11-29",
-    "expira": "2026-11-30",
-    "activa": false
-   },
-   {
-    "k": "dh2026novsave16|dh2026novsave16",
-    "titlu": "Save $16 on orders over $160 using coupon DH2026NOVSAVE16 at DHgate.",
-    "cod": true,
-    "prima": "2026-11-01",
-    "ultima": "2026-11-29",
-    "expira": "2026-11-30",
-    "activa": false
-   },
-   {
-    "k": "dh2026novsave12|dh2026novsave12",
-    "titlu": "Save $12 on orders over $120 using coupon DH2026NOVSAVE12 at DHgate.",
-    "cod": true,
-    "prima": "2026-11-01",
-    "ultima": "2026-11-29",
-    "expira": "2026-11-30",
-    "activa": false
-   },
-   {
-    "k": "dh2026novsave10|dh2026novsave10",
-    "titlu": "Save $10 on orders over $100 using coupon DH2026NOVSAVE10 at DHgate.",
-    "cod": true,
-    "prima": "2026-11-01",
-    "ultima": "2026-11-29",
-    "expira": "2026-11-30",
-    "activa": false
-   },
-   {
-    "k": "dh2026nov8new|dh2026nov8new",
-    "titlu": "New user: Save $8 on orders over $50 using coupon DH2026NOV8NEW at DHgate.",
-    "cod": true,
-    "prima": "2026-11-01",
-    "ultima": "2026-11-29",
-    "expira": "2026-11-30",
-    "activa": false
-   },
-   {
-    "k": "dh2026nov4new|dh2026nov4new",
-    "titlu": "New user: Save $4 on orders over $10 using coupon DH2026NOV4NEW at DHgate.",
-    "cod": true,
-    "prima": "2026-11-01",
-    "ultima": "2026-11-29",
-    "expira": "2026-11-30",
-    "activa": false
-   },
-   {
-    "k": "dh2026nov3new|dh2026nov3new",
-    "titlu": "New user: Save $3 on orders over $5 using coupon DH2026NOV3NEW at DHgate.",
-    "cod": true,
-    "prima": "2026-11-01",
-    "ultima": "2026-11-29",
-    "expira": "2026-11-30",
-    "activa": false
-   },
-   {
-    "k": "dh2026nov10new|dh2026nov10new",
-    "titlu": "New user: Save $10 on orders over $85 using coupon DH2026NOV10NEW at DHgate.",
-    "cod": true,
-    "prima": "2026-11-01",
-    "ultima": "2026-11-29",
-    "expira": "2026-11-30",
-    "activa": false
-   },
-   {
-    "k": "dh2026octsave8|dh2026octsave8",
-    "titlu": "Save $8 on orders over $80 using coupon DH2026OCTSAVE8 at DHgate.",
-    "cod": true,
-    "prima": "2026-10-01",
-    "ultima": "2026-10-30",
-    "expira": "2026-10-31",
-    "activa": false
-   },
-   {
-    "k": "dh2026octsave5|dh2026octsave5",
-    "titlu": "Save $5 on orders over $50 using coupon DH2026OCTSAVE5 at DHgate.",
-    "cod": true,
-    "prima": "2026-10-01",
-    "ultima": "2026-10-30",
-    "expira": "2026-10-31",
-    "activa": false
    }
   ],
   "diblongromania.ro": [
@@ -3546,7 +3546,7 @@
     "prima": "2026-09-24",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "doctorshieldreducerilaprodusepentrucasasibirou|",
@@ -3642,7 +3642,7 @@
     "prima": "2026-12-04",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "campaniadecraciundrmaxcadourialesecugrijapentruceidragi|",
@@ -3651,7 +3651,7 @@
     "prima": "2026-11-16",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "maxdealsdrmax|",
@@ -4092,7 +4092,7 @@
     "prima": "2026-12-01",
     "ultima": "2026-12-31",
     "expira": "2027-01-01",
-    "activa": true
+    "activa": false
    },
    {
     "k": "hohohoalertadelapolulnordroataluimoscraciunseinvartecudaruri|",
@@ -4372,7 +4372,7 @@
     "prima": "2026-09-24",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "cadouprezervativepassion|",
@@ -4381,7 +4381,7 @@
     "prima": "2026-09-24",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    }
   ],
   "estel.ro": [
@@ -5033,7 +5033,7 @@
     "prima": "2026-07-16",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "reduceridepanala70laoutletexpomob|",
@@ -5308,7 +5308,7 @@
     "prima": "2026-06-29",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    }
   ],
   "fera.ro": [
@@ -6104,7 +6104,7 @@
     "prima": "2026-06-29",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    }
   ],
   "happypets.ro": [
@@ -6124,7 +6124,7 @@
     "prima": "2026-09-24",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "reduceridepanala70laprodusecutermenreduspehappypetsro|",
@@ -6133,7 +6133,7 @@
     "prima": "2026-09-24",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "reduceridepanala30laprodusevetariaselectatepehappypetsro|",
@@ -6142,7 +6142,7 @@
     "prima": "2026-09-24",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    }
   ],
   "hardaddy.com": [
@@ -6204,7 +6204,7 @@
     "prima": "2026-08-20",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "panala40reducereproduseleveriilapreturispeciale|",
@@ -6820,7 +6820,7 @@
     "prima": "2026-05-24",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    }
   ],
   "kailasgear.com": [
@@ -6945,13 +6945,22 @@
   ],
   "kisslovehair.com": [
    {
+    "k": "enjoy100off|",
+    "titlu": "Enjoy $100 OFF",
+    "cod": false,
+    "prima": "2026-12-31",
+    "ultima": "2026-12-31",
+    "expira": "2027-01-20",
+    "activa": true
+   },
+   {
     "k": "13x6lacefrontalashblondewig28179|",
     "titlu": "13x6 Lace Frontal ASH Blonde Wig 28” = $179",
     "cod": false,
     "prima": "2026-12-04",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "invisidrawstring360gluelesslacewig20from169|",
@@ -7589,7 +7598,7 @@
     "prima": "2026-11-01",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "edituraactsipolitonreducere23lapeste600detitluri23octombrie23decembrie2026|",
@@ -7616,7 +7625,7 @@
     "prima": "2026-10-05",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "bursacartilorieftineeditiasub15leipeste5000detitluriactive|",
@@ -7625,7 +7634,7 @@
     "prima": "2026-10-05",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "backtoschool2026manualesirechizite|",
@@ -8112,7 +8121,7 @@
     "prima": "2026-09-28",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "reducerelinailsboutiquede30laproduselecuambalajdeteriorat|",
@@ -8856,7 +8865,7 @@
     "prima": "2026-05-24",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "panala75lahusesiliconiphonecadoulafiecarecomanda|",
@@ -9513,7 +9522,7 @@
     "prima": "2026-06-29",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "nobilacasa15reducerecucodulpromo15|promo15",
@@ -10327,7 +10336,7 @@
     "prima": "2026-12-01",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "panala50reducerelaaccesoriicompatibileroborockpaahome|",
@@ -10336,7 +10345,7 @@
     "prima": "2026-11-24",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "panala40reducerelaaccesoriicompatibilexiaomipaahome|",
@@ -10345,7 +10354,7 @@
     "prima": "2026-11-24",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "blackfridaypaahomereduceride2550lapeste1000deproduse|",
@@ -10363,7 +10372,7 @@
     "prima": "2026-10-02",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "accesoriixiaomimirobotcureduceridepanala45lapaahomero|",
@@ -10399,7 +10408,7 @@
     "prima": "2026-08-20",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "produseresigilatepaahomerocureduceredepanala50|",
@@ -10408,7 +10417,7 @@
     "prima": "2026-08-20",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "reduceripaahomerodepanala60laaccesoriipentruaspiratoare|",
@@ -10426,7 +10435,7 @@
     "prima": "2026-05-24",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    }
   ],
   "padelboost.co.uk": [
@@ -10457,7 +10466,7 @@
     "prima": "2026-12-21",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    }
   ],
   "pcmadd.com": [
@@ -11323,7 +11332,7 @@
     "prima": "2026-08-20",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    }
   ],
   "somnart.ro": [
@@ -11819,7 +11828,7 @@
     "prima": "2026-09-30",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "save33on30026q4|tvc26q4a33new",
@@ -11828,7 +11837,7 @@
     "prima": "2026-09-30",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "save10on10026q4|tvc26q4a10new",
@@ -11837,7 +11846,7 @@
     "prima": "2026-09-30",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "95offover30026q4|tvc26q4a95new",
@@ -11846,7 +11855,7 @@
     "prima": "2026-09-30",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "6offfor0150ordervalue26q4|tvc26q4a6%",
@@ -11855,7 +11864,7 @@
     "prima": "2026-09-30",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "20offover30026q4|tvc26q4a$20",
@@ -11864,7 +11873,7 @@
     "prima": "2026-09-30",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "save55on500attvcmall|tvc26q3a55new",
@@ -12014,7 +12023,7 @@
     "prima": "2026-09-24",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    }
   ],
   "us.lemorele.com": [
@@ -12282,7 +12291,7 @@
     "prima": "2026-12-23",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "vvfuau10|",
@@ -12351,7 +12360,7 @@
     "prima": "2026-12-02",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "blackfriday40latotiochelariionlinesiinshowroomuri|black40",
@@ -12514,7 +12523,7 @@
     "prima": "2026-09-16",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "lumos80|",
@@ -12532,7 +12541,7 @@
     "prima": "2026-09-16",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    }
   ],
   "wegic.ai": [
@@ -13123,7 +13132,7 @@
     "prima": "2026-10-01",
     "ultima": "2026-12-31",
     "expira": "2026-12-31",
-    "activa": true
+    "activa": false
    },
    {
     "k": "promotie33maiseptembriepentruoricare2produseidenticedelamelegattipharma|",

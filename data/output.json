@@ -1,5 +1,146 @@
 [
   {
+    "magazin": "dhgate.com",
+    "url": "https://www.dhgate.com",
+    "url_afiliat": "https://dhgate.sjv.io/c/7401119/1466364/12108",
+    "logo_url": "https://www.dhgate.com/favicon.ico",
+    "categorie": "Fashion",
+    "categorie_slug": "fashion",
+    "rank": null,
+    "scor_afiliere": 82,
+    "scor_final": 82.0,
+    "prioritate": "high",
+    "canal_recomandat": "Content, SEO, Social",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": true,
+    "cod_cupon": true,
+    "zile_ramase": 31,
+    "promotii": [
+      {
+        "nume": "DH2027JANSAVE35",
+        "descriere": "Save $35 on orders over $600 using coupon DH2027JANSAVE35 at DHgate.",
+        "cod_cupon": "DH2027JANSAVE35",
+        "landing_page": "https://dhgate.sjv.io/c/7401119/1466364/12108?u=https%3A%2F%2Fwww.dhgate.com",
+        "zile_ramase": 31,
+        "expira": "2027-01-31",
+        "sursa": "impact_deals_api"
+      },
+      {
+        "nume": "DH2027JANSAVE6",
+        "descriere": "Save $6 on orders over $50 using coupon DH2027JANSAVE6 at DHgate.",
+        "cod_cupon": "DH2027JANSAVE6",
+        "landing_page": "https://dhgate.sjv.io/c/7401119/1466364/12108?u=https%3A%2F%2Fwww.dhgate.com",
+        "zile_ramase": 31,
+        "expira": "2027-01-31",
+        "sursa": "impact_deals_api"
+      },
+      {
+        "nume": "DH2027JANSAVE8",
+        "descriere": "Save $8 on orders over $80 using coupon DH2027JANSAVE8 at DHgate.",
+        "cod_cupon": "DH2027JANSAVE8",
+        "landing_page": "https://dhgate.sjv.io/c/7401119/1466364/12108?u=https%3A%2F%2Fwww.dhgate.com",
+        "zile_ramase": 31,
+        "expira": "2027-01-31",
+        "sursa": "impact_deals_api"
+      },
+      {
+        "nume": "DH2027JANSAVE10",
+        "descriere": "Save $10 on orders over $100 using coupon DH2027JANSAVE10 at DHgate.",
+        "cod_cupon": "DH2027JANSAVE10",
+        "landing_page": "https://dhgate.sjv.io/c/7401119/1466364/12108?u=https%3A%2F%2Fwww.dhgate.com",
+        "zile_ramase": 31,
+        "expira": "2027-01-31",
+        "sursa": "impact_deals_api"
+      },
+      {
+        "nume": "DH2027JANSAVE12",
+        "descriere": "Save $12 on orders over $120 using coupon DH2027JANSAVE12 at DHgate.",
+        "cod_cupon": "DH2027JANSAVE12",
+        "landing_page": "https://dhgate.sjv.io/c/7401119/1466364/12108?u=https%3A%2F%2Fwww.dhgate.com",
+        "zile_ramase": 31,
+        "expira": "2027-01-31",
+        "sursa": "impact_deals_api"
+      },
+      {
+        "nume": "DH2027JANSAVE16",
+        "descriere": "Save $16 on orders over $160 using coupon DH2027JANSAVE16 at DHgate.",
+        "cod_cupon": "DH2027JANSAVE16",
+        "landing_page": "https://dhgate.sjv.io/c/7401119/1466364/12108?u=https%3A%2F%2Fwww.dhgate.com",
+        "zile_ramase": 31,
+        "expira": "2027-01-31",
+        "sursa": "impact_deals_api"
+      },
+      {
+        "nume": "DH2027JANSAVE20",
+        "descriere": "Save $20 on orders over $200 using coupon DH2027JANSAVE20 at DHgate.",
+        "cod_cupon": "DH2027JANSAVE20",
+        "landing_page": "https://dhgate.sjv.io/c/7401119/1466364/12108?u=https%3A%2F%2Fwww.dhgate.com",
+        "zile_ramase": 31,
+        "expira": "2027-01-31",
+        "sursa": "impact_deals_api"
+      },
+      {
+        "nume": "DH2027JANSAVE25",
+        "descriere": "Save $25 on orders over $300 using coupon DH2027JANSAVE25 at DHgate.",
+        "cod_cupon": "DH2027JANSAVE25",
+        "landing_page": "https://dhgate.sjv.io/c/7401119/1466364/12108?u=https%3A%2F%2Fwww.dhgate.com",
+        "zile_ramase": 31,
+        "expira": "2027-01-31",
+        "sursa": "impact_deals_api"
+      },
+      {
+        "nume": "DH2027JANSAVE45",
+        "descriere": "Save $45 on orders over $850 using coupon DH2027JANSAVE45 at DHgate.",
+        "cod_cupon": "DH2027JANSAVE45",
+        "landing_page": "https://dhgate.sjv.io/c/7401119/1466364/12108?u=https%3A%2F%2Fwww.dhgate.com",
+        "zile_ramase": 31,
+        "expira": "2027-01-31",
+        "sursa": "impact_deals_api"
+      },
+      {
+        "nume": "DH2027JAN3NEW",
+        "descriere": "New user: Save $3 on orders over $5 using coupon DH2027JAN3NEW at DHgate.",
+        "cod_cupon": "DH2027JAN3NEW",
+        "landing_page": "https://dhgate.sjv.io/c/7401119/1466364/12108?u=https%3A%2F%2Fwww.dhgate.com",
+        "zile_ramase": 31,
+        "expira": "2027-01-31",
+        "sursa": "impact_deals_api"
+      },
+      {
+        "nume": "DH2027JANNEW8",
+        "descriere": "New user: Save $8 on orders over $50 using coupon DH2027JANNEW8 at DHgate.",
+        "cod_cupon": "DH2027JANNEW8",
+        "landing_page": "https://dhgate.sjv.io/c/7401119/1466364/12108?u=https%3A%2F%2Fwww.dhgate.com",
+        "zile_ramase": 31,
+        "expira": "2027-01-31",
+        "sursa": "impact_deals_api"
+      },
+      {
+        "nume": "DH2027JAN10NEW",
+        "descriere": "New user: Save $10 on orders over $85 using coupon DH2027JAN10NEW at DHgate.",
+        "cod_cupon": "DH2027JAN10NEW",
+        "landing_page": "https://dhgate.sjv.io/c/7401119/1466364/12108?u=https%3A%2F%2Fwww.dhgate.com",
+        "zile_ramase": 31,
+        "expira": "2027-01-31",
+        "sursa": "impact_deals_api"
+      },
+      {
+        "nume": "DH2027JAN4NEW",
+        "descriere": "New user: Save $4 on orders over $10 using coupon DH2027JAN4NEW at DHgate.",
+        "cod_cupon": "DH2027JAN4NEW",
+        "landing_page": "https://dhgate.sjv.io/c/7401119/1466364/12108?u=https%3A%2F%2Fwww.dhgate.com",
+        "zile_ramase": 31,
+        "expira": "2027-01-31",
+        "sursa": "impact_deals_api"
+      }
+    ],
+    "exclusiv": false,
+    "platforma": "impact",
+    "descriere": "Marketplace cu milioane de produse la preturi angro direct din China. Haine, gadgeturi, bijuterii.",
+    "ultima_verificare": "2026-12-31"
+  },
+  {
     "magazin": "xmind.com",
     "url": "https://xmind.com",
     "url_afiliat": "https://xmindltd.sjv.io/c/7401119/3848875/44551",
@@ -419,85 +560,6 @@
     "ultima_verificare": "2026-12-31"
   },
   {
-    "magazin": "tvcmall.com",
-    "url": "http://www.tvcmall.com/",
-    "url_afiliat": "https://tvcmall.pxf.io/c/7401119/1841792/22026",
-    "logo_url": "https://www.google.com/s2/favicons?domain=tvcmall.com&sz=128",
-    "categorie": "Servicii",
-    "categorie_slug": "servicii",
-    "rank": null,
-    "scor_afiliere": 65,
-    "scor_final": 65.0,
-    "prioritate": "high",
-    "canal_recomandat": "Content, Social",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": true,
-    "zile_ramase": 0,
-    "promotii": [
-      {
-        "nume": "$20 off over $300 - 26Q4",
-        "descriere": "$20 off over $300 order value, undiscounted products, logged-in users only, can be used once.",
-        "cod_cupon": "TVC26Q4A$20",
-        "landing_page": "https://tvcmall.pxf.io/c/7401119/1841792/22026?u=https%3A%2F%2Fwww.tvcmall.com",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "sursa": "impact_deals_api"
-      },
-      {
-        "nume": "Save $55 on $500+ - 26Q4",
-        "descriere": "Save $55 on your first wholesale purchase over $500. Exclusive for new customers. One-time use.",
-        "cod_cupon": "TVC26Q4A55NEW",
-        "landing_page": "https://tvcmall.pxf.io/c/7401119/1841792/22026?u=https%3A%2F%2Fwww.tvcmall.com",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "sursa": "impact_deals_api"
-      },
-      {
-        "nume": "Save $33 on $300+ - 26Q4",
-        "descriere": "$30 off over $300 order value, only for newly registered users, can be used once.",
-        "cod_cupon": "TVC26Q4A33NEW",
-        "landing_page": "https://tvcmall.pxf.io/c/7401119/1841792/22026?u=https%3A%2F%2Fwww.tvcmall.com",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "sursa": "impact_deals_api"
-      },
-      {
-        "nume": "Save $10 on $100+ - 26Q4",
-        "descriere": "Save $10 on your first purchase over $100. Exclusive for new customers. One-time use.",
-        "cod_cupon": "TVC26Q4A10NEW",
-        "landing_page": "https://tvcmall.pxf.io/c/7401119/1841792/22026?u=https%3A%2F%2Fwww.tvcmall.com",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "sursa": "impact_deals_api"
-      },
-      {
-        "nume": "9.5% off over $300 - 26Q4",
-        "descriere": "Enjoy 9.5% off on your first order over $300. Exclusive welcome offer. New customers only. One-time use.",
-        "cod_cupon": "TVC26Q4A95NEW",
-        "landing_page": "https://tvcmall.pxf.io/c/7401119/1841792/22026?u=https%3A%2F%2Fwww.tvcmall.com",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "sursa": "impact_deals_api"
-      },
-      {
-        "nume": "6% off for $0-$150 order value -26Q4",
-        "descriere": "Enjoy 6% off your first order up to $150. One-time offer for logged-in users.",
-        "cod_cupon": "TVC26Q4A6%",
-        "landing_page": "https://tvcmall.pxf.io/c/7401119/1841792/22026?u=https%3A%2F%2Fwww.tvcmall.com",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "sursa": "impact_deals_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "impact",
-    "program_name": "TVCMALL",
-    "allows_deep_linking": true,
-    "ultima_verificare": "2026-12-31"
-  },
-  {
     "magazin": "wiskiiactive.com",
     "url": "http://wiskiiactive.com/",
     "url_afiliat": "https://wiskiiactive.sjv.io/c/7401119/1611383/18713",
@@ -564,41 +626,6 @@
     "program_name": "Comfier",
     "allows_deep_linking": true,
     "ultima_verificare": "2026-12-31"
-  },
-  {
-    "magazin": "intimplay.ro",
-    "url": "https://www.intimplay.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.intimplay.ro",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14306/medium/14306.jpg",
-    "categorie": "Marketplace",
-    "categorie_slug": "marketplace",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": true,
-    "zile_ramase": 1,
-    "promotii": [
-      {
-        "nume": "Reducere de 10% la toate produsele Intimplay.ro",
-        "descriere": "Descoperă produsele Intimplay.ro și bucură-te de 10% reducere la toate produsele de pe site. Introdu codul de reducere la finalizarea comenzii pentru a beneficia de ofertă.",
-        "cod_cupon": "Intim10",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.intimplay.ro%2F",
-        "zile_ramase": 1,
-        "expira": "2027-01-01",
-        "incepe": "2026-10-13T21:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": true,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-31",
-    "scor_final": 60.0,
-    "program_id": 12986,
-    "unique_code": "0602efbbe"
   },
   {
     "magazin": "atzavarahotel.com",
@@ -705,21 +732,21 @@
         "sursa": "impact_deals_api"
       },
       {
-        "nume": "Book January Stay at Temptation Cancun Resort and get an EXTRA 10% Off! Original Resorts",
-        "descriere": "Book your vacation for January at Temptation Cancun Resort and get an EXTRA 10% Off when you reserve our Bash Tower, Lush Tower, Master Suite, or Penthouse. Terms and Conditions:\nBook by January 31st, 2027. Travel between January 3rd - 31st, 2027.",
-        "cod_cupon": "GETHOT27",
-        "landing_page": "https://originalresorts.pxf.io/c/7401119/3936011/13731",
-        "zile_ramase": 32,
-        "expira": "2027-02-01",
-        "sursa": "impact_deals_api"
-      },
-      {
         "nume": "Enjoy up to $250 USD OFF with Temptation Caribbean Cruise | Original Resorts",
         "descriere": "Enjoy up to $250 USD OFF with Original Resorts at Temptation Caribbean Cruise. Oceanview Stateroom $200 USD OFF Veranda Stateroom Deck 8 & 9 $200 USD OFF. Terms and Conditions:\nBooking period: 31/12/2026. Terms and Conditions are published in our o",
         "cod_cupon": "NONREF28",
         "landing_page": "https://originalresorts.pxf.io/c/7401119/3936011/13731",
         "zile_ramase": 1,
         "expira": "2027-01-01",
+        "sursa": "impact_deals_api"
+      },
+      {
+        "nume": "Book January Stay at Temptation Cancun Resort and get an EXTRA 10% Off! Original Resorts",
+        "descriere": "Book your vacation for January at Temptation Cancun Resort and get an EXTRA 10% Off when you reserve our Bash Tower, Lush Tower, Master Suite, or Penthouse. Terms and Conditions:\nBook by January 31st, 2027. Travel between January 3rd - 31st, 2027.",
+        "cod_cupon": "GETHOT27",
+        "landing_page": "https://originalresorts.pxf.io/c/7401119/3936011/13731",
+        "zile_ramase": 32,
+        "expira": "2027-02-01",
         "sursa": "impact_deals_api"
       }
     ],
@@ -937,18 +964,9 @@
     "sales_number": 0,
     "trend": 0,
     "are_promotie": true,
-    "cod_cupon": true,
-    "zile_ramase": 0,
+    "cod_cupon": false,
+    "zile_ramase": 151,
     "promotii": [
-      {
-        "nume": "LumosFlex120",
-        "descriere": "120 off for lumos flex",
-        "cod_cupon": "",
-        "landing_page": "https://wecreateu.sjv.io/c/7401119/3100697/38430",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "sursa": "impact_deals_api"
-      },
       {
         "nume": "VPRO150",
         "descriere": "100 off for wecreat vision pro",
@@ -956,15 +974,6 @@
         "landing_page": "https://wecreateu.sjv.io/c/7401119/3100697/38430",
         "zile_ramase": 151,
         "expira": "2027-05-31",
-        "sursa": "impact_deals_api"
-      },
-      {
-        "nume": "5% off for all wecreat products!-code:WECREAT",
-        "descriere": "5% off for all wecreat products! including accessories",
-        "cod_cupon": "WECREAT",
-        "landing_page": "https://wecreateu.sjv.io/c/7401119/3100697/38430",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
         "sursa": "impact_deals_api"
       },
       {
@@ -1775,41 +1784,6 @@
     "unique_code": "d131c7dfb"
   },
   {
-    "magazin": "videt.ro",
-    "url": "https://videt.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fvidet.ro",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/9884/medium/9884.png",
-    "categorie": "Fashion",
-    "categorie_slug": "fashion",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": true,
-    "zile_ramase": 0,
-    "promotii": [
-      {
-        "nume": "Cadoul perfect: Ochelari de soare cu până la -40%",
-        "descriere": "În luna decembrie, oferim până la -40% la ochelarii de soare, atât online, cât și în showroom-urile Videt.",
-        "cod_cupon": "DECEMBRIE",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.videt.ro%2Freduceri-soare",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "incepe": "2026-12-02T07:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": true,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-31",
-    "scor_final": 50.0,
-    "program_id": 7894,
-    "unique_code": "27ec4b078"
-  },
-  {
     "magazin": "evolutionpowertools.ro",
     "url": "https://evolutionpowertools.ro",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fevolutionpowertools.ro",
@@ -2091,39 +2065,6 @@
     "ultima_verificare": "2026-12-31"
   },
   {
-    "magazin": "vevor.com.au",
-    "url": "http://www.vevor.com.au",
-    "url_afiliat": "https://vevoreu.pxf.io/c/7401119/1905157/22821",
-    "logo_url": "https://www.google.com/s2/favicons?domain=vevor.com.au&sz=128",
-    "categorie": "Marketplace",
-    "categorie_slug": "marketplace",
-    "rank": null,
-    "scor_afiliere": 50,
-    "scor_final": 50.0,
-    "prioritate": "standard",
-    "canal_recomandat": "Content, SEO, Social",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 0,
-    "promotii": [
-      {
-        "nume": "HGGALL5",
-        "descriere": "5% OFF all products on the VEVOR Australia site.",
-        "cod_cupon": "",
-        "landing_page": "https://vevoreu.pxf.io/c/7401119/1905157/22821",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "sursa": "impact_deals_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "impact",
-    "descriere": "",
-    "ultima_verificare": "2026-12-31"
-  },
-  {
     "magazin": "store.saramonic.com",
     "url": "https://store.saramonic.com/",
     "url_afiliat": "https://saramonic.sjv.io/c/7401119/2877095/33495",
@@ -2238,15 +2179,15 @@
     "trend": 0,
     "are_promotie": true,
     "cod_cupon": false,
-    "zile_ramase": 0,
+    "zile_ramase": 20,
     "promotii": [
       {
-        "nume": "13x6 Lace Frontal ASH Blonde Wig 28” = $179",
-        "descriere": "13x6 Lace Frontal ASH Blonde Wig 28” = $179",
+        "nume": "Enjoy $100 OFF",
+        "descriere": "Enjoy $100 OFF",
         "cod_cupon": "",
-        "landing_page": "https://kisslovehaircom.pxf.io/c/7401119/3776183/48215?u=https%3A%2F%2Fwww.kisslovehair.com%2Fcollections%2F613-blonde-wig",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
+        "landing_page": "https://kisslovehaircom.pxf.io/c/7401119/3776183/48215?u=https%3A%2F%2Fwww.kisslovehair.com%2Fcollections%2Fbest-sellers",
+        "zile_ramase": 20,
+        "expira": "2027-01-20",
         "sursa": "impact_deals_api"
       }
     ],
@@ -2442,6 +2383,76 @@
     "ultima_verificare": "2026-12-31"
   },
   {
+    "magazin": "libris.ro",
+    "url": "https://www.libris.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/9868/medium/9868.gif",
+    "categorie": "Cărți & Educație",
+    "categorie_slug": "carti-educatie",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": true,
+    "cod_cupon": false,
+    "zile_ramase": 4,
+    "promotii": [
+      {
+        "nume": "10 titluri ale anului 2026 Recomandările librarului",
+        "descriere": "10 titluri ale anului 2026, alese de librarul Libris! Incheiem anul cu recomandari de lectura si inspiratie pentru urmatoarea carte.",
+        "cod_cupon": "",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fcarti%3Ffp%3Dreclibrarului2026",
+        "zile_ramase": 4,
+        "expira": "2027-01-04",
+        "incepe": "2026-12-28T22:00:00Z",
+        "sursa": "2performant_api"
+      }
+    ],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-31",
+    "scor_final": 40.0,
+    "program_id": 628,
+    "unique_code": "9a6f02fef"
+  },
+  {
+    "magazin": "rowenta.ro",
+    "url": "https://www.rowenta.ro/",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.rowenta.ro%2F",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11125/medium/11125.png",
+    "categorie": "Electronice & IT",
+    "categorie_slug": "electronice",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": true,
+    "cod_cupon": false,
+    "zile_ramase": 4,
+    "promotii": [
+      {
+        "nume": "Craciunul cu Rowenta",
+        "descriere": "Discount-uri si cadouri saptamanale",
+        "cod_cupon": "",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.rowenta.ro%2Frowenta_christmas",
+        "zile_ramase": 4,
+        "expira": "2027-01-04",
+        "incepe": "2026-12-08T22:00:00Z",
+        "sursa": "2performant_api"
+      }
+    ],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-31",
+    "scor_final": 40.0,
+    "program_id": 10134,
+    "unique_code": "d19151f4f"
+  },
+  {
     "magazin": "pfarma.ro",
     "url": "https://www.pfarma.ro",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.pfarma.ro",
@@ -2522,41 +2533,6 @@
     "unique_code": "444575266"
   },
   {
-    "magazin": "edituradiana.ro",
-    "url": "https://www.edituradiana.ro/",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.edituradiana.ro%2F",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/13299/medium/13299.jpg",
-    "categorie": "Cărți & Educație",
-    "categorie_slug": "carti-educatie",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 1,
-    "promotii": [
-      {
-        "nume": "Acceptă provocarea LOGICO: 15 minute de joacă inteligentă în fiecare zi!",
-        "descriere": "Știm cu toții momentul: copilul a terminat de desenat, jucăriile nu mai par atât de interesante, iar tableta devine tentația cea mai la îndemână. Dar dacă, în loc de încă 15 minute în fața unui ecran, am alege 15 minute de joacă activă? Am pregătit kituri complete, omologate de Ministerul Educației și Cercetării, concepute pentru fiecare grupă de vârstă de nivel preșcolar.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.edituradiana.ro%2Fkiturilogicoprimo",
-        "zile_ramase": 1,
-        "expira": "2027-01-01",
-        "incepe": "2026-11-30T22:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-31",
-    "scor_final": 40.0,
-    "program_id": 2662,
-    "unique_code": "313128750"
-  },
-  {
     "magazin": "editura-arthur.ro",
     "url": "https://editura-arthur.ro",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Feditura-arthur.ro",
@@ -2592,10 +2568,45 @@
     "unique_code": "bea2df30f"
   },
   {
-    "magazin": "apivest.ro",
-    "url": "https://apivest.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fapivest.ro",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14632/medium/14632.png",
+    "magazin": "geekmall.ro",
+    "url": "https://www.geekmall.ro/",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.geekmall.ro%2F",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11913/medium/11913.png",
+    "categorie": "Electronice & IT",
+    "categorie_slug": "electronice",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": true,
+    "cod_cupon": false,
+    "zile_ramase": 4,
+    "promotii": [
+      {
+        "nume": "GEEKXMAS 2026 – Reduceri de până la 50% | Sărbători SMART, cumpărături inspirate!",
+        "descriere": "Descoperă magia sărbătorilor GEEKXMAS pe Geekmall.ro! Sărbători SMART, cumpărături inspirate și reduceri de până la 50%! Alege cadouri care surprind, tehnologie care îți simplifică viața și produse inteligente pentru tine și cei dragi.",
+        "cod_cupon": "",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.geekmall.ro%2Fcadouri-craciun",
+        "zile_ramase": 4,
+        "expira": "2027-01-04",
+        "incepe": "2026-12-09T13:00:00Z",
+        "sursa": "2performant_api"
+      }
+    ],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-31",
+    "scor_final": 40.0,
+    "program_id": 8280,
+    "unique_code": "bdabf16d9"
+  },
+  {
+    "magazin": "sofipex.ro",
+    "url": "https://sofipex.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fsofipex.ro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14475/medium/14475.png",
     "categorie": "Casă & Grădină",
     "categorie_slug": "casa-gradina",
     "rank": 999,
@@ -2606,16 +2617,16 @@
     "trend": 0,
     "are_promotie": true,
     "cod_cupon": false,
-    "zile_ramase": 1,
+    "zile_ramase": 4,
     "promotii": [
       {
-        "nume": "APIVEST – 5% reducere la toate turtele pentru albine",
-        "descriere": "Profită de 5% reducere la TOATE turtele pentru albine disponibile pe APIVEST.ro! Pregătește-ți stupina pentru sezonul rece și completează-ți rezervele de hrană pentru familiile de albine la prețuri promoționale. Oferta include întreaga gamă de turte:. Turte energetice;. Turte proteice;. Turte stimulative;. Turte cu vitamine și suplimente nutritive. Descoperă produse de la branduri precum Dulcofruct, Apiluk, Alvarium, Ultra Bee și Podișor.",
+        "nume": "Reducere 15% la achizitia de minim 3 produse",
+        "descriere": "Reducere 15% la achizitia de minim 3 produse, in limita stocului disponibil! Reducerea de aplica in cos, la finalizarea comenzii",
         "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.apivest.ro%2Fpromotii%2F",
-        "zile_ramase": 1,
-        "expira": "2027-01-01",
-        "incepe": "2026-12-10T22:00:00Z",
+        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fsofipex.ro%2Fcollections%2Fpromo%C8%9Bii",
+        "zile_ramase": 4,
+        "expira": "2027-01-04",
+        "incepe": "",
         "sursa": "2performant_api"
       }
     ],
@@ -2623,8 +2634,8 @@
     "platforma": "2performant",
     "ultima_verificare": "2026-12-31",
     "scor_final": 40.0,
-    "program_id": 13312,
-    "unique_code": "36455a9e2"
+    "program_id": 13147,
+    "unique_code": "598e2955a"
   },
   {
     "magazin": "otter.ro",
@@ -2697,41 +2708,6 @@
     "unique_code": "a5e9e1225"
   },
   {
-    "magazin": "libris.ro",
-    "url": "https://www.libris.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/9868/medium/9868.gif",
-    "categorie": "Cărți & Educație",
-    "categorie_slug": "carti-educatie",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 4,
-    "promotii": [
-      {
-        "nume": "10 titluri ale anului 2026 Recomandările librarului",
-        "descriere": "10 titluri ale anului 2026, alese de librarul Libris! Incheiem anul cu recomandari de lectura si inspiratie pentru urmatoarea carte.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.libris.ro%2Fcarti%3Ffp%3Dreclibrarului2026",
-        "zile_ramase": 4,
-        "expira": "2027-01-04",
-        "incepe": "2026-12-28T22:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-31",
-    "scor_final": 30.0,
-    "program_id": 628,
-    "unique_code": "9a6f02fef"
-  },
-  {
     "magazin": "drmax.ro",
     "url": "https://www.drmax.ro/",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.drmax.ro%2F",
@@ -2746,28 +2722,8 @@
     "trend": 0,
     "are_promotie": true,
     "cod_cupon": false,
-    "zile_ramase": 0,
+    "zile_ramase": 18,
     "promotii": [
-      {
-        "nume": "Campania de Crăciun Dr. Max – Cadouri alese cu grijă, pentru cei dragi!",
-        "descriere": "Sărbătorile de iarnă se apropie, iar Dr. Max vine cu o selecție generoasă de cadouri pentru întreaga familie! În perioada 16 noiembrie – 31 decembrie, îi invităm pe clienți să descopere colecția de Crăciun și să aleagă cadouri speciale, la prețuri atractive.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.drmax.ro%2Fcadouri",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "incepe": "2026-11-15T22:00:00Z",
-        "sursa": "2performant_api"
-      },
-      {
-        "nume": "Ofertele Lunii Decembrie la Dr Max",
-        "descriere": "Decembrie vine cu oferte atractive la Dr. Max! Luna decembrie aduce noi oportunități de promovare și conversie în campania „Ofertele Lunii Decembrie la Dr. Max”, desfășurată în perioada 1–31 decembrie 2026. Am pregătit o selecție generoasă de promoții în categorii cu potențial de vânzare, precum dermatocosmetice, suplimente alimentare, produse pentru mamă și copil, frumusețe și îngrijire.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.drmax.ro%2Fofertele-lunii",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "incepe": "2026-11-30T22:00:00Z",
-        "sursa": "2performant_api"
-      },
       {
         "nume": "Detox și Vitalitate la Dr. Max",
         "descriere": "În perioada 31 decembrie 2026 – 18 ianuarie 2027, te invităm să descoperi o nouă campanie Dr. Max, dedicată produselor pentru un stil de viață echilibrat, cu reduceri atractive la o selecție generoasă de produse. În campanie veți regăsi branduri cunoscute precum Vitabolic, Niavis, Isostar, Dennree, FitSpo, OstroVit și Grenade, cu oferte atractive la o varietate de produse. Oferta principală a campaniei:.",
@@ -2795,41 +2751,6 @@
     "scor_final": 30.0,
     "program_id": 8139,
     "unique_code": "6390e3cfb"
-  },
-  {
-    "magazin": "rowenta.ro",
-    "url": "https://www.rowenta.ro/",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.rowenta.ro%2F",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11125/medium/11125.png",
-    "categorie": "Electronice & IT",
-    "categorie_slug": "electronice",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 4,
-    "promotii": [
-      {
-        "nume": "Craciunul cu Rowenta",
-        "descriere": "Discount-uri si cadouri saptamanale",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.rowenta.ro%2Frowenta_christmas",
-        "zile_ramase": 4,
-        "expira": "2027-01-04",
-        "incepe": "2026-12-08T22:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-31",
-    "scor_final": 30.0,
-    "program_id": 10134,
-    "unique_code": "d19151f4f"
   },
   {
     "magazin": "ozone.ro",
@@ -2937,41 +2858,6 @@
     "unique_code": "ef2621c0a"
   },
   {
-    "magazin": "expomob.ro",
-    "url": "https://www.expomob.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.expomob.ro",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11555/medium/11555.png",
-    "categorie": "Casă & Grădină",
-    "categorie_slug": "casa-gradina",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 0,
-    "promotii": [
-      {
-        "nume": "Outlet Expomob – Reduceri de pana la -70% la mobilier pentru casa",
-        "descriere": "Profita de reducerile Outlet Expomob si amenajeaza-ti casa la preturi speciale. Descopera mobilier pentru orice incapere: livinguri, dormitoare, paturi, dulapuri, mese, scaune, comode, mobilier de bucatarie si accesorii pentru locuinta. Alege produse cu design modern, materiale rezistente si economiseste la piesele de mobilier preferate pentru casa ta. Stocurile sunt limitate!",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.expomob.ro%2Foutlet-mobila",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "incepe": "2026-07-05T21:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-31",
-    "scor_final": 30.0,
-    "program_id": 9812,
-    "unique_code": "5abfb2edd"
-  },
-  {
     "magazin": "autobob.ro",
     "url": "https://autobob.ro",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fautobob.ro",
@@ -3005,41 +2891,6 @@
     "scor_final": 30.0,
     "program_id": 12129,
     "unique_code": "103440734"
-  },
-  {
-    "magazin": "doctorshield.ro",
-    "url": "https://doctorshield.ro/",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fdoctorshield.ro%2F",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/13724/medium/13724.jpg",
-    "categorie": "Casă & Grădină",
-    "categorie_slug": "casa-gradina",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 0,
-    "promotii": [
-      {
-        "nume": "Incalzitoare de terasa Doctor Home de la 699,99 lei",
-        "descriere": "Bucura-te de terasa si in serile racoroase cu incalzitoarele pe gaz Doctor Home. Modelul tip ciuperca este 699,99 lei, iar cel tip piramida este 1.049,99 lei. Descopera-le pe DoctorShield.ro.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fdoctorshield.ro%2Fcat%2Fincalzitoare-terasa%2F",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "incepe": "2026-09-23T21:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-31",
-    "scor_final": 30.0,
-    "program_id": 12396,
-    "unique_code": "d694c9d00"
   },
   {
     "magazin": "manukashop.ro",
@@ -3122,41 +2973,6 @@
     "unique_code": "1bf67dbe4"
   },
   {
-    "magazin": "moftcollection.ro",
-    "url": "https://www.moftcollection.ro/",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.moftcollection.ro%2F",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/13200/medium/13200.png",
-    "categorie": "Electronice & IT",
-    "categorie_slug": "electronice",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 0,
-    "promotii": [
-      {
-        "nume": "Livrare Gratuita la comenzi de peste 200 lei",
-        "descriere": "E timpul pentru un upgrade! Comanda accesoriile tale preferate de pe Moft Collection si, daca depasesti pragul de 200 lei, noi iti platim transportul! Nu uita: la fiecare comanda primesti setul complet de protectie (folie de sticla + protectie camera) CADOU. Transport Gratuit (>200 lei) Cadouri incluse la orice comanda Huse, curele si accesorii de top. Comanda acum si economiseste!",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fmoftcollection.ro%2F",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "incepe": "2026-05-04T21:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-31",
-    "scor_final": 30.0,
-    "program_id": 9495,
-    "unique_code": "affcc3193"
-  },
-  {
     "magazin": "labelshop.ro",
     "url": "https://labelshop.ro",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Flabelshop.ro",
@@ -3206,7 +3022,7 @@
     "trend": 0,
     "are_promotie": true,
     "cod_cupon": false,
-    "zile_ramase": 0,
+    "zile_ramase": 304,
     "promotii": [
       {
         "nume": "Lichidare de stoc LNB – reduceri de pana la 70%",
@@ -3236,16 +3052,6 @@
         "zile_ramase": 304,
         "expira": "2027-10-31",
         "incepe": "2026-09-23T21:00:00Z",
-        "sursa": "2performant_api"
-      },
-      {
-        "nume": "Fond de ten Nilia 30 ml – pret de lansare 148 lei",
-        "descriere": "Descopera noul fond de ten Nilia, disponibil la pretul de 148 lei, redus de la 164 lei.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Flinailsboutique.ro%2Fnilia-make-up-and-beauty%2F",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "incepe": "2026-09-27T21:00:00Z",
         "sursa": "2performant_api"
       }
     ],
@@ -3306,38 +3112,8 @@
     "trend": 0,
     "are_promotie": true,
     "cod_cupon": false,
-    "zile_ramase": 0,
+    "zile_ramase": 365,
     "promotii": [
-      {
-        "nume": "Livrare Gratuita la comenzi de peste 350 lei",
-        "descriere": "Ai nevoie de consumabile pentru aspiratorul tău? Comandă de pe paa-home.ro și beneficiezi de Transport Gratuit la toate comenzile de peste 350 lei! Avem în stoc accesorii compatibile pentru cele mai populare branduri: Roboți: Roborock (S8, S7, S5), Xiaomi, Dreame, Viomi. Verticale: Dyson, Rowenta, Jimmy, Tineco. Purificatoare și umidificatoare: Filtre dedicate pentru aer curat.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fpaa-home.ro%2F",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "incepe": "2026-05-04T21:00:00Z",
-        "sursa": "2performant_api"
-      },
-      {
-        "nume": "Reduceri de pana la 40% la detergenti pentru aspiratoare robot",
-        "descriere": "Descopera detergentii PAA-Home pentru aspiratoare robot, acum la preturi reduse cu pana la 40%. Sunt disponibile solutii compatibile cu modele populare de la Roborock, Dreame, Ecovacs, Tineco si Narwal, precum si detergenti concentrati pentru curatarea pardoselilor. Alege produsul potrivit si bucura-te de o curatenie eficienta si un parfum placut in intreaga locuinta.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fpaa-home.ro%2Fproduct-category%2Fdetergenti-aspiratoare%2F",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "incepe": "2026-08-16T21:00:00Z",
-        "sursa": "2performant_api"
-      },
-      {
-        "nume": "Reduceri de pana la 60% la accesorii compatibile pentru aspiratoare robot pe PAA-home.ro",
-        "descriere": "Ai grija de aspiratorul tau robot cu accesoriile potrivite! Pe PAA-home.ro gasesti filtre, perii laterale, rezervoare de apa, lavete si seturi de accesorii compatibile cu diverse modele, cu reduceri de pana la 60% la produsele selectate. Curatarea regulata si inlocuirea la timp a consumabilelor uzate ajuta la mentinerea eficientei de curatare si pot contribui la prelungirea duratei de utilizare a aspiratorului.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fpaa-home.ro%2Fproduct-category%2Faccesorii-compatibile-pentru-aspiratoare-robot%2F",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "incepe": "2026-10-01T21:00:00Z",
-        "sursa": "2performant_api"
-      },
       {
         "nume": "Accesorii Roborock cu reduceri de pana la 50% la PAA-home.ro",
         "descriere": "Profita de reduceri de pana la 50% la PAA-home pentru accesorii compatibile cu aspiratoarele robot Roborock. Oferta include produse precum lavete, filtre, perii, saci de praf si alte accesorii compatibile Roborock.",
@@ -3367,36 +3143,6 @@
         "expira": "2027-12-31",
         "incepe": "2026-10-02T07:00:00Z",
         "sursa": "2performant_api"
-      },
-      {
-        "nume": "Pana la 50% reducere la accesorii compatibile Roborock – PAA-Home",
-        "descriere": "Ofera-i aspiratorului tau accesoriile de care are nevoie! Pe PAA-Home ai reduceri de pana la 50% la accesorii selectate, compatibile cu aspiratoarele robot Roborock. Descopera filtre, perii centrale si laterale, lavete, saci pentru statiile de golire, rezervoare de apa si kituri de accesorii pentru modele din seriile Roborock S5, S6, S7 si S8.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fpaa-home.ro%2F%3Fs%3Droborock%26post_type%3Dproduct%26dgwt_wcas%3D1",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "incepe": "2026-11-23T22:00:00Z",
-        "sursa": "2performant_api"
-      },
-      {
-        "nume": "Pana la 40% reducere la accesorii compatibile Xiaomi – PAA-Home",
-        "descriere": "Pregateste aspiratorul tau pentru urmatoarea curatenie! Pe PAA-Home gasesti reduceri de pana la 40% la accesorii selectate, compatibile cu aspiratoarele robot Xiaomi. Descopera perii centrale si laterale, filtre, lavete, saci pentru praf, rezervoare si kituri de accesorii pentru modele precum Mi Robot Vacuum-Mop 2 Lite, 2 Pro, 2 Ultra, Mijia si Viomi.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fpaa-home.ro%2F%3Fs%3Dxiaomi%26post_type%3Dproduct%26dgwt_wcas%3D1",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "incepe": "2026-11-23T22:00:00Z",
-        "sursa": "2performant_api"
-      },
-      {
-        "nume": "Casa curata de Craciun: reduceri de pana la 40% la PAA-Home",
-        "descriere": "Tu faci curatenie, noi facem reducerile! Intre 1 si 31 decembrie 2026, bucura-te de reduceri de 25%, 35% si 40% la produse selectate: accesorii pentru aspiratoare clasice, verticale si roboti, filtre pentru purificatoare, mopuri si produse de curatenie. Descopera accesorii compatibile cu branduri precum Dyson, Roborock, Xiaomi, Karcher si Rowenta.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fpaa-home.ro%2Fcasa-curata-de-craciun%2F%E2%81%A0%EF%BF%BC",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "incepe": "2026-11-30T22:00:00Z",
-        "sursa": "2performant_api"
       }
     ],
     "exclusiv": false,
@@ -3405,61 +3151,6 @@
     "scor_final": 30.0,
     "program_id": 12159,
     "unique_code": "2c9f51768"
-  },
-  {
-    "magazin": "happypets.ro",
-    "url": "https://happypets.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fhappypets.ro",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/12353/medium/12353.png",
-    "categorie": "Pet Shop",
-    "categorie_slug": "animale",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 0,
-    "promotii": [
-      {
-        "nume": "Reduceri HappyPets de pana la 70% la produse pentru caini si pisici",
-        "descriere": "Profita de oferta HappyPets si descopera produse pentru caini si pisici cu reduceri de pana la 70%. Promotia include produse de la branduri precum Ceva, Brit, VetExpert, Bioiberica, Elanco, ICF, Virbac, adVet si multe altele. Sunt disponibile articole din categoriile pentru caini, pisici, acvaristica, fitosanitare si iazuri. Verifica produsele incluse in promotie si preturile reduse disponibile.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.happypets.ro%2Fcatalog%2Foferte-speciale%3Fsort_by%3Ddiscount",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "incepe": "2026-08-30T21:00:00Z",
-        "sursa": "2performant_api"
-      },
-      {
-        "nume": "Reduceri de pana la 30% la produse VetAria+ selectate pe HappyPets.ro",
-        "descriere": "Descopera gama VetAria+ pentru caini si pisici pe HappyPets.ro. Produse selectate, precum Cardio, Urinary Support si Renal Plus, au reduceri de pana la 30%. Verifica preturile si produsele disponibile in magazin.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.happypets.ro%2Fcatalog%2Fq%2Fvetaria",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "incepe": "2026-09-23T21:00:00Z",
-        "sursa": "2performant_api"
-      },
-      {
-        "nume": "Reduceri de pana la 70% la produse cu termen redus pe HappyPets.ro",
-        "descriere": "Descopera produse pentru animale cu termen de valabilitate redus, la preturi mai mici. Reducerile ajung pana la 70% pentru articole selectate. Verifica data expirarii si disponibilitatea fiecarui produs inainte de a comanda.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.happypets.ro%2Fcatalog%2Fproduse-cu-termen-redus-39",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "incepe": "2026-09-23T21:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-31",
-    "scor_final": 30.0,
-    "program_id": 3556,
-    "unique_code": "7cc138816"
   },
   {
     "magazin": "prestigehome.ro",
@@ -3532,51 +3223,6 @@
     "unique_code": "ac2bffaf7"
   },
   {
-    "magazin": "brainmarket.ro",
-    "url": "https://www.brainmarket.ro/",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brainmarket.ro%2F",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14432/medium/14432.jpg",
-    "categorie": "Sănătate & Farmacie",
-    "categorie_slug": "sanatate",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 0,
-    "promotii": [
-      {
-        "nume": "December Deals - BrainMarket",
-        "descriere": "Descoperă reducerile lunii pe BrainMarket! În categoria Reduceri găsești produse selectate la prețuri speciale, din mai multe categorii. De la suplimente alimentare și produse Brainmax până la alimente, wellness și produse pentru rutina zilnică, ai mai multe oferte de descoperit în această perioadă. Intră în categoria Reduceri și vezi ofertele disponibile.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brainmarket.ro%2Factiune%2F",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "incepe": "2026-12-14T22:00:00Z",
-        "sursa": "2performant_api"
-      },
-      {
-        "nume": "Pachete avantajoase BrainMarket",
-        "descriere": "Descoperă pachetele avantajoase de pe BrainMarket și alege combinațiile potrivite pentru rutina ta. Găsești seturi cu suplimente alimentare și produse Brainmax, inclusiv pachete pentru sport, energie, articulații, digestie și rutina zilnică. Mai multe produse într-un singur pachet, la un preț mai avantajos decât dacă le-ai cumpăra separat.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brainmarket.ro%2Fseturi-avantajoase-2%2F",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "incepe": "2026-12-22T22:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-31",
-    "scor_final": 30.0,
-    "program_id": 13042,
-    "unique_code": "0cc892879"
-  },
-  {
     "magazin": "agroclima.ro",
     "url": "https://www.agroclima.ro/",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.agroclima.ro%2F",
@@ -3645,41 +3291,6 @@
     "scor_final": 30.0,
     "program_id": 10728,
     "unique_code": "8e4c40bdd"
-  },
-  {
-    "magazin": "geekmall.ro",
-    "url": "https://www.geekmall.ro/",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.geekmall.ro%2F",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11913/medium/11913.png",
-    "categorie": "Electronice & IT",
-    "categorie_slug": "electronice",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 4,
-    "promotii": [
-      {
-        "nume": "GEEKXMAS 2026 – Reduceri de până la 50% | Sărbători SMART, cumpărături inspirate!",
-        "descriere": "Descoperă magia sărbătorilor GEEKXMAS pe Geekmall.ro! Sărbători SMART, cumpărături inspirate și reduceri de până la 50%! Alege cadouri care surprind, tehnologie care îți simplifică viața și produse inteligente pentru tine și cei dragi.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.geekmall.ro%2Fcadouri-craciun",
-        "zile_ramase": 4,
-        "expira": "2027-01-04",
-        "incepe": "2026-12-09T13:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-31",
-    "scor_final": 30.0,
-    "program_id": 8280,
-    "unique_code": "bdabf16d9"
   },
   {
     "magazin": "davopro.ro",
@@ -3847,41 +3458,6 @@
     "unique_code": "f91a8f988"
   },
   {
-    "magazin": "sofipex.ro",
-    "url": "https://sofipex.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fsofipex.ro",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14475/medium/14475.png",
-    "categorie": "Casă & Grădină",
-    "categorie_slug": "casa-gradina",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 4,
-    "promotii": [
-      {
-        "nume": "Reducere 15% la achizitia de minim 3 produse",
-        "descriere": "Reducere 15% la achizitia de minim 3 produse, in limita stocului disponibil! Reducerea de aplica in cos, la finalizarea comenzii",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fsofipex.ro%2Fcollections%2Fpromo%C8%9Bii",
-        "zile_ramase": 4,
-        "expira": "2027-01-04",
-        "incepe": "",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-31",
-    "scor_final": 30.0,
-    "program_id": 13147,
-    "unique_code": "598e2955a"
-  },
-  {
     "magazin": "myterra.ro",
     "url": "https://myterra.ro",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fmyterra.ro",
@@ -3915,86 +3491,6 @@
     "scor_final": 30.0,
     "program_id": 13396,
     "unique_code": "9d8d2d579"
-  },
-  {
-    "magazin": "countryhome.ro",
-    "url": "https://countryhome.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcountryhome.ro",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/12212/medium/12212.png",
-    "categorie": "Casă & Grădină",
-    "categorie_slug": "casa-gradina",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 0,
-    "promotii": [
-      {
-        "nume": "Country Life, Happy Life: 15% reducere la toate categoriile",
-        "descriere": "Country Life, Happy Life: 15% reducere la toate categoriile de pe countryhome.ro, până pe 31 decembrie 2026. Reducerea se aplică automat. Mobilier și decorațiuni cu farmec și caracter: mese din lemn masiv, canapele și fotolii, comode, bufete și vitrine, corpuri de iluminat, veselă, textile și decorațiuni de sărbători.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.countryhome.ro%2F",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "incepe": "2026-12-08T22:00:00Z",
-        "sursa": "2performant_api"
-      },
-      {
-        "nume": "Strömshaga: 15% reducere și livrare gratuită peste 499 lei",
-        "descriere": "Pe countryhome.ro găsești colecția Strömshaga: lămpi cu petrol și felinare, sfeșnice, vase din oțel emailat (ceainice, carafe, bidoane de lapte, lighene), boluri, farfurii și căni din gresie ceramică pictată manual, fețe de masă și perne din bumbac organic. Până pe 31 decembrie ai 15% reducere, aplicată automat, și livrare gratuită pentru comenzile Strömshaga de peste 499 lei. Country Home — mobilier și decorațiuni cu farmec și caracter.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.countryhome.ro%2Fstromshaga",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "incepe": "2026-12-11T22:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-31",
-    "scor_final": 30.0,
-    "program_id": 10905,
-    "unique_code": "7f329f0ac"
-  },
-  {
-    "magazin": "participi.ro",
-    "url": "https://www.participi.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.participi.ro",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14622/medium/14622.png",
-    "categorie": "Marketplace",
-    "categorie_slug": "marketplace",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": true,
-    "cod_cupon": false,
-    "zile_ramase": 0,
-    "promotii": [
-      {
-        "nume": "Ofertă de Crăciun: -33% la invitații digitale și -50% la albumul QR",
-        "descriere": "Ofertă de Crăciun Participi.ro, valabilă până pe 31 decembrie 2026, ora 23:59! Nu trebuie să aibă data sau detaliile evenimentului: alege tipul de eveniment și modelul mai târziu, iar pachetul îl așteaptă în cont. E ideal pentru cuplurile care s-au logodit de sărbători, pentru părinții care plănuiesc botezul în 2027 și ca idee de cadou. Oferta acoperă nunți, botezuri, aniversări, gender reveal și majorate.",
-        "cod_cupon": "",
-        "landing_page": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.participi.ro%2Fcraciun",
-        "zile_ramase": 0,
-        "expira": "2026-12-31",
-        "incepe": "2026-12-19T22:00:00Z",
-        "sursa": "2performant_api"
-      }
-    ],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-31",
-    "scor_final": 30.0,
-    "program_id": 13302,
-    "unique_code": "0dee1508b"
   },
   {
     "magazin": "surfshark.com",
@@ -4086,29 +3582,6 @@
     "exclusiv": false,
     "platforma": "impact",
     "descriere": "Creeaza videoclipuri profesionale cu AI in minute. Ideal pentru YouTube, TikTok si social media.",
-    "ultima_verificare": "2026-12-31"
-  },
-  {
-    "magazin": "dhgate.com",
-    "url": "https://www.dhgate.com",
-    "url_afiliat": "https://dhgate.sjv.io/c/7401119/1466364/12108",
-    "logo_url": "https://www.dhgate.com/favicon.ico",
-    "categorie": "Fashion",
-    "categorie_slug": "fashion",
-    "rank": null,
-    "scor_afiliere": 82,
-    "scor_final": 82.0,
-    "prioritate": "high",
-    "canal_recomandat": "Content, SEO, Social",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": false,
-    "cod_cupon": false,
-    "zile_ramase": 99,
-    "promotii": [],
-    "exclusiv": false,
-    "platforma": "impact",
-    "descriere": "Marketplace cu milioane de produse la preturi angro direct din China. Haine, gadgeturi, bijuterii.",
     "ultima_verificare": "2026-12-31"
   },
   {
@@ -4755,30 +4228,6 @@
     "exclusiv": false,
     "platforma": "impact",
     "program_name": "Pacdora",
-    "allows_deep_linking": true,
-    "ultima_verificare": "2026-12-31"
-  },
-  {
-    "magazin": "renderforest.com",
-    "url": "http://www.renderforest.com",
-    "url_afiliat": "https://renderforest.pxf.io/c/7401119/1558835/14885",
-    "logo_url": "https://www.google.com/s2/favicons?domain=renderforest.com&sz=128",
-    "categorie": "Software & Digital",
-    "categorie_slug": "software",
-    "rank": null,
-    "scor_afiliere": 78,
-    "scor_final": 78,
-    "prioritate": "high",
-    "canal_recomandat": "Content, Social",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": false,
-    "cod_cupon": false,
-    "zile_ramase": 99,
-    "promotii": [],
-    "exclusiv": false,
-    "platforma": "impact",
-    "program_name": "Renderforest",
     "allows_deep_linking": true,
     "ultima_verificare": "2026-12-31"
   },
@@ -6500,6 +5949,30 @@
     "exclusiv": false,
     "platforma": "impact",
     "program_name": "SUOSO_Official",
+    "allows_deep_linking": true,
+    "ultima_verificare": "2026-12-31"
+  },
+  {
+    "magazin": "tvcmall.com",
+    "url": "http://www.tvcmall.com/",
+    "url_afiliat": "https://tvcmall.pxf.io/c/7401119/1841792/22026",
+    "logo_url": "https://www.google.com/s2/favicons?domain=tvcmall.com&sz=128",
+    "categorie": "Servicii",
+    "categorie_slug": "servicii",
+    "rank": null,
+    "scor_afiliere": 65,
+    "scor_final": 65.0,
+    "prioritate": "high",
+    "canal_recomandat": "Content, Social",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "impact",
+    "program_name": "TVCMALL",
     "allows_deep_linking": true,
     "ultima_verificare": "2026-12-31"
   },
@@ -9365,6 +8838,29 @@
     "ultima_verificare": "2026-12-31"
   },
   {
+    "magazin": "vevor.com.au",
+    "url": "http://www.vevor.com.au",
+    "url_afiliat": "https://vevoreu.pxf.io/c/7401119/1905157/22821",
+    "logo_url": "https://www.google.com/s2/favicons?domain=vevor.com.au&sz=128",
+    "categorie": "Marketplace",
+    "categorie_slug": "marketplace",
+    "rank": null,
+    "scor_afiliere": 50,
+    "scor_final": 50.0,
+    "prioritate": "standard",
+    "canal_recomandat": "Content, SEO, Social",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "impact",
+    "descriere": "",
+    "ultima_verificare": "2026-12-31"
+  },
+  {
     "magazin": "eur.vevor.com",
     "url": "http://eur.vevor.com",
     "url_afiliat": "https://vevoreu.pxf.io/c/7401119/1905157/22821",
@@ -11826,29 +11322,6 @@
     "ultima_verificare": "2026-12-31"
   },
   {
-    "magazin": "fila.com.sg",
-    "url": "https://fila.com.sg/",
-    "url_afiliat": "https://filasea.pxf.io/c/7401119/3940260/54315",
-    "logo_url": "https://www.google.com/s2/favicons?domain=fila.com.sg&sz=128",
-    "categorie": "Marketplace",
-    "categorie_slug": "marketplace",
-    "rank": null,
-    "scor_afiliere": 50,
-    "scor_final": 50,
-    "prioritate": "standard",
-    "canal_recomandat": "Content, SEO, Social",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": false,
-    "cod_cupon": false,
-    "zile_ramase": 99,
-    "promotii": [],
-    "exclusiv": false,
-    "platforma": "impact",
-    "descriere": "",
-    "ultima_verificare": "2026-12-31"
-  },
-  {
     "magazin": "sinocrafted.com",
     "url": "https://www.sinocrafted.com",
     "url_afiliat": "https://sinocrafted.pxf.io/c/7401119/3981689/55661",
@@ -13686,6 +13159,30 @@
     "unique_code": "94d225abf"
   },
   {
+    "magazin": "brainmarket.ro",
+    "url": "https://www.brainmarket.ro/",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.brainmarket.ro%2F",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14432/medium/14432.jpg",
+    "categorie": "Sănătate & Farmacie",
+    "categorie_slug": "sanatate",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-31",
+    "scor_final": 30.0,
+    "program_id": 13042,
+    "unique_code": "0cc892879"
+  },
+  {
     "magazin": "universulfiscal.ro",
     "url": "https://universulfiscal.ro",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Funiversulfiscal.ro",
@@ -13898,30 +13395,6 @@
     "scor_final": 0.0,
     "program_id": 1677,
     "unique_code": "07b5f0fed"
-  },
-  {
-    "magazin": "remediumfarm.ro",
-    "url": "https://remediumfarm.ro",
-    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fremediumfarm.ro",
-    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/13939/medium/13939.png",
-    "categorie": "Sănătate & Farmacie",
-    "categorie_slug": "sanatate",
-    "rank": 999,
-    "scor_afiliere": 0,
-    "prioritate": "neclasat",
-    "canal_recomandat": "",
-    "sales_number": 0,
-    "trend": 0,
-    "are_promotie": false,
-    "cod_cupon": false,
-    "zile_ramase": 99,
-    "promotii": [],
-    "exclusiv": false,
-    "platforma": "2performant",
-    "ultima_verificare": "2026-12-31",
-    "scor_final": 0.0,
-    "program_id": 12616,
-    "unique_code": "6f7045547"
   },
   {
     "magazin": "fornello.ro",
@@ -14162,6 +13635,30 @@
     "scor_final": 0.0,
     "program_id": 9693,
     "unique_code": "94d8b3e3b"
+  },
+  {
+    "magazin": "expomob.ro",
+    "url": "https://www.expomob.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.expomob.ro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/11555/medium/11555.png",
+    "categorie": "Casă & Grădină",
+    "categorie_slug": "casa-gradina",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-31",
+    "scor_final": 0.0,
+    "program_id": 9812,
+    "unique_code": "5abfb2edd"
   },
   {
     "magazin": "intimax.ro",
@@ -14500,6 +13997,30 @@
     "unique_code": "131fcf12b"
   },
   {
+    "magazin": "doctorshield.ro",
+    "url": "https://doctorshield.ro/",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fdoctorshield.ro%2F",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/13724/medium/13724.jpg",
+    "categorie": "Casă & Grădină",
+    "categorie_slug": "casa-gradina",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-31",
+    "scor_final": 0.0,
+    "program_id": 12396,
+    "unique_code": "d694c9d00"
+  },
+  {
     "magazin": "dacris.net",
     "url": "https://dacris.net/",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fdacris.net%2F",
@@ -14714,6 +14235,30 @@
     "scor_final": 0.0,
     "program_id": 10318,
     "unique_code": "4b1d83db1"
+  },
+  {
+    "magazin": "moftcollection.ro",
+    "url": "https://www.moftcollection.ro/",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.moftcollection.ro%2F",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/13200/medium/13200.png",
+    "categorie": "Electronice & IT",
+    "categorie_slug": "electronice",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-31",
+    "scor_final": 0.0,
+    "program_id": 9495,
+    "unique_code": "affcc3193"
   },
   {
     "magazin": "okoshazak.hu",
@@ -15076,6 +14621,30 @@
     "unique_code": "754430051"
   },
   {
+    "magazin": "happypets.ro",
+    "url": "https://happypets.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fhappypets.ro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/12353/medium/12353.png",
+    "categorie": "Pet Shop",
+    "categorie_slug": "animale",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-31",
+    "scor_final": 0.0,
+    "program_id": 3556,
+    "unique_code": "7cc138816"
+  },
+  {
     "magazin": "baseone.ro",
     "url": "https://www.baseone.ro/",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.baseone.ro%2F",
@@ -15242,6 +14811,30 @@
     "scor_final": 0.0,
     "program_id": 512,
     "unique_code": "8f3acdb11"
+  },
+  {
+    "magazin": "videt.ro",
+    "url": "https://videt.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fvidet.ro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/9884/medium/9884.png",
+    "categorie": "Fashion",
+    "categorie_slug": "fashion",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-31",
+    "scor_final": 0.0,
+    "program_id": 7894,
+    "unique_code": "27ec4b078"
   },
   {
     "magazin": "gorillasports.ro",
@@ -16154,6 +15747,30 @@
     "scor_final": 0.0,
     "program_id": 12689,
     "unique_code": "bd37fbb23"
+  },
+  {
+    "magazin": "edituradiana.ro",
+    "url": "https://www.edituradiana.ro/",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.edituradiana.ro%2F",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/13299/medium/13299.jpg",
+    "categorie": "Cărți & Educație",
+    "categorie_slug": "carti-educatie",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-31",
+    "scor_final": 0.0,
+    "program_id": 2662,
+    "unique_code": "313128750"
   },
   {
     "magazin": "masif.ro",
@@ -20428,6 +20045,30 @@
     "unique_code": "9999b7a4b"
   },
   {
+    "magazin": "apivest.ro",
+    "url": "https://apivest.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fapivest.ro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14632/medium/14632.png",
+    "categorie": "Casă & Grădină",
+    "categorie_slug": "casa-gradina",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-31",
+    "scor_final": 0.0,
+    "program_id": 13312,
+    "unique_code": "36455a9e2"
+  },
+  {
     "magazin": "menzo.ro",
     "url": "https://menzo.ro",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fmenzo.ro",
@@ -21314,6 +20955,30 @@
     "scor_final": 0.0,
     "program_id": 12552,
     "unique_code": "02b7986b0"
+  },
+  {
+    "magazin": "intimplay.ro",
+    "url": "https://www.intimplay.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.intimplay.ro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14306/medium/14306.jpg",
+    "categorie": "Marketplace",
+    "categorie_slug": "marketplace",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-31",
+    "scor_final": 0.0,
+    "program_id": 12986,
+    "unique_code": "0602efbbe"
   },
   {
     "magazin": "husse.ro",
@@ -22300,6 +21965,30 @@
     "unique_code": "ffcd7aaa7"
   },
   {
+    "magazin": "countryhome.ro",
+    "url": "https://countryhome.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fcountryhome.ro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/12212/medium/12212.png",
+    "categorie": "Casă & Grădină",
+    "categorie_slug": "casa-gradina",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-31",
+    "scor_final": 0.0,
+    "program_id": 10905,
+    "unique_code": "7f329f0ac"
+  },
+  {
     "magazin": "trendvic.com",
     "url": "https://trendvic.com",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Ftrendvic.com",
@@ -22636,6 +22325,30 @@
     "unique_code": "6ec210dd8"
   },
   {
+    "magazin": "participi.ro",
+    "url": "https://www.participi.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fwww.participi.ro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14622/medium/14622.png",
+    "categorie": "Marketplace",
+    "categorie_slug": "marketplace",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-31",
+    "scor_final": 0.0,
+    "program_id": 13302,
+    "unique_code": "0dee1508b"
+  },
+  {
     "magazin": "ceasul.ro",
     "url": "https://ceasul.ro/",
     "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fceasul.ro%2F",
@@ -22970,5 +22683,29 @@
     "scor_final": 0.0,
     "program_id": 13455,
     "unique_code": "dbfac037e"
+  },
+  {
+    "magazin": "blissim.ro",
+    "url": "https://blissim.ro",
+    "url_afiliat": "https://event.2performant.com/events/click?ad_type=quicklink&aff_code=541547473&unique=bb3071a7d&redirect_to=https%3A%2F%2Fblissim.ro",
+    "logo_url": "https://img.2performant.com/system/paperclip/campaign_logos/pics/14779/medium/14779.png",
+    "categorie": "Beauty & Îngrijire",
+    "categorie_slug": "beauty",
+    "rank": 999,
+    "scor_afiliere": 0,
+    "prioritate": "neclasat",
+    "canal_recomandat": "",
+    "sales_number": 0,
+    "trend": 0,
+    "are_promotie": false,
+    "cod_cupon": false,
+    "zile_ramase": 99,
+    "promotii": [],
+    "exclusiv": false,
+    "platforma": "2performant",
+    "ultima_verificare": "2026-12-31",
+    "scor_final": 0.0,
+    "program_id": 13457,
+    "unique_code": "63f517f07"
   }
 ]

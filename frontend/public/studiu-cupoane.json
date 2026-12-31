@@ -1,73 +1,73 @@
 {
   "generat": "2026-12-31",
-  "total_magazine": 419,
-  "cu_promotie": 58,
-  "cu_cod_real": 15,
-  "doar_oferta": 43,
-  "procent_cu_promotie": 13.8,
-  "procent_cu_cod": 3.6,
-  "reducere_mediana_generala": 22.5,
-  "magazine_cu_procent_declarat": 34,
+  "total_magazine": 418,
+  "cu_promotie": 39,
+  "cu_cod_real": 10,
+  "doar_oferta": 29,
+  "procent_cu_promotie": 9.3,
+  "procent_cu_cod": 2.4,
+  "reducere_mediana_generala": 20.0,
+  "magazine_cu_procent_declarat": 22,
   "categorii": [
-    {
-      "slug": "carti-educatie",
-      "nume": "Cărți & educație",
-      "magazine": 21,
-      "cu_promotie": 6,
-      "reducere_mediana": 52.5,
-      "reducere_max": 90,
-      "esantion": 4
-    },
     {
       "slug": "fashion",
       "nume": "Fashion",
       "magazine": 45,
-      "cu_promotie": 8,
+      "cu_promotie": 6,
       "reducere_mediana": 30.0,
       "reducere_max": 50,
-      "esantion": 6
-    },
-    {
-      "slug": "sanatate",
-      "nume": "Sănătate & farmacie",
-      "magazine": 40,
-      "cu_promotie": 9,
-      "reducere_mediana": 25.0,
-      "reducere_max": 33,
       "esantion": 4
     },
     {
       "slug": "casa-gradina",
       "nume": "Casă & grădină",
       "magazine": 87,
-      "cu_promotie": 16,
-      "reducere_mediana": 15,
-      "reducere_max": 70,
-      "esantion": 13
+      "cu_promotie": 11,
+      "reducere_mediana": 17.5,
+      "reducere_max": 50,
+      "esantion": 10
+    },
+    {
+      "slug": "electronice",
+      "nume": "Electronice & IT",
+      "magazine": 32,
+      "cu_promotie": 4,
+      "reducere_mediana": null,
+      "reducere_max": null,
+      "esantion": 1
     },
     {
       "slug": "beauty",
       "nume": "Beauty & îngrijire",
       "magazine": 49,
-      "cu_promotie": 3,
-      "reducere_mediana": 15,
-      "reducere_max": 70,
-      "esantion": 3
+      "cu_promotie": 2,
+      "reducere_mediana": null,
+      "reducere_max": null,
+      "esantion": 2
     },
     {
-      "slug": "marketplace",
-      "nume": "Marketplace",
-      "magazine": 41,
+      "slug": "sanatate",
+      "nume": "Sănătate & farmacie",
+      "magazine": 39,
       "cu_promotie": 5,
       "reducere_mediana": null,
       "reducere_max": null,
       "esantion": 2
     },
     {
-      "slug": "electronice",
-      "nume": "Electronice & IT",
-      "magazine": 32,
-      "cu_promotie": 5,
+      "slug": "carti-educatie",
+      "nume": "Cărți & educație",
+      "magazine": 21,
+      "cu_promotie": 3,
+      "reducere_mediana": null,
+      "reducere_max": null,
+      "esantion": 2
+    },
+    {
+      "slug": "marketplace",
+      "nume": "Marketplace",
+      "magazine": 41,
+      "cu_promotie": 3,
       "reducere_mediana": null,
       "reducere_max": null,
       "esantion": 1
@@ -91,18 +91,18 @@
       "esantion": 0
     },
     {
-      "slug": "animale",
-      "nume": "Pet shop",
-      "magazine": 15,
-      "cu_promotie": 1,
-      "reducere_mediana": null,
-      "reducere_max": null,
-      "esantion": 1
-    },
-    {
       "slug": "software",
       "nume": "Software & digital",
       "magazine": 3,
+      "cu_promotie": 0,
+      "reducere_mediana": null,
+      "reducere_max": null,
+      "esantion": 0
+    },
+    {
+      "slug": "animale",
+      "nume": "Pet shop",
+      "magazine": 15,
       "cu_promotie": 0,
       "reducere_mediana": null,
       "reducere_max": null,
@@ -156,9 +156,9 @@
   ],
   "criteriu": "domeniu .ro",
   "international": {
-    "total": 483,
-    "cu_promotie": 51,
-    "cu_cod": 36
+    "total": 481,
+    "cu_promotie": 48,
+    "cu_cod": 35
   },
   "retele": [
     "2Performant",
@@ -173,9 +173,9 @@
       "incomplet": false,
       "zile": 31,
       "zile_bune": 31,
-      "promotii_noi": 194,
-      "cu_cod": 37,
-      "magazine": 108,
+      "promotii_noi": 192,
+      "cu_cod": 35,
+      "magazine": 107,
       "din_magazine_ro": 152,
       "active_pe_zi": 258,
       "top_ro": [
@@ -222,14 +222,14 @@
           "promotii": 27
         },
         {
-          "slug": "fashion",
-          "nume": "Fashion",
-          "promotii": 24
-        },
-        {
           "slug": "beauty",
           "nume": "Beauty & îngrijire",
           "promotii": 23
+        },
+        {
+          "slug": "fashion",
+          "nume": "Fashion",
+          "promotii": 22
         },
         {
           "slug": "sanatate",
